@@ -43,3 +43,7 @@ python3 -B atlas3/delivery/City-Atlas/verify.py
 ```
 
 It checks file integrity, replays 37,925 decisions and compares the published lists across formats. It also checks 2,661 guides and 31,782 mentions. These checks establish internal consistency. Opening hours, access and individual preferences can change.
+
+## Source and history
+
+See the [build instructions](BUILD.md) for the code, research inputs and reproducibility checks. The [archive](archive) preserves the earlier editions and interim previews. Use the [current release](outputs/five-category-atlas) for trip planning.
