@@ -2,7 +2,9 @@
 
 **1,679 ranked places · 9 cities · 5 categories · 252 outings**
 
-Open `City-Atlas.sqlite` with any current SQLite client. For the final list, start with **`places`**. For a quick count by city, use `city_summary`. The entire database is a snapshot intended for reading of the 28 December 2026 edition. The original record of the research remains in [commit 6c3bf4e](https://github.com/achrysaetos/city-attractions-v3/tree/6c3bf4efc1d7c8d4bb91bec7ffe8bf76df063339).
+**[Download City-Atlas.sqlite](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.28/City-Atlas.sqlite)** · 460 MiB · [Release notes](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.28) · [SHA-256 checksum](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.28/SHA256SUMS.txt)
+
+Open the downloaded database in an SQLite client. Start with **`places`** for the ranked list or **`city_summary`** to compare coverage across cities. This edition reflects the research available on 28 December 2026. [Browse the original 4,037-file research snapshot](https://github.com/achrysaetos/city-attractions-v3/tree/research-2026-12-28).
 
 ```sql
 SELECT city_rank, place, district, category, lead_stars, lead_count, guide_matches
@@ -42,7 +44,14 @@ For example, The Bund is `sh-c75611`. It has three supporting listings and 31 di
 
 ## Rebuild, check or extract
 
-The database is a generated download, kept outside normal Git tracking. Building needs a full Git clone containing the archived commit, Python 3.12 and SQLite with JSON support. The build reads the snapshot locally and leaves the checkout untouched. If the database already exists, skip the build or choose a fresh destination.
+The database is a release asset. To download it from a terminal with the GitHub CLI and check its integrity, run the following in a folder without an existing copy.
+
+```sh
+gh release download v2026.12.28 --repo achrysaetos/city-attractions-v3 --pattern City-Atlas.sqlite --pattern SHA256SUMS.txt
+sha256sum --check SHA256SUMS.txt
+```
+
+To build from the original research, use a full Git clone containing [commit 6c3bf4e](https://github.com/achrysaetos/city-attractions-v3/tree/6c3bf4efc1d7c8d4bb91bec7ffe8bf76df063339), Python 3.12 and SQLite with JSON support. All data checks run offline. Skip the build command if you already downloaded the database.
 
 ```sh
 python3 atlas.py build City-Atlas.sqlite
