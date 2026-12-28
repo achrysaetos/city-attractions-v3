@@ -1,0 +1,75 @@
+S1,25,189,137,229/E111,213 *1
+E39,40,80,120,157 ~*1 A specific walking route around or up the Peak.
+S24,23,90,230,16,201 *4
+S20,70,93,138 *8
+S112,213,224,368 *10
+S347,71,416 *13
+S340,8,209 *14
+S27,191,453,34,355 *16
+E4,16,205,369,124 *19
+S22,235,348,415,501 *20
+S346,456,11,221,270 *23
+S7,37,190,370 *24
+S28,480,459 *25
+S5,88 *26
+S92,367 *29
+S285,115 *31
+S48,73,388/E232 $*31 The reservoir or High Island covers a wider area than the East Dam.
+E248 ~*31 A geological trail by the dam.
+S566,9,74,150,321,362,173 *33
+S174 =t8745787 A different temple in Tai Po shares the name of the one on Hollywood Road.
+E22,207,128 *37
+S249,383 $*37 The country park is a larger destination than the ridge.
+S103,257,271 *45
+S136,188,366,6,202 *50
+S4,44,358 *51
+S357 *55
+S43,354,19,457,32 *56
+S3 *61
+S158,196 *69
+S349,353,21,94,454,33 *71
+S154,214,278 *73
+S51 *79
+S266,2/E110 *80
+E168,231,242 *82
+S296,549,31 *85
+S95,193,225 *87
+S17,490 *93
+S10,320 *102
+S295,26 *105
+S252 *108
+S335 ~*108 The picnic area is inside the country park.
+S239 *112
+E19,44,133,212 =w861368 The summit has a listing separate from the country park.
+S122,455 *113
+S56 *114
+E210,23,42,343,132 *119
+S269 *128
+E94 *129
+E211 ~*129 The itinerary combines two beaches.
+E344,130 *134
+S256 *136
+E324 *141
+E370 ~*141 Section one of the longer Wilson Trail.
+S118/E137 *145
+S437 *149
+S420 *150
+S524 *151
+S247 *153
+S262 *154
+S435/E239,216 *156
+S46,241,114/E247 *157
+S147,564,361 *158
+E2,144,147,215,254 *2
+E149,6,37,75,166,59,21 *3
+E1,31,76,146,372,26 *5
+E5,38,148,155 *6
+E151,251 *12
+E253 ~*12 A specific themed tour by tram.
+E145,3 *15
+E118 ~*15 The terminus is only the starting point.
+E10,150 *28
+E14,15,102/S159 *70
+E234 ~*70 A specific free performance.
+E12,35 *123
+E391 *139

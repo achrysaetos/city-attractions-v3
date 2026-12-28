@@ -1,0 +1,403 @@
+sh	d7290391	4.3	1100	Renaissance Shanghai Zhongshan Park Hotel	Hotel	AR	zhongshanpark
+sh	d7290738	4.2	585	The Bund Riverside Hotel	Hotel	A	thebund
+sh	d10251770	4.5	437	Hotel Indigo Shanghai on The Bund	Hotel	ASFRE	thebund
+sh	d7290743	4.2	332	Mercure Shanghai Yu Garden (Opening August 2018)	Hotel	A	yugarden
+sh	d8400540	4.2	281	Courtyard Shanghai Xujiahui	Hotel	A	xujiahui
+sh	d20436966	4.1	185	Pop Mart	Toy store	-	popmartnanjingeastroad
+sh	d6604613	4.5	166	Sunrise On The Bund Hotel Luxury	Hotel	ASRE	thebund
+sh	d10861758	4.2	149	Narada Boutique Hotel Shanghai Yu Garden	Hotel	-	yugarden
+sh	d10352600	4.3	148	Hanting Express Shanghai Plaza 66	Hotel	-	plaza66
+sh	d7290643	4.5	127	迪士尼小镇	Tourist attraction	A	迪士尼小镇
+sh	d8400778	4.3	125	Campanile Shanghai Natural History Museum Hotel	Hotel	-	shanghainaturalhistorymuseum
+ty	d13837647	5.0	10000	Tokyo Asakusa Rickshaw Tours	Tour agency	ASFRE	asakusa
+ty	d15269031	5.0	6300	Ebisuya Asakusa Rickshaw	Tour agency	ASFRE	asakusa
+ty	d1640661	4.1	5700	Sunshine City Prince Hotel	Hotel	A	sunshinecity
+ty	d4385989	4.1	4600	APA Hotel Asakusa Tawaramachi-Ekimae	Hotel	A	asakusa
+ty	d21490694	4.1	4400	Kura Sushi Global Flagship Store Asakusa	Conveyor belt sushi restaurant	A	asakusa
+ty	d10882944	4.1	4200	APA Hotel & Resort Ryogoku Ekimae Tower	Hotel	A	ryogoku
+ty	d1640691	4.2	3100	Hotel Villa Fontaine Grand Shiodome	Hotel	ASR	shiodome
+ty	d13836263	4.9	2700	KOBE BEEF DAIA TEPPAN-YAKI KAMINARIMON EAST BRANCH	Steak house	ASFRE	kaminarimon
+ty	d3317211	4.2	2700	Tempura Kaneko Hannosuke Nihonbashi	Tempura restaurant	ASR	nihonbashi
+ty	d7382537	4.4	2700	Unatoto Asakusa	Unagi restaurant	ASRE	asakusa
+ty	d14457441	5.0	2600	nane asakusa (なね浅草店)	Jewelry store	ASFRE	asakusa
+ty	d2604714	4.3	2600	Shiba Park Hotel	Hotel	ASRE	shibapark
+ty	d8481275	4.1	2500	Asakusa Sta.	Subway station	A	asakusa
+ty	d6819441	4.4	2500	Beef Kitchen Stand Shinjuku-Kabukicho	Izakaya restaurant	ASRE	kabukicho
+ty	d5551852	4.4	2500	Richmond Hotel Premier Asakusa	Hotel	ASRE	asakusa
+ty	d16360279	4.1	2300	Villa Fontaine Grand Tokyo Ariake	Hotel	A	ariake
+ty	d3314201	4.2	2200	Anshin Oyado Tokyo Man Shinjuku	Capsule hotel	A	hinoya
+ty	d9032170	4.1	2000	Nihonbashi Fukushima-kan MIDETTE	Souvenir store	A	nihonbashi
+ty	d15988916	4.3	2000	Azabudai Hills Mori JP Tower	Business center	AR	azabudaihills
+ty	d3317894	4.1	2000	Ramen Zundouya Shinjuku Kabukicho	Ramen restaurant	A	kabukicho
+ty	d13912508	4.8	1900	Kaitorisenmonten Otakaraya Uenoameyoko Honten	Second hand store	ASFRE	uenoameyoko
+ty	d11411656	4.2	1900	Kanda Kikukawa Kanda shop	Unagi restaurant	A	kandakikukawakanda
+ty	d12148171	4.1	1900	GAVIAL	Japanese curry restaurant	A	gavial
+ty	d8778118	4.5	1900	The Blossom Hibiya	Hotel	ASFRE	hibiya
+ty	d6145230	4.3	1900	TOKYO SUSHI ITAMAE SUSHI Akasaka	Sushi restaurant	AR	akasaka
+ty	d2606942	4.2	1900	Hotel Mystays Premier Akasaka	Hotel	A	akasaka
+ty	d2604521	4.1	1900	Yokoamicho Park	Park	A	yokoamichopark
+ty	d15747954	4.5	1800	Final Fantasy Eorzea Cafe	Cafe	ASFRE	finalfantasyeorzeacafeakihabara
+ty	d13858488	4.1	1800	APA Hotel Higashi-Shinjuku Kabukicho Tower	Hotel	A	kabukicho
+ty	d6145263	4.3	1700	Nodaiwa Azabu Iikura Honten	Unagi restaurant	AR	nodaiwaazabuiikura
+ty	d13857592	4.1	1700	Sushiro Shinjuku 3-chome	Conveyor belt sushi restaurant	-	sushiroshinjuku
+ty	d5738995	4.3	1700	Kirby Café	Cafe	AR	kirbycafetokyo
+ty	d8351075	4.2	1600	109 Cinemas Grandberry Park	Movie theater	A	grandberrypark
+ty	d1640837	4.2	1600	remm Hibiya	Hotel	A	hibiya
+ty	d18277575	4.5	1600	Public Izakaya Torichizu Shinjuku Kabukicho	Izakaya restaurant	ASFRE	kabukicho
+ty	d11813179	4.3	1600	Musashino Mori Diner Shinjuku Central Park	Cafe	AR	shinjukucentralpark
+ty	d3317441	4.3	1500	Kisurin Akasaka	Dan Dan noodle restaurant	AR	akasaka
+ty	d6576325	4.2	1500	Hotel Monterey Akasaka	Hotel	A	akasaka
+ty	d15268956	4.2	1500	Bazoku Asakusa Ramen	Ramen restaurant	A	asakusa
+ty	d13836875	4.4	1500	Asakusa Chaya Tabanenoshi	Dessert restaurant	ASR	asakusa
+ty	d15269018	4.2	1500	浅草うなな Asakusa Unana 国産鰻焼おにぎり	Unagi restaurant	A	asakusa
+ty	d3002225	4.2	1400	Anshin Oyado Tokyo Akihabara Denkigaiten	Capsule hotel	A	hinoya
+ty	d5738637	4.5	1400	Mitsui Garden Hotel Nihonbashi Premier	Hotel	ASFRE	nihonbashi
+ty	d1638154	4.1	1400	Sushi no Midori Akasaka	Sushi restaurant	-	akasaka
+ty	d21254210	4.5	1400	Shinjidai Shibuya Dogenzaka	Izakaya restaurant	ASFRE	shibuyadogenzaka
+ty	d15715619	4.1	1400	Ramen Hayashi	Ramen restaurant	-	ramenhayashidashinjuku
+ty	d16326670	4.4	1400	Jojoen - Tokyo Skytree Town · Solamachi	Yakiniku restaurant	ASR	tokyoskytree
+ty	d13838155	4.6	1400	Asakusa Tobu Hotel	Hotel	ASFRE	asakusa
+ty	d13837126	4.2	1400	Kurofunetei	Western restaurant	A	kurofunetei
+ty	d18301484	4.8	1300	KOBE BEEF ASAKUSA-KOKUSAI-DOURI	Steak house	ASFRE	asakusa
+ty	d14464892	4.8	1300	MONday Apart Premium Nihonbashi	Hotel	ASFRE	nihonbashi
+ty	d15862039	4.5	1300	Happiness is KATSUDON Nihonbashi	Japanese restaurant	ASFRE	nihonbashi
+ty	d10290018	4.9	1200	Jueririfomuyumeshitate Matsuyaginzaten	Jewelry store	ASFRE	matsuyaginza
+ty	d21691296	4.7	1200	TOKYO SUSHI ITAMAE SUSHI -PRIME- GINZA SIX	Sushi restaurant	ASFRE	ginzasix
+ty	d6573330	4.2	1200	Gas Science Museum	Science museum	A	sciencemuseum
+ty	d19093229	4.1	1200	Latte Graphic Jiyugaoka	Cafe	-	jiyugaoka
+ty	d10003016	4.4	1200	Hikiniku to Come Kichijoji	Meat dish restaurant	ASR	hikinikutocomekichijoji
+ty	d4385861	4.7	1200	ICI HOTEL Asakusabashi	Hotel	ASFRE	asakusa
+ty	d4206601	4.3	1100	Starbucks Coffee - Futako-Tamagawa Park	Coffee shop	AR	futakotamagawa
+ty	d1499378	4.2	1000	Oriental Bazaar	Souvenir store	A	orientalbazaar
+ty	d12796942	4.9	1000	Tiger Thai Massage & Spa Asakusa	Thai massage therapist	ASFRE	asakusa
+ty	d3002176	4.5	1000	HOSHINOYA Tokyo	Hotel	ASFRE	hinoya
+ty	d1640675	4.8	1000	MIMARU TOKYO NIHOMBASHI SUITENGUMAE	Hotel	ASFRE	suitengu
+ty	d2302320	4.1	1000	Futako Tamagawa Excel Hotel Tokyu	Hotel	-	futakotamagawa
+ty	d1640616	4.1	992	Comfort Hotel Tokyo Kiyosumi Shirakawa	Japanese-style business hotel	-	kiyosumishirakawa
+ty	d16326662	4.3	992	Hitsumabushi Bincho Tokyo Solamachi	Unagi restaurant	AR	tokyosolamachi
+ty	d10003095	4.2	964	Kayashima	Syokudo and Teishoku restaurant	A	kichijojikayashima
+ty	d8930586	4.1	939	AFURI Minami-Machida Grandberry Park	Ramen restaurant	-	grandberrypark
+ty	d3036185	4.2	929	Yayoi Museum	Art museum	A	yayoimuseumandtakehisayumejimuseum
+ty	d13858574	4.7	855	The Aoyama Grand Hotel	Hotel	ASFRE	aoyama
+ty	d16368297	4.6	810	日本橋玉ゐ 東京ドームラクーア店	Anago restaurant	ASRE	日本橋玉ゐ
+ty	d4385860	4.1	807	Hotel Coco Grand Kitasenju	Hotel	-	kitasenju
+ty	d10306091	4.2	804	APA Hotel Haneda Anamori Inari Ekimae	Hotel	A	anamoriinari
+ty	d3313781	4.2	784	Anshin Oyado Tokyo Woman Shinjuku Ogikubo	Capsule hotel	A	hinoya
+ty	d6574417	4.7	764	bar moon walk Shibuya dogenzaka	Bar	ASFRE	shibuyadogenzaka
+ty	d13838220	4.9	735	MIMARU TOKYO ASAKUSA STATION	Hotel	ASFRE	asakusa
+ty	d6144911	4.1	720	UNIQLO DiverCity Tokyo Plaza	Clothing store	-	divercitytokyoplaza
+ty	d2605029	4.6	715	Ningyocho Imahan Ginza	Sukiyaki and Shabu Shabu restaurant	ASRE	ningyochoimahan
+ty	d16359786	4.4	663	Dipgarden TERRACE Ariake Garden	Asian restaurant	ASR	ariake
+ty	d18301520	4.8	663	Chotto Matcha - Asakusa	Cafe	ASFRE	asakusa
+ty	d9644399	4.7	622	Muscle Girls	Bar	ASFRE	musclegirlsbar
+ty	d6144823	4.2	617	SHARE GREEN MINAMI AOYAMA	Shopping mall	A	aoyama
+ty	d8291112	4.8	617	Daikokuya	Second hand store	ASFRE	daikokuyatempura
+ty	d8291110	4.8	609	Daikokuya	Second hand store	ASFRE	daikokuyatempura
+ty	d13837533	4.4	596	Sanrio Gift Gate Asakusa	Store	A	asakusa
+ty	d13857981	4.9	580	Zino Shinjuku Kabukicho	Bar	ASFRE	kabukicho
+ty	d3317274	4.3	569	Ambika Veg & Vegan Shop Kuramae	Indian grocery store	A	kuramae
+ty	d13837862	4.9	561	Daikokuya	Second hand store	ASFRE	daikokuyatempura
+ty	d3315455	4.5	541	Imperial Palace Front Gardens	National park	A	imperialpalace
+ty	d13838177	4.6	533	The Gate Hotel Ryogoku by HULIC	Hotel	ASR	ryogoku
+ty	d9952008	4.8	515	なんぼや 中野ブロードウェイ店	Thrift store	ASFRE	中野フロートウェイ
+ty	d13455316	4.8	514	T nakameguro	Teppanyaki restaurant	ASFRE	imdonutnakameguro
+ty	d14464914	4.9	511	MONday Apart Premium ASAKUSABASHI Sta.	Hotel	ASFRE	asakusa
+ty	d21577660	4.9	496	Music Bar LIVEHOLIC Shimokitazawa	Bar	ASFRE	shimokitazawa
+ty	d10187747	4.5	477	Sumida River Walk	Bridge	A	sumidariverwalk
+ty	d16326903	4.9	472	Wagyu Sukiyaki Asakusa Kotaro	Sukiyaki restaurant	ASFRE	asakusa
+ty	d14561335	4.9	462	Asakusa Chicken	Takeout restaurant	ASFRE	asakusa
+ty	d13837849	4.8	419	Daikokuya	Second hand store	ASFRE	daikokuyatempura
+ty	d18526521	4.1	415	Shangri-La Shimokitazawa	Live music venue	-	shimokitazawa
+ty	d14637880	4.9	408	Akasaka Sushi Koshikawa	Sushi restaurant	ASFRE	akasaka
+ty	d16418829	4.9	406	AOYAMA COFFEE ROASTER	Coffee shop	ASFRE	aoyama
+ty	d6927131	4.1	394	Miyama	Soba noodle shop	-	komiyamabookstore
+ty	d13412027	4.9	389	BunCoffee Akasaka	Coffee shop	ASFRE	akasaka
+ty	d13836672	4.9	379	TABI TO COFFEE Asakusa 2F | タビトコーヒー	Cafe	ASFRE	asakusa
+ty	d15268999	5.0	372	Feijoa Cafe - Asakusa	Cafe	ASFRE	asakusa
+ty	d13836347	5.0	357	MAGIC BAR fortune ASAKUSA（マジックバーフォーチュン浅草）	Bar	ASFRE	asakusa
+ty	d8778079	4.4	347	Torishiki	Yakitori restaurant	-	torishiki
+ty	d13836291	5.0	336	Shot Bar HOLD ON Asakusa	Bar	ASFRE	asakusa
+ty	d15268992	4.9	329	COFFEE&BEER HI-CONDITION Asakusa	Coffee shop	ASFRE	asakusa
+ty	d4566121	4.8	322	plat hostel keikyu asakusa karin	Hotel	ASFRE	asakusa
+ty	d15833554	4.6	321	Oreryū Shio Ramen Shimokitazawa Ichibangai	Ramen restaurant	ASR	shimokitazawa
+ty	d21545264	4.9	310	SHAKA SHAKA MATCHA 〜Speciality Matcha Cafe Omotesando〜	Cafe	ASFRE	omotesando
+ty	d14637916	4.7	304	BARE PIZZA POCO Gotokuji	Pizza restaurant	ASFRE	gotokuji
+ty	d6144829	4.1	277	Roppongi Hills Keyakizaka Terrace	Tenant ownership	-	roppongihills
+ty	d16326781	5.0	270	Hanbei Saryo Asakusa・Asakusa Sake Bar by HANBEI	Bar	ASRE	asakusa
+ty	d12340106	4.6	228	泊海水浴場	Beach	ASR	泊海水浴場
+ty	d19115750	4.8	215	LOBBY	Bar	ASRE	carrottowerobservationlobby
+ty	d7163911	4.2	205	Sarutahiko Coffee Shimokitazawa	Coffee store	-	shimokitazawa
+ty	d6201056	4.5	196	Kominato Beach	Beach	-	chichijimakominatobeach
+ty	d14913120	4.9	192	Sake bar Chill Labo Akasaka（日本酒バー チルラボアカサカ）	Bar	-	akasaka
+ty	d14637883	4.9	174	Wine & fusion Cuisine Restaurant "meso" Shimokitazawa Tokyo	Restaurant	-	shimokitazawa
+ty	d2606331	4.7	161	Asuka Shimokitazawa	Kaiseki restaurant	-	shimokitazawa
+ty	d13125022	4.7	157	OKUTAMA＋	Hotel	-	okutamamukashimichi
+ty	d12091117	4.4	156	Jinata Onsen	Outdoor bath	-	shikinejimajinataonsen
+ty	d8481344	4.4	131	Tokyo Sky Tree Town	Bus stop	-	tokyoskytree
+ty	d16326681	4.8	123	Arabian Kebab & Biryani House Asakusa	Indian restaurant	-	asakusa
+ty	d11181622	5.0	110	グッドライフジム 西新井大師	Gym	-	西新井大師
+ty	d18563595	4.1	3300	ÆON Cinema THEATUS Chofu	Movie theater	A	
+ty	d14852628	4.9	3000	STREET KART Shibuya	Tour agency	ASFRE	
+ty	d4435520	4.1	2900	Hiroshima brand shop TAU	Souvenir store	A	
+ty	d8777219	5.0	2700	MITUBACI TOKYO Flagship	Jewelry store	ASFRE	
+ty	d21254269	4.9	2500	Akiba Kart Shibuya	Tour agency	ASFRE	
+ty	d21254268	4.1	2200	Animate Shibuya	Comic book store	A	
+ty	d7646104	4.1	1800	Kameido Katori Shrine	Shinto shrine	A	
+ty	d16359011	4.2	1600	Todoroki Fudōson Temple	Buddhist temple	A	
+ty	d21254251	4.5	1600	New Era Shibuya Center Street store	Izakaya restaurant	ASFRE	
+ty	d15567313	4.7	1000	LATTE ART MANIA TOKYO	Coffee shop	ASFRE	
+ty	d6576314	4.2	1000	QUINTESSA Tokyo Haneda Comic & Books	Japanese-style business hotel	A	
+ty	d15715423	4.7	967	GROVE Shibuyaten	Dart bar	ASFRE	
+ty	d4656464	4.2	944	Art Museum & Library, Ōta	Art museum	A	
+ty	d16419006	4.2	853	Ishihama Shrine	Shinto shrine	A	
+ty	d9031924	4.2	817	Irugi Shrine	Shinto shrine	A	
+ty	d13911981	4.8	801	ビアポンバー GROVE 上野店	Dart bar	ASFRE	
+ty	d15241399	4.6	784	Shinjuku Halal Food	Supermarket	ASRE	
+ty	d3105943	4.2	746	Kasai Shrine	Shinto shrine	A	
+ty	d18134616	4.8	741	Beer Pong Bar GROVE squad 六本木店	Dart bar	ASFRE	
+ty	d10290270	4.2	731	Tokyo Radio Department Store Shops	Shopping mall	A	
+ty	d13838228	4.8	688	Monday Apart Premium Ueno Okachimachi	Hotel	ASFRE	
+ty	d16359014	4.2	676	Kitazawa Hachiman-jinja Shrine	Shinto shrine	A	
+ty	d21331137	4.7	662	LATTE ART MANIA GINZA	Coffee shop	ASFRE	
+ty	d21691260	4.7	637	SORANOIRO GINZA FLAGSHIP STORE そらのいろ 銀座本店（vegan & gluten-free ramen）	Ramen restaurant	ASFRE	
+ty	d15428893	4.2	612	Gallery of Hakaba	Art gallery	A	
+ty	d11677118	4.6	589	Tsukiji Sushi Omakase	Sushi restaurant	ASR	
+ty	d15839607	4.2	584	Oguhachiman Shrine	Shinto shrine	A	
+ty	d15241377	5.0	568	Shinjuku Class	Karaoke bar	ASFRE	
+ty	d19335695	4.8	566	Dining Darts Bar Bee AKIHABARA	Dart bar	ASFRE	
+ty	d21360887	4.9	546	Wagyu Steak Kobe Beef Halal Shinjuku Omakase Restaurant 新宿和牛餐厅	Japanese steakhouse	ASFRE	
+ty	d15862537	4.7	507	MONday Apart Premium Ginza Shintomicho	Hotel	ASFRE	
+ty	d21490624	4.5	502	Cutlery Tsubaya	Knife store	A	
+ty	d21402580	4.3	497	Meguro Cinema	Movie theater	A	
+ty	d7646083	4.5	492	Daigo Fukuryumaru Museum	Heritage museum	A	
+ty	d18526523	4.8	443	MONday Apart Premium AKIHABARA	Hotel	ASFRE	
+ty	d10975333	4.5	414	Hinohara Toy Museum	Art museum	A	
+ty	d13681844	4.9	399	BAR G.O.A.T.	Dart bar	ASFRE	
+ty	d16326657	4.9	292	JAPANKART SkyTree Branch	Tour agency	ASRE	
+ty	d15747852	4.7	288	AMUSEMENT & SPORTS grooove 神田店	Dart bar	ASRE	
+ty	d21331157	4.9	258	MONday Apart Hamamatsucho Daimon	Hotel	ASRE	
+ty	d18526476	4.7	235	No Room For Squares - Jazz	Bar	ASRE	
+ty	d16278749	4.8	233	ビアポンバー GROVE 池袋北口店	Dart bar	ASRE	
+ty	d16412840	4.6	215	NewHeart Watanabe Institute/Hospital	Heart hospital	ASR	
+ty	d4792639	4.8	212	Tokyo Heart Rhythm Clinics	Hospital	ASRE	
+ty	d18569660	4.9	208	REONA Sushi Tokyo - Unique & Immersive Omakase Experience	Sushi restaurant	ASRE	
+ty	d16376708	4.8	172	Darts Cafe UNO 中目黒	Dart bar	-	
+ty	d13837538	4.6	127	Little Museum of Glass Art Books	Glassware store	-	
+ty	d6943749	4.7	124	Ogasawara National Park	National park	-	
+ky	d19123355	4.9	2600	Sakura Cross Hotel Kyoto Kiyomizudera	Japanese-style business hotel	ASFRE	kiyomizudera
+ky	d14723937	4.1	2300	Animate Kyoto	Comic book store	A	animatekyoto
+ky	d5085305	4.1	2300	Kyoto LOFT	General store	A	kyotoloft
+ky	d2390316	4.1	1800	Kushiyaki Manten Pontocho Branch	Kushiyaki restaurant	A	pontocho
+ky	d1479461	4.2	1800	Super Hotel Kyoto/Shijo Kawaramachi	Hotel	A	shijokawaramachi
+ky	d1479530	4.1	1700	Daiwa Roynet Hotel Kyoto Shijo Karasuma	Japanese-style business hotel	A	shijokarasuma
+ky	d1846122	4.3	1700	Kurama Hot Spring	Japanese inn	AR	kurama
+ky	d5790220	4.2	1400	Zuishin-in Temple	Buddhist temple	A	zuishinin
+ky	d13529584	4.2	1300	Manshuin Temple	Buddhist temple	A	manshuin
+ky	d1479589	4.4	1200	Sotetsu Fresa Inn Kyoto-Shijokarasuma	Hotel	ASR	shijokarasuma
+ky	d6815445	4.1	1100	Yaruki Shijo Kawaramachi	Yakiniku restaurant	-	shijokawaramachi
+ky	d10205833	4.5	1100	Hilton Garden Inn Kyoto Shijo Karasuma	Hotel	ASFRE	shijokarasuma
+ky	d9584774	4.2	1100	Daihōonji (Senbon Shakadō) Temple	Buddhist temple	A	senbonshakado
+ky	d19123328	4.3	1000	Nishiki Hirano – Japanese Cuisine	Japanese restaurant	AR	nishikihirano
+ky	d2019232	4.1	1000	Ippudo - Kyoto Porta	Ramen restaurant	-	kyotoporta
+ky	d10205670	4.3	961	MOTOI Gyoza	Dumpling restaurant	AR	motoi
+ky	d2314439	4.4	949	Imomatsu - Kyoto Kiyamachi	Izakaya restaurant	ASR	kiyama
+ky	d21334255	4.5	918	Kirameki no Tori - Shijo Kawaramachi	Ramen restaurant	ASFRE	shijokawaramachi
+ky	d1479659	4.1	904	Hotel M's Est Shijo Karasuma	Japanese-style business hotel	-	shijokarasuma
+ky	d2314423	4.5	896	Yakiniku HIRO Shijo-kiyamachi	Yakiniku restaurant	ASFRE	kiyama
+ky	d1479578	4.8	764	MIMARU Kyoto Nijo Castle	Hotel	ASFRE	nijocastle
+ky	d19123336	4.7	708	Kyoto Wagyu Steak Sandwich Pizza (Halal Vegan Gluten Free) 和牛牛排 Kiyomizudera Restaurant 清水寺 餐厅	Japanese steakhouse	ASFRE	kiyomizudera
+ky	d6656584	4.1	670	Rakushisha	Heritage building	-	rakushisha
+ky	d14468347	4.7	560	MOON and BACK Kiyamachi Alley Branch	Ramen restaurant	ASFRE	kiyama
+ky	d1479462	4.7	525	Hotel Traveltine Kyoto Kiyamachi	Hotel	ASFRE	kiyama
+ky	d5645098	4.4	517	Zen Cafe	Cafe	ASR	zencafegion
+ky	d6815457	4.1	434	Akagane Resort Kyoto Higashiyama 1925	Wedding venue	-	higashiyama
+ky	d2314401	4.7	431	Niyama Kiyamachi	Teppanyaki restaurant	ASFRE	kiyama
+ky	d2314403	4.1	386	Grill Capital Touyoutei JR Kyoto Isetan Branch	Western restaurant	-	grillcapitaltouyoutei
+ky	d14565468	4.4	328	Kyoto Takashimaya Shopping Center - T8	Shopping mall	-	kyototakashimaya
+ky	d19123272	4.9	298	A kyoto	Japanese restaurant	ASFRE	arabicakyotoarashiyama
+ky	d13507573	4.5	268	Chishakuin Temple Garden	Garden	A	chishakuin
+ky	d18169215	4.9	236	Hotel GOCO Stay Kyoto Shijo Kawaramachi	Hotel	ASRE	shijokawaramachi
+ky	d14700440	4.5	100	Ninomaru Garden	Garden	-	nijocastleninomarugarden
+ky	d14700703	4.1	2600	TOHO Cinemas Nijō	Movie theater	A	
+ky	d6653468	4.1	2500	Mibu Temple	Buddhist temple	A	
+ky	d10311030	4.2	1300	Kōdō Gyōgan-ji Temple	Buddhist temple	A	
+ky	d6656687	4.2	1300	Bukkō-ji Temple	Buddhist temple	A	
+ky	d14724099	4.8	513	MONday Apart Premium KYOTO Station	Hotel	ASFRE	
+ky	d10310677	4.4	381	Remains of the Kan-in-no-miya Residence	Local history museum	A	
+ky	d13507632	4.5	320	Karamon Gate	Buddhist temple	A	
+ky	d21334235	5.0	289	Samurai Restaurant Omakase Kamogawa	Sushi restaurant	ASFRE	
+ky	d13528793	4.9	211	BAR SKY kyoto（バースカイキョウト）Hookah&KARAOKE&DART カラオケ ダーツ	Bar	ASRE	
+ky	d6360053	4.8	142	Kyoto Japanese Folk Dolls Museum (Saga Doll House) - 京都 博物館 さがの人形の家	Museum	-	
+os	d14052108	5.0	6400	ringram Osakaumedaten	Fashion accessories store	ASFRE	umeda
+os	d5888876	4.2	5800	Hokkyokusei - Shinsaibashi Main Shop	Japanized western restaurant	ASR	hokkyokuseishinsaibashi
+os	d5888959	4.4	4800	The Park Front Hotel at Universal Studios Japan	Hotel	ASFRE	universalstudiosjapan
+os	d14052123	4.9	3800	Garden Umeda	Jewelry store	ASFRE	umeda
+os	d1580478	4.1	3700	Namba Oriental Hotel	Hotel	A	namba
+os	d14052401	4.1	3600	APA HOTEL＆RESORT OSAKA NAMBA EKIMAE TOWER	Hotel	A	namba
+os	d1580502	4.2	3600	Candeo Hotels Osaka Namba	Hotel	ASR	namba
+os	d6324735	4.1	3300	APA Hotel & Resort Midosuji Hommachi-Ekimae Tower	Hotel	A	midosuji
+os	d14468257	4.2	2900	belle-ville pancake cafe ホワイティうめだ店	Pancake restaurant	ASR	ホワイティうめた
+os	d1578854	4.1	2200	Harukoma (Branch Shop)	Sushi restaurant	A	harukomabranch
+os	d1580553	4.3	2200	Anda no Mori Osaka Tennoji Tower	Hotel	ASRE	tennoji
+os	d1580529	4.4	1800	Hotel Brighton City Osaka Kitahama	Hotel	ASR	kitahama
+os	d7369384	4.1	1800	Il Cuore Hotel Namba	Japanese-style business hotel	A	namba
+os	d14468287	4.1	1800	Takoyaki Wanaka Namba	Takoyaki restaurant	A	namba
+os	d1578974	4.2	1700	Chigusa	Okonomiyaki restaurant	A	okonomiyakichigusatenma
+os	d6324758	4.6	1600	HIYORI HOTEL OSAKA NAMBA STATION	Hotel	ASFRE	namba
+os	d10308496	4.4	1600	The Royal Park Hotel Iconic Osaka-Midosuji	Hotel	ASR	midosuji
+os	d10559464	4.7	1500	Citadines Namba Osaka	Hotel	ASFRE	namba
+os	d5319158	4.3	1500	Sotetsu Fresa Inn Osaka-Namba	Hotel	AR	namba
+os	d1580506	4.2	1500	Sarasa Hotel Namba	Japanese-style business hotel	A	namba
+os	d1578831	4.2	1500	Unatoto Umeda Shop	Unagi restaurant	A	umeda
+os	d10811655	4.1	1400	The original butchikiri sushi Uoshin Umeda branch	Sushi restaurant	-	umeda
+os	d9733096	4.1	1400	VIA INN Abeno Tennoji	Hotel	-	tennoji
+os	d4982079	4.1	1400	Pokémon Cafe Osaka Shinsaibashi	Cafe	-	pokemoncafeosaka
+os	d10308497	4.3	1400	Hotel Intergate Osaka Umeda	Hotel	AR	umeda
+os	d7699520	4.2	1300	Daiwa Roynet Hotel Osaka-Kitahama	Japanese-style business hotel	A	kitahama
+os	d10308047	4.1	1300	Starbucks Coffee - Midosuji-Hommachi	Coffee shop	-	midosuji
+os	d14468665	4.4	1300	Toyoko Inn Osaka Namba	Japanese-style business hotel	ASR	namba
+os	d6324760	4.2	1300	Ibis Osaka Umeda hotel	Hotel	A	umeda
+os	d1579863	4.2	1200	Osaka Castle Park Fountain	Park	A	osakacastle
+os	d6324824	4.1	1200	VIA INN Umeda	Hotel	-	umeda
+os	d14097779	4.2	1200	Fairfield by Marriott Osaka Namba	Hotel	A	namba
+os	d6323602	4.5	1200	The Royal Park Canvas Osaka Kitahama	Hotel	ASFRE	kitahama
+os	d1580604	4.2	1200	Super Hotel Namba Nipponbashi	Hotel	A	namba
+os	d1580543	4.4	1200	karaksa hotel Osaka Namba	Hotel	ASR	namba
+os	d10705134	4.2	1100	Odoru-udon Umeda	Udon noodle restaurant	A	umeda
+os	d9733138	4.3	1000	Cosme Kitchen Adaptation - Hanshin Umeda Store	Organic restaurant	AR	umeda
+os	d2920732	4.1	1000	First Cabin Midosuji Namba	Hotel	-	namba
+os	d1580602	4.2	1000	Sotetsu Fresa Inn Kitahama	Hotel	A	kitahama
+os	d14468251	4.2	1000	Cafe Mog Namba	Cafe	A	namba
+os	d21275689	4.1	1000	Harijyu Dotonbori Grill Western Food	Japanized western restaurant	-	dotonbori
+os	d14468681	4.5	1000	Hotel Forza Osaka Namba Dotonbori	Hotel	ASFRE	dotonbori
+os	d11619706	4.1	994	Smørrebrød Kitchen Nakanoshima	Cafe	-	nakanoshima
+os	d9733204	4.4	989	Holiday Inn Express Osaka City Centre - Midosuji by IHG	Hotel	ASR	midosuji
+os	d10308499	4.4	986	Hotel Gracery Osaka Namba	Hotel	ASR	namba
+os	d13662303	4.7	976	R Hotel Namba South（アールホテルナンバサウス）	Hotel	ASFRE	namba
+os	d2808702	4.1	951	First Cabin Nishi Umeda	Capsule hotel	-	umeda
+os	d14468237	4.3	948	Shinpachi Shokudō Hankyū Umeda	Japanese restaurant	AR	umeda
+os	d6323778	4.2	936	Bella Bocca Umeda	Organic restaurant	A	umeda
+os	d14717970	4.3	917	Ramen Chonmage Osaka Tenroku	Ramen restaurant	AR	ramenchonmageosaka
+os	d21275766	4.3	900	Avocado House at Namba	Mexican restaurant	AR	namba
+os	d1577742	4.3	815	Sushi Robata Seafood Izakaya Gosakudon Tennoji-apolo	Izakaya restaurant	AR	tennoji
+os	d13605661	4.1	793	Nakanoshima Love Central	Cultural landmark	-	nakanoshima
+os	d10559179	4.7	780	Namba Guesthouse HIVE	Hostel	ASFRE	namba
+os	d14052383	4.6	748	Canopy by Hilton Osaka Umeda	Hotel	ASRE	umeda
+os	d21275778	4.5	734	Umeda Yoshinozushi	Sushi restaurant	ASRE	umeda
+os	d21275780	4.6	697	Meat Bar Gam Namba Head Branch	Meat dish restaurant	ASRE	namba
+os	d5397977	4.1	663	Umeda Toka	Japanese restaurant	-	umeda
+os	d18176780	4.6	636	MAZE CAFE NAMBA	Cafe	ASRE	namba
+os	d14468691	4.6	611	COGO TENNOJI	Hostel	ASRE	tennoji
+os	d14051943	4.1	522	Chicago Pizza and Lava Hamburger Umeda Garden Farm Osaka Station Branch	Izakaya restaurant	-	umeda
+os	d1577664	4.7	429	Bar Masuda	Bar	ASFRE	barmasuda
+os	d13605795	4.7	403	Sakura namba karaoke	Karaoke bar	ASFRE	uranamba
+os	d2640173	4.3	381	Teppan-jinja Soemoncho	Teppanyaki restaurant	A	soemoncho
+os	d18176740	4.8	368	bar moon walk Dotonborinishiten	Bar	ASFRE	dotonbori
+os	d19123679	4.8	362	Kitashinchi Hakko 【Japan's Premium Eel Restaurant】	Unagi restaurant	ASFRE	kitashinchi
+os	d14468116	4.7	361	bar moon walk Chayamachiten	Bar	ASFRE	chayamachi
+os	d13662372	4.7	345	Hotel K6 Osaka Namba	Hotel	ASFRE	namba
+os	d11985246	4.2	319	Kasuga Gorakujo	Video arcade	-	shinsekaikasugagorakujo
+os	d16247862	4.8	291	Kobe beef Uma Dotonbori	Teppanyaki restaurant	ASFRE	dotonbori
+os	d14468115	4.9	271	Chill Spot Umeda	Hookah bar	ASFRE	umeda
+os	d21275770	4.9	259	Wagyu Steak Kobe Beef Halal Dotonbori Omakase Restaurant 大阪和牛餐厅	Japanese steakhouse	ASFRE	dotonbori
+os	d16247776	5.0	170	Second Party Bar Dotonbori	Bar	ASRE	dotonbori
+os	d10307736	4.5	162	Parks Garden	Garden	-	nambaparksgarden
+os	d14052228	4.3	158	jump one Umeda	Gym	-	umeda
+os	d5889220	4.3	136	Shitennoji Ishinotorii (Stone Torii Gate)	Cultural landmark	-	tennoji
+os	d5889278	4.2	1000	Kitamido	Buddhist temple	A	
+os	d19394653	4.8	251	Darts & Beer Pong Bar GROVE Shinsaibashi	Dart bar	ASFRE	
+os	d14468114	5.0	193	Peace Street	Bar	ASRE	
+os	d14052011	4.8	121	Alpacasino	Video arcade	-	
+os	d14052030	4.6	121	GoodGame Poker Live 大阪 ポーカー	Video arcade	-	
+os	d13605688	4.7	120	Cafe & Bar 845	Jazz club	-	
+bj	d21618395	4.2	660	Days Inn Forbidden City Beijing	Hotel	A	forbiddencity
+bj	d21618049	4.5	121	Happy Dragon City Center Alley Hotel Forbidden City	Hotel	A	forbiddencity
+bj	d10148065	4.4	102	Donghuamen	Historical landmark	-	donghuamennightmarket
+tw	d1277905	4.6	4300	Just Sleep Ximending	Hotel	ASFRE	ximending
+tw	d1277925	4.3	3700	citizenM Taipei North Gate	Hotel	AR	taipeinorthgate
+tw	d21515697	5.0	1600	LUSH 嵐舒 ATT 4 FUN台北信義店	Cosmetics store	ASFRE	att4fun
+tw	d9167719	4.1	18100	Mega PXMART Neihu Store	Warehouse store	A	
+tw	d9167724	4.1	11900	PROSPERiTY PLAZA Neihu Store	Supermarket	A	
+tw	d8619782	4.1	4200	Shin Kong Mitsukoshi Taipei Nanxi Store III	Department store	A	
+tw	d6920254	4.6	1600	Taipei National University of the Arts	Public university	ASFRE	
+tw	d19405643	4.5	466	時報本鋪書店 /咖啡飲品/手作甜點/藝文場地/不限時/免費插座	Book store	A	
+tw	d6919786	4.6	458	Plain Stationery, Homeware & Café	Coffee store	ASR	
+tw	d19124603	5.0	166	FUSENSEN	Tea store	-	
+hk	d2429240	4.2	2400	Auberge Discovery Bay Hong Kong	Hotel	ASR	discoverybay
+hk	d1722556	4.1	1900	Hong Kong Parkview	Condominium complex	A	hongkongpark
+hk	d21239994	4.4	547	One Dim Sum	Chinese restaurant	ASR	onedimsum
+hk	d13436553	4.5	543	Halfway Coffee (Mong Kok)	Coffee shop	ASRE	halfwaycoffee
+hk	d14656889	4.6	526	Hop Inn on Nathan Road	Hotel	ASRE	nathanroad
+hk	d21311510	4.3	1800	MY CINEMA YOHO MALL | Broadway Circuit	Movie theater	AR	
+hk	d20455353	4.2	1400	MCL MOVIE TOWN - New Town Plaza	Movie theater	A	
+hk	d9434525	4.2	1200	the sky (Bestarfilm Cinemas)	Movie theater	A	
+hk	d14655362	4.3	780	Emperor Cinemas (Entertainment Building)	Movie theater	AR	
+hk	d8474208	4.5	411	South Pole Spectacular	Aquarium	A	
+hk	d10566053	4.6	402	Graceland	Traditional American restaurant	ASR	
+hk	d15868719	4.6	352	Two-and-a-Half Street	Coffee shop	ASR	
+hk	d8931646	4.6	259	MOA (Moon of Autumn)	Bar	ASR	
+hk	d20454490	4.6	231	CODA • Jazz Kissa 爵士喫茶 • Cafe & Bar • Live music • Vinyl	Bar	ASR	
+hk	d18152517	5.0	229	Café & Shop at Sun Museum	Coffee shop	ASRE	
+hk	d20455165	4.8	198	HEYTEA (Sha Tin)	Bubble tea store	ASRE	
+hk	d20412926	4.8	182	LaLa Bar 嘉芙	Dart bar	ASRE	
+hk	d20456403	4.9	127	Chez trente	Jazz club	-	
+sg	d8376951	5.0	11400	SK Jewellery ION Orchard	Jewelry store	ASFRE	ionorchard
+sg	d9145881	4.7	7200	Fullerton Health Screening Centre (NAC26) @ Ngee Ann City	Medical clinic	ASFRE	ngeeanncity
+sg	d1917741	4.3	4900	YOTEL Singapore Orchard Road	Hotel	ASFRE	orchardroad
+sg	d1917798	4.4	4700	Holiday Inn Express Singapore Clarke Quay by IHG	Hotel	ASFRE	clarkequay
+sg	d3650095	4.1	4200	Beach Road Scissors Cut Curry Rice - Jalan Besar (Main Outlet)	Coffee shop	A	beachroadscissorscutcurryrice
+sg	d10554418	4.7	3600	Holiday Inn Singapore Little India	Hotel	ASFRE	littleindia
+sg	d8009522	4.1	2200	*SCAPE	Plaza	-	sentosasensoryscape
+sg	d1915820	4.2	2000	Chatterbox	Singaporean restaurant	A	chatterbox
+sg	d1917803	4.4	1900	Holiday Inn Express Singapore Orchard Road by IHG	Hotel	ASR	orchardroad
+sg	d17494402	4.1	1800	McDonald's VivoCity 2	Fast food restaurant	-	vivocity
+sg	d8633433	4.2	1800	Bacha Coffee ION Orchard	Cafe	A	ionorchard
+sg	d1914790	4.5	1700	Harry's Boat Quay	Western restaurant	ASFRE	boatquay
+sg	d3649700	4.4	1700	KFC (Tiong Bahru Plaza)	Fast food restaurant	ASR	tiongbahru
+sg	d17396408	4.4	1600	Tiong Bahru Bakery	Cafe	ASR	tiongbahru
+sg	d21364729	4.5	1600	Two Men Bagel House Tanjong Pagar	Cafe	ASFRE	tanjongpagar
+sg	d17396307	4.4	1600	Jollibee Lucky Plaza	Fast food restaurant	ASR	luckyplaza
+sg	d3650404	4.2	1400	lyf Funan Singapore	Hotel	A	funan
+sg	d3647735	4.5	1400	Harry's Clarke Quay	Western restaurant	ASFRE	clarkequay
+sg	d19110092	4.1	1100	Tiong Bahru Bakery	Cafe	-	tiongbahru
+sg	d16338604	4.6	1100	Fatt Choy Eating House [發財餐馆]: Modern Singapore Comfort Food (Bugis - Haji Lane)	Singaporean restaurant	ASRE	hajilane
+sg	d1914817	4.4	1100	Harry's Chijmes	Western restaurant	ASR	chijmes
+sg	d17396433	4.5	1100	Home Dawn Cafe @ Clarke Quay	Restaurant	ASRE	clarkequay
+sg	d16356243	4.5	1100	The Serangoon House Little India, Singapore, a Tribute Portfolio Hotel	Hotel	ASRE	littleindia
+sg	d3649923	4.6	1000	Harry's Dempsey Hill	Western restaurant	ASRE	dempseyhill
+sg	d3650231	4.2	1000	SUSHI TEI (VivoCity)	Japanese restaurant	A	vivocity
+sg	d1918001	4.1	1000	CUBE - Boutique Capsule Hotel @ Chinatown	Hotel	-	chinatown
+sg	d17494403	4.1	1000	KFC (VivoCity)	Fast food restaurant	-	vivocity
+sg	d3650886	4.6	974	Bali Thai (Ngee Ann City)	Thai restaurant	ASRE	ngeeanncity
+sg	d3648205	4.5	933	Awfully Chocolate VivoCity (CAFÉ) – Bakery, Cake Shop & Birthday Cakes	Cafe	ASRE	vivocity
+sg	d3649573	4.6	921	Indian House: (इंडियन हाउस) Authentic Indian Restaurant & Bar @49 Boat Quay Singapore	Indian restaurant	ASRE	boatquay
+sg	d19110063	4.3	910	Tenya ION Orchard	Tempura donburi restaurant	AR	ionorchard
+sg	d19096546	4.6	905	Tiong Bahru Bakery	Cafe	ASRE	tiongbahru
+sg	d17494462	4.1	855	Starbucks @ VivoCity	Coffee shop	-	vivocity
+sg	d3650037	4.4	847	Din Tai Fung @ Chinatown Point	Taiwanese restaurant	A	chinatown
+sg	d3649612	4.1	845	Red House Seafood Nanyang Clarke Quay	Seafood restaurant	-	clarkequay
+sg	d1918007	4.3	812	CUBE - Boutique Capsule Hotel @ Kampong Glam	Hostel	A	kampongglam
+sg	d17494457	4.2	754	Ya Kun Kaya Toast (Vivocity)	Cafe	A	vivocity
+sg	d21364726	4.3	722	4Fingers Crispy Chicken Tiong Bahru Plaza	Fast food restaurant	A	tiongbahru
+sg	d19096508	4.8	667	Helen's Bar@Clarke Quay| 海伦司小酒馆（克拉码头店）	Wine bar	ASFRE	clarkequay
+sg	d16369912	4.6	642	Bee Cheng Hiang Grillery (Serangoon Road)	Bistro	ASR	serangoonroad
+sg	d17396304	4.6	627	Burger King Boat Quay	Fast food restaurant	ASR	boatquay
+sg	d17396294	4.8	567	Burger King Chinatown Point	Fast food restaurant	ASFRE	chinatown
+sg	d16391457	4.7	515	Artyzen Singapore	Hotel	ASFRE	zensingapore
+sg	d19110046	4.8	459	Helen's Bar@ CHIJMES |海伦司小酒馆（赞美广场店）	Wine bar	ASFRE	chijmes
+sg	d18560029	4.8	442	Zaffron Tandoori Restaurant @ Boat Quay Singapore	North Indian restaurant	ASRE	boatquay
+sg	d16282114	4.4	408	Nong Khai Beer House @ 101 Geylang Road	Thai restaurant	-	geylang
+sg	d8523309	4.3	358	Cartier ION Orchard	Jewelry store	-	ionorchard
+sg	d8523321	4.2	140	Cartier Ngee Ann City	Jewelry store	-	ngeeanncity
+sg	d8376955	4.1	122	Van Cleef & Arpels (Singapore - ION Orchard)	Jewelry store	-	ionorchard
+sg	d9580428	4.3	1500	Rumah Makan Minang - Kandahar Street	Indonesian restaurant	AR	
+sg	d1914843	4.4	1100	28 HongKong Street	Cocktail bar	ASR	
+sg	d1915853	4.2	1100	Hong Kong Street Restaurant (Novena) | Zi Char (Tze Char) Singapore	Family restaurant	A	
+sg	d19110074	4.3	932	tcc - The Connoisseur Concerto (International Building)	Cafe	AR	
+sg	d3649362	4.5	909	TungLok Signatures	Chinese restaurant	ASRE	
+sg	d3649280	4.3	863	Swaad - Art of Saatvik Food	Vegetarian restaurant	A	
+sg	d3649618	4.5	711	Thai Kha (Thai Street Cuisine)	Thai restaurant	A	
+sg	d15951090	4.7	294	GROUNDSEESAW SINGAPORE	Art museum	-	
+sg	d13504537	4.7	231	The VR Club (previously Go VR)	Video arcade	-	
+sg	d19096493	4.8	204	Ikkoten Omakase	Kaiseki restaurant	-	
+sg	d8914803	4.7	127	Nishikane (Kappo Omakase Restaurant)	Authentic Japanese restaurant	-	

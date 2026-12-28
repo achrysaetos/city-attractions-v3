@@ -1,0 +1,165 @@
+0	21	w1081521	w1081569	F	F	Teppanyaki Mihara Goten	Sushi Gin	209	4.4	Below
+0	27	w416514	w445322	F	F	Ho Lee Fook	Fukuro	503	4.3	Below
+0	29	w416514	w442734	F	F	Ho Lee Fook	BELON	402	4.5	Below
+0	30	w1081188	w9451112	F	F	Lai Ching Heen	Qura Bar - Regent Hong Kong	111	4.9	Below
+0	31	w1081188	w6065683	F	F	Lai Ching Heen	The Lobby Lounge	198	4.3	Below
+0	35	t1741383	t15220865	E	E	Dialogue in the Dark Hong Kong	VAR LIVE HK	79	4.7	Below
+0	62	t25222671	w9451112	F	F	The Steak House, Regent Hong Kong	Qura Bar - Regent Hong Kong	111	4.9	Below
+0	70	t25222671	w6065683	F	F	The Steak House, Regent Hong Kong	The Lobby Lounge	198	4.3	Below
+1	15	w37337	w4081404	F	F	Ozone	Flaming Frango (Elements)	531	4.4	Below
+1	24	d20435579	d20435760	F	F	ChorLand Cookfood Stall, Tsuen Wan	Skewer Kitchen	578	4.8	Review
+1	33	w37337	w1081249	F	F	Ozone	Tosca di Angelo	1540	4.6	Review
+1	52	w480611	w444285	F	F	Tin Lung Heen	The Lounge & Bar	1457	4.6	Review
+2	0	w1081521	w1255919	F	F	Teppanyaki Mihara Goten	Cubus 28	66	4.1	Below
+2	22	w382502	w1081161	F	F	Amber	SOMM	238	4.5	Below
+2	38	w1081521	d18152547	F	F	Teppanyaki Mihara Goten	Sukiyaki Nakagawa	206	4.8	Below
+2	48	w171457	w1255611	F	F	Lung King Heen	The Lounge	246	4.2	Below
+4	12	w1081127	w1255611	F	F	Caprice	The Lounge	246	4.2	Below
+4	17	w171460	w6289300	F	F	Little Bao, Central	Soup Day	52	2.4	Below
+4	22	w440208	w6776985	F	F	The Chairman	Feuille	164	4.5	Below
+4	22	w8441866	w1081403	F	F	Kinsman	Varga Lounge	247	4.6	Below
+4	29	w1081494	d9050587	F	F	Épure	Cafe Marco	724	3.7	Below
+4	32	d19117186	w4292803	F	F	Bakehouse, Wan Chai	Kamitora Tonkotsu Ramen	503	4.3	Below
+4	33	w1081659	w3595757	F	F	The Optimist, Wan Chai	Les Saveurs Private Kitchen	130	4.3	Below
+4	38	t23164340	w1081265	F	F	The Aubrey	Café Causette	661	4.4	Review
+5	24	t23164340	w1081472	F	F	The Aubrey	Mandarin Grill + Bar	1386	4.8	Review
+5	30	w440208	w1081172	F	F	The Chairman	Hansik Goo	233	4.3	Below
+5	38	w445415	w4629732	F	F	The Old Man	Tempura Ippoh	97	4.5	Below
+6	26	w1081127	w4979940	F	F	Caprice	Lady M Cake Boutique (IFC Mall)	273	3.7	Below
+6	35	w382502	w7272332	F	F	Amber	The Merchants	75	4.3	Below
+7	12	w171457	w2077777	F	F	Lung King Heen	ARGO	314	4.4	Below
+7	18	t23164340	w1081346	F	F	The Aubrey	Mandarin Oriental Cake Shop	411	4.4	Below
+7	18	w171457	w406286	F	F	Lung King Heen	Sushi Saito	124	4.6	Below
+7	24	w1081127	w406286	F	F	Caprice	Sushi Saito	124	4.6	Below
+7	27	t23164340	t1027723	F	F	The Aubrey	Clipper Lounge	885	4.2	Below
+7	29	w1081188	w1081800	F	F	Lai Ching Heen	NOBU Hong Kong - Japanese Restaurant	409	4.2	Below
+7	32	w1081188	w7240904	F	F	Lai Ching Heen	Harbourside - Hotel Buffet	656	4.3	Review
+7	36	w1081127	w2077777	F	F	Caprice	ARGO	314	4.4	Below
+7	40	w440208	w3829755	F	F	The Chairman	WING Restaurant	125	4.6	Below
+7	71	t25222671	w1081800	F	F	The Steak House, Regent Hong Kong	NOBU Hong Kong - Japanese Restaurant	409	4.2	Below
+7	77	t25222671	w7240904	F	F	The Steak House, Regent Hong Kong	Harbourside - Hotel Buffet	656	4.3	Review
+8	35	w37337	w444285	F	F	Ozone	The Lounge & Bar	1457	4.6	Review
+8	41	t2482891	t5956374	R	R	Sam’s Tailor	Rashmi Custom Tailors (Hong Kong Tailors)	316	4.9	Review
+8	42	w480611	w1081249	F	F	Tin Lung Heen	Tosca di Angelo	1540	4.6	Review
+8	44	w480611	w4081404	F	F	Tin Lung Heen	Flaming Frango (Elements)	531	4.4	Below
+9	24	w1255668	w8826750	F	F	Kam Tung Kitchen	八沢 HACHI SAWA	310	3.7	Below
+9	27	w440208	w4350926	F	F	The Chairman	Whey	198	4.5	Below
+9	38	w397346	w455197	F	F	Quinary	FINEPRINT	589	4.3	Below
+9	46	d14654947	w6907129	F	F	Wakaran	Bàrbar	541	4.9	Review
+9	95	w47266	w47270	A	S	Cheung Chau	Cheung Chau Ferry Pier	361	4.0	Below
+10	9	w382495	w4350935	F	F	8½ Otto e Mezzo Bombana	Ami	269	4.2	Below
+10	30	w480611	w1081629	F	F	Tin Lung Heen	Cafe 103	678	4.5	Below
+10	33	d1722441	w4350937	F	F	New Punjab Club	Clarence Wine & Grill	260	4.5	Below
+10	38	w1081521	w12500977	F	F	Teppanyaki Mihara Goten	Chez Moi Private Kitchen	137	4.4	Below
+11	18	w37337	w1081629	F	F	Ozone	Cafe 103	678	4.5	Below
+11	22	w171457	w4979940	F	F	Lung King Heen	Lady M Cake Boutique (IFC Mall)	273	3.7	Below
+11	31	w420719	d20440227	F	F	Chachawan	The Lasagna Factory	1000	4.7	Review
+11	40	t23164340	w66676	F	F	The Aubrey	Captain's Bar	334	4.6	Below
+11	40	w1081659	w7153269	F	F	The Optimist, Wan Chai	The Prime House (La Moo Moo’s)	278	4.3	Below
+12	0	w446195	w1081354	F	F	Dragonfly	001	291	4.5	Below
+12	11	d1722441	w16428479	F	F	New Punjab Club	Fa Gai	75	4.9	Below
+12	11	w397346	w7272327	F	F	Quinary	FRANCIS west	362	4.8	Review
+12	22	w171460	d1260327	F	F	Little Bao, Central	Whisky & Words	278	4.8	Review
+12	22	w382502	w382545	F	F	Amber	L'Atelier de Joël Robuchon	858	4.4	Review
+12	24	w8602838	w8734670	F	F	Avoca	Carna by Dario Cecchini	538	4.7	Review
+12	25	d1722441	w1081167	F	F	New Punjab Club	Smoke & Barrel	430	4.2	Below
+12	26	w382502	w9091505	F	F	Amber	Cristal Room by Anne-Sophie Pic	84	4.2	Below
+12	27	w1081914	t927162	F	F	Spring Moon	Imasa	150	4.6	Below
+12	35	w386157	w66676	F	F	Man Wah	Captain's Bar	334	4.6	Below
+12	95	w403619	w1081144	R	F	K11 MUSEA	Yung's Bistro (K11 MUSEA)	442	4.0	Below
+13	29	t3357351	t3641963	R	R	Bobby’s Fashions	L & K Custom Tailor	503	4.7	Review
+13	38	w420720	w1255727	F	F	Man Mo Dim Sum	Elephant Grounds	507	3.9	Below
+13	47	w64	t2457976	S	S	Victoria Peak	Lion's Pavilion at The Peak	530	4.5	Review
+15	50	t23164340	t2461285	F	F	The Aubrey	The Chinnery	197	4.7	Below
+19	50	w171460	w1081406	F	F	Little Bao, Central	James Suckling Wine Central	131	4.3	Below
+23	64	w171466	d14655080	F	F	Samsen, Wan Chai	FINI'S Wan Chai	813	4.4	Below
+24	62	d19117186	w4350999	F	F	Bakehouse, Wan Chai	JOM (Wan Chai)	374	4.2	Below
+24	62	w171466	w1081333	F	F	Samsen, Wan Chai	ABC Cake House (Wan Chai)	136	4.3	Below
+25	95	w102512	t593139	F	A	Tim Ho Wan, Sham Shui Po	Sham Shui Po	495	4.1	Below
+25	95	w19169	d9379133	E	S	Ngong Ping 360	昂坪360纜車站	1600	4.2	Below
+26	63	w4940063	w1405051	F	F	Cheung Hing Kee, Central	Cupping Room (Central)	1145	4.0	Below
+41	95	t2296809	w14468696	R	F	Harbour City	Bacha Coffee Harbour City	142	4.4	Below
+43	95	w403619	w4632704	R	F	K11 MUSEA	多賀野 (尖沙咀K11 MUSEA)	1061	4.6	Review
+44	95	t2296809	w1806330	R	A	Harbour City	Harbour City Bazaar	254	3.9	Below
+51	67	w171466	w1082060	F	F	Samsen, Wan Chai	OVO Cafe	549	4.2	Below
+51	95	w403619	w5787052	R	F	K11 MUSEA	鮨わだつみ Sushi Wadatsumi (K11 MUSEA)	104	4.5	Below
+51	95	w403619	w8735487	R	F	K11 MUSEA	TUBER Umberto Bombana (K11 MUSEA)	82	4.7	Below
+52	58	w4940063	w171453	F	F	Cheung Hing Kee, Central	Lan Fong Yuen	5001	3.7	Below
+53	95	w403619	w1082152	R	F	K11 MUSEA	Chatterbox Café (K11 Musea) - 海南雞飯	1064	4.4	Below
+55	95	t593158	w3577479	A	F	Mong Kok	The Charcoal Room (Mong Kok)	463	4.1	Below
+55	95	w1081425	t315461	F	A	Halfway Coffee, Sheung Wan	Sheung Wan	331	4.1	Below
+57	53	w1255835	w1255660	F	F	Pici, Wan Chai	Matchali	419	4.3	Below
+58	50	d19117186	w3577498	F	F	Bakehouse, Wan Chai	Qi - House of Sichuan	553	4.2	Below
+59	74	p13203915	t13215509	E	E	Secret Food Tours in Tin Hau	Secret Food Tours Hong Kong	452	4.9	Review
+61	59	w171460	w5128538	F	F	Little Bao, Central	Zagin Soba 座銀 Central	758	4.2	Below
+62	50	w8602838	w1081547	F	F	Avoca	La Vache!	1044	4.4	Below
+69	95	w76	w999404	S	F	Po Lin Monastery	Po Lin Monastery Restaurant	847	4.0	Below
+71	95	w65	d8931000	E	S	Hong Kong Disneyland	Hong Kong Disneyland Castle Hub	404	4.5	Below
+73	95	c10524152	w4454135	A	A	Fa Yuen Street	Fa Yuen Street Market	4295	3.8	Below
+91	95	d20435579	c10644825	F	A	ChorLand Cookfood Stall, Tsuen Wan	荃湾	691	4.7	Review
+93	95	t593158	w482696	A	F	Mong Kok	Dim Dim Sum Mong Kok	3529	4.0	Below
+109	95	c10524148	t13292535	A	E	Tsim Sha Tsui	Sandbox VR Tsim Sha Tsui	1200	4.8	Review
+109	95	w1404653	d4224035	S	S	Kowloon Park	Kowloon Park Bird Lake	684	4.4	Review
+112	95	t2050639	w398694	A	R	Stanley	Stanley Plaza	10438	4.1	Below
+112	95	w47266	d20454213	A	F	Cheung Chau	Cheung Chau Pizza	701	4.8	Review
+118	95	c10524148	w387353	A	F	Tsim Sha Tsui	Tonkichi Tonkatsu Seafood (Tsim Sha Tsui)	411	4.2	Below
+121	95	w36972	w36973	A	A	Tung Choi Street	Goldfish Street	6983	4.0	Below
+123	95	t2050639	t8862440	A	F	Stanley	Beef & Liberty Stanley Burgers	160	4.4	Below
+127	95	c10524148	t1955748	A	F	Tsim Sha Tsui	Wooloomooloo Prime (Tsim Sha Tsui)	706	4.1	Below
+129	95	w403619	w4350830	R	F	K11 MUSEA	Omotesando Koffee (K11 MUSEA)	129	3.3	Below
+132	95	t2296809	w1088897	R	F	Harbour City	Cupping Room (Harbour City)	327	3.4	Below
+134	95	t2296809	w1699797	R	F	Harbour City	sweets house Cha Cha (city’super Harbour City)	80	3.9	Below
+138	95	w19175	t315461	S	A	Man Mo Temple, Sheung Wan	Sheung Wan	331	4.1	Below
+150	95	c10524148	t593058	A	A	Tsim Sha Tsui	Tsim Sha Tsui East	1242	4.2	Review
+159	95	c10524148	t28418764	A	S	Tsim Sha Tsui	Estheclinic Tsim Sha Tsui	72	4.9	Below
+162	95	w1081317	t315461	R	A	Craftissimo Sheung Wan	Sheung Wan	331	4.1	Below
+162	95	w1404653	w5971990	S	S	Kowloon Park	Kowloon Park Swimming Pool	1262	4.0	Below
+169	95	t593158	w7621243	A	R	Mong Kok	GU Mong Kok	84	4.4	Below
+179	95	c10524148	w4080768	A	F	Tsim Sha Tsui	Myung Ga Restaurant (Tsim Sha Tsui)	679	4.1	Below
+181	95	w1404653	w2360767	S	S	Kowloon Park	Kowloon Park Discovery Playground	59	4.2	Below
+182	95	c10524148	t11797692	A	F	Tsim Sha Tsui	The Point (Tsim Sha Tsui)	176	4.6	Below
+183	95	c10524148	w1255559	A	F	Tsim Sha Tsui	ÔDELICE Tsim Sha Tsui	1098	4.4	Review
+184	95	t2296809	w6781097	R	R	Harbour City	ZARA Harbour City Store	509	3.9	Below
+184	95	t593158	w999444	A	F	Mong Kok	oppa Korean Restaurant	515	4.4	Below
+186	95	c10524148	t15012918	A	F	Tsim Sha Tsui	Mon Kee Cafe - Tsim Sha Tsui	68	4.4	Below
+186	95	t593158	w4631823	A	F	Mong Kok	Hon Wo Korean Restaurant (Mong Kok)	1272	3.9	Below
+187	95	c10524148	w387704	A	F	Tsim Sha Tsui	Jenny Bakery Tsim Sha Tsui	5442	3.9	Below
+191	95	c10524148	w371140	A	F	Tsim Sha Tsui	Urban Coffee Roaster (Tsim Sha Tsui)	1478	4.2	Below
+205	95	w37329	w7042149	S	S	Victoria Park	Victoria Park Swimming Pool	807	3.9	Below
+213	95	t593158	w4350838	A	F	Mong Kok	The Coffee Academïcs (Mong Kok)	201	3.3	Below
+215	95	w388194	t866518	S	F	Hong Kong Park	LockCha Tea House (Hong Kong Park)	238	4.3	Below
+222	95	t2050639	w1722668	A	S	Stanley	Stanley Murray House	1559	4.1	Below
+223	95	c10524148	t2344345	A	F	Tsim Sha Tsui	Tsui Hang Village(Tsim Sha Tsui)	136	4.0	Below
+230	95	c10524147	w2283535	A	S	Central	Central station	170	4.3	Below
+232	95	t593158	w39815	A	R	Mong Kok	Mongkok Computer Centre	835	3.7	Below
+238	76	w6165272	w1405502	F	R	Hashtag B, Causeway Bay	SOGO Causeway Bay	15252	4.0	Below
+240	95	c10524148	t18378965	A	F	Tsim Sha Tsui	Twelve Flavors (Tsim Sha Tsui)	69	4.5	Below
+242	95	t593158	d15868629	A	F	Mong Kok	Yakiniku Guu (Grand Plaza, Mongkok)	1200	4.8	Review
+253	95	t593158	w438872	A	F	Mong Kok	Goobne Chicken (Mong Kok)	624	4.1	Below
+256	95	w37329	t8820252	S	S	Victoria Park	Hong Kong Victoria Park Lunar New Year Fair (Flower Market)	182	4.2	Below
+260	95	t593158	w1081179	A	F	Mong Kok	Paradise Dynasty	6687	4.8	Review
+263	95	t593158	w5885216	A	F	Mong Kok	Venchi (Mong Kok)	55	4.5	Below
+264	95	c10524147	w105519	A	F	Central	Maxim's Palace (Central)	2897	4.0	Below
+265	95	t593158	d14654955	A	F	Mong Kok	Twins Liangpi Limited (Mong Kok)	479	4.6	Below
+268	95	t593158	w1081192	A	F	Mong Kok	Ming Court Mong Kok	827	4.1	Below
+271	95	t593158	w10045266	A	A	Mong Kok	Mong Kok Traditional Market	732	3.7	Below
+280	95	c10524148	t3469397	A	F	Tsim Sha Tsui	Cafe, Hyatt Regency Hong Kong, Tsim Sha Tsui	202	4.3	Below
+281	95	c10524148	t7688603	A	F	Tsim Sha Tsui	Lan Fong Yuen Tsim Sha Tsui	2700	3.8	Below
+283	95	t2050639	w420716	A	A	Stanley	Stanley Promenade	748	4.3	Review
+292	95	c10524148	t2546535	A	F	Tsim Sha Tsui	Hugo's, Hyatt Regency Hong Kong, Tsim Sha Tsui	149	4.3	Below
+309	95	c10524148	t8388814	A	F	Tsim Sha Tsui	Ichiran (Tsim Sha Tsui)	283	4.0	Below
+311	95	c10524148	w6205483	A	F	Tsim Sha Tsui	Goobne Chicken (Tsim Sha Tsui)	891	4.2	Below
+315	95	t2296809	w1081575	R	F	Harbour City	Lady M Cake Boutique (Harbour City)	599	4.1	Below
+321	95	c10524148	w1751044	A	S	Tsim Sha Tsui	Tsim Sha Tsui Baptist Church	60	4.4	Below
+324	95	w1081659	t589348	F	A	The Optimist, Wan Chai	Wan Chai	647	4.1	Below
+334	95	c10524148	w7886323	A	F	Tsim Sha Tsui	Nan Tei Yakitori - Tsim Sha Tsui	209	4.4	Below
+342	95	c10524148	w1082059	A	F	Tsim Sha Tsui	Kung Tak Lam Shanghai Vegetarian Cuisine (Tsim Sha Tsui)	400	3.9	Below
+343	95	p11457460	t5773884	E	E	Hello Hong Kong Island Small-Group Food Tour	Hello Hong Kong: Private & Small Group Tours	2329	5.0	Review
+346	91	d19117186	w1081333	F	F	Bakehouse, Wan Chai	ABC Cake House (Wan Chai)	136	4.3	Below
+365	95	c10524147	w1255878	A	F	Central	魚治 Uoharu (Central)	151	4.2	Below
+377	95	c10524148	w1255738	A	F	Tsim Sha Tsui	Twist ＆ Buckle	518	4.9	Review
+377	95	c10524148	w442113	A	F	Tsim Sha Tsui	Pici Tsim Sha Tsui	2107	4.7	Review
+381	95	c10524148	w5346164	A	F	Tsim Sha Tsui	Reaction Coffee Roasters (Tsim Sha Tsui)	457	4.2	Below
+390	95	d19117186	t589348	F	A	Bakehouse, Wan Chai	Wan Chai	647	4.1	Below
+391	95	t593158	w8407138	A	F	Mong Kok	Moonkok (Mong Kok)	66	4.4	Below
+397	95	t2050639	w388195	A	A	Stanley	Stanley Market	8804	4.0	Below

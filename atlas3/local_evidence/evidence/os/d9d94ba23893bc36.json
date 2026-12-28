@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/activity/86721-japanese-weaving-experience-osaka-diy-workshop/",
+  "title": "Umeda Weaving Experience (Osaka) - Klook",
+  "sha256": "f0de8e48256fd3f4832cf89f5c81f0bb03043963e638897496d527af51db393a",
+  "city": "os",
+  "category": "detail",
+  "related": {
+    "https://www.klook.com/destination/c29-osaka/": "Osaka"
+  },
+  "card_labels": {},
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "Umeda Weaving Experience (Osaka) - Klook",
+      "sku": "86721",
+      "url": "https://www.klook.com/activity/86721-japanese-weaving-experience-osaka-diy-workshop/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Osaka",
+        "addressCountry": "JP",
+        "streetAddress": "SAORI Toyosaki Nagaya: 1-7-2 Toyosaki, Kita-ku, Osaka-shi, Osaka-fu 531-0072"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 34.710522,
+        "longitude": 135.504045
+      },
+      "rating": {
+        "ratingValue": 4.9,
+        "reviewCount": 184,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "description": "Book the Umeda weaving experience on Klook where you can choose a lot of your favorite threads and weave your own original muffler",
+      "brand": {
+        "name": "Klook"
+      },
+      "offer": {
+        "priceCurrency": "USD",
+        "price": 5.85,
+        "availability": "http://schema.org/InStock"
+      }
+    }
+  ],
+  "scores": [
+    "4.9 / 5 184 reviews 2K+ booked SAORI Toyosaki Nagaya: 1-7-2 Toyosaki, Kita-ku, Osaka-shi, Osaka-fu 531-0072",
+    "4.9 / 5 184 reviews 2K+ booked",
+    "4.9 / 5 184 reviews",
+    "4.9 / 5",
+    "184 reviews"
+  ],
+  "listed_provider": [],
+  "visitor_facts": [
+    "Japanese Join in group Meet at location 2hr Duration",
+    "Join in group",
+    "Meet at location",
+    "2hr Duration",
+    "Saori weaving, free from patterns. Enjoy weaving whatever comes to mind. Complete a vibrant and colorful weaving! We offer 500 colors of yarn. Excellent access from the city center! A 13-minute walk from Hankyu \"Umeda\" Station. See more",
+    "Saori weaving, free from patterns. Enjoy weaving whatever comes to mind. Complete a vibrant and colorful weaving! We offer 500 colors of yarn. Excellent access from the city center! A 13-minute walk from Hankyu \"Umeda\" Station.",
+    "Complete a vibrant and colorful weaving! We offer 500 colors of yarn.",
+    "Excellent access from the city center! A 13-minute walk from Hankyu \"Umeda\" Station.",
+    "What to expect",
+    "We offer a hand weaving experience that anyone can enjoy, based on the motto “You don’t need a model, just weave as you like.” Experience weaving in a relaxing and healing space where time flows slowly.",
+    "Please be sure to present your voucher on a device such as a smartphone with internet access. Log in to the Klook app/site and click \"View Voucher\" from your reservation record to display the voucher you have already reserved.",
+    "Fun for beginners! Create hand-woven scarves and table centerpieces Enjoy weaving with your favorite yarn and design. Since we use a loom with the warp threads already set, even beginners can easily enjoy the hand-weaving experience.",
+    "Fun for beginners! Create hand-woven scarves and table centerpieces",
+    "Good to know",
+    "Important Notes",
+    "You can view your voucher by logging into the Klook app/website, tapping \"Bookings\" from \"Account,\" and then tapping \"View Voucher.\"",
+    "Please note that you will not be able to use the voucher if you cannot show it to the local staff on your smartphone or other device on the day of use.",
+    "The URL to display the voucher must be presented on a smartphone or other device with internet access. Please be aware that you may not be able to access it in locations without WiFi.",
+    "When entering the facility, the facility staff must operate the electronic voucher. Please note that if you accidentally operate it yourself, the ticket will be invalidated and you will not be able to enter."
+  ],
+  "summary": "Book the Umeda weaving experience on Klook where you can choose a lot of your favorite threads and weave your own original muffler",
+  "venue_labels": [
+    "streetAddress SAORI Toyosaki Nagaya: 1-7-2 Toyosaki, Kita-ku, Osaka-shi, Osaka-fu 531-0072",
+    "street_address SAORI Toyosaki Nagaya: 1-7-2 Toyosaki, Kita-ku, Osaka-shi, Osaka-fu 531-0072"
+  ],
+  "public_location_text": [],
+  "rating_attribution": []
+}

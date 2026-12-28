@@ -1,0 +1,310 @@
+A	Nishiki Market	錦市場|錦小路通
+A	Teramachi Kyogoku shopping street	寺町京極商店街|寺町通
+A	Shinkyogoku arcade	新京極商店街|新京極通
+A	Sanjo shopping arcade	京都三条会商店街|三条会商店街
+A	Furukawacho arcade	古川町商店街
+A	Pontocho	先斗町|先斗町通
+A	Kiyamachi street	木屋町通|高瀬川
+A	Kamogawa delta and river walk	鴨川デルタ|鴨川公園|鴨川河川敷
+A	Takasegawa Ichino Funairi canal	高瀬川一之船入
+A	Gion area	祇園|祇園町
+A	Hanamikoji Street	花見小路通
+A	Gion Shirakawa	祇園白川|白川南通|巽橋|辰巳大明神
+A	Miyagawacho	宮川町
+A	Ishibei Koji	石塀小路
+A	Nene no michi	ねねの道
+A	Ninenzaka	二寧坂|二年坂
+A	Sannenzaka	産寧坂|三年坂
+A	Matsubara and Kiyomizu-zaka	松原通|清水坂
+A	Chawanzaka	茶わん坂|茶碗坂
+A	Yasaka Dori	八坂通
+A	Gojozaka ceramics	五条坂
+A	Philosopher's Path	哲学の道
+A	Keage Incline	蹴上インクライン
+A	Okazaki Canal	岡崎疏水|琵琶湖疏水
+A	Sanjodori modern architecture	三条通|三条名店街
+A	Shirakawa canal near Higashiyama Station	白川一本橋|行者橋
+A	Demachi Masugata arcade	出町桝形商店街
+A	Nishijin textile quarter	西陣|西陣織
+A	Kitano Tenmangu market	天神市|天神さん
+A	Kamishichiken	上七軒
+A	Ichijo Yokai street	大将軍商店街|妖怪ストリート
+A	Shimabara	島原|島原大門|角屋
+A	Toji Kobo market	弘法市|弘法さん
+A	Chionji handicraft market	百万遍さんの手づくり市
+A	Kyoto station rooftop and architecture	京都駅ビル|大階段|空中径路
+A	Arashiyama	嵐山
+A	Arashiyama Bamboo Forest	竹林の小径|嵐山竹林
+A	Saga Toriimoto preserved street	嵯峨鳥居本|清滝街道
+A	Hozu and Katsura river banks	嵐山公園|渡月橋|桂川
+A	Fushimi sake district	伏見酒蔵|伏見酒蔵小路|伏見桃山
+A	Ryoma Dori and canal	竜馬通り商店街|坂本龍馬|濠川
+A	Fushimi Otesuji	伏見大手筋商店街
+A	Fushimi Inari approach	伏見稲荷参道商店街|裏参道
+A	Ohara village	大原|大原女の小径
+A	Kurama to Kibune trail	鞍馬山|木の根道|貴船
+A	Kibune village	貴船川|貴船の川床
+A	Takao Kiyotaki riverside	高雄|清滝
+A	Miyama Kayabuki no Sato	美山かやぶきの里
+A	Uji bridge and tea streets	宇治橋通り|平等院表参道
+S	Kiyomizudera	清水寺
+S	Jishu Shrine	地主神社
+S	Yasaka pagoda	法観寺|八坂の塔
+S	Kodaiji	高台寺
+S	Entokuin	圓徳院
+S	Yasaka Shrine	八坂神社
+S	Maruyama Park	円山公園
+S	Chionin	知恩院
+S	Shorenin	青蓮院
+S	Shogunzuka viewpoint	将軍塚青龍殿
+S	Kenninji	建仁寺
+S	Rokuharamitsuji	六波羅蜜寺
+S	Rokudo Chinnoji	六道珍皇寺
+S	Yasui Konpiragu	安井金比羅宮
+S	Sanjusangendo	三十三間堂
+S	Kyoto National Museum	京都国立博物館
+S	Chishakuin	智積院
+S	Tofukuji	東福寺
+S	Komyoin	光明院
+S	Sennyuji	泉涌寺
+S	Fushimi Inari Taisha summit walk	伏見稲荷大社|千本鳥居|稲荷山
+S	Daigoji	醍醐寺
+S	Bishamondo	毘沙門堂
+S	Gekkeikan Okura Sake Museum	月桂冠大倉記念館
+S	Fushimi Momoyama Castle	伏見桃山城
+S	Fujinomori Shrine	藤森神社
+S	Jonangu	城南宮
+S	Nijo Castle	二条城|二の丸御殿
+S	Kyoto Imperial Palace	京都御所|京都御苑
+S	Sento Imperial Palace	仙洞御所
+S	Kyoto State Guest House	京都迎賓館
+S	Kyoto International Manga Museum	京都国際マンガミュージアム
+S	Museum of Kyoto	京都文化博物館
+S	Rokkakudo	六角堂|頂法寺
+S	Nishiki Tenmangu	錦天満宮
+S	Samurai and Ninja Museum	サムライ忍者ミュージアム
+S	Kyoto Museum of Crafts and Design	京都伝統産業ミュージアム
+S	Kyoto Kyocera Museum	京都市京セラ美術館
+S	National Museum of Modern Art Kyoto	京都国立近代美術館
+S	Heian Shrine garden	平安神宮|神苑
+S	Nanzenji	南禅寺
+S	Suirokaku aqueduct	水路閣
+S	Nanzenin	南禅院
+S	Tenjuan	天授庵
+S	Konchiin	金地院
+S	Murin-an	無鄰菴
+S	Eikando Zenrinji	永観堂|禅林寺
+S	Honenin	法然院
+S	Ginkakuji	銀閣寺|慈照寺
+S	Shinnyodo	真如堂|真正極楽寺
+S	Yoshida Shrine	吉田神社
+S	Kurodani	金戒光明寺
+S	Shimogamo Shrine	下鴨神社|糺の森
+S	Kamigamo Shrine	上賀茂神社
+S	Kyoto Botanical Garden	京都府立植物園
+S	Garden of Fine Arts	陶板名画の庭
+S	Kinkakuji	金閣寺|鹿苑寺
+S	Ryoanji	龍安寺
+S	Ninnaji	仁和寺
+S	Myoshinji Taizoin	妙心寺|退蔵院
+S	Daitokuji	大徳寺
+S	Daisenin	大仙院
+S	Koto-in	高桐院
+S	Zuihoin	瑞峯院
+S	Ryogenin	龍源院
+S	Imamiya Shrine	今宮神社
+S	Kitano Tenmangu	北野天満宮
+S	Hirano Shrine	平野神社
+S	Seimei Shrine	晴明神社
+S	Kenkun Shrine	建勲神社
+S	Nishijin Textile Center	西陣織会館
+S	Kyoto Railway Museum	京都鉄道博物館
+S	Kyoto Aquarium	京都水族館
+S	Kyoto Tower	京都タワー
+S	Nishi Honganji	西本願寺
+S	Higashi Honganji	東本願寺
+S	Shoseien	渉成園
+S	Toji	東寺|教王護国寺
+S	Sumiya Motenashi Museum	角屋もてなしの文化美術館
+S	Katsura Imperial Villa	桂離宮
+S	Saihoji Moss Temple	西芳寺|苔寺
+S	Suzumushidera	鈴虫寺|華厳寺
+S	Matsunoo Taisha	松尾大社
+S	Jizoin	地蔵院|竹の寺
+S	Yoshiminedera	善峯寺
+S	Oharano Shrine	大原野神社
+S	Tenryuji	天龍寺|曹源池庭園
+S	Hogon-in	宝厳院
+S	Okochi Sanso	大河内山荘庭園
+S	Arashiyama Monkey Park Iwatayama	嵐山モンキーパーク
+S	Jojakkoji	常寂光寺
+S	Nisonin	二尊院
+S	Gioji	祇王寺
+S	Adashino Nenbutsuji	化野念仏寺
+S	Otagi Nenbutsuji	愛宕念仏寺
+S	Daikakuji	大覚寺
+S	Osawa Pond	大沢池
+S	Seiryoji	清凉寺|嵯峨釈迦堂
+S	Hokyoin	宝筐院
+S	Rokuoin	鹿王院
+S	Kimono Forest	キモノフォレスト
+S	Jingoji	神護寺
+S	Kozanji	高山寺
+S	Saimyoji	西明寺
+S	Sanzenin	三千院
+S	Hosenin	宝泉院
+S	Jakkoin	寂光院
+S	Kifune Shrine	貴船神社
+S	Kuramadera	鞍馬寺
+S	Shisendo	詩仙堂
+S	Manshuin	曼殊院
+S	Enkoji	圓光寺
+S	Shugakuin Imperial Villa	修学院離宮
+S	Rurikoin	瑠璃光院
+S	Sekizan Zenin	赤山禅院
+S	Daimonjiyama	大文字山
+S	Enryakuji	延暦寺
+S	Byodoin	平等院
+S	Nintendo Museum	ニンテンドーミュージアム
+F	Kikunoi Honten	菊乃井本店
+F	Gion Sasaki	祇園さゝ木
+F	Hyotei	瓢亭
+F	Nakamura	一子相伝なかむら
+F	Kitcho Arashiyama	吉兆嵐山
+F	Roan Kikunoi	露庵菊乃井
+F	Gion Karyo	祇園迦陵
+F	Gion Owatari	祇園大渡
+F	Gion Mame-tora	祇をん豆寅
+F	Mishima-tei	三嶋亭
+F	Moritaya Kiyamachi	モリタ屋木屋町
+F	Hiro Yakiniku	京の焼肉処弘
+F	Izuu	いづう
+F	Izuju	いづ重
+F	Hisago	ひさご
+F	Omen Ginkakuji	おめん銀閣寺本店
+F	Yamamoto Menzou	山元麺蔵
+F	Okakita	岡北
+F	Honke Owariya	本家尾張屋
+F	Nishin soba Matsuba	総本家にしんそば松葉
+F	Kanei	かね井
+F	Soba Nicora	蕎麦屋にこら
+F	Kyo Udon Kisaki	㐂さ起
+F	Okutan Kiyomizu	奥丹清水
+F	Okutan Nanzenji	奥丹南禅寺
+F	Junsei Nanzenji	南禅寺順正
+F	Shoraian	松籟庵
+F	Shigetsu	篩月
+F	Yudofu Sagano	湯豆腐嵯峨野
+F	Yuba Seike	ゆば泉|清水五条坂ゆば泉
+F	Gion Tanto	祇園たんと
+F	Kichi Kichi Omurice	ザ・洋食屋キチキチ
+F	Katsukura Sanjo	かつくら三条本店
+F	Men-ya Inoichi	麺屋猪一
+F	Honke Daiichi Asahi	本家第一旭
+F	Shinpuku Saikan Honten	新福菜館本店
+F	Ramen Muraji	祇園麺処むらじ
+F	Wajouryoumen Sugari	和醸良麺すがり
+F	Menbaka Fire Ramen	めん馬鹿一代
+F	Tenkaippin Sohonten	天下一品総本店
+F	Ramen Touhichi	らぁ麺とうひち
+F	Menya gokkei	麺屋極鶏
+F	Gyoza ChaoChao Kiyamachi	餃々三条木屋町
+F	Gyoza Hohei	ぎょうざ歩兵
+F	Ichiwa aburi mochi	一文字屋和輔|一和
+F	Kazariya aburi mochi	かざりや
+F	Demachi Futaba	出町ふたば
+F	Kagizen Yoshifusa	鍵善良房
+F	Saryo Tsujiri Gion	茶寮都路里
+F	Gion Koishi	祇園小石
+F	Gion Kinana	祇園きなな
+F	Gion Komori	ぎをん小森
+F	Nakamura Tokichi	中村藤吉
+F	Itoh Kyuemon	伊藤久右衛門
+F	Saryo Housen	茶寮宝泉
+F	Toraya Karyo Kyoto Ichijo	虎屋菓寮
+F	Tsujirihei	辻利兵衛
+F	Ippodo Kaboku Tearoom	一保堂|嘉木
+F	Tsuruya Yoshinobu confectionery counter	鶴屋吉信|菓遊茶屋
+F	Nakamura-ken	中村軒
+F	Awamochidokoro Sawaya	粟餅所澤屋
+F	Salon de the au Grenier d'Or	オ・グルニエ・ドール
+F	Inoda Coffee Honten	イノダコーヒ本店
+F	Smart Coffee	スマート珈琲店
+F	Somushi	素夢子古茶家
+F	Salon de The Francois	フランソア喫茶室
+F	Kissa Soiree	喫茶ソワレ
+F	Arabica Arashiyama	アラビカ京都嵐山
+F	Weekenders Coffee	ウィークエンダーズコーヒー
+F	Kurasu Kyoto	クラス京都
+F	Walden Woods	ウォールデンウッズキョウト
+F	Vermillion cafe	バーミリオンカフェ
+F	Torisei Honten	鳥せい本店
+F	Fushimi Sakagura Koji	伏見酒蔵小路
+F	Kyo bar K6	バーケイシックス
+F	Bar Rocking Chair	バー ロッキングチェア
+F	L'Escamoteur	レスカモトゥール
+F	Bee's Knees	ビーズニーズ
+R	Aritsugu Kyoto	有次|錦有次
+R	Kikuichimonji	菊一文字
+R	Ippodo main tea store	一保堂茶舗京都本店
+R	Marukyu Koyamaen Nishinotoin	丸久小山園西洞院店
+R	Fukujuen Kyoto	福寿園京都本店
+R	Gion Tsujiri	祇園辻利
+R	Honke Nishio Yatsuhashi	本家西尾八ッ橋
+R	Shogoin Yatsuhashi	聖護院八ッ橋
+R	Malebranche Kitayama	マールブランシュ北山本店
+R	Yojiya	よーじや
+R	Jusanya	十三や
+R	SOU SOU	SOU・SOU
+R	Ichizawa Shinzaburo Hanpu	一澤信三郎帆布
+R	Kyukyodo	鳩居堂
+R	Shoyeido incense	松栄堂薫習館
+R	Lisn	リスン京都
+R	Nijiyura	にじゆら
+R	Eirakuya	永楽屋細辻伊兵衛
+R	Karacho	唐長
+R	Musubi wrapping cloth	むす美
+R	Chidoriya	ちどりや
+R	Hakuhodo flagship	白鳳堂
+R	Asahi-do	朝日堂
+R	Kyoto Handicraft Center	京都ハンディクラフトセンター
+R	Kyoto Traditional Crafts Shop	京都伝統産業
+R	Bamboo shop Kohchosai Kosuga	公長齋小菅
+R	Uragū	裏具
+R	Keibunsha Ichijoji	恵文社一乗寺店
+R	Cocon Karasuma	ココン烏丸
+R	Angers Kawaramachi	アンジェ河原町
+R	Traveler's Factory Kyoto	トラベラーズファクトリー京都
+R	Nintendo Kyoto store	ニンテンドーキョウト
+R	Kyoto Pokemon Center	ポケモンセンターキョウト
+R	Takashimaya Kyoto	京都高島屋|T8
+R	Isetan JR Kyoto	ジェイアール京都伊勢丹
+R	Kyoto Porta	京都ポルタ
+E	Hozugawa boat descent	保津川下り
+E	Sagano Romantic Train	嵯峨野トロッコ列車
+E	Oigawa boating Arashiyama	嵐山通船
+E	Fushimi Jikkokubune boat ride	伏見十石舟
+E	Lake Biwa Canal Cruise	びわ湖疏水船
+E	Kyoto riverbank dining Kibune	貴船川床|ひろ文
+E	Toei Kyoto Studio Park	東映太秦映画村
+E	Gion Corner	ギオンコーナー
+E	Miyako Odori	都をどり|祇園甲部歌舞練場
+E	Minamiza kabuki	南座
+E	Kyoto Kanze Kaikan Noh	京都観世会館
+E	Samurai Kenbu Theater	サムライ剣舞シアター
+E	Gear Kyoto	ギア京都
+E	Kyoto Concert Hall	京都コンサートホール
+E	Kyoto cooking class Uzuki	うづき
+E	Camellia tea ceremony	茶道体験カメリア
+E	Tea ceremony En	茶道体験えん
+E	Maikoya Kyoto tea ceremony	舞妓屋
+E	Kyoto Samurai Experience	京都侍体験
+E	Kyoto Shibori Museum	京都絞り工芸館
+E	Kashogama pottery class	嘉祥窯陶芸教室
+E	Kyoto Yuzen Marumasu Nishimuraya	丸益西村屋
+E	Kanshundo confectionery class	甘春堂
+E	Funaoka Onsen	船岡温泉
+E	Kurama Onsen	くらま温泉
+E	Tenzan no Yu	さがの温泉天山の湯
+E	TeamLab Biovortex Kyoto	チームラボバイオヴォルテックス京都
+E	Nintendo Museum workshop	ニンテンドーミュージアム

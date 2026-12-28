@@ -1,0 +1,21 @@
+A197,106 ~*66 Part of the games and electronics district.
+A81 ~w126162 The restaurant alley sits outside the wholesale market.
+A78 =c39471395
+A164 ~w126246 The underground shopping complex and the avenue differ.
+S358 =w4025080
+S253 =w854
+S96,394 =w2611057
+S198 =t8506429
+S109 - The solar terrace and Osaka Station’s railway concourse are separate.
+S364 =w4025078
+F194 =w6005630
+F242 =w1677325
+F995 ~w459549 The station counter and the harbour branch are different.
+F916,799,1103 =t1669758
+R187 =w126129
+R203 ~*79 OPA and PARCO are different complexes.
+R91 =j2804685607
+E194 =t2471494
+E218 =t13954118
+E152 =t1602614
+E216 =j102195911

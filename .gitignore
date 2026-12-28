@@ -10,7 +10,8 @@ node_modules/
 atlas2/packages/
 atlas2/raw/
 atlas3/raw/
-atlas3/qa/
+atlas3/qa/*.png
+atlas3/qa/*/
 atlas3/log/
 atlas3/printbook/tmp/
 atlas3/workbook/previews/

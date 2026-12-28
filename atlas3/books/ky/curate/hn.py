@@ -1,0 +1,8 @@
+HN(531,'F','老松 嵐山店 茶房「玄以庵（げんいあん）」|eX cafe（イクスカフェ）京都嵐山本店|中村屋珈琲店|SARUT COFFEE|スマート珈琲太秦（うずまさ）店|喫茶ロサ・バリエ|果物＆フルーツパーラー ヤオイソ',by='薄雲 鈴代',note='Randen main line. Verify shop status and the separate advance booking for Oimatsu’s confectionery workshop.')
+HN(548,'F','ever coffee|御室さのわ|山猫軒|フルーツパーラー・クリケット|Knot café|ヱントツコーヒー舎',by='薄雲 鈴代',note='Kitano branch of the Randen line. Six profiles in the text. Check present-day operations.')
+HN(559,'SSSESSSSSS','野宮（ののみや）神社|常寂光寺|渡月橋|嵯峨野トロッコ列車|清凉寺|大覚寺|二尊院|嵐山公園 亀山地区 展望台（亀山公園）|鹿王院|宝厳院',by='みちくさガイド 編集部',note='Kyoto terminus only for the reserved-seat train. Kameyama lookout access restricted to viewpoint 1. Autumn events need current dates.')
+HN(566,'S','東寺（教王護国寺）|東福寺|永観堂（禅林寺）|旧三井家下鴨別邸|無鄰菴|高台寺',by='みちくさガイド 編集部',note='Temple and garden highlights only. Omits hotel guest programmes. Special viewings and lighting periods are seasonal.')
+HN(573,'R','志ば久|御すぐき處 京都なり田|千枚漬本家 大藤|雲母漬老舗 穂野出|村上重本店',by='山口紀子')
+HN(579,'F','御室和菓子いと達|果朋-KAHOU-|菓子屋のな|ぎおんおはぎ小多福|種嘉商店|UCHU wagashi寺町本店',by='山口紀子',note='Kyoto confectioners. The guide distinguishes a 2022 opening under a successor from the earlier Ohagi shop’s 2021 closure.')
+HN(619,'F','川間食堂|WIFE&HUSBAND|アラビカ京都 嵐山|BABBI GELATERIA KYOTO|murmur coffee Kyoto|サロンドロワイヤル京都',by='山口紀子',note='Riverside cafés. Terrace access varies by season, weather and reservation status.')
+HN(624,'F','KULM|北野ラボ|バーミリオンカフェ|茶寮 宝泉|◯間-MA-|ラ・ヴァチュール|祇園下河原page one',add=[('茶道体験','◯間-MA-, 京都市南区西九条比永城町59')],addtypes='E',by='山口紀子',take='Seven café visits near temples and shrines and the optional tearoom lesson.',note='The article lists reservations at ◯間-MA- and KULM evening service.')

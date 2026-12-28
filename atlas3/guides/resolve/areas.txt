@@ -1,0 +1,307 @@
+[A]
+1,19 c10524091
+2,7,61 c75611
+3,20 ~c10524119 The broad street also includes West Nanjing Road. East Nanjing Road is the specific pedestrian walk.
+4,25,37,68 c10524092
+5,16 w66191
+6,53 c10559490
+8,73 t1927351
+9 c91002
+10,40 c80269 The commercial street and the neighbouring bazaar have different listings. A relocation notice makes the old shopping walk unreliable.
+11,64 w31678
+12,24 c79170
+13 c10524093
+14 c24302219
+15 c10559160
+17 ~c10520291 The wider retail and transport district includes a narrower heritage walk. Some lists are about the retail district.
+18,31 ~c10524066 The walk covers Middle Huaihai Road. A reference to the whole road does not identify which section to visit.
+21 c10520131
+22,67 c10523819
+23 - A commercial courtyard near Wukang Road needs its own visitor evidence.
+26 - A shop on the street can support a stop. It cannot establish popularity of the whole street.
+27,38,59 c10524119
+28 c99882
+29,62 t1979469
+30,39,56,74 c24652122
+32 - A river walk in Xuhui cannot inherit the ratings of its galleries and exhibition halls.
+33 t1931999
+34 w126521 A distinct piece of industrial architecture. The sight test applies to the building.
+35 t311576
+36 c94969
+41 -
+42 w7577146
+43 t3374126
+44 -
+45,48 t612138
+46 t543459
+47 w8514401
+49 c82775
+50 -
+51 - A shopping area, distinct from the individual department stores there.
+52 c98507
+54 $c145717042 An entire island needs a specific walking district or a named destination.
+55 t1979459
+57 c90993
+58 ~c10524093 The garden and the bazaar are two distinct visits. This guide label covers both.
+60 ?w7365628 Fuyou Road has more than one market and commercial building. The historical names need an address.
+63 c91000
+65 c10520110
+66,72 !w1615625 G531 reports the antique market was paved over. Dongtai Road itself survives.
+69 t3692442
+70 ~w31678 Moganshan Road has an arts district with M50 at its core. The entire street has its own listing.
+71 ?c10524091 The guide address on Shaoxing Road conflicts with the Taikang Road lanes. Use the name as a lead only.
+75 $ Jiading covers an administrative district as well as its historical centre. No specific walk is identified.
+76 @12
+77 $t555055 An administrative district spanning much of the eastern city. Lujiazui has its own precisely defined walk.
+78 @34
+79 c10559508
+80 @27
+81 @6
+82 @2
+83 t4178336
+84 @36
+85,94,106 c38333080
+86 t552358
+87 w126525
+88 @8
+89,130,143 t1793337
+90 -
+91,104,129 t2312338
+92 t6222867 A single specialist building. The atlas uses Shops.
+93 ~c10524119 A retail zone around the pedestrian street covers additional properties.
+95 c10524066
+96 t1793324
+97 -
+98 ~c10524093 The shopping complex lies within the bazaar district.
+99 ~c24302219 The cluster of retail centres is part of the wider financial district.
+100 t1979461
+101 w66871
+102 @13
+103 @6
+105 @11
+107 @41
+108 ?c80269 The short label is probably the Fangbang walk, with no branch address given.
+109,142 @66
+110 ~t311576 This street appears as a landmark on a cruise itinerary. It does not establish an independent walk.
+111,119 @52
+112 @54
+113 @57
+114 @95
+115 ~c10519802 The listing is for South Shaanxi Road. This guide does not specify the section.
+116 t543457
+117 @55
+118 @13
+120 -
+121 @46
+122 ~w66868 A first-floor market inside the Old Town antiques complex. The whole-building pair does not describe an individual tenant.
+123 - The neighbourhood is wider than the temple and pagoda.
+124 ~t1979452 The book market would need its own evidence and a current schedule.
+125 @11
+126 ~t3656044 Yuanmingyuan Road runs through the Rockbund area. The destination record has a wider scope.
+127 t1193212
+128 -
+131 @13
+132 w37319
+133,150 - The stall market needs its own evidence of operation and audience, separate from the Huxi Mosque.
+134 ?t6222867 The older article specifies Muling Road. The confirmed optical building is at 1688 Zhongxing Road.
+135/136/137/139/140/141/144/145/146 -
+138 c18176885
+147,155 @69
+148,154 @36
+149,153 ~c10524093 The pedestrian snack area is a component of the wider district. A similar listing in Pudong refers to a different place.
+151 -
+152,156 @46
+157 @29
+158/159 -
+160 $ The historical city plan covers multiple buildings and institutions. A visit needs a defined public route.
+161 t3405762
+162 $ A whole island needs a defined village walk, wetland or park.
+163 -
+164 ~c75610 People’s Park hosts the gathering. The park rating cannot stand in for the market. Respect the privacy of people who attend.
+165 @133
+166 t1793240
+167 ~w66191 A type of lane housing spread across a large historical precinct.
+168 @1
+169 ?t3374200 Two similarly named flower and bird markets appear in the records. The historical name is inconclusive.
+170 @34
+171 @69
+172 ~c80269 The guide describes old food stalls on Fangbang Road. The street record flags relocation.
+173 ?w9392432 The market between Fuxing and Wuyuan could be the address at 318 Middle Wulumuqi. The guide supplies no number.
+174/175/176/177 -
+178 ~t3374155 The night market and Zhoupu shopping street need separate activity records.
+179 -
+180 ~t14159368 A recurring market at BFC would need separate evidence and current dates.
+181 -
+182 t1793301
+183 t1889823
+184,188 @52
+185 @63
+186 @30
+187 -
+189 ~w392393 A residential lane is distinct from its gate listing. Verify public access.
+190 @95
+191 @5
+192 @116
+193 -
+194 @8
+195/196/197/198 -
+199 @98
+200 c103771620
+201 $ The district name alone gives no specific public walk.
+202 ~c89701 The writer describes the surrounding neighbourhood. The rating is for the park.
+203 $ Hongkou covers multiple distinct neighbourhoods and river walks.
+204 -
+205 @32
+206 @96
+207/208 -
+209 @57
+210/211/212 -
+213 @77
+214 ~w66871 The street has a broader range of activities than just the food counters.
+215 c28408248
+216 @69
+217 ~c10524093 A particular food court needs its own reviews. The temple district includes many vendors.
+218 -
+219 ~t3374190 The street and the night market overlap. Current stall locations need checking.
+220/221/222 -
+223,224 @13
+225 @1
+226 ~t543457 The address refers to the southern segment. The listing is less specific.
+227 @45
+228 ~t311576 The Xiepu ferry end of the longer Pudong route is a different starting point.
+229/230 -
+231 @85
+232 @33
+233 @6
+234 @100
+235 @27
+236/237 -
+238 @133
+239 @176
+240 @178
+241 -
+242 @179
+243 @58
+244 -
+245 @90
+246 @42
+247 -
+248 ~c24302219 A skyline cluster within Lujiazui, separate from its individual observation decks.
+249 @5
+250 @149
+251 -
+252 - Fuxing West Road and Fuxing Park are different visits.
+253 -
+254 @21
+255/256/257 -
+258 @66
+259 -
+260 -
+261 -
+262 ?w3431659 The POI carries a street name at a single number. Check scope before treating it as a walk.
+263 @26
+264 @11
+265 @10
+266 -
+267 @33
+268 -
+269 ?c31695307 The shopping card gives Minhang without a street address. The Gubei wholesale market is a different lead.
+270/271/272/273 -
+274 @12
+275 - North Shaanxi Road has a different route and built heritage from South Shaanxi Road.
+276 c31659493
+277 @13
+278 - The similarly named Guangdong Road listing is across town from Lingshi Road.
+279 -
+280 w8125149
+281 @89
+282 @92
+283 @43
+284 w9392432
+285 -
+286 @10
+287 @85
+288 @18
+289 -
+290 @2
+291 ~t612138 The guide isolates a qipao shopping stretch within Changle Road.
+292 - A pocket park along a street cannot represent the entire walk.
+293/294 -
+295 @11
+296 @160
+297 ~t1931999 The terrace is one commercial cluster along Taikang Road.
+298 @32
+299 -
+300 @13
+301 @2
+302 @17
+303 @23
+304 -
+305 $ The name covers a wide commercial district. A precinct or market needs its own evidence.
+306 @83
+307 @69
+308 @13
+309 @21
+310 t3374146
+311 c10568708
+312 @95
+313 -
+314 @8
+315 @50
+316 @11
+317 w126652 Legacy industrial complex. Verify current public access and redevelopment before use.
+318 @34
+319/320 -
+321 @12
+322 -
+323 @99
+324 -
+325 @9
+326 @27
+327 @100
+328 ~t543457 A historic bar strip on Maoming Road. The general street listing cannot verify operating nightlife.
+329 @33
+330 @18
+331 ~t1979459 A bar district within the broader Hengshan Road listing.
+332 @164
+333 @5
+334 @11
+335 @310
+336 @87
+337 @29
+338 @35
+339 @2
+340 @3
+341 @91
+342 @189
+343 @17
+344 @13
+345 @26
+346 @12
+347 @13
+348 @1
+349 @4
+350 @43
+351 @164
+352 @32
+353 @46
+354 -
+355 @66
+356 ! Older reference to the former Xiangyang market. Require evidence for the actual site.
+357 -
+358 c58278369
+359 @12
+360 @63
+361 d7290623 The square is on Century Avenue. The similarly named mall is separate.
+362 @35
+363 @226
+364 @96
+365 @66
+366 t1793264
+367 $ A new town needs a defined route or a specific visitor site.
+368/369/370 -
+371 @49
+372/373/374 -
+375 @55
+376 @47
+377 @304

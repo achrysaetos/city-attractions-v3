@@ -1,0 +1,79 @@
+risk	w46214	Lamma Island	apart
+risk	d5929261	Ma On Shan Promenade	apart
+risk	w37451	Avenue of Stars	different
+risk	w437245	West Kowloon Cultural District	different
+risk	t593158	Mong Kok	apart
+operation	w449305	PMQ	Use the studio directory at 35 Aberdeen Street to plan a floor, starting with contemporary metalwork at Obellery Gallery in the Hollywood block.
+risk	w403619	K11 MUSEA	type
+risk	w121642	1881 Heritage	type
+operation	t3357351	Bobby’s Fashions	Book at 3A Carnarvon Road near Tsim Sha Tsui exit D2 and confirm the fitting schedule before choosing cloth.
+risk	w19173	Peak Tram	different
+operation	w19169	Ngong Ping 360	Go to the cable car terminal beside Tung Chung station and check weather and maintenance notices before buying tickets.
+risk	w19169	Ngong Ping 360	apart
+operation	w65	Hong Kong Disneyland	Change trains at Sunny Bay for Disneyland Resort and check the park calendar and entry reservation rules before choosing a day.
+risk	w121633	Ocean Park Hong Kong	apart
+operation	w4401200	Happy Valley Racecourse	Adults should check the fixture list for a Happy Wednesday meeting, bring photo ID and use the public entrance on Wong Nai Chung Road.
+risk	w4401200	Happy Valley Racecourse	type
+operation	t1741383	Dialogue in the Dark Hong Kong	Reserve a tour in a language you understand and go to unit B on the seventh floor of D2 Place One in Lai Chi Kok.
+risk	w1081390	The Wanch	type
+operation	w6971387	Maggie Choo’s Hong Kong	Check the show schedule before reserving on Hollywood Road and choose an earlier set if you want music before the DJ takes over.
+operation	p11457460	Hello Hong Kong Island Small-Group Food Tour	Book the island group tour, allow four hours and confirm the start outside Soho House at 33 Des Voeux Road West.
+operation	p13203915	Secret Food Tours in Tin Hau	Reserve the Tin Hau tour and meet the guide with an orange umbrella outside Tin Hau MTR exit A1.
+risk	w64	Victoria Peak	apart
+operation	w388194	Hong Kong Park	Climb from the artificial lake past the waterfall toward the Edward Youde Aviary and check its separate visiting hours.
+note length	w30908	Hong Kong Museum of the War of Resistance and Coastal Defence	104	113
+operation	w6592223	Wilson Trail	Experienced hikers can walk the first stage in reverse from Tai Tam Reservoir Road toward Stanley Gap, carrying water for steep, exposed stairs.
+risk	w6592223	Wilson Trail	apart
+risk	w121634	Kowloon Walled City Park	apart
+operation	w1836763	Lau Shui Heung Reservoir	Arrive before the wind picks up and allow about two hours for the nearby woodland hiking circuit.
+risk	d7801524	Ham Tin Beach	apart
+risk	w1739812	Hoi Ha Wan Marine Park	apart
+risk	d1262280	Sha Tin Che Kung Temple	different
+risk	w38678	Lion Rock	apart
+risk	w1725900	Ma On Shan Country Park	apart
+operation	w1814194	Kam Shan Country Park	Follow the family trail north of Kowloon Reservoir, keep food packed away and give the monkeys plenty of space.
+operation	w71	Dragon’s Back	Start at the To Tei Wan bus stop on Shek O Road, take water and allow roughly four hours to reach Big Wave Bay.
+risk	w19180	Sik Sik Yuen Wong Tai Sin Temple	different
+operation	w1706233	Chi Lin Nunnery	Cross from Nan Lian Garden, walk the covered corridors around the ponds and observe the signs restricting access and photography in worship areas.
+operation	d4224021	Jockey Club Museum of Climate Change	For a Saturday Cantonese tour, check the schedule and register on arrival at the eighth-floor museum in Yasumoto International Academic Park.
+operation	w70	Tsz Shan Monastery	Register on the monastery website before travelling to Tai Po and show your confirmation email or entry number at the gate.
+risk	w861369	Tai Mo Shan Country Park	apart
+risk	w415394	Mai Po Nature Reserve	apart
+operation	c81946	Hong Kong Wetland Park	Plan around the outdoor paths and check the park’s works notice as visitor centre galleries and some facilities are temporarily closed.
+operation	w4270775	Hong Kong Palace Museum	Check which exhibitions your ticket covers before travelling to 8 Museum Drive and avoid Tuesdays unless it is a public holiday.
+risk	w1706239	M+	different
+risk	w28065	Hong Kong Museum of Art	different
+operation	w549952	Hong Kong Science Museum	Head for the weather exhibits and check maintenance notices as the multistorey Energy Machine has closed temporarily.
+operation	w429317	Hong Kong Space Museum	Check the Space Theatre schedule for a show in your language and book that separately from the exhibition halls.
+risk	w429317	Hong Kong Space Museum	different
+risk	w394928	Former Kowloon–Canton Railway Clock Tower	different
+risk	w37329	Victoria Park	different
+operation	w4950061	Water World Ocean Park	Check ride restrictions and opening dates before booking a separate Water World ticket for 33 Ocean Drive in Aberdeen.
+risk	t10519576	Hong Kong Free Tours	scope
+operation	c83753	Aqua Luna	Reviews cover the operator, so confirm an evening sailing from Tsim Sha Tsui Public Pier No. 1 when booking as other trips use Central.
+risk	c83753	Aqua Luna	apart
+risk	w102512	Tim Ho Wan, Sham Shui Po	different
+operation	w1255668	Kam Tung Kitchen	Reserve at shop 5, 59–99 Shau Kei Wan Main Street East, and ask about the day’s catch before choosing the seafood.
+operation	w440208	The Chairman	Watch for online reservation releases and confirm the crab when choosing your menu in advance for the dining room at The Wellington.
+operation	w171457	Lung King Heen	Reserve lunch on the fourth floor at 8 Finance Street and check the weekday age policy if bringing young children.
+operation	w386157	Man Wah	Ask about the duck bundles at least a day ahead and reserve the 25th-floor room at 5 Connaught Road Central.
+risk	w386157	Man Wah	apart
+operation	w480611	Tin Lung Heen	Book at the Ritz-Carlton in the International Commerce Centre and ask about the soup and honey-glazed char siu when reserving.
+operation	w1081914	Spring Moon	Preorder the smoked pork when booking a table on the first floor of the Peninsula on Salisbury Road.
+risk	w1081914	Spring Moon	hotel
+operation	w1081188	Lai Ching Heen	Reserve at 18 Salisbury Road and ask for help pairing the seafood with a tea from the house list.
+operation	w37337	Ozone	Reserve on a clear evening, dress smart casual and look for the Ritz Negroni with sherry vermouth and citrus smoke.
+operation	w2515497	Cruise, North Point	Check which seafood menu is running before booking and ask about terrace seating on the 23rd floor of the west tower.
+risk	w2515497	Cruise, North Point	type
+operation	t23164340	The Aubrey	Reserve a bar seat on the 25th floor at 5 Connaught Road Central and ask the bartender to compare spirits from Kyushu and Okinawa.
+risk	d15868770	Pakeeza Food Restaurant	unconfirmed
+risk	w1081122	Woodlands, Tsim Sha Tsui	different
+operation	d1722441	New Punjab Club	Reserve at number 34 and share the samosa chaat before trying the spicy goat seekh kebab.
+operation	w6383513	Bushra	Check the performance time when booking at 66 Mody Road and order beetroot hummus and muhammara to go with the house kofta.
+operation	w382502	Amber	Ask for the kitchen experience when reserving at the Landmark Mandarin Oriental on Queen’s Road Central.
+operation	w1081494	Épure	Check that chicken is on the current menu when reserving at shop 403 on the fourth floor of Ocean Centre in Harbour City.
+operation	w382495	8½ Otto e Mezzo Bombana	Reserve the main dining room in Landmark Alexandra at 18 Chater Road and ask about the trenette with sea urchin.
+operation	w1081521	Teppanyaki Mihara Goten	Reserve ahead on the third floor of Cubus at 1 Hoi Ping Road and ask which seasonal donabe is on the menu.
+operation	w171466	Samsen, Wan Chai	Go early to 68 Stone Nullah Lane for the boat noodles as this branch takes walk-ins only.
+operation	t25222671	The Steak House, Regent Hong Kong	Reserve on the ground floor at 18 Salisbury Road and ask about Korean Hanwoo rib-eye or Kagoshima sirloin alongside the salad bar.
+same pin	w1081188	t25222671	(22.29344, 114.17394)

@@ -1,0 +1,34 @@
+S350 *82 The ward itinerary names the cathedral in Tamatsukuri and describes its murals.
+A5,21,25,61,95,136,155,192,208 =c10524207
+A12,35 - The neighbourhood and Nakazakicho Station are different destinations.
+A15 $ Wider Tennoji district.
+A16 $ Tsuruhashi covers far more than the market.
+A19 ~*86 A smaller nightlife district behind Namba.
+A24,40,44,98,218 =w126113
+A27,32,33,39 $ Broader district. A station or a commercial complex alone cannot stand for it.
+A34 =j3988765893
+A62,211 =w525401
+A70,130,169 =w126087
+A196 =w55975
+S6,15,49,208,238,264,267,397 =w55659
+S274 ~w55659 The tower and a specific observatory product differ.
+S18,29 =w2611057
+S25,124 =w37114
+S33 =t10613681
+S34 =w2063678
+S58,437,440 =w19836
+F1 - The bagel shop needs a direct visitor record.
+F2 =w37120
+F3,364 =w905554
+F4,6,853,854,1121 =w369326
+F5 ?w536036 Several shops trade in Shinsekai.
+F7 =w26964
+F8,1109 - No exact takoyaki shop record confirmed.
+R1 =w55661
+R2 =w57129
+R3 =w55444
+R4,6 =w37121
+R7 =w55820
+R8 =w55917
+R9-11 - Missing precise shop record in Nakazakicho.
+E3,138 =w56880

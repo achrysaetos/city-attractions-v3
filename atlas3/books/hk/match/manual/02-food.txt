@@ -1,0 +1,43 @@
+F839,847,904 *34
+F887 ?*34 Kowloon by itself does not identify the Sham Shui Po branch.
+F956 ~*34 A combined recommendation with seven locations.
+F319,968 *36
+F316 *38
+F6,7,136,285,934 *39
+F12,962 ?*40 The recommendation covers multiple outlets.
+F672,1063,14 ~*40 A different bakery branch.
+F709,950 *43
+F116,582 *46
+F463 *47
+F124 *54
+F241,260 *58
+F776,953,59,276 *60
+F902 !*60 Older Playing Field Road address, distinct from a recommendation for Tung Choi Street.
+F889 *63
+F32 *64
+F484 ?*78 No precise outlet.
+F72 ~*78 A different branch.
+F20 *81
+F134 *88
+F671 *90 The Causeway Bay shop at Po Wing Building. Street numbers differ across sources.
+F35 ?*90 The guide describes the brand as a whole.
+F15 ~*90 A different location in Tsim Sha Tsui.
+F430 *97
+F457 *100
+F21 *104
+F705 *107
+F394,952 *116
+F719,344 *118
+F90 ~*118 A different branch on Soy Street.
+F120,581 ~*126 The guide lists two addresses under a shared description. It does not single out the Tsim Sha Tsui meal.
+F912 *130
+F188 *131 The article distinguishes the soup noodles in Wan Chai from the orders at the other two locations.
+F381 ~*131 The Sheung Wan branch.
+F494 ~*133 A combined recommendation for multiple branches. The addresses include Tsuen Wan.
+F217,393,659 *138
+F185 *140
+F282 *143
+F247,443,537,1018 *144
+F715 *148 The updated address matches The Wellington.
+F181 *160
+F84 *161

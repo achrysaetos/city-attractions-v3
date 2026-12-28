@@ -1,0 +1,267 @@
+R6,352,11,231,649/S620/A119 *14 The mixed-use complex includes shops, installations and a walk between towers.
+A17,273 *17 Wholesale operations moved to Toyosu. This is the outer market.
+A344 ?*17 Check which part of the market the article describes.
+A2,357 *22
+A6 *23
+A3 *25
+A180,37,489,12,363 *27
+A447,108,166,396,22,304,99 *28
+A13 *32
+A109,43,181,268 *43
+A1 *46
+A122 ~*46 Nearby restaurants described around the station.
+A515,54,301,397,439 *50
+A49,407 *60 Cherry walk along the moat. Check article for the correct section.
+A7,64,113,238,110,378 *66
+A138,280 *68
+A11,391,313 *71
+A29 *73
+A426 ~*73 Main street within the district.
+A142,308 *110
+A89,262,63,482,81,94,291,493,76,16,26,112,399 *113
+A419,118/R644,4,60,265,370 *131 The complex by Roppongi Station.
+R482,247,476 *136
+S839 ~*136 Mori JP Tower access is a separate question.
+A28,412,371,373,448 *172 Cherry walk at Nakameguro.
+A411 ~*172 Another greenway upstream of the promenade.
+A275,516,10,263,400,302 *183
+A486,56 *213
+R498 *264
+A531,208 *293
+A487 ~*293 Walk at Ryogoku. The footbridge is upriver.
+A342,175 *303
+A334,522,179 *328
+A300,457,347 *331
+A75,148 *344
+A513 *345
+A15 *348
+S137,162,592,1003,609,91,500,7,856,165 *1
+S63,138,590,1184 *2
+S503,33,68,507,15 *3
+S50,489,1263,502,1356,5,11,509,617,589 *5 Main hall included.
+S521,1183,9 *7
+S510,948,1126,2,114,1191 *8
+S578,947,1239,1322,36,115 *9
+S209,499,535,1182,14,344,1049,1410,238 *10
+S177,1,756,945,1122 *11
+S140,548,24,35,239,402 *12
+S38,54/A36,266/S1100 *13
+S8,80,1434,504,267 *18
+S579,946,979,1125,1324,26,78,654,781,1308 *19
+S608,1002,549,10,34,61,222,493 *20
+S508,6 *21
+S404,545,1426,41 *26
+S851,616,25,1310 *29
+S335,1006,49,59,223,923 *33
+S506,905,40,55,1045,112,429 *34
+S107,436,1022 *38
+S127,422,782,196,4,513,973 *39
+S150 ?*39 Verify the shortened museum name.
+S1010,44,1504/A51,93 *40
+S565,1005,22,161,284,1158 *41
+S53,174,1249 *42
+S690,262,607 *45
+S692 ~*45 A hall in the temple grounds.
+S461,1031 *47
+S483,577,902 *48
+S585,62 *58
+S103,236,904,560,840,1275,831,178 *90
+S852,632,909 *92
+S531,799,1009,3,633,164 *95
+S12,428,757 *99
+S630 ~*34 General gardens reference.
+S728,555 *142
+S574,73,975,1213,42,43,849 *101
+S1549,275 *104
+S240,1008,966,597 *108
+S21,530,505,144 *109
+S82,519,787 *118
+S562,69 *119
+S511,23,804,77,1212 *123
+S465,1480,514 *125
+S492,1113,218 *126
+S520,649,788,1030,1147,449 *128 The red brick station building on the Marunouchi side.
+R647 ~*128 Shopping inside the transport complex.
+S1007,1159 *132
+S541,635,1264,57 *135
+S598,1246 *140
+S1043,1144 *142
+S636 *154
+S191,611,879 *155
+S952,779 *157
+S539,124 *160
+S128,423,625,689,848,1185 *163
+S564,451,495,857,76,1155,862 *169
+S463 *170
+S557,1012,106 *173
+S131,1399,658,272 *175
+S294 *182
+S1302,790 *184
+S517,1252,1323,30,116 *185
+S48 *189
+S415 *191
+E8 *192
+S536,613,733 *195
+S642,933 *196
+S1023 *198
+S1314,1481 *203
+S1221,932 *209
+S52,482,450 *211
+S401 *214
+S288,615,1042 *218
+S540,433 *219
+S512,466,1225 *221
+S693,265 *225
+S1304,1384 *227
+S1238,125,229 *228
+S1074 *229
+S571,65,974,1013 *230
+S197 *232
+S648/E144 *242
+S219 *243
+S522,71 *244
+S928,184,567 *248
+S134,639 *249
+S1162 *257
+S529 *258
+S47 *260
+S169,534,1320,39,652,674,860,1124 *262
+S1329 ~*262 Separate peony garden.
+S313 - Shiba shrine is distinct from Ueno.
+S993 *269 Garden at the hotel rather than lodging.
+S1223,283,491 *273
+S525,102,1136 *276
+S1282 *278
+S296 *281
+S1414/A52,224 *283
+S1415 ~*283 Viewing platform on the mountain.
+S1272,317 *285
+S1011,381 *287
+S558,90,1273 *290
+S1268 *296
+S151,1154 *305
+S599 *306
+S396 *308
+S365,684,1109 *311
+S606,60,98 *318
+S572 *320
+S407 *321
+S1102,1496 *322
+S537,934 *325
+S242 *330
+S762,172,375 *333
+S1495 *335
+S573,980,1135 *336
+S217 *337
+S542,1208,1299,153 *339
+S1305 *340
+E4,124,149/S732 *4 Azabudai Hills only.
+E123,324,349,23,320,275 *6
+E5,10,54,142/S360/E19,206,209 *35
+E192,6,65,204,238 *37 Stadium and scheduled events.
+F1513 *44
+E153,1,20,45,201/S329 *49
+E188 *53
+E146 ~*77 Honten and Heaven’s Gate are separate rooms and addresses.
+E463 *82
+E351 *83
+E187 *117
+E163,278 *122
+E381 - The Ebisu dining room is a different place.
+E130 *133
+E357,365 ~*144 Hamarikyu route is different.
+E110,92 *144 Asakusa departure for Odaiba.
+E166 *145
+E205 *187
+S274 *215
+E371 *238
+E387 *246
+E480,30,122,250 *282
+E180 *310
+S1530 ~*310 The information centre visit is distinct from a performance.
+E91,489 *319
+E172,295,373 *323
+E186 *329
+E96 =v463495P1 Same Asakusa cabaret. The dinner option can differ from the selected show.
+R821,979,219,318 *15
+R130,757,833,209,480,582 *24
+R270,802 *30
+R539,1048,477,8,171,317,579 *31
+R222,3,229,372 *52
+R46 *63
+E135 ~*63 The workshop and the specialist pigment shop are distinct visits.
+R320,574 *64
+R277,72,750 *72
+R749 *102
+R659,402,467,721 *111
+R119,522,767,1031,400 *138 Sunshine City branch in Ikebukuro.
+R635,375,19,115,176,537,569 *143 Akihabara branch on Hanaokacho.
+R584,404,395 *146
+R206,985,172 *151
+R36 ?*176 Distinguish the south and east exit bookstores.
+R170,595 ~*176 The store beside the south exit differs from the main store.
+R278,17,76 *186
+R180,491/A298/R410 *188
+R768,121 *190
+R31,349,62,373 *193
+R27,91,98,354,390,474 *199
+R816,165,273 *205 The 12-level Ginza shop.
+R78 ?*205 Check which Ginza branch.
+R432 ~*205 The Marronnier Gate shop differs from the 12-floor flagship.
+R221,283 *212
+R424,564 *250
+R578 *259
+R565 *277 New premises at Seekbase.
+R23,337,523 *294 Nakano Broadway branches.
+R143 *300
+R788,820 *314
+R604 ?*346 Check this against Book House Cafe.
+F5 ?*51 Check the Asakusa branches.
+F559 *54
+F611,159 *55
+F132 ?*57 Verify main restaurant.
+F382,20,784 *62
+F656 *69
+F212,429,706,1300 *115
+F1879 *127
+F1070,153 *148
+F431,1733 *153 Gransta location.
+F4 ?*153 Check which station unit.
+F1414 !*153 Former Keiyo Street location.
+F1688 *164
+F330 *165
+F783 *167
+F394 *200
+F6 *210
+F476 *217
+F513 *231
+F126 *235
+F649,1508 *240
+F664 *247
+F650,40,1059 *253
+F566,3 *255
+F184,957 *261
+F881,606 *263
+F647 *265
+F18 ~*265 The café has its own door and menu.
+F642 *266
+F771,1637 *270
+F520,835 *272
+F767,788,1691 *274
+F612 *288
+F632,109 ~*288 Roppongi Hills and the west Azabu restaurant are different stores.
+F597 ?*289 Verify the Ginza location.
+F1677,1628 *291
+F1194/E95 *295
+F458 *297
+F57 *298
+F324,165 *302
+F802 ?*302 Multiple branches.
+F1566 *313
+F546 ?*313 Verify the Asakusa store.
+F29 *315
+F1252 *316
+F130 ?*317 Verify main store.
+F769 *334
+F886 *341
+F178 !*342 Previous location in Shirokanedai.

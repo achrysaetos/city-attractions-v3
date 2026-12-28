@@ -1,0 +1,9 @@
+R29,93,246 ~*30 The guides span several Huaqiang counters and buildings. The atlas visit is to the showroom in Building 2.
+R361 ~*30 3002 Shennan Middle Road is the first building. The showroom pick is farther north on Huaqiangbei Road.
+F180 =*38 Both public review records identify the main shop. Number 99 is 33 metres from the junction of Leyuan Road and Dongmen Zhongxing Road. The local account uses the cross street.
+F3 =c118866980 Same Huangbeiling branch at 1017 Shennan East Road.
+S86,365 =c83284 Zhongshan Park on the north side of Nantou.
+S361 =c10558972 The Longhua greenway is specifically recommended in the route from the Dalang entrance.
+A217 ~c10558972 A ring trail is part of the forest park.
+S79,160 ~c18126843 Beach only. The area includes inland cafés and former homes.
+E40,43,57 !c10558971 Guides written before the Xiaomeisha aquarium rebuild. Current exhibits need separate confirmation.

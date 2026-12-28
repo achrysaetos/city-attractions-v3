@@ -1,0 +1,37 @@
+S82,94,270,428,749 =w124842
+S105,186,370,431,479,486,558,563 =w124899 UCCA at 798.
+S137 =t457055
+S139 =t457067
+S144 *53 The building known as the Egg.
+S168,936 =t319087
+S185 *107
+S204 =t1979575
+S221 =t8758266
+S222,751 =t1793539
+S233,476 =c68928794
+S262 =w124894
+S359 =c10758684
+S391,551 - Guo Moruo’s home is a distinct visit from Lao She’s.
+S392 =t456974
+S400 =t1797671
+S415 !t14987457 The location has changed.
+S458 =t1793465 Verify access before travelling.
+S541,722,739 =w124925
+S548,799 =w19702
+S566 ~c10568601 The heritage space in the cloth shoe shop.
+S611 =c24341572
+S738 =w124970
+S747 =w116893
+S883 ~c13509255 Beijing garden within the expo park.
+S968 =t1979793
+F15,76,141,367,395 =w1075502 The guide address is No. 11 Beixiangfeng Hutong. G916 transposes two characters.
+F190,282 =c13471417 The Jinbao Street location only.
+F41,231,373 !c13471417 Separate historical address in the Sanlitun area.
+F44,280 =w1075249
+F371 =t7974181 Rosewood in Hujialou.
+R35,66,76 =c15377518 The outdoor trading area has changed. Do not assume the same operators remain.
+R67,133,218,229 =t321012
+R72 ~t321012 Part of the same market.
+R81,103,177 =c10568601
+R96 =w9169362
+E98 =c101912

@@ -1,0 +1,44 @@
+A4,5,14,19,20,21,25,31,32,46,48 $ The district covers multiple independent visits. No transferable score for the area.
+A8,9,18,23,24,27,30,33,40,41,44,45,47,50,53,58,59,67,69,73,74,77,84,85,86,90 1
+A294 =t2013389
+A38,42,362 =t1373790
+A34 ~t1373671 District name also used by the bridge.
+A35,281 *308 The ravine and public park path are one visit.
+A39,276,343,345,376 *50
+A55,57,61,62,65,66,68,70,71,78,79,80,83,87,88,91 $ Separate neighborhood or street. Do not assign reviews of a station or individual shop.
+A60 *17 Outer market programs in Tsukiji. Check individual passages for outdated wholesale descriptions.
+A72,242 ~*17 A smaller indoor market has a different entrance and name.
+A82 *28
+A104,277,406,488 =w5027441
+A140,485 =w27206
+A358 =t605048
+S13,16,17,18,19,20,27,29,31,32,37,45,46,58,66,67,70,72,74,75,79,81,84,85,87,93,94,95,96,97,99,100,101,104,105,108,109,110,111,113,117,118,120,121,122,123,126,129,130,132,135,136 1
+S28 =w19914 Check the closure date before planning.
+S51 =w372447
+S56 *108
+S64 =w116979
+S83,133 - No confirmed eligible visit in the pool.
+S86,89 =w126930
+S88 =w126937
+S92 =w80033 This is Shinjuku, distinct from the Hanazono Inari Shrine at Ueno.
+S119 =w971
+E2,3,7,11,12,13,14,15,17,21 1
+E9 =j2700096935 Station cable car and chairlift.
+E16 =w115225
+E18 - Check if the Shinjuku building is still operating.
+F1,7,8,9,10,11,12,13,14 1
+F2 =t877385
+F15,16,17 - No confirmed match at the named branch.
+R1,2,5,7,9,12,13,14,16,18,20,22,24,25,29,30,32,33,34,37,38,39,40,43,49,54,55,56,58,64,67,69,70,73,74,75 1
+R10 *15
+R15 =w80000
+R21 =w79656
+R26,35,41,42,47,48,52,57,59,61,65,68,71 - The alternatives include different branches and buildings.
+R28 =w79669 Akihabara Complex rather than the Nakano shop.
+R44 =w435966
+R45 ~w126928 The precinct includes multiple numbered buildings.
+R50 =w79671
+R51 =w385782
+R53 ~w4218213 The rooftop garden has a separate listing.
+R63 =w79994
+R66 =w117138

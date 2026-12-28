@@ -1,0 +1,21 @@
+def sugi(i,c,names,sel='',loc={},**kw):
+ s=string(article(i))
+ ads=re.findall(r'(?i)Address:? (.{1,85}?)(?= Distance| Open| Hours| Website| Sun| Phone| Google|[, ]+Suginami|, Tokyo| Nearest| Shop| Tel| \(map| How to| \(external| Access)',s)
+ if sel:ads=[ads[int(j)-1] if j!='0' else ''for j in sel.split()]
+ names=terms(names)
+ for j,a in loc.items():ads[j-1]=a
+ assert len(names)==len(ads),(i,len(names),ads)
+ kw.setdefault('title',cc(i,'//h2')[0])
+ kw.setdefault('take','Featured Suginami stops. Excludes cross-references, directions and promotional links.')
+ G(i,c,list(zip(names,ads)),**kw)
+sugi(895,'RFRREEF','Nishiogi Unknown Records|Monozuki|Replace Records|G&M Guitar Shop|Rinky Dink Studio Nishiogi|Pit Bar|El Quixico','2 3 4 5 6 7 8',loc={6:'Nishiogi-minami, incomplete address in the source'},changed='2024-06',by='Joel',take='Seven stops on the music walk. Share Music Tent closed in June 2024.',note='Confirm practice studio reservations and concert dates. The Pit Bar address lacks a chome number.')
+sugi(910,'S','Aurora Monument|Tekigaiso|Momoi Harappa Park',changed='2025-02',note='The monument is at Ogikubo Gymnasium. Verify access to the former residence.')
+sugi(922,'FFFEF','C-Studio Bar|Ryu no Kakurega|Bamii|Inaoiza|Bar Light',by='Tsuyoshi Shigeta',date='2023-02',note='A 2023 Koenji music and drinking itinerary. Check live dates and cover charges.')
+sugi(933,'FRSFR','Panda Coffee|Commucul Shop|Former Hanakago Sumo Stable|Miyano Dairy|Bogolan Market','2 3 4 5 7',by='Greg',date='2022-09-20',take='Asagaya sumo history walk. Bogolan Market occupies part of the former Hanaregoma stable.',note='The former Hanakago building is used by a university sumo club. View from public space. The route gives no permission to attend practice.')
+sugi(941,'SAAS','Amanuma Hachiman Shrine|Momozonogawa River Branch Stream|Zenpukujigawa River Branch Stream|Otaguro Park','1 2 3 0',loc={4:'Ogikubo'},by='Ryo Tachioka',date='2022-08-23',take='Two buried stream walks and named vicinity stops.',note='Address clues for the hidden channels indicate walking routes. Stay on public paths.')
+sugi(947,'SAEFRSS','Kisho Shrine at Koenji Hikawa Shrine|Koenji Vintage Street|Kosugiyu|& Beer|Kagoya|Asagaya Shinmeigu Shrine|Tokyo Polytechnic University Suginami Animation Museum','1 0 3 4 5 7 8',loc={2:'Koenji-minami'},changed='2025-03',take='Seven surviving stops or walks from the Japanese culture article. Excludes two closures and an unconfirmed workshop.',note='Visit Kagoya by appointment. The article records Dai Dai and Asagaya Usagiya as closed and flags the interruption of dojo lessons.')
+sugi(952,'F','Café Kawasemi Pipelettes|Go! Muffins Go!|Ganesha Ghar|Mondo Gelato|Organic Cafe Yukisuki no Kuni|Cafe & Salon Hana|Darts & Vegan Bar Meteora|Racoon|Sing|Tsuchitone',changed='2024-04',note='Includes vegan-friendly venues. Confirm ingredients, kitchen practices and service times. Irregular hours at Café Kawasemi Pipelettes and limited service at Tsuchitone.')
+sugi(957,'SRRRRRF','Gundam Statue|Igusa Wani-En|Genro|Cotito Flowers & Sweets|Loupe|Atelier 12 Bis|Café Fuet','1 2 3 6 7 8 9',changed='2020-12',take='Named Kami-Igusa to Nishi-Ogikubo stops. Excludes an anonymous walking path and farm stand.',note='2020 guide. Verify independent shop locations and service before travel.')
+sugi(962,'R','Kadoya|Hirari|Gonnosuke|Chadokoro Tsukiji|Nakaya|Godzilla-ya|Hachimakura|Cotogoto|Village Vanguard|Grandpries',date='2020-03',note='2020 Koenji shopping guide. Confirm branch location and hours. The fourth entry has two Roman spellings in the text.')
+sugi(967,'F','Harukiya|Neiroya|Goryokaku|Hook|Inosho|Kagetsu Arashi|Isshou|Jagura|Rage',by='Brian',changed='2022-11',take='Nine Ogikubo and nearby ramen specialists. Omits Uchoku after the January 2022 departure from Ogikubo.',note='Verify addresses and soup sellouts before travelling.')
+sugi(971,'SA S A R R','Kitakore Building|Koenji Street|Koenji Station North-side Square|The Narrow Alleys Behind Takano Produce|Void Lens|Asahi Shokai','1 2 3 5 7 0',loc={6:'Near Koenji Station'},date='2019-11',take='Selected Koenji street photography locations and the two suggested camera shops. Omits repetitive angles and event dates.',note='2019 guide. Check opening status, respect privacy, follow photography restrictions and keep passageways clear.')

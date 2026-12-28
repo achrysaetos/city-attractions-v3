@@ -1,0 +1,65 @@
+E144 *6
+S516,832 *17
+E188 ~*61 The dance at Gion Kagai Art Museum has a different ticket.
+R227,72,17,136 *32
+F658,1006 *38
+F651 *44
+F549 ~*44 The guide describes the branch near Heian Jingu.
+F875,383,1177 *46
+E4,95,61,27 *47
+E11 *51
+F589,185/R70 *53
+F341,42,919,308 *54
+F806 *55 Gion west of Yasaka Shrine.
+F1005,93,191 ?*55 The confectioner has more than one teahouse.
+E218 *57
+F550,40,192 *59 Three-star flagship in Higashiyama.
+E50,57,22,169/S969 *61 The main performance hall.
+E1,45,55 =w31863 Separate Gion Corner programme.
+F616,4,741,1123 *62
+F162,276,856,1032,1033 ~*62 Different cafés.
+F66,148,194 *63 Original Omen near the Silver Pavilion.
+F67,1215 ~*63 Other restaurant at Pontocho.
+R213,382 *65
+R43 *66
+R191 ~*66 Department store counter.
+E5,6,75,138,170,185,308 *67
+F1063 *68
+E221 !*69 Former museum address. The operator now uses 109 Horinouecho.
+E175,227 *75
+E66,70/F295 *76
+F182 *90
+F302 *91
+F178 *94
+F271 *95
+F449,935 *96
+F309 *98
+F887 *102
+F210,220 ~*103 Kurasu locations elsewhere.
+F1142 *105
+E279,148 *110
+F1092 *116
+F112 ~*116 Station branch.
+E96 *123
+F21 *129
+F442 *132
+F90 ?*132 No branch address.
+F1013 *135
+F1094 *138 As part of the Sanjokai walk.
+F203 *140
+F310 *142
+F419 *145
+E60,67 *148
+F785 *149
+R42,283 *150
+R390 *160
+F497,1212,1022 *161
+F332,223 *164
+F974 *165
+F1009 *167
+F1178,640,659 *169 Phone number 075-461-4517 agrees across differing street numbers by Kitano Tenmangu.
+R7 *171
+F5 *175
+F260,752 *177
+R162 *179
+R262 ~*188 Seasonings by the chef do not establish a restaurant visit.

@@ -1,0 +1,53 @@
+utc	label	url	status	size	notice	sha256
+2026-12-27T09:52:17+00:00	rok_rules	https://www.roketsu.com/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:52:28+00:00	rok_rules	https://www.roketsu.com/robots.txt	200	494	Rules checked	5ce70a4b58d32396073f2dfe97fb1a4ab4c21f957cdb92891e3ca467fee1629f
+2026-12-27T09:52:32+00:00	dogu_rules	https://www.doguyasuji.or.jp/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:52:32+00:00	sumo_rules	https://hirakuza.net/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:52:32+00:00	knife_rules	https://aritsugu.co.jp/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:52:33+00:00	stick_rules	https://ichiharaheibei.com/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:52:33+00:00	cake_rules	https://patisserie-gokan.co.jp/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:52:33+00:00	moss_rules	https://intosaihoji.com/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:52:43+00:00	dogu_rules	https://www.doguyasuji.or.jp/robots.txt	200	121	Rules checked	28a48bbbc13b62d3869314d4905bca3df6ade73396e71470315f5adaa0c61a6f
+2026-12-27T09:52:55+00:00	sumo_rules	https://hirakuza.net/robots.txt	301	229	https://hirakuza.net/	5426612c9b8af4877191c737957facff3669eec8d7b537e25c38f2b32a9044a4
+2026-12-27T09:53:00+00:00	knife_rules	https://aritsugu.co.jp/robots.txt	skip	0	Unusable site rules	
+2026-12-27T09:53:06+00:00	stick_rules	https://ichiharaheibei.com/robots.txt	200	71	Rules checked	ddad77b1375e896cdf7d1c2e19178dd4c851c505793d9b0074df4e79dc5d3f31
+2026-12-27T09:53:15+00:00	cake_rules	https://patisserie-gokan.co.jp/robots.txt	200	120	Rules checked	074ab684a977caff85b296f74912da924ac291c94648bdddbeacd4e47376100b
+2026-12-27T09:53:20+00:00	moss_rules	https://intosaihoji.com/robots.txt	200	24	Rules checked	e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f
+2026-12-27T09:53:26+00:00	rok	https://www.roketsu.com/ja/holidays-j-2026/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:53:26+00:00	dogu	https://www.doguyasuji.or.jp/5213/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:53:26+00:00	stick	https://ichiharaheibei.com/info/7045944	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:53:27+00:00	cake	https://patisserie-gokan.co.jp/shop_info/%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%bb%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%97%a5%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:53:38+00:00	rok	https://www.roketsu.com/ja/holidays-j-2026/	200	342036	2026-2027 年末年始の営業日のご案内 - 京ローケツ やまもと染工	7269bbcaee4251805f9a886ede114da571f3b20981a7663b156ab43df91d73f9
+2026-12-27T09:53:42+00:00	moss	https://intosaihoji.com/nichinichi/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:53:43+00:00	dogu	https://www.doguyasuji.or.jp/5213/	200	46618	年末年始の営業のお知らせ | 千日前道具屋筋商店街公式サイト	c91916c174eb0d528038888779899cab72cecf557e3726a2a3ed3bb5032c9a72
+2026-12-27T09:53:50+00:00	stick	https://ichiharaheibei.com/info/7045944	200	15424	年末年始営業日のお知らせ -	71919752dbda2c179284adc219af03acf5a0d0a0f94e6c3cca0961630258c098
+2026-12-27T09:53:56+00:00	rokupdate	https://www.roketsu.com/ja/20261104-jp/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:53:57+00:00	cake	https://patisserie-gokan.co.jp/shop_info/%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%bb%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b-%e5%96%b6%e6%a5%ad%e6%97%a5%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/	200	43175	記事詳細ページ | GOKAN – 大阪北浜五感 – お米のお菓子 大阪のお土産	a2c5cc26b99ceaa39c509919fc1792241014c82672f14dbd32eafd2ed5961d3a
+2026-12-27T09:54:08+00:00	moss	https://intosaihoji.com/nichinichi/	200	43101	日々参拝 | into Saihoji	77eba4afbc238789d134dd761d79b95846b8a019d0d4afaad191f0af2d763350
+2026-12-27T09:54:15+00:00	rokupdate	https://www.roketsu.com/ja/20261104-jp/	200	342094	体験予約に関する緊急のご連絡 2 - 京ローケツ やまもと染工	36a23a463c589738ff0ba31075bf5106f7218788ca9c3ece92c97769dc4c703f
+2026-12-27T09:55:03+00:00	mossfaq	https://intosaihoji.com/faq/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:55:03+00:00	temple_rules	https://genkouan.or.jp/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:55:04+00:00	coffee_rules	https://mel-coffee.jp/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:55:04+00:00	nanz_rules	https://www.nanzenji.or.jp/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:55:14+00:00	mossfaq	https://intosaihoji.com/faq/	200	57778	よくあるご質問 | into Saihoji	9dacded82e7366661d64b0f39e482c4e9230c202cff44adce76a29960dfd33b6
+2026-12-27T09:55:21+00:00	temple_rules	https://genkouan.or.jp/robots.txt	200	83	Rules checked	908b2b455c8ae56b2bf4e8f4b277edce43ad5dffe2c690c55a6b04b3ee8fe087
+2026-12-27T09:55:25+00:00	coffee_rules	https://mel-coffee.jp/robots.txt	200	111	Rules checked	b5f798ccdd50ec9fa232b22b0366b65fb7ecac57e55de884b9b15121b03c031f
+2026-12-27T09:55:29+00:00	nanz_rules	https://www.nanzenji.or.jp/robots.txt	skip	532	Unusable site rules	
+2026-12-27T09:55:48+00:00	temple	https://genkouan.or.jp/%e6%b3%95%e8%a6%81%e3%81%ab%e4%bc%b4%e3%81%86%e6%8b%9d%e8%a6%b3%e3%81%ae%e4%b8%80%e6%99%82%e4%bc%91%e6%ad%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:55:48+00:00	coffee	https://mel-coffee.jp/news/%e3%80%90%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:55:57+00:00	temple	https://genkouan.or.jp/%e6%b3%95%e8%a6%81%e3%81%ab%e4%bc%b4%e3%81%86%e6%8b%9d%e8%a6%b3%e3%81%ae%e4%b8%80%e6%99%82%e4%bc%91%e6%ad%a2%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/	200	13169	法要に伴う拝観の一時休止のお知らせ（12月3日更新）｜京都 源光庵｜悟りの窓・迷いの窓の禅寺	f13dc92a86ab9ef3ed21204f0d9859ad878ace42cd317c27ffdbf90a50a627f5
+2026-12-27T09:56:01+00:00	coffee	https://mel-coffee.jp/news/%e3%80%90%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91/	200	54053	ニュース & 新商品のご案内 | Mel Coffee Roasters	5c0320b838da0fb3bf45d4003614206880b3c199dcb07f7c517f392e7acbed9c
+2026-12-27T09:56:47+00:00	kifune_rules	https://kifunejinja.jp/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:56:48+00:00	kai_rules	https://www.kaiyukan.com/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:56:48+00:00	yasaka_rules	https://www.yasaka-jinja.or.jp/robots.txt	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:56:59+00:00	kifune_rules	https://kifunejinja.jp/robots.txt	200	351	Rules checked	1b77cd25a9cc26727c05af23fcf4215f18393cf72fa1098a034a34e4981430b5
+2026-12-27T09:57:07+00:00	kai_rules	https://www.kaiyukan.com/robots.txt	404	28191	No site rules published at this path	2614201e73ba34c440e4a6b6a3abc786e5835fb48de3665e122205aa46b620ec
+2026-12-27T09:57:12+00:00	yasaka_rules	https://www.yasaka-jinja.or.jp/robots.txt	200	123	Rules checked	85c713157609014f6d781abf87a7319cab91ada540dc9253db7740b9ed7353eb
+2026-12-27T09:57:20+00:00	kifune	https://kifunejinja.jp/news/%e5%8f%82%e6%8b%9d%e6%99%82%e9%96%93%e5%a4%89%e6%9b%b4%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85-18	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:57:20+00:00	kai	https://www.kaiyukan.com/info/hours/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:57:21+00:00	yasaka	https://www.yasaka-jinja.or.jp/news/%e3%80%90%e4%bb%a4%e5%92%8c9%e5%b9%b4%e5%ba%a6%e3%80%91%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:57:32+00:00	kifune	https://kifunejinja.jp/news/%e5%8f%82%e6%8b%9d%e6%99%82%e9%96%93%e5%a4%89%e6%9b%b4%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85-18	301	0	https://kifunejinja.jp/news/1791/	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-12-27T09:57:36+00:00	kai	https://www.kaiyukan.com/info/hours/	200	34743	営業時間・休館日 | ご利用案内 | 海遊館	e8f8983c6641d32c1e79210765940a53a8cdd78673018f2da8ef8c3ba8231762
+2026-12-27T09:57:43+00:00	yasaka	https://www.yasaka-jinja.or.jp/news/%e3%80%90%e4%bb%a4%e5%92%8c9%e5%b9%b4%e5%ba%a6%e3%80%91%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/	200	25922	【令和9年度】年末年始のご案内｜神事・行事｜最新情報｜八坂神社	51a0e35a3629dbfab6c1e23969d33a44227eaee748ed1a46f61179be7cc5355a
+2026-12-27T09:58:10+00:00	kifunecanonical	https://kifunejinja.jp/news/1791/	sandbox	0	[Errno 1] Operation not permitted	
+2026-12-27T09:58:24+00:00	kifunecanonical	https://kifunejinja.jp/news/1791/	200	24923	貴布禰総本宮 貴船神社 | 参拝時間変更のご案内	2b1aa4cebfa4b484e3efdca46b65dac24a975be8d6e22ef10c431f94e98af252

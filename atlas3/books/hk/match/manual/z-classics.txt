@@ -1,0 +1,15 @@
+F13,94,595,899 =w171453
+F69,910 =w119939
+F74 =w1699783
+F75 =w2047946
+F108 - Different name and address from Shek Kee Wonton Noodles.
+F251,592,877,886,896 =w387355
+F299 =w13353408
+F712,908 =w393677
+F779 =t1207902
+F897 ~w2047946 Separate branch.
+F909 =w6243513
+F920 =w413313
+F923 =w428015
+F927 =w119933
+F928 ~w1699783 A different branch of the waffle shop.

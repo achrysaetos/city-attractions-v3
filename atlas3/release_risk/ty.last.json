@@ -1,0 +1,90 @@
+[
+ {
+  "key": "j1228352911",
+  "name": "グラスファクトリー 創吉",
+  "url": "https://www.jalan.net/kankou/spt_guide000000184756/",
+  "r": 4.6,
+  "v": 57,
+  "cat": [
+   "江戸切子",
+   "ガラス細工作り"
+  ],
+  "kind": "s",
+  "native": "グラスファクトリー 創吉",
+  "platform": "j",
+  "source": "Jalan",
+  "listpage": "https://www.jalan.net/kankou/130000/137400/",
+  "date": "2026-12-27",
+  "addr": "",
+  "lat": null,
+  "lon": null,
+  "joint": "kl47399"
+ },
+ {
+  "key": "j1358136519",
+  "name": "浅草香和",
+  "url": "https://www.jalan.net/kankou/spt_guide000000214437/",
+  "r": 5.0,
+  "v": 5,
+  "cat": [
+   "日本文化"
+  ],
+  "kind": "s",
+  "native": "浅草香和",
+  "platform": "j",
+  "source": "Jalan",
+  "listpage": "https://www.jalan.net/kankou/130000/g1_12/",
+  "date": "2026-12-27",
+  "addr": "",
+  "lat": null,
+  "lon": null,
+  "joint": "v463495P1"
+ },
+ {
+  "name": "TAP & GROWLER Shimokitazawa",
+  "key": "t25135897",
+  "joint": "w1251745",
+  "kind": "t",
+  "platform": "t",
+  "source": "Tripadvisor via Wanderlog",
+  "date": "2026-12-26",
+  "r": 5,
+  "v": 1,
+  "addr": "飯嶋ビル 1階, 2 Chome-33-6 Kitazawa, Setagaya City, Tokyo 155-0031, Japan",
+  "cat": [
+   "Beer hall",
+   "Bar",
+   "Beer distributor",
+   "Beer store"
+  ],
+  "url": "https://wanderlog.com/place/details/1251745/tap--growler-shimokitazawa",
+  "listpage": "https://www.craftbeers.tokyo/tap-growler-shimokitazawa",
+  "ratingpage": "https://wanderlog.com/list/geoCategory/6219/best-bars-and-drinks-in-toshima",
+  "lat": 35.663016,
+  "lon": 139.668827,
+  "ownerProof": "https://www.tripadvisor.jp/Restaurant_Review-g1066455-d25135897-Reviews-TAP_GROWLER_Fresh_Craft_Beer_SHIMOKITAZAWA-Setagaya_Tokyo_Tokyo_Prefecture_Kant.html"
+ },
+ {
+  "name": "Yadorigi Cafe",
+  "key": "t15074374",
+  "joint": "w1410298",
+  "kind": "t",
+  "platform": "t",
+  "source": "Tripadvisor via Wanderlog",
+  "date": "2026-12-26",
+  "r": 4.9,
+  "v": 51,
+  "addr": "3 Chome-15-1 Yanaka, Taito City, Tokyo 110-0001, Japan",
+  "cat": [
+   "Cafe",
+   "Cat cafe",
+   "Restaurant"
+  ],
+  "url": "https://wanderlog.com/place/details/1410298/yadorigi-cafe",
+  "listpage": "https://www.yadorigicafe.com/",
+  "ratingpage": "https://wanderlog.com/list/geoCategory/16865/best-coffee-shops-and-best-cafes-in-taito",
+  "lat": 35.728702,
+  "lon": 139.765367,
+  "ownerProof": "https://www.tripadvisor.jp/Restaurant_Review-g1066461-d15074374-Reviews-Yadorigi_Cafe_Restaurant-Taito_Tokyo_Tokyo_Prefecture_Kanto.html"
+ }
+]

@@ -1,0 +1,665 @@
+1 Gion > +1=c10559113 祇园 / Higashiyama 105
+2 Hanamikoji Street > +1=w15090007 花见小路 / Higashiyama 105
+3 Shirakawa and Tatsumi Bridge > .1=w1816861 Tatsumi Bridge / Higashiyama 76
+4 Miyagawacho > .1=t1386120 Miyagawacho Kaburenjo / Higashiyama 74
+5 Pontocho > +1=w4823861 Pontocho District / Nakagyo 100 +2=w399987 Pontocho Park / Nakagyo 78 .3=w1642896 Ponto / Nakagyo 77 .4=t2230283 Ukiya Pontocho / Nakagyo 76
+6 Kiyamachi Street and Takase Canal > .1=t3837245 Kiyamachi Street / Nakagyo 72 .2=w473958 Kiyama / Nakagyo 64
+7 Kamo River Banks > +1=w394941 Kamo River / Higashiyama 77
+8 Kamo River Delta > +1=w394941 Kamo River / Higashiyama 77
+9 Nishiki Market > +1=w19796 Nishiki Market / Nakagyo 105
+10 Teramachi Kyogoku Shopping Arcade > +1=w487752 Shinkyogoku Shopping Street Union / Nakagyo 62 +2=w40208 Teramachi Shopping Street / Shimogyo 57 .3=w2242949 Burger King Teramachi Kyogoku / Nakagyo 47 .4=w4904239 Teramachi Senmontenkai Shopping Street / Nakagyo 43
+11 Shinkyogoku Shopping Arcade > +1=w487752 Shinkyogoku Shopping Street Union / Nakagyo 82
+12 Kyoto Sanjo Shopping Arcade > .1=t19797064 Kyoto Sanjo Shopping Street / Nakagyo 79
+13 Furukawacho Shopping Street > +1=w40208 Teramachi Shopping Street / Shimogyo 67 .2=t19797064 Kyoto Sanjo Shopping Street / Nakagyo 65 +3=d5645679 Demachi Masugata Shopping Street / Kamigyo 53 .4=w4904239 Teramachi Senmontenkai Shopping Street / Nakagyo 53
+14 Sanjo Meiten Gai > +1=d19002845 Kyoto Tempura Ten no Meshi Sanjo kawaramachit / Nakagyo 33 .2=w2611529 DAIDEN MEIMEI / Shimogyo 33 .3=w125608 Shōseien Garden / Shimogyo 30 .4=t1171755 Ganko Sanjo Honten / Nakagyo 30
+15 Shijo Kawaramachi > .1=w5817575 Shijo Kawaramachi / Nakagyo 105
+16 Shijo Karasuma > .1=w1760145 LAQUE Shijo Karasuma / Shimogyo 80 +2=w367727 Hyōto Shijō Karasuma / Nakagyo 80 .3=w5129291 Ippudo - Shijo Karasuma / Shimogyo 79 .4=t3170571 Donguri Shijokarasuma / Shimogyo 78
+17 Shinbashi Dori > .1=w387888 Shinbashi Dori / Higashiyama 105
+18 Higashiyama > +1=w1688357 Higashiyama Cube / Sakyo 81 +2=w432435 THE SODOH HIGASHIYAMA KYOTO / Higashiyama 79 .3=w5908787 Higashiyama Ogata / Sakyo 79 .4=w1014976 Higashiyama Garden / Higashiyama 77
+19 Ninenzaka > +1=w36788 Ninenzaka / Higashiyama 105
+20 Sannenzaka > +1=w36789 Sannenzaka / Higashiyama 105
+21 Kiyomizu-zaka > .1=t548248 Kiyomizu-Zaka Street / Higashiyama 100
+22 Nene no Michi > .1=t12499413 Nene-no-Michi / Higashiyama 105
+23 Ishibei Koji > +1=t1384155 Ishibe Alley / Higashiyama 105
+24 Yasaka Dori > +1=t3866932 Yasakadori Enraku / Higashiyama 77 +2=w5254 Yasaka Shrine / Higashiyama 76
+25 Chawan-zaka > .1=w40046 Chawanzaka / Higashiyama 105
+26 Gojozaka Pottery District > !1=w16620903 Pot / Outside 60 +2=w4823861 Pontocho District / Nakagyo 47 +3=w487752 Shinkyogoku Shopping Street Union / Nakagyo 38
+27 Philosopher's Path > +1=w817244 Philosophers Path / Sakyo 105
+28 Okazaki Canal > .1=w16008418 Okazaki canal / Sakyo 105
+29 Yoshida and Hyakumanben > x1=w40563 Hyakumanben / Sakyo 79 .2=w125667 Yoshida Shrine / Sakyo 67 +3=w40564 Hyakumanben Chion-ji Temple / Sakyo 60 .4=w2611569 McDonald's - Hyakumanben / Sakyo 57
+30 Ichijoji Ramen Street > .1=w7054122 Ramen Ōkura - Ichijōji / Sakyo 56 .2=w3604840 Chin-yu - Ichijoji Main Shop / Sakyo 48 +3=w15090007 花见小路 / Higashiyama 45 .4=t3837245 Kiyamachi Street / Nakagyo 45
+31 Kamishichiken > .1=t3218669 Kamishichiken Kaburenjo Theatre / Kamigyo 69 +2=t6863430 Ami Kyoto / Shimogyo 61
+32 Kitano Tenmangu Monzen > +1=w117627 Kitano Tenman-gu / Kamigyo 80 .2=t8041175 Flea Market Kitano Tenmangu Shrine / Kamigyo 55
+33 Nishijin Textile District > .1=w125694 Nishijin Textile Center / Kamigyo 84
+34 Yokai Street > .1=w8459075 Kai / Higashiyama 76 .2=w2211829 Taishogun Shopping Street - Ichijo Yokai Stre / Kamigyo 63 .3=t3837245 Kiyamachi Street / Nakagyo 61 .4=w6344754 京懐石 東山 Kyo-Kaiseki Higashiyama / Shimogyo 61
+35 Demachi Masugata Shopping Arcade > +1=d5645679 Demachi Masugata Shopping Street / Kamigyo 86
+36 Shinmachi Street > .1=t3837245 Kiyamachi Street / Nakagyo 75 .2=t14562377 Go-En Kyoto Sanjo Shinmachi / Nakagyo 72 .3=w2052509 Restaurant Shin / Nakagyo 69 +4=w40208 Teramachi Shopping Street / Shimogyo 56
+37 Gojo Rakuen > .1=w6912385 Shōraku / Nishikyo 42 +2=w401381 Ginjo Ramen Kubota / Shimogyo 31 .3=w749046 Kani Doraku Kyoto Honten / Nakagyo 31 .4=w1073210 Sushi Rakumi / Higashiyama 30
+38 Shimabara > .1=w3776509 SHIMA / Shimogyo 74
+39 Kyoto Station Building > .1=w125596 Kyoto Station Building / Shimogyo 105
+40 Kyoto Ramen Koji > .1=w56899 Kyoto Ramen Koji / Shimogyo 105
+41 Toji Kobo Market > +1=w125651 Tōji-in Temple / Kita 63 #2=w1637217 TOJI KYOTO / Closure flag 63 +3=w19794 To-ji Temple / Minami 63 .4=w6341493 Umekoji MArKEt / Shimogyo 49
+42 Tenjin-san Market > +1=w117627 Kitano Tenman-gu / Kamigyo 95
+43 Chionji Handmade Market > +1=w31862 Chionin Temple / Higashiyama 61 .2=t3923203 Handmade Udon Shofukutei / Ukyo 38 +3=w19796 Nishiki Market / Nakagyo 36
+44 Arashiyama > +1=w19782 Arashiyama / Ukyo 105 x2=w401395 Arashiyama Station / Ukyo 100
+45 Arashiyama Bamboo Grove > +1=w19782 Arashiyama / Ukyo 71 x2=w401395 Arashiyama Station / Ukyo 71 +3=w6120054 Arashiyama Bamboo Forest / Ukyo 68 +4=t1386107 Sagano / Ukyo 67
+46 Sagano Preserved Street > +1=t1386107 Sagano / Ukyo 68 .2=w43317 Sagano / Shimogyo 68 .3=w895312 Sagan / Higashiyama 65
+47 Okusaga Walk > +1=d20862594 Oku Japan / Shimogyo 62 +2=t1386107 Sagano / Ukyo 57 .3=w4953649 Tagawa / Nakagyo 45 .4=w1073378 Sakuragawa / Nakagyo 41
+48 Katsura River Banks > !1=w419522 Katsura River / Outside 80 +2=w83850 Katsu / Ukyo 63
+49 Fushimi Inari Approach > +1=w776 Fushimi Inari Taisha / Fushimi 92
+50 Fushimi Sake District > .1=w125680 Fushimi Sake Village / Fushimi 76
+51 Fushimi Otesuji Shopping Arcade > .1=w2611558 Mos Burger - Fushimi Otesuji / Fushimi 49 +2=w19796 Nishiki Market / Nakagyo 42 +3=w487752 Shinkyogoku Shopping Street Union / Nakagyo 41 +4=w40208 Teramachi Shopping Street / Shimogyo 37
+52 Ryoma Dori Shopping Street > +1=w40208 Teramachi Shopping Street / Shimogyo 69 .2=t19797064 Kyoto Sanjo Shopping Street / Nakagyo 63 .3=w4904239 Teramachi Senmontenkai Shopping Street / Nakagyo 56 +4=d5645679 Demachi Masugata Shopping Street / Kamigyo 54
+53 Yamashina Canal > .1=t9770245 Yamashina Canal / Yamashina 105
+54 Ohara Village > x1=w5771128 Ohara / Sakyo 68 x2=w386699 Ohara no Sato Onsen / Sakyo 63 .3=w43165 Uzumasa Kyoto Village / Ukyo 59 .4=w125680 Fushimi Sake Village / Fushimi 52
+55 Kibune > .1=t3789609 Kibune Chaya / Sakyo 73 .2=t8724813 Kibune River / Sakyo 73 .3=t7438228 Kibune Kiraku / Sakyo 72
+56 Kurama > .1=w8108429 Kurama / Higashiyama 105
+57 Takao > .1=t7122068 Arashiyama-Takao Parkway / Ukyo 61 x2=w394660 Momijiya Honkan Takao Sansou Mountain Villa R / Ukyo 56
+58 Kiyotaki > .1=t1386102 Kiyotaki River / Ukyo 76 .2=w125795 Kiyotaki River / Ukyo 76
+59 Miyama Kayabuki no Sato > #1=w4784723 Yukinoshita / Closure flag 38 x2=w5429778 Nishijin no Sato / Kita 38 .3=t1386116 大原 / Sakyo 38 .4=t7436986 Sanzen-In No Sato / Sakyo 36
+60 Uji Byodoin Omotesando > !1=c88817 平等院 / Outside 83 !2=w891691 Starbucks Coffee - Kyoto Uji Byodo-in Omotesa / Outside 72 !3=w28257 Byōdo-in Temple / Outside 62 !4=w376958 Uji Station / Outside 57
+61 Amanohashidate > .1=w125667 Yoshida Shrine / Sakyo 53 .2=w883244 Uchida Tsukemono / Nakagyo 31 .3=w860691 Kamo Ōhashi Bridge / Sakyo 31 .4=w550927 Sanjō Ōhashi Bridge / Higashiyama 31
+62 Kiyomizudera > +1=w777 Kiyomizu-dera / Higashiyama 105
+63 Otowa Waterfall > .1=t15831694 Otowa Saryo / Higashiyama 39 .2=t8862369 Otowa no Taki / Higashiyama 36 .3=c20905501 音羽山瀑布 / Higashiyama 35 .4=w4784430 Morita Washi / Shimogyo 25
+64 Jishu Shrine > .1=t1386178 Jishu Shrine / Higashiyama 105 #2=w125657 Jishu Shrine / Closure flag 105
+65 Yasaka Pagoda Hokanji > +1=w115685 Hōkan-ji Temple (Yasaka Pagoda) / Higashiyama 105
+66 Yasaka Koshindo > +1=d9584772 Yasaka Kōshin-dō Temple / Higashiyama 105
+67 Kodaiji > +1=w43150 Kōdaiji Temple / Higashiyama 105
+68 Entokuin > +1=w125619 Entoku-in Temple / Higashiyama 105
+69 Ryozen Kannon > .1=w115686 Ryōzen Kannon Temple / Higashiyama 105
+70 Ryozen Museum of History > .1=w125759 Ryozen museum / Higashiyama 105
+71 Kenninji > +1=w787 Kenninji Temple / Higashiyama 105
+72 Ryosokuin > .1=t3815832 Ryosokuin / Higashiyama 105
+73 Yasui Konpiragu > .1=c10354613 安井金比羅宮 / Higashiyama 105
+74 Yasaka Shrine > +1=w5254 Yasaka Shrine / Higashiyama 105
+75 Maruyama Park > +1=w40165 Maruyama Park / Higashiyama 105
+76 Chionin > +1=w31862 Chionin Temple / Higashiyama 100
+77 Shorenin > +1=w785 Shōrenin Temple / Higashiyama 100
+78 Shogunzuka Seiryuden > .1=t1386124 Shogunzuka Seiryuden Temple / Higashiyama 100
+79 Rokuharamitsuji > +1=d10204741 Rokuharamitsuji Temple / Higashiyama 105
+80 Rokudo Chinnoji > .1=t3207587 Rokudochinnoji Temple / Higashiyama 105
+81 Kawai Kanjiro's House > +1=w125668 Kawai Kanjiro's House / Higashiyama 105
+82 Toyokuni Shrine > .1=w117864 Toyokuni Shrine / Higashiyama 105
+83 Mimizuka > .1=w125856 Mimizuka / Higashiyama 105
+84 Hokoji > .1=t1546947 Hokoji Temple / Higashiyama 100 .2=w125846 Jōshōkō-ji Temple / Ukyo 78
+85 Sanjusangendo > +1=w782 Sanjūsangendō Temple / Higashiyama 100
+86 Yogenin > .1=t1386122 Yogen-in Temple / Kamigyo 105
+87 Chishakuin > +1=w125592 Chishaku-in Temple / Higashiyama 105
+88 Kyoto National Museum > +1=w19787 Kyoto National Museum / Higashiyama 105
+89 Tofukuji > +1=w31861 Tōfuku-ji Temple / Higashiyama 105
+90 Tofukuji Hojo Garden > +1=w31861 Tōfuku-ji Temple / Higashiyama 92
+91 Komyoin > +1=d6383719 Komyo-in Temple / Higashiyama 105
+92 Funda-in Sesshu Garden > +1=t7702642 Kyoto Fun / Higashiyama 59 .2=t1386153 Manshuin Temple / Sakyo 37 +3=d9986080 Shinsen-en Garden / Nakagyo 37 x4=w792544 Shūgakuin Station / Sakyo 35
+93 Unryuin > .1=t1386177 Unryuin / Higashiyama 105
+94 Sennyuji > +1=w125636 Sennyū-ji Temple / Higashiyama 105
+95 Imakumano Kannonji > .1=t2461113 Imakumano Kannonji / Higashiyama 105
+96 Fushimi Inari Taisha > +1=w776 Fushimi Inari Taisha / Fushimi 105
+97 Senbon Torii > .1=w5065267 Sen / Shimogyo 62 +2=c22877186 千本鸟居 / Fushimi 47 x3=w2090970 Ryokan Tori / Kamigyo 41 .4=w1899770 Fushimiinari Senboninari / Fushimi 38
+98 Mount Inari Summit > .1=t14042824 Mt. Inariyama / Higashiyama 41 +2=w125617 Mount Hiei / Sakyo 39 +3=w125591 Mt. Kurama / Sakyo 39 .4=c112755834 稲荷山 (Mt.Inari)(Mt.Inari) / Fushimi 39
+99 Araki Shrine > .1=t1424609 Yuki Shrine / Sakyo 70 .2=t1386140 車折神社 / Ukyo 58 .3=t1312118 Nashinoki Shrine / Kamigyo 58 .4=t4293277 Kawai Shrine / Sakyo 57
+100 Toji > +1=w125651 Tōji-in Temple / Kita 100 #2=w1637217 TOJI KYOTO / Closure flag 100 +3=w19794 To-ji Temple / Minami 100
+101 Fushimi Momoyama Castle > .1=t1951788 Fushimi Momoyama Castle / Fushimi 105
+102 Nogi Shrine > .1=t1424609 Yuki Shrine / Sakyo 61 .2=t4293277 Kawai Shrine / Sakyo 57 .3=t1312118 Nashinoki Shrine / Kamigyo 54 .4=w2237962 Ebumi Shrine / Sakyo 53
+103 Gokonomiya Shrine > +1=w125703 Gokōnomiya Shrine / Fushimi 105
+104 Teradaya Inn > .1=t1386125 Teradaya / Fushimi 81
+105 Gekkeikan Okura Sake Museum > +1=w125621 Gekkeikan Ōkura Sake Museum / Fushimi 105
+106 Kizakura Kappa Country > .1=w125758 Kizakura Kappa Country / Fushimi 105
+107 Chokenji > .1=t1386089 Myokenji Temple / Kamigyo 64
+108 Jonangu Shrine > +1=w125614 Jōnangū Shrine / Fushimi 105
+109 Fujinomori Shrine > .1=c22950590 藤森神社 / Fushimi 105 .2=t1965525 藤森神社 / Fushimi 105
+110 Zuishinin > .1=t1386149 Zuishin-in Temple / Yamashina 105
+111 Daigoji > +1=w43239 Daigo-ji / Fushimi 105
+112 Sanboin Daigoji > +1=w43239 Daigo-ji / Fushimi 93
+113 Kajuji > .1=t1386148 Kajū-ji Temple / Yamashina 105
+114 Bishamondo > +1=w125642 Bishamondō Temple / Yamashina 105
+115 Ansho-ji > .1=w125772 Kōshō-ji Temple / Shimogyo 60 +2=w28259 Saihōji (Kokedera) Temple / Nishikyo 41 .3=w4853006 Saihō-ji Temple / Ukyo 41 .4=t6601356 Sekihoji Temple / Fushimi 38
+116 Nishi Honganji > +1=w125601 Nishi Hongan-ji Temple / Shimogyo 105
+117 Higashi Honganji > +1=w125607 Higashi Hongan-ji / Shimogyo 105
+118 Shoseien > .1=w125608 Shōseien Garden / Shimogyo 74 +2=w795 Hosen-in / Sakyo 51
+119 Kyoto Tower > .1=w43353 Nidec Kyoto Tower / Shimogyo 105
+120 Kyoto Station Skyway > x1=w43167 Kyoto Station / Shimogyo 81 .2=w1698846 Sizuya - Kyoto Station / Shimogyo 57 .3=w6611432 Yubasho Kyōto Station Store / Shimogyo 57
+121 Kyoto Aquarium > .1=w19795 Kyoto Aquarium / Shimogyo 105
+122 Kyoto Railway Museum > +1=w790 Kyoto Railway Museum / Shimogyo 105
+123 Umekoji Park > .1=w125656 Umekōji Park / Shimogyo 105
+124 Sumiya Motenashi Museum > .1=w1789008 Sumiya Cultural Art Museum / Shimogyo 63 .2=w19790 The Museum of Kyoto / Nakagyo 63 .3=w5890904 Ii Museum / Higashiyama 45
+125 Mibudera > .1=t1386084 壬生寺 / Nakagyo 105
+126 Yagi House > .1=t4679141 新選組壬生屯所遺跡 八木邸 / Nakagyo 62 +2=w398976 Unagi Hirokawa / Ukyo 38 .3=w116733 Maccha House / Higashiyama 38
+127 Nijo Castle > +1=w19783 Nijō Castle / Nakagyo 105
+128 Ninomaru Palace > .1=c142822403 Nijō Castle Ninomaru Goten Palace / Nakagyo 58 .2=w11788311 Kyoto Imperial Palace / Kamigyo 38 +3=w125645 Kyoto Sento Imperial Palace / Kamigyo 33
+129 Nijo Jinya > .1=w125893 Nijo Jinya / Nakagyo 105
+130 Nijo Castle Ninomaru Garden > .1=c142822403 Nijō Castle Ninomaru Goten Palace / Nakagyo 74 +2=w19783 Nijō Castle / Nakagyo 68
+131 Kyoto Gyoen National Garden > +1=w43164 Kyoto National Garden / Kamigyo 105
+132 Kyoto Imperial Palace > .1=w11788311 Kyoto Imperial Palace / Kamigyo 105
+133 Sento Imperial Palace > +1=w125645 Kyoto Sento Imperial Palace / Kamigyo 100 .2=w11788311 Kyoto Imperial Palace / Kamigyo 89
+134 Kyoto State Guest House > +1=w125675 Kyoto State Guest House / Kamigyo 105
+135 Nashinoki Shrine > .1=t1312118 Nashinoki Shrine / Kamigyo 105
+136 Shirakumo Shrine > .1=w1073210 Sushi Rakumi / Higashiyama 74 +2=w125622 Hirano Shrine / Kita 59 +3=w19791 Shimogamo Shrine / Sakyo 55 .4=t6491646 Sudo Shrine / Sakyo 49
+137 Go'o Shrine > .1=t1386090 護王神社 / Kamigyo 105
+138 Rozanji > .1=t1386108 Kōsan-ji Temple / Ukyo 56 !2=c23486967 石山寺 / Outside 54 +3=w125610 Shisendo Jozan-ji / Sakyo 46 +4=w19788 Ryōan-ji / Ukyo 35
+139 Shokokuji > +1=t1557688 Shōkoku-ji Temple / Kamigyo 105
+140 Jotenkaku Museum > .1=w125665 Shokoku-ji Jotenkaku Museum / Kamigyo 105
+141 Doshisha University Imadegawa > .1=t4402072 Doshisha University / Kamigyo 82 .2=t7272144 Kyoto University / Sakyo 66
+142 Seimei Shrine > +1=w125628 Seimei Shrine / Kamigyo 105
+143 Shiramine Jingu > .1=t6491652 白峯神宮 / Kamigyo 105
+144 Nishijin Textile Center > .1=w125694 Nishijin Textile Center / Kamigyo 105
+145 Nishijin Lifestyle Museum Tondaya > .1=t9709907 Tondaya / Kamigyo 61 .2=w19790 The Museum of Kyoto / Nakagyo 60 +3=w1715923 Nishijin Asagi Museum / Shimogyo 39
+146 Raku Museum > .1=w125783 Raku Museum / Kamigyo 105
+147 Hosomi Museum > .1=w125750 Hosomi Museum / Sakyo 105
+148 Kyoto International Manga Museum > .1=w19789 Kyoto International Manga Museum / Nakagyo 105
+149 Museum of Kyoto > .1=w19790 The Museum of Kyoto / Nakagyo 100 .2=w5890904 Ii Museum / Higashiyama 82 .3=w125756 Museum EKI Kyoto / Shimogyo 78 .4=w125783 Raku Museum / Kamigyo 76
+150 Kyoto Museum of Crafts and Design > +1=w125595 Kyoto Museum of Crafts and Design / Sakyo 105
+151 Kyoto City Kyocera Museum of Art > +1=w125660 Kyoto City KYOCERA Museum of Art / Sakyo 105
+152 National Museum of Modern Art Kyoto > .1=w114904 The National Museum of Modern Art, Kyoto / Sakyo 100 +2=w19787 Kyoto National Museum / Higashiyama 76
+153 Heian Shrine > +1=w19786 Heian-jingū Shrine / Sakyo 105
+154 Heian Shrine Garden > .1=w883279 平安神宮神苑 / Sakyo 105
+155 Kyoto City Zoo > +1=w114903 Kyoto City Zoo / Sakyo 105
+156 Murin-an > +1=w125612 Murin-an Garden / Sakyo 105
+157 Lake Biwa Canal Museum > .1=w550926 Lake Biwa Canal Museum / Sakyo 105
+158 Keage Incline > +1=w125611 Keage Incline / Higashiyama 105
+159 Nanzenji > +1=w31878 Nanzen-ji / Sakyo 105
+160 Suirokaku Aqueduct > +1=w31878 Nanzen-ji / Sakyo 93
+161 Tenjuan > +1=w115750 Tenjuan / Sakyo 105
+162 Nanzenin > .1=t1386115 Nanzenin Garden / Sakyo 74 +2=w31878 Nanzen-ji / Sakyo 69 +3=w788 Sanzen-in Temple / Sakyo 63 .4=t1386156 Sekizanzenin / Sakyo 61
+163 Konchiin > +1=w125618 Konchi-in Temple / Sakyo 82
+164 Eikando Zenrinji > +1=w781 Eikandō Temple / Sakyo 100
+165 Honenin > +1=w40225 Hōnenin Temple / Sakyo 105
+166 Anrakuji > .1=w125735 Anraku-ji Temple / Sakyo 100
+167 Otoyo Shrine > .1=t3154185 Otoyo Shrine / Sakyo 105
+168 Ginkakuji Silver Pavilion > +1=w19785 Ginkaku-ji / Sakyo 105 #2=w5953587 Ginkakuji Temple(Silver Pavilion) / Closure flag 100
+169 Shinnyodo > +1=w125594 Shinshō Gokurakuji (Shinnyodō) Temple / Sakyo 100
+170 Konkai Komyoji > +1=w125620 Konkai Kōmyō-ji Temple / Sakyo 105
+171 Yoshida Shrine > .1=w125667 Yoshida Shrine / Sakyo 105
+172 Takenaka Inari Shrine > .1=w550959 Takenaka Inari Shrine / Sakyo 105
+173 Kyoto University Museum > .1=w125828 Kyoto University Museum / Sakyo 105
+174 Hyakumanben Chionji > +1=w40564 Hyakumanben Chion-ji Temple / Sakyo 100 x2=w40563 Hyakumanben / Sakyo 76
+175 Mount Daimonji > +1=w125609 Daimonjiyama / Sakyo 62 +2=w125617 Mount Hiei / Sakyo 46 +3=w125591 Mt. Kurama / Sakyo 46 .4=w125745 Mount Atago / Ukyo 44
+176 Shimogamo Shrine > +1=w19791 Shimogamo Shrine / Sakyo 105
+177 Tadasu no Mori > +1=w125669 Tadasu-no-Mori Forest / Sakyo 80
+178 Kawai Shrine > .1=t4293277 Kawai Shrine / Sakyo 105
+179 Kamigamo Shrine > +1=w19792 Kamigamo Shrine / Kita 105
+180 Ota Shrine > .1=w125667 Yoshida Shrine / Sakyo 68 +2=w5254 Yasaka Shrine / Higashiyama 61 .3=t1386128 今宮神社 / Kita 57 .4=t1386090 護王神社 / Kamigyo 56
+181 Kyoto Botanical Gardens > +1=w125598 Kyoto Botanical Gardens / Sakyo 105
+182 Garden of Fine Arts Kyoto > .1=w125683 Garden of Fine Arts Kyoto / Sakyo 105
+183 Kyoto Institute Library and Archives > .1=w1789876 Kyoto Institute, Library and Archives / Sakyo 105
+184 Shugakuin Imperial Villa > +1=w786 Shugakuin Imperial Villa / Sakyo 105
+185 Manshuin > .1=t1386153 Manshuin Temple / Sakyo 105
+186 Shisendo > +1=w125610 Shisendo Jozan-ji / Sakyo 100
+187 Enkoji Ichijoji > +1=w125593 Enkōji / Sakyo 105
+188 Konpukuji > !1=w428814 Manpuku-ji / Outside 76 !2=w376958 Uji Station / Outside 65 !3=c13539391 万福寺 / Outside 57 +4=w31861 Tōfuku-ji Temple / Higashiyama 57
+189 Hachidai Shrine > .1=w805424 Hachidaime Gihey / Higashiyama 73 .2=t4293277 Kawai Shrine / Sakyo 60 .3=t7810469 Daishogun Hachi Shrine / Kamigyo 57 .4=w125667 Yoshida Shrine / Sakyo 55
+190 Rengeji Temple > +1=t1386155 Renge-ji Temple / Sakyo 105
+191 Rurikoin > #1=c22950641 瑠璃光院 / Closure flag 105 #2=j3392710590 瑠璃光院 / Closure flag 105 #3=t1155521 Rurikoin / Closure flag 105 #4=w125649 Rurikōin Temple / Closure flag 100
+192 Yase Maple Path > +1=w6120054 Arashiyama Bamboo Forest / Ukyo 28 .2=t12955973 Japanese Mazemen Maruta / Kamigyo 27 +3=w817244 Philosophers Path / Sakyo 26
+193 Takaragaike Park > .1=w125708 Takaragaike Park / Sakyo 105
+194 Hosenin > +1=w795 Hosen-in / Sakyo 105
+195 Sanzenin > +1=w788 Sanzen-in Temple / Sakyo 105
+196 Shorinin > .1=t4809813 Shorin-ji Temple / Higashiyama 71 .2=w125696 Hōrin-ji Temple / Nishikyo 60 +3=w785 Shōrenin Temple / Higashiyama 49
+197 Jikkoin > .1=w125733 Jikko-in / Sakyo 105
+198 Jakkoin > .1=w125662 Jakkō-in Temple / Sakyo 105
+199 Kifune Shrine > .1=t7691975 Kifune Shrine / Kita 105 +2=w36862 Kifune Shrine / Sakyo 105
+200 Kuramadera > +1=w31860 Kuramadera Temple / Sakyo 105
+201 Yuki Shrine > .1=t1424609 Yuki Shrine / Sakyo 105
+202 Mount Kurama > +1=w125591 Mt. Kurama / Sakyo 105
+203 Daitokuji > +1=w31864 Daitoku-ji / Kita 105
+204 Daisen-in > .1=t7915437 Daisen-in Temple / Kita 100
+205 Zuihoin > .1=t1386129 Zuihoin / Kita 105
+206 Ryogen-in > .1=t321208 Ryogen-in Temple / Kita 100 .2=t1386122 Yogen-in Temple / Kamigyo 86 .3=w125721 Yōgen-in Temple / Higashiyama 86
+207 Koto-in > .1=t1386130 Koto-in / Kita 105
+208 Obai-in > .1=t7356619 Obai-in / Kita 105
+209 Imamiya Shrine > .1=t1386128 今宮神社 / Kita 105
+210 Funaokayama Park > .1=w5954062 Funaokayama Park / Kita 105
+211 Kenkun Shrine > .1=t7170487 Kenkun Shrine / Kita 105
+212 Koetsuji > .1=t1386132 Koetsuji Temple / Kita 100
+213 Genkoan > +1=w125600 Genko-an / Kita 105
+214 Shozan Resort Garden > .1=t12176514 Shozan Resort Garden / Kita 105
+215 Joshoji > .1=w125772 Kōshō-ji Temple / Shimogyo 76 .2=w125846 Jōshōkō-ji Temple / Ukyo 61
+216 Kinkakuji Golden Pavilion > +1=w778 Kinkaku-ji / Kita 105
+217 Hirano Shrine > +1=w125622 Hirano Shrine / Kita 105
+218 Kitano Tenmangu > +1=w117627 Kitano Tenman-gu / Kamigyo 105
+219 Kitanotenmangu Odoi > +1=w117627 Kitano Tenman-gu / Kamigyo 95
+220 Senbon Shakado > +1=t1386079 Daihōonji (Senbon Shakadō) Temple / Kamigyo 75
+221 Shakuzoji Kuginuki Jizo > !1=w189511 Hōshakuji / Outside 28 #2=w1637217 TOJI KYOTO / Closure flag 28 +3=w125592 Chishaku-in Temple / Higashiyama 27
+222 Ryoanji > +1=w19788 Ryōan-ji / Ukyo 105
+223 Ninnaji > +1=w792 Ninna-ji / Ukyo 105
+224 Myoshinji > +1=w115740 Myōshin-ji Temple / Ukyo 105
+225 Taizoin > +1=w125644 Taizō-in Temple / Ukyo 105
+226 Keishunin > .1=t1386178 Jishu Shrine / Higashiyama 41 #2=w125657 Jishu Shrine / Closure flag 41 .3=t3202381 Shunko-in Temple / Ukyo 40 +4=w125699 Kyoto Seishu Netsuke Art Museum / Nakagyo 36
+227 Daishinin > .1=w2052509 Restaurant Shin / Nakagyo 69 .2=t1386149 Zuishin-in Temple / Yamashina 61 .3=t7915437 Daisen-in Temple / Kita 44
+228 Koryuji > +1=d8680607 Kōryū-ji Temple / Ukyo 105
+229 Imamiya Yasurai Festival > .1=t1386128 今宮神社 / Kita 92
+230 Umenomiya Taisha > .1=t1386144 Umenomiya Taisha / Ukyo 105
+231 Matsunoo Taisha > .1=t1371484 松尾大社 / Nishikyo 105
+232 Kegonji Suzumushidera > +1=d6362563 Kegonji (Suzumushidera) Temple / Nishikyo 100
+233 Saihoji Moss Temple > +1=w28259 Saihōji (Kokedera) Temple / Nishikyo 97 .2=w4853006 Saihō-ji Temple / Ukyo 77
+234 Jizoin Bamboo Temple > .1=t1386186 Jizoin (Bamboo Temple) / Nishikyo 105
+235 Katsura Imperial Villa > +1=w783 Katsura Imperial Villa / Nishikyo 105
+236 Oharano Shrine > .1=c22950554 大原野神社 / Nishikyo 105 .2=t7892149 Oharano Shrine / Nishikyo 105
+237 Yoshiminedera > +1=w125606 Yoshiminedera Temple / Nishikyo 105
+238 Shojiji > .1=w125772 Kōshō-ji Temple / Shimogyo 59 +2=w28259 Saihōji (Kokedera) Temple / Nishikyo 42 .3=w4853006 Saihō-ji Temple / Ukyo 42 .4=t6601356 Sekihoji Temple / Fushimi 38
+239 Jurinji > .1=w125696 Hōrin-ji Temple / Nishikyo 57 .2=t4809813 Shorin-ji Temple / Higashiyama 53 +3=w125612 Murin-an Garden / Sakyo 38 .4=t8150781 Horinji Temple - Daruma Temple / Kamigyo 35
+240 Arashiyama Togetsukyo Bridge > +1=w1384599 Togetsukyō Bridge / Ukyo 105
+241 Arashiyama Monkey Park Iwatayama > +1=w794 Arashiyama Monkey Park Iwatayama / Nishikyo 105
+242 Tenryuji > +1=w28261 Tenryu-ji / Ukyo 105
+243 Tenryuji Sogenchi Garden > +1=w422536 Sogenchi Teien / Ukyo 76 +2=w28261 Tenryu-ji / Ukyo 66
+244 Nonomiya Shrine > .1=w10702932 野宮神社 / Ukyo 105
+245 Okochi Sanso Garden > +1=w31912 Okochi Sanso Garden / Ukyo 105
+246 Kameyama Park > +1=w409659 Arashiyama Park Kameyama Area / Ukyo 73 +2=w40165 Maruyama Park / Higashiyama 60 .3=w5954062 Funaokayama Park / Kita 53 +4=d5645513 Kamogawa Park / Kita 48
+247 Arashiyama Kimono Forest > .1=w43309 Kimono Forest / Ukyo 77 +2=w19782 Arashiyama / Ukyo 70 x3=w401395 Arashiyama Station / Ukyo 70 +4=w6120054 Arashiyama Bamboo Forest / Ukyo 61
+248 Hogon-in > #1=w55933 Hogon-in Temple / Closure flag 100 #2=t1955525 Hogonin Temple / Closure flag 100
+249 Fukuda Art Museum > .1=w1715924 Fukuda Art Museum / Ukyo 105
+250 Saga Arashiyama Museum of Arts and Culture > x1=w43307 Saga-Arashiyama Station / Ukyo 70 +2=w19782 Arashiyama / Ukyo 67 x3=w401395 Arashiyama Station / Ukyo 64 .4=w19790 The Museum of Kyoto / Nakagyo 59
+251 Jojakkoji > +1=w125597 Jōjakkōji Temple / Ukyo 105
+252 Nisonin > +1=w125629 Nisonin Temple / Ukyo 105
+253 Gioji > +1=w43233 Giōji Temple / Ukyo 105
+254 Takiguchidera > .1=w6098271 Hide / Minami 64
+255 Rakushisha > .1=t1386138 Rakushisha / Ukyo 105
+256 Adashino Nenbutsuji > +1=w28256 Adashino Nenbutsuji Temple / Ukyo 100
+257 Otagi Nenbutsuji > +1=w784 Otagi Nenbutsuji / Ukyo 105
+258 Seiryoji > +1=d13529615 Seiryōji (Saga Shakadō) Temple / Ukyo 105
+259 Daikakuji > +1=w125602 Daikaku-ji Temple / Ukyo 100
+260 Osawa Pond > .1=t2230283 Ukiya Pontocho / Nakagyo 35 +2=d5645513 Kamogawa Park / Kita 35 #3=w6669622 Itsukichaya - Pontocho / Closure flag 31 +4=w2611493 Awamochi-dokoro Sawaya / Kamigyo 29
+261 Daikakuji Shinden > +1=w125602 Daikaku-ji Temple / Ukyo 74
+262 Daihikaku Senkoji > +1=w125654 Daihikaku Senkō-ji Temple / Nishikyo 105
+263 Horinji > .1=w125696 Hōrin-ji Temple / Nishikyo 100 .2=t4809813 Shorin-ji Temple / Higashiyama 92
+264 Jingoji > +1=w125604 Jingo-ji Temple / Ukyo 105
+265 Kozanji > .1=t1386108 Kōsan-ji Temple / Ukyo 105
+266 Saimyoji > .1=w125776 Saimyō-ji Temple / Ukyo 100
+267 Atago Shrine > .1=w125745 Mount Atago / Ukyo 72 .2=t1386090 護王神社 / Kamigyo 59 .3=t1671055 Tagoto Honten / Shimogyo 57 .4=t6491646 Sudo Shrine / Sakyo 54
+268 Mount Atago > .1=w125745 Mount Atago / Ukyo 105
+269 Keihoku Kitayama Cedars > .1=w6116230 Keihoku / Ukyo 65
+270 Nishiki Tenmangu > +1=w125638 Nishiki Tenmangu Shrine / Nakagyo 105
+271 Rokkakudo > +1=w125637 Chōhō-ji (Rokkaku-dō) Temple / Nakagyo 105
+272 Mikane Shrine > .1=t7736421 Mikane Shrine / Nakagyo 105
+273 Honnoji > .1=t1386096 Honnō-ji Temple / Nakagyo 105
+274 Nishi Honganji Ryukoku Museum > +1=w125601 Nishi Hongan-ji Temple / Shimogyo 72 .2=w125742 Ryukoku Museum / Shimogyo 72 .3=w19789 Kyoto International Manga Museum / Nakagyo 66 .4=w19790 The Museum of Kyoto / Nakagyo 61
+275 Kyoto Kaleidoscope Museum > .1=w125671 Kaleidoscope Museum of Kyoto / Nakagyo 100
+276 Shibori Museum Kyoto > +1=w1813617 Kyoto Shibori Museum / Nakagyo 100
+277 Kyoto Museum of Photography > .1=w1710379 Kyoto Museum of Photography / Higashiyama 105
+278 Kyoto Seishu Netsuke Art Museum > +1=w125699 Kyoto Seishu Netsuke Art Museum / Nakagyo 105
+279 Kyoto International Conference Center > .1=t1420506 Kyoto International Conference Center / Sakyo 105
+280 Mount Hiei Enryakuji > +1=w125617 Mount Hiei / Sakyo 72 !2=w28258 Enryaku-ji Temple / Outside 72
+281 Miho Museum > .1=w19790 The Museum of Kyoto / Nakagyo 76 .2=w19789 Kyoto International Manga Museum / Nakagyo 66 .3=w125835 Kodaiji Sho Museum / Higashiyama 54 .4=w106092 Koryo Museum / Kita 53
+282 Uji Byodoin > !1=c88817 平等院 / Outside 105
+283 Nintendo Museum > .1=w19790 The Museum of Kyoto / Nakagyo 69 .2=w9101623 KONDO Museum / Higashiyama 68 .3=w19789 Kyoto International Manga Museum / Nakagyo 61 .4=w106092 Koryo Museum / Kita 46
+284 Kikunoi Honten > +1=w422022 Kikunoi Honten / Higashiyama 105
+285 Kikunoi Roan > +1=w401460 Kikunoi Roan / Shimogyo 105
+286 Kitcho Arashiyama > .1=w416735 Kyoto Kitcho Arashiyama / Ukyo 100 +2=w19782 Arashiyama / Ukyo 93 x3=w401395 Arashiyama Station / Ukyo 77
+287 Mizai > .1=w4002770 Mizai / Higashiyama 105
+288 Hyotei > .1=w377907 Hyotei / Sakyo 105
+289 Gion Sasaki > .1=w1073205 Gion Sasaki / Higashiyama 105
+290 Gion Maruyama > .1=w401196 Gion Maruyama / Higashiyama 105
+291 Gion Nishikawa > .1=w401189 Gion Nishikawa / Higashiyama 105
+292 Gion Karyo > .1=w401200 Gion Karyo / Higashiyama 105
+293 Gion Matayoshi > .1=w1073197 Gion Matayoshi / Higashiyama 105
+294 Kiyama > .1=w473958 Kiyama / Nakagyo 105
+295 Nakamura > .1=w1252392 Nakamura / Higashiyama 105
+296 Wakuden Kodaiji > +1=w43150 Kōdaiji Temple / Higashiyama 93
+297 Kyoto Wakuden > .1=t5984706 Kyoto Wakuden, JR Kyoto Isetan / Shimogyo 71 .2=w441518 Muromachi Wakuden / Nakagyo 69
+298 Muromachi Wakuden > .1=w441518 Muromachi Wakuden / Nakagyo 105
+299 Giro Giro Hitoshina > .1=w443365 Giro Giro Hitoshina / Shimogyo 105
+300 Kyo Kaiseki Minokichi Takeshigero > .1=t3821165 Minokichi Honten Takeshigero / Sakyo 81
+301 Kyo no Ryori Kinmata > .1=w1073377 Kinmata / Nakagyo 68
+302 Tankuma Kitamise > .1=t13250059 Tan / Higashiyama 60 +2=t6863430 Ami Kyoto / Shimogyo 60 .3=w546692 Honke Tankuma Honten / Shimogyo 45 !4=w1698872 Tamakitei / Outside 38
+303 Gion Owatari > .1=w883258 Owatari / Higashiyama 79 +2=c10559113 祇园 / Higashiyama 66
+304 Kyoto Gion Tempura Yasaka Endo > +1=w432337 Tempura Endo Yasaka (North) / Higashiyama 81 +2=w5254 Yasaka Shrine / Higashiyama 63
+305 Tempura Matsu > .1=w429196 Tempura Matsu / Ukyo 105
+306 Tempura Komefuku Shijo Karasuma > +1=w409663 Komefuku Shijo Karasuma / Nakagyo 84 x2=w40554 Karasuma Station / Shimogyo 63
+307 Mishimatei Honten > .1=t1191009 Mishimatei Honten / Nakagyo 105
+308 Moritaya Kiyamachi > +1=t1172529 Moritaya - Kiyamachi / Nakagyo 105
+309 Hafuu Honten > +1=w114921 Wagyu Steak Hafuu Honten / Nakagyo 105
+310 Katsukura Sanjo > +1=w437345 Katsukura Tonkatsu Sanjo Main Store / Nakagyo 100
+311 Gyukatsu Kyoto Katsugyu > +1=d2019178 GYUKATSU Kyoto Katsugyu Kyoto Ekimae / Shimogyo 100 +2=w17261661 GYUKATSU Kyoto Katsukyu / Shimogyo 88 +3=d2390370 GYUKATSU Kyoto Katsugyu Kawaramachi-Takoyakus / Nakagyo 85 +4=d2390387 GYUKATSU Kyoto Katsugyu Kyoto Yodobashi / Shimogyo 79
+312 Gion Izuju > .1=w369970 Izuju Sushi / Higashiyama 74 +2=c10559113 祇园 / Higashiyama 69
+313 Izuu > .1=w883270 Izuu / Higashiyama 105
+314 Hisagozushi > .1=t3745851 Hisago / Higashiyama 73 #2=w1642810 Hisago / Closure flag 73
+315 Sushi Matsumoto > .1=w1073212 Sushi Matsumoto / Higashiyama 105
+316 Musashi Sushi Sanjo > +1=w369427 Musashi Sushi / Nakagyo 100
+317 Sushisei Kyoto > .1=w116743 Sushi Sei / Nakagyo 100
+318 AWOMB Karasuma > x1=w40554 Karasuma Station / Shimogyo 76 #2=w1252222 Sushi Restaurant AWOMB karasumahonten / Closure flag 73
+319 Gion Uokeya U > .1=w367765 Gion Uokeya U / Higashiyama 105
+320 Kanesho > .1=w120158 Kanesho / Higashiyama 105
+321 Unagi Hirokawa Arashiyama > +1=w398976 Unagi Hirokawa / Ukyo 80 +2=w19782 Arashiyama / Ukyo 69 x3=w401395 Arashiyama Station / Ukyo 69
+322 Kyogoku Kaneyo > .1=t1236828 Kyogoku Kaneyo / Nakagyo 105
+323 Fushimi Torisei > .1=w3553466 Torisei / Fushimi 72 .2=w4827748 Torisei / Shimogyo 72 .3=t7438388 Torisei Shimizu / Higashiyama 60
+324 Fushimi Uosaburo > +1=w776 Fushimi Inari Taisha / Fushimi 37 .2=w9439431 Yoshimi / Higashiyama 36 .3=w6192959 Fushimi Minato Park / Fushimi 36 .4=w4789853 Fushimi Chikara-no-yu / Fushimi 36
+325 Fushimi Kendonya > .1=w1663961 Fushimi Inari Sando Chaya / Fushimi 36 .2=t3752642 Kendonya, Handmade Udon Noodle Restaurant / Fushimi 35 .3=t1386097 Fushimi Momoyamaryo / Fushimi 35 +4=w776 Fushimi Inari Taisha / Fushimi 34
+326 Fushimi Nezameya > +1=w125606 Yoshiminedera Temple / Nishikyo 42 .2=w6192959 Fushimi Minato Park / Fushimi 40 +3=w776 Fushimi Inari Taisha / Fushimi 37 .4=t1386097 Fushimi Momoyamaryo / Fushimi 37
+327 Yudofu Sagano > +1=w476226 Yudofu Sagano / Ukyo 105
+328 Yudofu Okutan Nanzenji > +1=w31878 Nanzen-ji / Sakyo 69
+329 Okutan Kiyomizu > .1=w367739 Okutan Kiyomizu / Higashiyama 105
+330 Nanzenji Junsei > .1=t1678712 Nanzenji Junsei / Sakyo 105
+331 Kiyomizu Junsei Okabeya > .1=w367728 Junsei / Sakyo 63 .2=w369970 Izuju Sushi / Higashiyama 61 +3=w777 Kiyomizu-dera / Higashiyama 47 .4=w381840 Kiyomizu Kyoami / Higashiyama 39
+332 Tenryuji Shigetsu > +1=w28261 Tenryu-ji / Ukyo 95 +2=w114939 Shigetsu / Ukyo 72
+333 Daitokuji Ikkyu > .1=t5449512 Daitokuji Ikkyu / Kita 105
+334 Izusen Daijiin > .1=t2077199 Izusen Daijiinten / Kita 92 .2=w7224075 Izusen / Kita 70
+335 Ajiro > .1=w410068 Ajiro / Ukyo 105
+336 Tousuiro Kiyamachi > .1=w114930 Tousuiro Kiyamachi Main Shop / Nakagyo 100
+337 Mumokuteki Cafe > +1=w410071 mumokuteki cafe&foods Kyoto / Nakagyo 105
+338 Vegan Ramen Uzu Kyoto > .1=w863423 Vegan Ramen UZU Kyoto / Nakagyo 105
+339 Ain Soph Journey Kyoto > +1=w459051 AIN SOPH. Journey KYOTO / Nakagyo 105
+340 Omen Ginkakuji > +1=w114935 Omen Ginkaku-ji / Sakyo 105
+341 Omen Shijo > x1=w40212 Shijō Station / Shimogyo 74 +2=w381841 Omen - Shijo Ponto-cho / Shimogyo 73 +3=w4823861 Pontocho District / Nakagyo 60
+342 Honke Owariya > #1=w120903 Honke Owariya Main Branch / Closure flag 100
+343 Matsuba Main Store > .1=t1701160 Matsuba Soba / Higashiyama 77 .2=w4892869 Suba / Shimogyo 74 x3=w1073437 Matsubaya Ryokan / Shimogyo 70 .4=w1072930 Sohonke Nishin-Soba Matsuba / Higashiyama 63
+344 Misoka-an Kawamichiya > +1=t6863430 Ami Kyoto / Shimogyo 58 +2=w418185 Ichiran - Kyoto Kawaramachi / Nakagyo 41 .3=t7673191 Hanamichi / Higashiyama 41 x4=w5582379 Hatoba-an Machiya / Higashiyama 36
+345 Arashiyama Yoshimura > .1=w43308 Arashiyama Yoshimura / Ukyo 105
+346 Yamamoto Menzou > +1=w114943 Yamamoto Menzou / Sakyo 105
+347 Okakita > +1=w114942 Kyoudon Kisoba Okakita / Sakyo 66
+348 Hinode Udon > +1=w409199 Hinode Udon / Sakyo 105
+349 Gion Okaru > .1=w367733 Kyoto Gion Okaru / Higashiyama 100
+350 Mimiu Kyoto > .1=t3779488 Mimiko / Higashiyama 59 #2=w410089 Mimikou / Closure flag 55 .3=w125856 Mimizuka / Higashiyama 54 .4=w863423 Vegan Ramen UZU Kyoto / Nakagyo 44
+351 Hisago Gion > .1=t3745851 Hisago / Higashiyama 76 #2=w1642810 Hisago / Closure flag 76 +3=c10559113 祇园 / Higashiyama 68
+352 Nishiki Warai > .1=w369968 Nishiki Warai / Nakagyo 105
+353 Okonomiyaki Katsu > +1=w83850 Katsu / Ukyo 105
+354 Yoshino Higashiyama > +1=t7372438 Ebisuya, Kyoto Higashiyama / Higashiyama 56 +2=w389259 % ARABICA Kyoto Higashiyama / Higashiyama 54 .3=w462515 Yoshiya / Ukyo 52 +4=w1688357 Higashiyama Cube / Sakyo 52
+355 Gion Tanto > +1=w379464 Gion Tanto / Higashiyama 105
+356 Issen Yoshoku > .1=d10204754 Issen Yoshoku / Higashiyama 105
+357 Gyoza ChaoChao Sanjo Kiyamachi > +1=w83843 Chao Chao Gyoza - Sanjo Kiyamachi / Nakagyo 88 .2=t3837245 Kiyamachi Street / Nakagyo 65
+358 Gyoza Hohei Gion > .1=w43312 Gyoza Hohei / Higashiyama 86 +2=c10559113 祇园 / Higashiyama 63
+359 Taiho > .1=w1694233 Chinese Cuisine Taiho / Nakagyo 62 +2=w28259 Saihōji (Kokedera) Temple / Nishikyo 51 .3=w4853006 Saihō-ji Temple / Ukyo 51
+360 Gyoza no Ohsho Shijo Omiya > .1=w1702923 Gyoza no Ohsho - Shijo Omiya / Nakagyo 105
+361 Ramen Sen no Kaze > .1=w474095 Ramen Sen-no-Kaze Kyoto / Nakagyo 100
+362 Honke Daiichi Asahi Takabashi > .1=w83846 Honke Daiichi Asahi Honten / Shimogyo 105
+363 Shinpuku Saikan Honten > .1=w114933 Shinpuku Saikan - Main Shop / Shimogyo 105
+364 Tenkaippin Sohonten > .1=w367732 Tenkaippin Main Shop / Sakyo 100
+365 Menbaka Fire Ramen > .1=w401380 Menbaka / Kamigyo 76
+366 Ginjo Ramen Kubota > +1=w401381 Ginjo Ramen Kubota / Shimogyo 105
+367 Ramen TowZen > .1=w416887 Towzen / Sakyo 78
+368 Wajouryoumen Sugari > .1=w116746 Wajoryomen Sugari / Nakagyo 67
+369 Menya Inoichi > +1=w431805 Men-ya Inoichi / Shimogyo 105
+370 Menya Inoichi Hanare > +1=w43319 Men-ya Inoichi Hanare / Shimogyo 105
+371 Takabashi Ramen > .1=w5022929 Kobushi Ramen / Shimogyo 59 .2=w83846 Honke Daiichi Asahi Honten / Shimogyo 51 .3=w1073210 Sushi Rakumi / Higashiyama 40 !4=w2675105 Saika Ramen / Outside 37
+372 Masutani > #1=w4877598 Masutani / Closure flag 105
+373 Ichijoji Gokkei > .1=w420176 Men-ya Gokkei / Sakyo 50 .2=w3604840 Chin-yu - Ichijoji Main Shop / Sakyo 39 .3=w7054122 Ramen Ōkura - Ichijōji / Sakyo 37 .4=w125893 Nijo Jinya / Nakagyo 31
+374 Ichijoji Takayasu > .1=w461517 Chūkasoba Takayasu / Sakyo 45 .2=w3604840 Chin-yu - Ichijoji Main Shop / Sakyo 41 .3=w1072928 Sushi Taka / Higashiyama 41 .4=w7054122 Ramen Ōkura - Ichijōji / Sakyo 38
+375 Ramen Jiro Kyoto > #1=w367754 Yamazaki Menjiro / Closure flag 58 .2=w473749 Hands - Kyoto / Shimogyo 46 .3=t33497384 KURO KYOTO / Higashiyama 46 .4=w410068 Ajiro / Ukyo 43
+376 Ramen Touhichi > .1=w367755 Ramen Touhichi / Sakyo 105
+377 Kyoto Gogyo > .1=w43353 Nidec Kyoto Tower / Shimogyo 41 .2=w478311 Nazuna Kyoto Gosho / Nakagyo 40 .3=w125806 AEON MALL Kyoto Gojo / Ukyo 39 .4=w7918314 Kyoto Gokomachi Church / Nakagyo 36
+378 Kichi Kichi Omurice > .1=w92040 Kichi Kichi Omurice / Nakagyo 105
+379 Grill Capital Touyoutei > .1=d14723701 Capital Touyoutei - Main Shop / Kita 83 .2=t3752186 Grill Capital Toyotei / Shimogyo 79
+380 Yoshoku no Mise Mishina > +1=t25549243 UNOMi / Nakagyo 62 .2=w2052509 Restaurant Shin / Nakagyo 60 +3=w2611479 Tomisen / Shimogyo 40 .4=d10204754 Issen Yoshoku / Higashiyama 39
+381 Hikiniku to Come Kyoto > +1=d15324970 Hikiniku to Come (Kyoto) / Higashiyama 105
+382 Spice Chamber > .1=w1698864 epice / Kamigyo 41 .2=w3065584 Amber Court / Shimogyo 38 .3=w1103329 MUSTARD SEED クリスチャン教会 京都 / Nakagyo 34 +4=w1252248 kyocafe chacha / Nishikyo 28
+383 Grand Burger Demachiyanagi > .1=w1073439 Grand Burger / Kamigyo 70
+384 Monk > .1=w114936 Monk / Sakyo 105
+385 Lurra > .1=t17731995 Lurra / Higashiyama 105
+386 Cenci > .1=w1072968 Cenci / Sakyo 105
+387 Motoi > .1=w1072960 MOTOÏ / Nakagyo 105
+388 Velrosier > -
+389 Gion Abbesses > .1=w1290897 Abbesses / Higashiyama 87 +2=c10559113 祇园 / Higashiyama 65
+390 Pontocho Kappa Zushi > .1=w1252278 Pontocho Kappa Sushi / Nakagyo 105
+391 Kibune Hiroya > .1=t3789609 Kibune Chaya / Sakyo 55 .2=t7438228 Kibune Kiraku / Sakyo 55 .3=t8724813 Kibune River / Sakyo 50 +4=w36862 Kifune Shrine / Sakyo 43
+392 Kibune Hirobun > .1=w461111 Hirobun / Sakyo 73 .2=t7438228 Kibune Kiraku / Sakyo 54 .3=t3789609 Kibune Chaya / Sakyo 51 .4=t8724813 Kibune River / Sakyo 49
+393 Kibune Beniya > .1=t3789609 Kibune Chaya / Sakyo 53 .2=t7438228 Kibune Kiraku / Sakyo 51 .3=t8724813 Kibune River / Sakyo 50 +4=w36862 Kifune Shrine / Sakyo 43
+394 Kibune Ugenta > .1=w3543002 Kifune Ugenta / Sakyo 76
+395 Kibune Hyoue > .1=t3789609 Kibune Chaya / Sakyo 53 .2=t7438228 Kibune Kiraku / Sakyo 50 .3=t8724813 Kibune River / Sakyo 50 +4=w36862 Kifune Shrine / Sakyo 44
+396 Takao Momijiya > x1=w394660 Momijiya Honkan Takao Sansou Mountain Villa R / Ukyo 38 .2=w1423208 Momiji-ya Annex Kawa-no-Iori / Ukyo 38 .3=t1372953 Eizan Railway Momiji Tunnel / Sakyo 29 .4=t7122068 Arashiyama-Takao Parkway / Ukyo 28
+397 Yoshiya Arashiyama > +1=w19782 Arashiyama / Ukyo 91 x2=w401395 Arashiyama Station / Ukyo 75 .3=w462515 Yoshiya / Ukyo 68
+398 Nishiki Miki Keiran > .1=w367758 Miki Keiran / Nakagyo 80 .2=t5026430 Nishiki / Ukyo 68
+399 Nishiki Tanaka Keiran > .1=w883225 Tanaka Keiran / Nakagyo 80 .2=t5026430 Nishiki / Ukyo 66
+400 Konna Monja > .1=w371812 Konna Monja / Nakagyo 105
+401 Nishiki Kai > .1=w8459075 Kai / Higashiyama 97 .2=t5026430 Nishiki / Ukyo 80
+402 Nishiki Iyomata > .1=t5026430 Nishiki / Ukyo 72 #2=w1252231 Nishiki Ichiha / Closure flag 55 +3=w19796 Nishiki Market / Nakagyo 50
+403 Nishiki Hirano > .1=t5026430 Nishiki / Ukyo 73 +2=w125622 Hirano Shrine / Kita 70 .3=w5927337 Nishikiro / Shimogyo 49
+404 Inoda Coffee Honten > +1=w905255 Inoda Coffee - Main Shop / Nakagyo 105 .2=w4674325 Inoda Coffee / Shimogyo 100
+405 Smart Coffee > +1=w377002 Smart Coffee / Nakagyo 105
+406 Ogawa Coffee Honten > .1=w6746002 Ogawa Coffee / Nishikyo 100 .2=w1072995 Ogawa Coffee - Kyoto Sanjo / Nakagyo 79
+407 Weekenders Coffee Tominokoji > #1=w120841 WEEKENDERS COFFEE TOMINOKOJI / Closure flag 105
+408 Kurasu Kyoto Stand > +1=w859646 Kurasu Kyoto Stand / Shimogyo 105
+409 Walden Woods Kyoto > .1=w419692 Walden Woods Kyoto / Shimogyo 105
+410 % Arabica Kyoto Arashiyama > .1=w396651 % ARABICA Kyoto Arashiyama / Ukyo 105
+411 % Arabica Kyoto Higashiyama > +1=w389259 % ARABICA Kyoto Higashiyama / Higashiyama 105
+412 Vermillion Cafe > +1=w462532 Vermillion Cafe / Fushimi 105
+413 Blue Bottle Kyoto Cafe > +1=w446054 Blue Bottle Coffee - Kyoto Cafe / Sakyo 85 +2=w1642888 Blue Bottle Coffee - Kyoto Kiyamachi Cafe / Nakagyo 72 .3=w891750 Blue Bottle Coffee - Kyoto Rokkaku Cafe / Nakagyo 69
+414 Starbucks Kyoto Ninenzaka Yasaka Chaya > +1=w120714 Starbucks Coffee - Kyoto Nineizaka Yasaka Cha / Higashiyama 80 +2=w36788 Ninenzaka / Higashiyama 64 +3=w5254 Yasaka Shrine / Higashiyama 60
+415 Cafe Bibliotic Hello > .1=w421558 Cafe Bibliotic Hello! / Nakagyo 105
+416 Salon de The Francois > .1=w895541 Salon de thé François / Shimogyo 72 .2=w367757 Salon de Muge / Higashiyama 50
+417 Kissa Soiree > .1=w125780 Jissō-in / Sakyo 33 .2=w466481 Sasora East / Nakagyo 30 .3=w1252228 KISSHOKARYO KYOTO / Higashiyama 29 x4=w4793157 Guesthouse Soi / Higashiyama 26
+418 Kissa Tsukiji > +1=w83850 Katsu / Ukyo 35 .2=t33949771 Kyu Katsuki Kyoto Katsuki Arashiyama / Kamigyo 34 #3=w6793921 NAKATSUKA / Closure flag 34 .4=w883244 Uchida Tsukemono / Nakagyo 34
+419 Elephant Factory Coffee > .1=w895396 Elephant Factory Coffee / Nakagyo 105
+420 Mo-an > +1=w125600 Genko-an / Kita 48 +2=w19788 Ryōan-ji / Ukyo 39 x3=w5563599 Suo-an Machiya / Shimogyo 36 +4=w4988310 Vintage Kimono AN Gion / Higashiyama 29
+421 Kissa Zou > .1=w1252228 KISSHOKARYO KYOTO / Higashiyama 33 +2=w3253095 Amazon / Higashiyama 30 .3=w125780 Jissō-in / Sakyo 27 +4=d19123322 NAZO BAO / Higashiyama 26
+422 Cafe Sarasa Nishijin > .1=w386668 Sarasa Nishijin / Kita 84
+423 Cafe Independants > -
+424 Ippodo Kaboku Tea Room > +1=w368965 Ippodo Tea Kyoto Main Store / Nakagyo 96
+425 Marukyu Koyamaen Nishinotoin > .1=w872752 Marukyu Koyamaen - Nishinotoin / Sabo Moto-an / Nakagyo 81 .2=w2052509 Restaurant Shin / Nakagyo 58
+426 Saryo Tsujiri Gion Honten > +1=w367742 Saryo Tsujiri Tea House, Gion Main Store / Higashiyama 105
+427 Gion Koishi > +1=c10559113 祇园 / Higashiyama 68
+428 Gion Komori > +1=c10559113 祇园 / Higashiyama 68 .2=w2162901 Gion Morikoh / Higashiyama 43
+429 Kagizen Yoshifusa > +1=w116737 Kagizen Yoshifusa Shijo Main Branch / Higashiyama 90
+430 Gion Tokuya > +1=w468471 Gion Tokuya / Higashiyama 105
+431 Gion Kinana > .1=w466917 Gion Kinana / Higashiyama 105
+432 Saryo Hosen > +1=w795 Hosen-in / Sakyo 72 .2=t4608556 Osen / Nakagyo 68 .3=w5065267 Sen / Shimogyo 64
+433 Nakamura Tokichi Kyoto Station > .1=w385758 Nakamura Tokichi - Kyoto Station / Shimogyo 105 !2=w376960 Nakamura Tokichi Main Branch / Outside 100
+434 Itoh Kyuemon Gion Shijo > .1=w9336315 Itoh Kyuemon / Nakagyo 77 x2=w40212 Shijō Station / Shimogyo 62
+435 Toraya Karyo Kyoto Ichijo > .1=w116738 Toraya Kyoto Ichijo / Kamigyo 81 +2=w1072905 Toraya Kyoto Ichijo Store / Kamigyo 71
+436 Sasaya Iori > .1=w1073275 Sasaya Iori Main Shop・Iori Cafe / Shimogyo 73 .2=w4902850 SASAYAIORI+ Kyoto Gyoen National Garden / Kamigyo 65 .3=w4638578 Kameya Iori / Nakagyo 60
+437 Yojiya Cafe Ginkakuji > #1=w2611435 Yojiya Cafe Ginkakuji / Closure flag 105
+438 Salon de Muge > .1=w367757 Salon de Muge / Higashiyama 105
+439 Zen Cafe Gion > +1=c10559113 祇园 / Higashiyama 66 +2=w7590513 Ninja Experience Cafe Kyoto Gion / Higashiyama 46 #3=w2611435 Yojiya Cafe Ginkakuji / Closure flag 44 +4=d15073544 cafe gabu / Ukyo 43
+440 Maccha House Kyoto Kawaramachi > .1=c88821 京都河原町 / Shimogyo 77 .2=w116733 Maccha House / Higashiyama 75 x3=w83861 Kyoto-Kawaramachi Station / Shimogyo 72 x4=w455820 Len Kyoto Kawaramachi / Shimogyo 56
+441 Ninenzaka Kasagiya > +1=w36788 Ninenzaka / Higashiyama 73 .2=w116736 Kasagiya / Higashiyama 70 .3=w406241 Ninenzaka KAMANZA / Higashiyama 66 +4=d14700792 glänta Kyoto Ninenzaka / Higashiyama 48
+442 Tsuruya Yoshinobu Honten > .1=w2334110 Tsuruya Yoshinobu - Main Shop / Kamigyo 100
+443 Demachi Futaba > +1=w470842 Demachi Futaba / Kamigyo 105
+444 Aburimochi Kazariya > .1=w6028487 Inariya / Fushimi 36 +2=w2431296 Ochikochiya / Shimogyo 34 #3=w6358447 Torori Tenshi no Warabi-mochi - Kyoto Kawaram / Closure flag 34 x4=w5498379 THE MACHIYA KAZAHAYA / Shimogyo 29
+445 Aburimochi Ichiwa > #1=w1252231 Nishiki Ichiha / Closure flag 36 .2=w1073084 Sushi Iwa / Shimogyo 32 .3=w1252225 Kyo-Suzaku Sushi-Ichiba / Shimogyo 30 .4=w441518 Muromachi Wakuden / Nakagyo 29
+446 Ajarimochi Mangetsu > #1=w4638563 Mangetsu no Hana / Closure flag 43 x2=w36716 Ryotei Rangetsu / Ukyo 40 .3=j1241325176 土井志ば漬本舗 本店 / Sakyo 35 !4=w189041 Iwashimizu Hachiman-gu / Outside 33
+447 Nishio Yatsuhashi Kiyomizu > .1=j2551530329 本家西尾八ッ橋 本店 / Sakyo 100
+448 Ichijoji Nakatani > .1=w6074678 Nakata / Minami 67 .2=t9589792 Gion Shinbashi Nakatani / Higashiyama 52 .3=w125893 Nijo Jinya / Nakagyo 45
+449 Kamo Mitarashi Chaya > .1=w5677799 み mitarashi-dango🍡 / Nakagyo 47 +2=t8467178 Itsukichaya Arashiyama Honten / Ukyo 39 #3=w4790943 Arashiyama MITATE / Closure flag 37 +4=d6654607 Ogura Cha-Ya / Ukyo 33
+450 Awamochi Sawaya > +1=w2611493 Awamochi-dokoro Sawaya / Kamigyo 105
+451 Umezono Kawaramachi > .1=c88821 京都河原町 / Shimogyo 95 x2=w83861 Kyoto-Kawaramachi Station / Shimogyo 76
+452 Chocolat Bel Amer Kyoto Bettei > .1=w417983 Chocolat BEL AMER Kyoto-Bettei - Sanjo store / Nakagyo 91
+453 Patisserie S Kyoto > .1=w367770 Patisserie S / Shimogyo 100
+454 Patisserie Au Grenier d'Or > .1=w367770 Patisserie S / Shimogyo 63 #2=w466916 Patisserie Gion Sakai / Closure flag 51 .3=w3594169 Patisserie Famille de Chie / Higashiyama 45 .4=w5368832 SUGiTORA Patisserie labo / Sakyo 45
+455 Le Petit Mec Imadegawa > .1=w896593 Le Petit Mec - Imadegawa / Kamigyo 105
+456 Sizuya Kyoto Station > .1=w1698846 Sizuya - Kyoto Station / Shimogyo 105
+457 Walder > .1=w1252360 Walder / Nakagyo 105
+458 Honke Nishio Yatsuhashi Gion > +1=c10559113 祇园 / Higashiyama 58 .2=w1072906 Izutsu Yatsuhashi Honpo - Kyoto Gion Main Sto / Higashiyama 43 .3=w1072930 Sohonke Nishin-Soba Matsuba / Higashiyama 42 .4=w5071976 Shogoin Yatsuhashi Sohonten Main Store / Sakyo 40
+459 Bar K6 > .1=w479728 Bar K6 / Nakagyo 105
+460 L'Escamoteur Bar > +1=w83851 L'Escamoteur / Shimogyo 105
+461 Bee's Knees Kyoto > .1=w1073017 BEE’S KNEES / Nakagyo 100
+462 Bar Rocking Chair > .1=w380662 Rocking chair / Shimogyo 105
+463 Nokishita711 > .1=w367752 nokishita711 / Shimogyo 105
+464 Bar Gion Finlandia > .1=w1002615 Gion Finlandia Bar / Higashiyama 80 +2=c10559113 祇园 / Higashiyama 62
+465 Sake Bar Yoramu > .1=w367751 Sake Bar Yoramu / Nakagyo 105
+466 Fushimi Sakagura Koji > .1=w125680 Fushimi Sake Village / Fushimi 45 +2=t1384155 Ishibe Alley / Higashiyama 36 +3=w15090007 花见小路 / Higashiyama 36 .4=w4789853 Fushimi Chikara-no-yu / Fushimi 35
+467 Before9 > #1=w378386 BEFORE9 / Closure flag 105
+468 Beer Komachi > +1=w479725 Beer Komachi / Higashiyama 105
+469 Kyoto Brewing Company Taproom > .1=w125864 Kyoto Brewing Co. / Minami 74
+470 Kyoto Takashimaya > .1=t16804966 Takashimaya Kyoto Store / Shimogyo 100 +2=d5399188 Nakashimaya / Shimogyo 88 .3=t13250179 Nakashimaya / Nakagyo 88
+471 Daimaru Kyoto > .1=w40211 Daimaru Kyoto / Nakagyo 105
+472 JR Kyoto Isetan > .1=w114932 JR Kyoto Isetan / Shimogyo 105
+473 Kyoto Porta > .1=w125633 Kyoto Porta / Shimogyo 105
+474 Kyoto Tower Sando > .1=w125773 Kyoto Tower Sando / Shimogyo 105
+475 Kyoto Yodobashi > .1=w1561344 HUB - Kyoto-Yodobashi / Shimogyo 84 .2=w446965 YEBISU BAR - Kyoto-Yodobashi / Shimogyo 76 #3=w3754768 Hamburg & Steak HIRO - Kyoto-Yodobashi / Closure flag 70 .4=t6520135 Gyushabu Gyu Sukiyaki Tabehodai Tajimaya Kyot / Shimogyo 69
+476 Aeon Mall Kyoto > .1=w125641 AEON MALL KYOTO / Minami 105
+477 Kyoto BAL > .1=w114911 Kyoto BAL / Nakagyo 105
+478 Shinpuhkan > .1=w1642675 ShinPuhKan / Nakagyo 105
+479 Cocon Karasuma > .1=w1760138 COCON KARASUMA / Shimogyo 105
+480 Fujii Daimaru > #1=w1073214 Fujii Daimaru / Closure flag 105
+481 Kyoto Loft > .1=t13376007 Kyoto, Festival of the Ages Building Toni Ton / Sakyo 56 +2=t15816491 Kyoto Localized / Higashiyama 48
+482 Hands Kyoto > .1=w473749 Hands - Kyoto / Shimogyo 105
+483 Don Quijote Kyoto Shijo Kawaramachi > .1=w895461 Don Quijote Shijo Kawaramachi / Nakagyo 100 .2=c88821 京都河原町 / Shimogyo 78 .3=w5817575 Shijo Kawaramachi / Nakagyo 76
+484 Muji Kyoto Yamashina > .1=w4997759 MUJI Kyōto Yamashina / Yamashina 105
+485 Nintendo Kyoto > .1=t10664563 Nintendo Original Building / Shimogyo 72
+486 Pokemon Center Kyoto > +1=t10724091 Pokémon Center Kyoto / Shimogyo 76
+487 Kyoto Donguri Republic Ninenzaka > +1=w36788 Ninenzaka / Higashiyama 67 .2=w369387 Donguri / Shimogyo 63 .3=w406241 Ninenzaka KAMANZA / Higashiyama 44 +4=d14700792 glänta Kyoto Ninenzaka / Higashiyama 43
+488 Kiddy Land Kyoto Shijo > .1=t33067560 KIDDY LAND Kyoto Shijokawaramachi / Nakagyo 87 .2=c88821 京都河原町 / Shimogyo 70 x3=w40212 Shijō Station / Shimogyo 66
+489 Animate Kyoto > .1=t1191009 Mishimatei Honten / Nakagyo 46 .2=t7261647 Konoshima Nimasu Amateru Mitama Shrine / Ukyo 39 .3=w43353 Nidec Kyoto Tower / Shimogyo 37 .4=w467163 here Kyoto / Nakagyo 32
+490 Kyoto Handicraft Center > .1=w425892 Kyoto Handicraft Center / Sakyo 105
+491 Kyoto Museum of Crafts Shop > +1=w125595 Kyoto Museum of Crafts and Design / Sakyo 78 .2=w19790 The Museum of Kyoto / Nakagyo 72 .3=w19789 Kyoto International Manga Museum / Nakagyo 62
+492 D&Department Kyoto Bukkoji > .1=w120153 D&DEPARTMENT KYOTO / Shimogyo 105
+493 Kaikado > .1=w1252219 Kaikado / Shimogyo 105
+494 Kaikado Cafe > .1=w1252219 Kaikado / Shimogyo 77 .2=w8459075 Kai / Higashiyama 62
+495 Kanaami Tsuji Kodaiji > +1=w43150 Kōdaiji Temple / Higashiyama 82
+496 Naito Shoten > .1=w3604816 Itosen / Kamigyo 39 .2=w5801312 Katayama Bunzaburo Shoten Kyoto Honten / Nakagyo 31 +3=w19796 Nishiki Market / Nakagyo 30 +4=d14723946 Nanaya Kyoto Sanjo Shop / Nakagyo 29
+497 Aritsugu Nishiki > +1=w857236 Aritsugu (Knives) Nishiki Market / Nakagyo 73 .2=t5026430 Nishiki / Ukyo 70
+498 Kikuichimonji > .1=w6051036 Hachimonjiya / Nakagyo 55 +2=w367736 Ichimonjiya Wasuke / Kita 47 .3=w7272056 Ichimoku / Nakagyo 41 +4=w125609 Daimonjiyama / Sakyo 39
+499 Shigeharu > .1=t9734014 Shigeharu Cutlery / Nakagyo 74
+500 Seisuke Knife Kyoto > .1=w43353 Nidec Kyoto Tower / Shimogyo 38 +2=j2874735364 Akanece Kyoto / Nakagyo 36 .3=t3752471 Cafe & Pantry Matsunosuke Kyoto / Nakagyo 34 +4=d5405702 Okaffe Kyoto / Shimogyo 34
+501 Ichizawa Shinzaburo Hanpu > +1=w114914 Ichizawa Shinzaburo Hanpu / Higashiyama 105
+502 Takezasado > .1=w5226218 Takanoya Sadahiro / Minami 31 .2=t27708027 Casa Di Ciro / Shimogyo 27 +3=w1034726 ケパサ QUÉ PASA downtown / Shimogyo 27
+503 Ichihara Heibei Shoten > +1=w114915 Ichihara Heibei Shōten / Shimogyo 105
+504 Kyukyodo Kyoto > +1=t8261568 Kyukyodo / Nakagyo 100
+505 Kamisoe > +1=t6863430 Ami Kyoto / Shimogyo 69 .2=w4890156 Misono / Fushimi 50
+506 Kamiji Kakimoto > .1=w1072960 MOTOÏ / Nakagyo 63 +2=t6863430 Ami Kyoto / Shimogyo 60 .3=t1371486 Mikami-jinja Shrine / Ukyo 46
+507 Wagami no Mise Morita > +1=t6863430 Ami Kyoto / Shimogyo 58 .2=w468388 Nakaragi-no-Mori / Sakyo 41 +3=w2611479 Tomisen / Shimogyo 36 .4=t12388183 Takagamine Muroi / Kita 35
+508 Suzuki Shofudo > .1=w863423 Vegan Ramen UZU Kyoto / Nakagyo 61
+509 Tag Stationery > x1=w43167 Kyoto Station / Shimogyo 53 !2=w376958 Uji Station / Outside 50 x3=w40212 Shijō Station / Shimogyo 48 x4=w40554 Karasuma Station / Shimogyo 43
+510 Shoyeido Kyoto Main Store > +1=d14723928 Maruzen - Kyoto Main Store / Nakagyo 57 +2=w368965 Ippodo Tea Kyoto Main Store / Nakagyo 56 .3=w749046 Kani Doraku Kyoto Honten / Nakagyo 53 +4=d14723694 Kobe Beef Kisshokichi - Kyoto Main Store / Nakagyo 46
+511 Yamadamatsu Incense Wood > .1=w1883781 Yamadaya Ryokan / Shimogyo 28 .2=w5666563 Mensho Takamatsu / Shimogyo 27 .3=w429196 Tempura Matsu / Ukyo 26 .4=w419692 Walden Woods Kyoto / Shimogyo 26
+512 Kungyokudo > +1=d20862594 Oku Japan / Shimogyo 64 +2=d14723704 Kyoto Niku Shokudō / Shimogyo 43 .3=w895368 d Shokudo / Shimogyo 43
+513 Nijiyura Kyoto > +1=d18169160 Tokura Kyoto Sanjo / Nakagyo 42 .2=w43353 Nidec Kyoto Tower / Shimogyo 38 .3=d1478484 Katsukura - Kyoto Porta / Shimogyo 36 +4=d12575314 Kyoto Yakiniku Restaurant Gyurakutei / Shimogyo 30
+514 Eirakuya Hosotsuji Ihee > !1=w387467 Tsujirihei Honten - Kyoto Uji Main Shop / Outside 29 .2=w118057 Entsū-ji Temple / Sakyo 28 +3=w19796 Nishiki Market / Nakagyo 27 .4=t1386132 Koetsuji Temple / Kita 27
+515 SOU SOU Kyoto > .1=w508304 in the Soup. / Higashiyama 57 x2=w806938 Luck You Kyoto / Shimogyo 45 .3=w2208829 Souden / Nakagyo 42 .4=w863423 Vegan Ramen UZU Kyoto / Nakagyo 34
+516 RAAK > .1=t3868011 Raa-men Miyako Gion Honten / Higashiyama 31 .2=w125849 Nomura Art Museum / Sakyo 28 .3=w1789004 imura art gallery / Sakyo 27 .4=w3604821 Hamamura AEON Mall KYOTO / Minami 27
+517 Nomura Tailor > #1=w3595455 Nomura Shokado / Closure flag 42 .2=w125849 Nomura Art Museum / Sakyo 38 .3=t7459893 Arata / Minami 36 .4=t1386144 Umenomiya Taisha / Ukyo 34
+518 Kyoto Musubi > .1=w1009681 musubi cafe / Nishikyo 76 .2=t10712347 musubi kyoto Sanjo-Shin-kyogoku Store / Nakagyo 62
+519 Kyoto Chidoriya > .1=w367745 Chidoritei / Higashiyama 66 +2=w40208 Teramachi Shopping Street / Shimogyo 63 .3=w474189 Teramachi-dori / Kamigyo 63 .4=w43360 Kawaramachi-dori St / Shimogyo 61
+520 Yojiya Gion > .1=w883268 Yojiya / Higashiyama 76 +2=c10559113 祇园 / Higashiyama 68 +3=j986115104 京の物語 祇園本店 / Higashiyama 59 .4=w473240 Machiya Maya Gion / Higashiyama 51
+521 Karan Coron Kyoto > .1=w43353 Nidec Kyoto Tower / Shimogyo 37 .2=w31863 Gion Corner / Higashiyama 35 .3=w401390 ICHIRAN Kyoto Karasuma / Shimogyo 35 +4=d19123273 GYUMON Kyoto / Shimogyo 33
+522 Gion Naito > +1=c10559113 祇园 / Higashiyama 69 .2=w114952 GION NITI / Higashiyama 49
+523 Kyoto Erizen > #1=w16621353 ＥＲＩ / Closure flag 72
+524 Kyoto Wargo Kanzashiya > +1=w19782 Arashiyama / Ukyo 35 x2=w401395 Arashiyama Station / Ukyo 35 .3=w3684052 Nanzan / Sakyo 31 .4=w416735 Kyoto Kitcho Arashiyama / Ukyo 30
+525 Miyawaki Baisenan > +1=w5844827 Miyawaki Baisen-an / Nakagyo 105
+526 Hakuchikudo > .1=w114908 Hakuchikudo / Nakagyo 105
+527 Nishijin Orinasukan > .1=w525710 Asuka / Higashiyama 63 x2=w5429778 Nishijin no Sato / Kita 44 x3=w367936 Hana Nishijin / Kamigyo 44 +4=w1715923 Nishijin Asagi Museum / Shimogyo 43
+528 Hosoo Gallery > .1=w7915446 ギャラリーＭ / Nakagyo 83 .2=w1710380 Toraya Kyoto Gallery / Kamigyo 58
+529 Kyo Kiyomizu Asahido > +1=w777 Kiyomizu-dera / Higashiyama 50 .2=w3529878 Kyo-Baum Kiyomizu Store / Higashiyama 46 .3=t548248 Kiyomizu-Zaka Street / Higashiyama 45 .4=w381840 Kiyomizu Kyoami / Higashiyama 45
+530 Unrakugama > .1=w1698847 Panraku / Shimogyo 49 .2=w125735 Anraku-ji Temple / Sakyo 47 .3=t1926359 Kitchen Rakuraku / Ukyo 39 +4=w1073062 Kurakura / Shimogyo 32
+531 Zohiko Lacquerware > .1=t1788742 Hikohachi / Higashiyama 28 .2=w2611511 Shinshindo - LAQUE Shijo Karasuma / Shimogyo 27 +3=j3986648755 itoaware-いとあはれ-京都店 / Higashiyama 26
+532 Kyoto Ceramics Asahiyaki > +1=t6863430 Ami Kyoto / Shimogyo 59 !2=c92036 宇治桥 / Outside 54 .3=w5011428 Kyoto Ceramic Center (Kyoto Ceramic Art Assoc / Higashiyama 39
+533 Ippodo Tea Kyoto Main Store > +1=w368965 Ippodo Tea Kyoto Main Store / Nakagyo 105
+534 Horaido > +1=w368965 Ippodo Tea Kyoto Main Store / Nakagyo 52 +2=w35532 Shoraian / Ukyo 51 .3=t27718065 Genkai Don / Nakagyo 41 .4=w6912385 Shōraku / Nishikyo 40
+535 Fukujuen Kyoto Flagship > .1=w422488 Chiso Flagship Store / Nakagyo 53 +2=w31861 Tōfuku-ji Temple / Higashiyama 52 .3=w4568949 Bakujun / Shimogyo 46 +4=d1478495 Yamafuku / Nakagyo 31
+536 Ryokujuan Shimizu > .1=w367762 Ryokujuan Shimizu / Sakyo 105
+537 Kameya Yoshinaga > .1=w891802 Kameya Yoshinaga / Shimogyo 105
+538 Kameya Kiyonaga > .1=w891802 Kameya Yoshinaga / Shimogyo 59 .2=w4638578 Kameya Iori / Nakagyo 49
+539 Kamesuehiro > .1=w5727560 Suehiro / Nakagyo 81
+540 Suetomi > .1=w470172 Gion Suetomo / Higashiyama 67 .2=w2611473 Shigetomi / Nakagyo 48
+541 Tawaraya Yoshitomi > .1=w114951 Tawaraya Yoshitomi / Shimogyo 105
+542 Malebranche Kyoto Kitayama > .1=w6627027 MALEBRANCHE Daimaru Kyoto Store / Nakagyo 60 .2=w2611440 Briant（ブリアン）北山本店 / Kita 38 .3=w3594163 SECOND HOUSE Kitayama / Kita 38
+543 Otabe Main Factory Store > +1=w424206 Ramen Factory Kyoto / Kamigyo 56 .2=w895396 Elephant Factory Coffee / Nakagyo 40 .3=w461649 Otabe Honkan / Minami 36 +4=d14723763 Kacto / Shimogyo 36
+544 Shichimiya Honpo > .1=t28673688 Kyoto Wamen Yukichi Honpo / Nakagyo 35 .2=w813214 Naruto Taiyaki Honpo / Nakagyo 33 .3=d6361052 Uogashi Miyatake / Shimogyo 29 .4=w7272056 Ichimoku / Nakagyo 29
+545 Hararyokaku > .1=w7123846 Hararyokaku / Higashiyama 105
+546 Murakami Ju Honten > +1=t6863430 Ami Kyoto / Shimogyo 64 .2=w474705 Murakami Kaishindo / Nakagyo 50 .3=w1252392 Nakamura / Higashiyama 43 .4=w367756 Nakamuraken / Nishikyo 42
+547 Uchida Nishiki Pickles > .1=t5026430 Nishiki / Ukyo 66
+548 Nishiri Gion > +1=c10559113 祇园 / Higashiyama 66 .2=w444443 Tsujiri Kyoto Gion Store / Higashiyama 61 +3=w470054 Gion Tsujiri Main Store / Higashiyama 56 +4=w367742 Saryo Tsujiri Tea House, Gion Main Store / Higashiyama 48
+549 Nishiki Ochanoko Saisai > .1=t5026430 Nishiki / Ukyo 65
+550 Sakyo Keibunsha Ichijoji > .1=w7054122 Ramen Ōkura - Ichijōji / Sakyo 41 .2=d9585077 Koubunsha / Kamigyo 35 .3=w3604840 Chin-yu - Ichijoji Main Shop / Sakyo 32 +4=w1072905 Toraya Kyoto Ichijo Store / Kamigyo 29
+551 Seikosha > x1=w380797 Seikoro / Higashiyama 54 !2=t32825769 Tani Koshi / Outside 47 .3=w5927790 Okoshi / Nakagyo 40 .4=w1004688 Seikado / Nakagyo 37
+552 Maruzen Kyoto > +1=d14723928 Maruzen - Kyoto Main Store / Nakagyo 100
+553 Tsutaya Books Kyoto > .1=w43353 Nidec Kyoto Tower / Shimogyo 38 #2=w4877598 Masutani / Closure flag 31 x3=w11716603 MATSUTANI 京都・松澗 / Higashiyama 31 +4=d6066521 Kushikatsu Tanaka Saiin Store / Ukyo 31
+554 Angers Kawaramachi > x1=w83861 Kyoto-Kawaramachi Station / Shimogyo 77 .2=c88821 京都河原町 / Shimogyo 73 .3=w5817575 Shijo Kawaramachi / Nakagyo 53
+555 Traveler's Factory Kyoto > +1=w424206 Ramen Factory Kyoto / Kamigyo 63 #2=w2611462 Magurofactory （マグロファクトリー） / Closure flag 46 ?3=t33217726 Traveling Kyoto 44 .4=w895396 Elephant Factory Coffee / Nakagyo 42
+556 Pass the Baton Gion > +1=c10559113 祇园 / Higashiyama 64 .2=t3985341 Man in the Moon Gion / Higashiyama 42
+557 Kyoto Antique Market Pulse Plaza > .1=t10002279 Maiko Antiques Kyoto / Higashiyama 41 .2=t27549517 Hatsune Antique / Higashiyama 35 .3=w455702 Kyoto City Central Wholesale Market - No. 1 M / Shimogyo 32 .4=w4900741 Craft Beer Market - Kyoto Porta / Shimogyo 29
+558 Gion Corner Traditional Arts Show > .1=w31863 Gion Corner / Higashiyama 65 .2=w125761 Gallery of Kyoto Traditional Arts & Crafts / Nakagyo 50 .3=w5387775 Kyoto Traditional Machiya House / Nakagyo 42
+559 Miyako Odori > .1=t27434495 Kyo Miyako / Higashiyama 50 .2=w43144 Shijo-dori / Shimogyo 47 .3=w9486284 Miyako Bakery / Fushimi 42 .4=t7279627 Miyako Messe / Sakyo 42
+560 Kamogawa Odori > +1=w394941 Kamo River / Higashiyama 62 +2=d5645513 Kamogawa Park / Kita 61 .3=w4076813 Kamogawa Takashi / Nakagyo 57 +4=d14700450 Kamogawa Delta / Sakyo 54
+561 Kitano Odori > .1=t13250059 Tan / Higashiyama 62 .2=w43144 Shijo-dori / Shimogyo 41 +3=w117627 Kitano Tenman-gu / Kamigyo 39
+562 Kyo Odori > .1=w43144 Shijo-dori / Shimogyo 57 .2=t19259745 Lush Spa Kyoto Shijodori / Shimogyo 38 .3=w6591833 Modoribashi Shashinkan / Kamigyo 34
+563 Gion Odori > +1=c10559113 祇园 / Higashiyama 69 .2=w43144 Shijo-dori / Shimogyo 48
+564 Kamishichiken Beer Garden > .1=t3218669 Kamishichiken Kaburenjo Theatre / Kamigyo 46 +2=d9986080 Shinsen-en Garden / Nakagyo 35 .3=w401287 Kyoto Kawaramachi Garden / Shimogyo 33 .4=w125608 Shōseien Garden / Shimogyo 32
+565 Kyoto Minamiza Kabuki > +1=w125652 Minamiza Theater / Higashiyama 105
+566 Pontocho Kaburenjo > .1=t8121882 Pontocho Kaburenjo / Nakagyo 105
+567 Gion Kobu Kaburenjo > +1=t325722 Gion Kōbu Kaburenjō / Higashiyama 105
+568 Kyoto Kanze Noh Theatre > .1=t8874754 Kyoto Kanze Noh Theater / Sakyo 91
+569 Oe Noh Theatre > .1=t8874754 Kyoto Kanze Noh Theater / Sakyo 67 .2=w125770 ROHM Theatre Kyoto / Sakyo 51
+570 GEAR Kyoto > .1=c58286149 齿轮-GEAR-专门剧场 Art Complex 1928 / Nakagyo 58 .2=w43353 Nidec Kyoto Tower / Shimogyo 41 .3=w419903 bar K-ya main building / Nakagyo 39 +4=w3431311 Frontier Bar Kyoto / Nakagyo 38
+571 Kyoto Takutaku > !1=w5736588 Taku Taku / Outside 100
+572 Kyoto Club Metro > .1=w488245 Club Metro / Sakyo 100
+573 Live Spot RAG > .1=w2611579 Live Spot Rag / Nakagyo 105
+574 Kyoto Concert Hall Classical Performance > +1=w1706070 Kyoto Concert Hall / Sakyo 70
+575 ROHM Theatre Kyoto > .1=w125770 ROHM Theatre Kyoto / Sakyo 105
+576 Toei Kyoto Studio Park > .1=w43165 Uzumasa Kyoto Village / Ukyo 96
+577 teamLab Biovortex Kyoto > +1=d16530439 teamLab Biovortex Kyoto / Minami 105
+578 Kyoto Samurai Kembu Theater > ?1=t34045272 KYOTO SAMURAI WALK 52 +2=t11727379 Kyoto Samurai Experience / Nakagyo 46 +3=w125652 Minamiza Theater / Higashiyama 38 .4=t8874754 Kyoto Kanze Noh Theater / Sakyo 38
+579 Samurai Ninja Museum Kyoto Experience > +1=w780 SAMURAI NINJA MUSEUM Kyoto / Nakagyo 81 +2=t11727379 Kyoto Samurai Experience / Nakagyo 63 .3=w19789 Kyoto International Manga Museum / Nakagyo 62
+580 Ninja Dojo and Store > +1=t8380300 NINJA DOJO and STORE / Shimogyo 105
+581 Kyoto Samurai Experience > +1=t11727379 Kyoto Samurai Experience / Nakagyo 105
+582 Kyoto International Manga Museum Portraits > .1=w19789 Kyoto International Manga Museum / Nakagyo 93
+583 Kyoto Maikoya Tea Ceremony > +1=w435502 Kimono Tea Ceremony MAIKOYA Nishiki / Nakagyo 65 +2=w3765984 Kimono Tea Ceremony MAIKOYA Gion Kiyomizu / Higashiyama 60 +3=t8618514 Tea Ceremony Koto / Kita 60 +4=t4402176 Tea Ceremony Juan / Shimogyo 57
+584 Tea Ceremony Camellia Flower > +1=t6433641 Camellia Tea Ceremony FLOWER / Higashiyama 82 .2=t12457899 Camellia Tea Ceremony GARDEN / Ukyo 64 +3=d13458848 Tea Ceremony Chayu / Higashiyama 57
+585 Tea Ceremony Camellia Garden > .1=t12457899 Camellia Tea Ceremony GARDEN / Ukyo 80 +2=t6433641 Camellia Tea Ceremony FLOWER / Higashiyama 64 +3=d13458848 Tea Ceremony Chayu / Higashiyama 59
+586 Tea Ceremony En > +1=t8618514 Tea Ceremony Koto / Kita 80 +2=t4402176 Tea Ceremony Juan / Shimogyo 78 +3=d13458848 Tea Ceremony Chayu / Higashiyama 78 +4=d15636224 Tea Ceremony Nagomi / Higashiyama 74
+587 Tea Ceremony Koto > +1=t8618514 Tea Ceremony Koto / Kita 105
+588 Tea Ceremony Ju-An > +1=t4402176 Tea Ceremony Juan / Shimogyo 105
+589 Kyoto Geisha Show Maikoya > +1=w1058581 Kyoto Geisha Show & Experience Gion MAIKOYA / Higashiyama 74
+590 Maiko Theater > +1=t34136115 Drum Tao Theater Kyoto / Minami 53 +2=w125652 Minamiza Theater / Higashiyama 49 .3=t8874754 Kyoto Kanze Noh Theater / Sakyo 44 +4=t325722 Gion Kōbu Kaburenjō / Higashiyama 44
+591 Gion Maikohenshin Studio Shiki > +1=d18178908 SHOGUN STUDIO JAPAN - Arashiyama Studio / Ukyo 42 #2=w9415899 Shinshindo / Closure flag 41 +3=t7053826 Taiko Center Kyoto Studio / Shimogyo 38 .4=w2162901 Gion Morikoh / Higashiyama 38
+592 Studio Kokoro Arashiyama > +1=w19782 Arashiyama / Ukyo 77 x2=w401395 Arashiyama Station / Ukyo 77 .3=w5461469 Yado Arashiyama / Nishikyo 55 .4=w416735 Kyoto Kitcho Arashiyama / Ukyo 53
+593 Kyoto Kimono Rental Okamoto Kiyomizu > +1=w4814511 Kyoto Kimono Rental SAKURA / Shimogyo 67 +2=w4905795 Kyoto Kimono Rental Kyokomachi / Higashiyama 65 +3=w777 Kiyomizu-dera / Higashiyama 62 +4=w4962216 Rental Kimono Okamoto Gion Shop / Higashiyama 57
+594 Yumeyakata Gojo > .1=t3186652 Kyoto Kimono Rental Yumeyakata Gojo / Shimogyo 73
+595 Kyoto Kimono Rental Wargo > +1=j2999610987 京都きものレンタル麗 / Higashiyama 84 +2=w4814511 Kyoto Kimono Rental SAKURA / Shimogyo 74 +3=w4905795 Kyoto Kimono Rental Kyokomachi / Higashiyama 69 .4=t3186652 Kyoto Kimono Rental Yumeyakata Gojo / Shimogyo 59
+596 Kimono Rental Kyoetsu > +1=w4905795 Kyoto Kimono Rental Kyokomachi / Higashiyama 69 +2=w4814511 Kyoto Kimono Rental SAKURA / Shimogyo 61 +3=w5691456 Kyoto Kimono Rental Aiwafuku Fushimiinari Sho / Fushimi 52 +4=w4905699 Aiwafuku Kyoto Kimono Rental Gion Shijo / Higashiyama 50
+597 Kyoto Kimono Rental Yume Kyoto > .1=t3186652 Kyoto Kimono Rental Yumeyakata Gojo / Shimogyo 76 +2=w4814511 Kyoto Kimono Rental SAKURA / Shimogyo 68 +3=w4905795 Kyoto Kimono Rental Kyokomachi / Higashiyama 68 +4=w550958 Yume Kyoto Kodaiji Store (Kimono Rental) Kiyo / Higashiyama 58
+598 Ebisuya Arashiyama Rickshaw Ride > +1=w5742163 Ebisuya, Kyoto Arashiyama / Ukyo 95
+599 Ebisuya Higashiyama Rickshaw Ride > +1=w5742163 Ebisuya, Kyoto Arashiyama / Ukyo 76 +2=t7372438 Ebisuya, Kyoto Higashiyama / Higashiyama 76 .3=t3758106 Kyoto Ebisu Shrine / Higashiyama 58
+600 Kyoto Cycling Tour Project > +1=t1745030 Kyoto Cycling Tour Project / Shimogyo 105
+601 Cycle Kyoto > +1=t8155460 Cycle Kyoto / Minami 105
+602 Kyoto Free Walking Tour > +1=t8747123 Kyoto Free Walking Tour / Higashiyama 105
+603 Kyoto Gion Night Walk > +1=c10559113 祇园 / Higashiyama 64 .2=w114952 GION NITI / Higashiyama 47 .3=w401189 Gion Nishikawa / Higashiyama 45
+604 Kyoto Cooking Class Cooking Sun > +1=w392696 Cooking Sun Kyoto / Shimogyo 77 +2=t2015791 Haru Cooking Class / Sakyo 68 .3=w10489196 Manryo Japanese Cooking Class / Sakyo 66 ?4=t25808501 Japanese cooking class & walking tour 63
+605 WAK Japan > +1=w1642825 Wakana / Higashiyama 72 .2=w5139652 nowaki / Sakyo 72 +3=d20862594 Oku Japan / Shimogyo 64 #4=w114938 Sushi Wakon / Closure flag 64
+606 Kyoto Ramen Factory > +1=w424206 Ramen Factory Kyoto / Kamigyo 100
+607 Nishiki Market Food Tour > +1=w19796 Nishiki Market / Nakagyo 76 .2=t5026430 Nishiki / Ukyo 65 +3=t12519208 Ninja Food Tours / Shimogyo 52
+608 Fushimi Sake Brewery Tour > .1=w125680 Fushimi Sake Village / Fushimi 47 +2=d14723909 Kyoto Arashiyama Brewery Sanjō / Nakagyo 43 .3=w798994 Woodmill Brewery Kyoto / Kamigyo 41 .4=w474074 SPRING VALLEY BREWERY Kyoto / Nakagyo 38
+609 Fushimi Jikkokubune Canal Cruise > .1=w125733 Jikko-in / Sakyo 58 .2=c10758789 伏见十石舟 / Fushimi 57 .3=t14088085 The Lake Biwa Canal Cruise / Shimogyo 47
+610 Okazaki Jikkokubune Canal Cruise > .1=w125733 Jikko-in / Sakyo 58 .2=c10758789 伏见十石舟 / Fushimi 58 .3=w16008418 Okazaki canal / Sakyo 48 .4=t14088085 The Lake Biwa Canal Cruise / Shimogyo 47
+611 Lake Biwa Canal Boat Ride > !1=t548222 Lake Biwa Canal / Outside 76 .2=w550926 Lake Biwa Canal Museum / Sakyo 65 .3=t14088085 The Lake Biwa Canal Cruise / Shimogyo 59 !4=w125701 Lake Biwa First Canal / Outside 52
+612 Sagano Romantic Train > +1=c89516 岚山嵯峨野观光小火车 / Ukyo 105
+613 Hozugawa River Boat Ride > +1=w114902 Hozugawa River Boat Ride End Point / Ukyo 81 !2=w384940 Hozugawa River Boat Ride Start Point / Outside 81 !3=c13493017 保津川漂流 / Outside 58
+614 Arashiyama Yakatabune Boat > +1=w19782 Arashiyama / Ukyo 93 x2=w401395 Arashiyama Station / Ukyo 68
+615 Arashiyama Cormorant Fishing > +1=w19782 Arashiyama / Ukyo 91 x2=w401395 Arashiyama Station / Ukyo 67
+616 Kurama Kibune Hike > .1=w8108429 Kurama / Higashiyama 67 .2=t7438228 Kibune Kiraku / Sakyo 49 .3=t3789609 Kibune Chaya / Sakyo 46 .4=t8724813 Kibune River / Sakyo 46
+617 Kyoto Isshu Trail > .1=t10175301 Kyoto Isshu Trail Higashiyama Course / Fushimi 70
+618 Takao Kiyotaki Hike > .1=t1386102 Kiyotaki River / Ukyo 47 .2=w125795 Kiyotaki River / Ukyo 47 .3=t7437846 Okiyoshi / Higashiyama 33 .4=t33033292 Taishu Sukiyaki Hokuto Kiyamachi / Nakagyo 29
+619 Eizan Railway Maple Tunnel > .1=t1372953 Eizan Railway Momiji Tunnel / Sakyo 77
+620 Randen Cherry Blossom Tunnel > .1=w4147322 Nakaragi Cherry Blossom Path / Sakyo 60
+621 Eizan Cable and Ropeway > .1=t1386114 Hieizan Ropeway / Sakyo 65
+622 Kyoto Railway Museum SL Steam Train > +1=w790 Kyoto Railway Museum / Shimogyo 78 .2=w19790 The Museum of Kyoto / Nakagyo 61
+623 Kurama Onsen > .1=t548225 Kurama Onsen / Sakyo 105 .2=t9652286 Kurama Onsen / Sakyo 105
+624 Funaoka Onsen > .1=w367935 Funaoka Onsen / Kita 105
+625 Ume-yu > .1=w475784 Ume-yu / Shimogyo 105
+626 Gokoyu > .1=w536899 Goko-yu / Shimogyo 105
+627 Hakusan-yu Takatsuji > +1=w83850 Katsu / Ukyo 63 .2=w1922168 Hakusan-yu Rokujo / Shimogyo 60 .3=w1252189 Takagi Coffee / Shimogyo 39
+628 Tenzan no Yu > .1=w409167 Tenzan no Yu / Ukyo 105
+629 Arashiyama Onsen Fufu no Yu > .1=w458268 Fu Fu No Yu Onsen / Nishikyo 100
+630 Arashiyama Station Footbath > +1=w19782 Arashiyama / Ukyo 91 x2=w401395 Arashiyama Station / Ukyo 79 .3=w4811895 Footbath (Onsen) of Arashiyama Station / Ukyo 68
+631 Ohara Sanso Day Bath > .1=t1386116 大原 / Sakyo 93 .2=t7437439 Ohara Sanso / Sakyo 75
+632 Kyoto Tower Public Bath YUU > .1=w43353 Nidec Kyoto Tower / Shimogyo 69 #2=w5336369 Kyoto Tower Bath House ~YUU~ / Closure flag 61
+633 Tensho no Yu > .1=w409167 Tenzan no Yu / Ukyo 48 .2=w458268 Fu Fu No Yu Onsen / Nishikyo 41 +3=d6655291 Onoya / Nakagyo 41 .4=w4787311 Hanano Yu / Nakagyo 41
+634 Fushimi Chikara no Yu > .1=w4789853 Fushimi Chikara-no-yu / Fushimi 105
+635 Zen Meditation Taizoin > +1=w125644 Taizō-in Temple / Ukyo 95
+636 Shunkoin Meditation > .1=t3202381 Shunko-in Temple / Ukyo 65 .2=w125662 Jakkō-in Temple / Sakyo 55
+637 Ryosokuin Zen Meditation > .1=t3815832 Ryosokuin / Higashiyama 68
+638 Saihoji Sutra Copying > +1=w28259 Saihōji (Kokedera) Temple / Nishikyo 95
+639 Nishijin Textile Center Weaving > .1=w125694 Nishijin Textile Center / Kamigyo 91
+640 Nishijin Tondaya Cultural Experience > .1=t9709907 Tondaya / Kamigyo 60 .2=t14969761 SAKURA Experience Japanese Culture / Nakagyo 47 .3=w1789008 Sumiya Cultural Art Museum / Shimogyo 42 +4=t11727379 Kyoto Samurai Experience / Nakagyo 38
+641 Kyoto Shibori Museum Dyeing Workshop > +1=w1813617 Kyoto Shibori Museum / Nakagyo 74 .2=w19790 The Museum of Kyoto / Nakagyo 60
+642 Marumasu Nishimuraya Dyeing Workshop > +1=j2331153838 Marumasu Nishimuraya / Nakagyo 75
+643 Kyoto Roketsu Dyeing Workshop Yamamoto > .1=t4375217 ROKETSU Dyeing Studio YAMAMOTO / Ukyo 72
+644 Kyoto Handicraft Center Workshop > .1=w425892 Kyoto Handicraft Center / Sakyo 81
+645 Sagaraden Nomura Lacquer Workshop > +1=t1386107 Sagano / Ukyo 56 .2=w1760025 SISAM Workshop Kyoto Head Shop / Sakyo 38 +3=w6918459 Musoshin Noodle Making Workshop / Higashiyama 37
+646 Shoyeido Incense Workshop > .1=w1760025 SISAM Workshop Kyoto Head Shop / Sakyo 44 +2=w6918459 Musoshin Noodle Making Workshop / Higashiyama 36 +3=w125610 Shisendo Jozan-ji / Sakyo 27 +4=p33986333 Kyoto : Chopsticks Making Workshop with Engra / Higashiyama 26
+647 Yamadamatsu Incense Workshop > .1=w1760025 SISAM Workshop Kyoto Head Shop / Sakyo 40 +2=w6918459 Musoshin Noodle Making Workshop / Higashiyama 35 .3=w1883781 Yamadaya Ryokan / Shimogyo 26 .4=w5666563 Mensho Takamatsu / Shimogyo 25
+648 Zuikougama Pottery Class > +1=j3030237582 瑞光窯 京都清水店 / Higashiyama 76 !2=w16620903 Pot / Outside 57
+649 Akaneya Pottery Class > !1=w16620903 Pot / Outside 58
+650 Kiyomizu Pottery Workshop Asahido > .1=w1760025 SISAM Workshop Kyoto Head Shop / Sakyo 38 +2=w777 Kiyomizu-dera / Higashiyama 35 .3=w381840 Kiyomizu Kyoami / Higashiyama 33 .4=t548248 Kiyomizu-Zaka Street / Higashiyama 32
+651 Kanshundo Wagashi Making > .1=w3776509 SHIMA / Shimogyo 61 .2=w3577330 Shichijo Kanshundo / Higashiyama 51 .3=w114944 UCHU wagashi Teramachi Main Store / Kamigyo 38
+652 Kameya Yoshinaga Wagashi Class > .1=w891802 Kameya Yoshinaga / Shimogyo 75
+653 Yatsuhashi An and Shishuyakata > .1=w5071976 Shogoin Yatsuhashi Sohonten Main Store / Sakyo 41 .2=w1072906 Izutsu Yatsuhashi Honpo - Kyoto Gion Main Sto / Higashiyama 40 .3=t32878155 Sushi and Robata Sushi Roman / Nakagyo 32 .4=w6074678 Nakata / Minami 31
+654 Otabe Yatsuhashi Workshop > .1=w1760025 SISAM Workshop Kyoto Head Shop / Sakyo 42 .2=w5071976 Shogoin Yatsuhashi Sohonten Main Store / Sakyo 39 .3=w1072906 Izutsu Yatsuhashi Honpo - Kyoto Gion Main Sto / Higashiyama 38 +4=w6918459 Musoshin Noodle Making Workshop / Higashiyama 34
+655 Kyoto Racecourse Race Day > .1=t1956438 Kyoto Racecourse / Fushimi 84
+656 Kyoto Gion Festival > .1=w125590 Kyoto Gion Matsuri Festival Gallery / Higashiyama 65 +2=c10559113 祇园 / Higashiyama 65 .3=t13376007 Kyoto, Festival of the Ages Building Toni Ton / Sakyo 49 .4=w367733 Kyoto Gion Okaru / Higashiyama 41
+657 Aoi Matsuri > .1=t10019351 Jidai Matsuri / Kamigyo 64 .2=t8820238 Gion Matsuri / Higashiyama 63 .3=w424027 Oimatsu Arashiyama / Ukyo 50 .4=w1073212 Sushi Matsumoto / Higashiyama 43
+658 Jidai Matsuri > .1=t10019351 Jidai Matsuri / Kamigyo 105
+659 Gozan Okuribi > .1=t8820274 Kyoto Gozan no Okuribi / Sakyo 74 +2=d20862594 Oku Japan / Shimogyo 62
+660 Kurama Fire Festival > .1=w8108429 Kurama / Higashiyama 65 +2=w31860 Kuramadera Temple / Sakyo 56 .3=w125590 Kyoto Gion Matsuri Festival Gallery / Higashiyama 41
+661 Higashiyama Hanatouro > .1=t8820249 Higashiyama Hanatouro / Higashiyama 105
+662 Nijo Castle NAKED Night Illumination > +1=w19783 Nijō Castle / Nakagyo 71
+663 Shimogamo Mitarashi Festival > +1=w19791 Shimogamo Shrine / Sakyo 65 .2=w1252264 Shimogamo Saryo Main Restaurant / Sakyo 41 .3=w125590 Kyoto Gion Matsuri Festival Gallery / Higashiyama 41
+664 Uji Taihoan Tea Ceremony > +1=t8618514 Tea Ceremony Koto / Kita 53 +2=d13458848 Tea Ceremony Chayu / Higashiyama 51 +3=t4402176 Tea Ceremony Juan / Shimogyo 51 +4=d15636224 Tea Ceremony Nagomi / Higashiyama 48
+665 Yamazaki Distillery > #1=w367754 Yamazaki Menjiro / Closure flag 43 !2=w4349955 Oyamazaki Coffee Roasters / Outside 37 !3=w472723 Yamazaki Whisky Museum / Outside 36 .4=t1386140 車折神社 / Ukyo 35

@@ -1,0 +1,58 @@
+F43,278 *8
+F393,146,91,279 *13
+E2 *14
+E10,74,99 *21
+E15,89,115,8,33,187,137,96,85 *22 Match the theatre for acrobatics. Programme titles change.
+R80,188,61,102 *24
+R42,178,115 ~*24 Wangfujing.
+F203,295 *29
+F253 ~*29 Wangfujing.
+F254 *30 311 Gulou East Street.
+F332 ?*30 331 in this older article, compared with 311 on the listing and another guide.
+F173 ?*30 No address given.
+F184 *33
+F124 *36
+E72 ~*36 Dinner boat, separate from eating in the restaurant.
+F223 *39 Xianyukou.
+F330 ?*39 Gives 4 to 6 and the listing gives 65 to 77.
+F315,236 ?*39 No precise branch.
+F242,363 ~*39 Separate locations.
+F292 ~*40 Four on Guijie. The article names the second as the better bet.
+F21 *42 The original taproom in Gulou.
+E184 *52
+F147 *58
+F181,110/R150,190 ~*62 Dashilar or the special No. 0 shop.
+E138,82 *65
+F230 *77
+F369 *78 Nanxincang International Plaza explicitly recommended.
+F12,113,235,74,127,156,54 ?*78 Branch unspecified.
+F37,189,366,243 ~*78 A different location in central Beijing.
+F165 ?*83 No branch given.
+E136/S62 ~*88 Olympic venue or pool only.
+F314,238,276,149 *97 The article includes the Qianmen branch by name.
+F17,62,234,155,20,61 ?*97 No precise branch.
+F53,192,266,285,362 ~*97 Other branches.
+F52,265,60 ?*101 Multiple Wangfujing locations.
+F145,197,252 ~*101 Other branches. The street number for Beijing APM is 138.
+F384 *104 Opposite the theatre on Huguosi Street.
+F50,290,99,323,214,19 ?*104 An additional branch operates on the same street.
+F136,144 ~*105 Different outlets.
+F284 ?*105 The given address duplicates another business in the guide.
+F164 ?*109 More than one outlet.
+F93 *115
+S243/R46,195 *116
+F255,224 *117
+F172 ?*117 No specific outlet.
+F377 *127
+R9,192,132,6,12,16 *130 The northern and southern parts comprise the shopping complex.
+F167 ?*139 No specific outlet.
+F198,386 *140
+F152 *141
+F296 *143
+F196 ?*144 Address conflicts with Zhanlanguan Road.
+F281 *151 Jiuxianqiao North Road at 798.
+F49 ~*151 Yonganli.
+F364,376,142,191 *152 The Forbidden City branch is specifically named among two recommendations in G237.
+F112,157 ?*152 No specific outlet.
+F374,375,394 ~*152 Other outlets.
+F333 *156

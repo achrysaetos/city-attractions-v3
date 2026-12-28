@@ -1,0 +1,687 @@
+[F]
+1 ?w38156 Several outlets and a Huanghe Road move. Do not credit the Liyuan Road branch.
+2 ! The M on the Bund closure was flagged before the guide comparison.
+3 ?t1119977 The brand covers several outlets.
+4-6 1
+7 1 The Nomfluence links specify Zhaojiabang Road.
+8-9 1
+10 1 The Nomfluence links point to the Chongqing Road counter.
+11-13 1
+14 !1 Historical program. Check status before considering this venue.
+15-17 1
+18 -
+19 ! Bar Rouge has a closure flag in the archived observations.
+20 1
+21 - The older and newer restaurants have different addresses. Keep them separate.
+22-25 1
+26 w479651
+27 1
+28 -
+29 1 The article links the Huangpu listing.
+30 -
+31-32 1
+33 -
+34-35 1
+36 -
+37 !w416727 G342 reports a move from no. 99 to INS at 109 Yandang Road.
+38 1
+39 ?1 Multiple Crystal Jade venues.
+40 1
+41-42 -
+43 1
+44 ?1 Pudong alone cannot establish a specific Blue Frog outlet.
+45 ?1 Separate branches on the Bund and in Xujiahui.
+46 1
+47-48 -
+49 1
+50 1 The teahouse pin is by the zigzag bridge despite a district mismatch in the address field.
+51 ?d6605865 The chain name alone cannot identify any branch.
+52 t4702256
+53 ~1 This Dongping Road branch differs from the South Maoming Road visit.
+54 ?w409622 Separate restaurants on Gaoyou Road and the Bund.
+55 1
+56 c11145209 The Nomfluence article links Middle Sichuan Road.
+57-58 1
+59 t13236001 The sandwich guide links 322 Anfu Road.
+60 ~w416727 G342 describes the new location at 109 Yandang Road. The prior listing maps to no. 99.
+61 1
+62-63 -
+64-66 1
+67-68 -
+69 ~d6605865 A different branch on Wujiang Road.
+70 !1 Address before the Huanghe Road move.
+71/73 -
+72 t3700870
+74 1
+75-76 -
+77 1 The listing links Jiujiang Road.
+78 1
+79-80 -
+81 - A Chinese breakfast stall. Do not confuse with Mr. Pancake House.
+82 ?1 The guide’s linked venue is at 1251 Middle Fuxing Road. The candidate point is well outside this area.
+83 -
+84 c11146184 The linked listing confirms no. 109 in Huangpu.
+85 -
+86 1
+87 1
+88 ?1 The historic name alone does not specify one of the Dexingguan restaurants.
+89-95 -
+96 1
+97 ~w443335 Another venue from O’Mills. Yongjia Road is a bakery.
+98-103 -
+104 ~c136042222 Bund City Hall and Qiantan are separate. A pork and goose shop with similar romanization is unrelated.
+105 1
+106 w3605247
+107 ?1 G103 names Shanghai Centre at 1376 Nanjing West Road. The pin lacks a reliable street number.
+108 -
+109 1
+110 @69
+111 c11152334
+112 c11163158 The linked shop is unit A8-103 at 501 Liyuan Road.
+113 -
+114 ?c133919899 Several Haling shops. The mention does not establish this outlet.
+115 1
+116 -
+117 1
+118 c490953
+119-120 1
+121 ?1 More than one Boxing Cat taproom.
+122 1
+123 c11144394 127 Huanghe Road is distinct from the old listing at no. 90 and from Liyuan Road.
+124 @76
+125 ~w2612862 The guide links 338 Zhapu Road and reports the Jianguo Road shop closed.
+126 ~w1410146 The guide links 652 West Jianguo Road in Xuhui. The record is on Yuyuan Road.
+127 1 Fumai’s linked address spans 251–257 Yanping Road, including Wuyuan at 255.
+128 1
+129 @3 G129 refers to five branches.
+130 -
+131 1 The article explicitly specifies 749 Kangding Road.
+132-133 ?1 Chain recommendation without a specific outlet.
+134 1
+135 t27715712 The Jing’an listing links 1726 West Beijing Road.
+136 c11147086
+137 ~w2612862 The link leads to 69 Xuanhua Road. The article also says Changhua. Neither matches Jianguo Road.
+138 1
+139 -
+140 c11147327
+141 1
+142-143 -
+144 @93
+145 -
+146 t2367319 The text specifies Changshu Road.
+147-153 -
+154 ?t13236001 Former French Concession scope is not enough to establish a branch.
+155 @26
+156 -
+157-161 1
+162 ~1 The Xujiahui mention differs from the Lujiazui record.
+163-164 -
+165 ?1 Several addresses. No transfer from Xinhua Road.
+166-167 -
+168-169 1
+170 -
+171 @50
+172 ?1 Several outlets are recommended.
+173 ?1 The brand alone cannot distinguish South Maoming Road from Dongping Road.
+174 ~1 Grand Gateway and Xintiandi are different sites.
+175 ~c133715787 The Xujiahui reference and the Songjiang branch are separate.
+176 t4804554
+177-178 1
+179 ~1 The Xinle Road shop is outside the Xujiahui center.
+180 ?1 A former site carries a closure flag. Check the address with the date.
+181 1
+182 -
+183 1
+184 @11 G211 specifies the Hyatt on the Bund bar.
+185 t806220
+186 1
+187 -
+188 1
+189 ! An earlier closure flag covers Mesa.
+190 1
+191-194 -
+195 1
+196 -
+197-198 1
+199 ?1 The listing on Fengxian Road may be near the historic shop but lacks the stated address.
+200 -
+201 ~c15150945 This is Huashan Road, not the Yanchang Road outlet.
+202-203 -
+204 1
+205-206 -
+207 ! New Heights has an archived closure flag.
+208 1 Both numbers occur in the earlier evidence. Google lists 504 and the Ctrip and Nomfluence listings say 506.
+209 ~1 The Yunnan South Road shop is distinct from the two Sichuan Road shops.
+210-211 1
+212 ~1 Liyuan Road and Yunnan South Road are separate addresses.
+213 1
+214 @128
+215 -
+216 1
+217-221 -
+222 @128
+223-226 1
+227-229 -
+230 ?1 The guide says 791 Julu Road and the record says 47 Xinle Road.
+231 -
+232-233 ~1 The guide specifies the Jinshan Wanda branch.
+234 -
+235 1
+236 @198
+237 -
+238 1
+239 -
+240 1
+241 -
+242 1
+243 ~1 Sanming Plaza is a different address from the Dongjing shop.
+244 -
+245 - The article records a change in premises.
+246 1
+247 -
+248 1
+249 -
+250 1
+251 ?t9755582 The candidate pin is far from the recorded address at 1251 Middle Fuxing Road.
+252 c11152210
+253 ~1 The Changning Road outlet is separate from West Nanjing Road.
+254 1
+255 @81
+256 ?c11142889 The street number also belongs to Ye Olde Station. The translated name is inconclusive.
+257 @13 The guide specifies 41 Tianping Road.
+258 -
+259 1 The linked flagship is unit 9 at 600 North Shaanxi Road.
+260 ~1 The text identifies Wulumuqi and Yongkang Road, apart from the Kerry Parkside branch.
+261 -
+262 ~1 The featured branch is at Rockbund, distinct from Huashan Road.
+263-265 -
+266 1
+267-269 -
+270 1
+271-274 -
+275 1
+276 -
+277 1
+278-279 -
+280-282/284 1
+283 ~w9470388 The linked restaurant is at 2 East Zhongshan No. 1 Road. The candidate lists no. 32.
+285 @32
+286-291 1
+292 -
+293 c482846
+294-295 1
+296 - The named Bund dining room cannot be matched to a West Yan’an Road venue.
+297 @164
+298 1
+299 - The nightclub on the Bund is distinct from the Radisson bar over People’s Square.
+300 -
+301 c97172976 The article identifies the flagship at 1394 West Yan’an Road.
+302 c42058981 The article links East Huaihai Road.
+303-304 -
+305 1
+306 -
+307 1
+308-311 -
+312 ~t14070512 The linked venue is at 306 Hengshan Road. The record names Lane 64 Fenyang Road.
+313-316 -
+317 @215
+318-325 -
+326-331 1
+332 t10839793
+333 ~1 The terrace bar and the associated dining room are distinct.
+334 -
+335/337-338 1
+336 t1015823
+339 t2177921
+340-344 1
+345 c13539537 The link specifies Xintiandi.
+346 c340902 The link identifies the Jiujiang Road restaurant despite a character mismatch.
+347 c386400
+348-351 -
+352 1
+353 -
+354 ~1 The linked outpost is Shanghai Centre, separate from Xujiahui Road.
+355-356 -
+357 w437919
+358 t26819503
+359-360 1
+361-366 -
+367-368 1
+369 t6924029
+370 1
+371 1 Sinar Mas is one of two branches in the guide.
+372 -
+373 1 The guide includes the IFC branch.
+374-375 1
+376 -
+377 1
+378 1 The guide names both Changshu and Xingfu roads.
+379-381 -
+382 1 The article links both Jiujiang Road and Xuhui.
+383-385 1
+386-389 -
+390 @281
+391 1
+392 ~1 The linked branch is on Middle Huaihai Road.
+393 ?c131172547 The guide gives multiple locations and a different street address.
+394 ?1 The article names two shops. Confirm the Minhang address.
+395-397 -
+398-404 1
+405 ~t6553059 Hotel lounge and restaurant listings do not establish identical afternoon tea service.
+406 1
+407-408 -
+409-413 1
+414-415 -
+416 1
+417 -
+418 @83
+419 1
+420-423 -
+424 ~c83735 The villa building has its own rating. There is no separate judgment of tea service.
+425-429 -
+430-433 -
+434 ~1 The article’s Jing’an Kerry Centre address differs from Pudong.
+435 1
+436 -
+437 ~1 Another branch. The article places it at no. 838 in Xintiandi.
+438-439 1
+440 1 The guide includes 556 Fuzhou Road.
+441-442 1
+443 -
+444 1
+445 ~c11143364 Address match at Three on the Bund. Canton Table and Whampoa Club are different concepts.
+446 1 The guide includes 201 North Caoxi Road.
+447 1 The Super Brand Mall address appears in the guide.
+448 1
+449 -
+450 ~1 The West Yan’an Road shop does not align with the addresses in the text.
+451 1
+452 -
+453-455 1
+456 -
+457 @106 Both articles place the restaurant at 271 Fumin Road.
+458-459 -
+460 @211
+461 @209
+462 w9131227
+463 1
+464 ~1 The candidate is in Pudong, across the river from Huanghe Road.
+465 ?c11144394 The article does not distinguish the two Huanghe Road addresses.
+466 1
+467 -
+468 @69
+469 t10260512
+470-471 -
+472 c11142955
+473 @202
+474-475/477-494 -
+476 t3449897
+495-496 1
+497 ~1 The Jingdong branch is different from the named addresses.
+498 -
+499 1 The guide includes the Meilongzhen Plaza branch.
+500 -
+501 1
+502 ~1 The guide’s addresses do not include this Lujiazui shop.
+503 - Maurya Dining is distinct from the restaurant inside the Peace Hotel.
+504 -
+505 c450773 The article specifically includes Biyun.
+506-514 -
+515 ?1 Too little location detail to confirm a branch.
+516 -
+517 1
+518 ?1 The candidate gives Hongqiao. Check the individual address before crediting a branch.
+519 ~1 The record is on Taojiang Road and the article points to Changtai Square.
+520-523 -
+524-525 ?1 Multiple addresses. The listed branch is unresolved.
+526-527 -
+528 t2367319 The text includes 83 Changshu Road.
+529-530 -
+531 1
+532 -
+533 ~1 Different shopping centers on East Gaoke and East Nanjing roads.
+534-535 -
+536 1
+537-538 -
+539 1 The article lists Lane 123 on Xingye Road.
+540 -
+541 1
+542-544 -
+545 ~1 The article gives Dingxi and Meichuan roads, rather than Yangzhai Road.
+546 1
+547-548 -
+549 ?1 Chain with multiple listings.
+550 -
+551 w387811 The New World Plaza shop at 2–68 West Nanjing Road is among those listed.
+552-555 ?1 Multi-branch entry. No exact store established.
+556 1
+557 ?1 Check the branch separately.
+558 w1078724 The guide names 195 Anfu Road.
+559 -
+560 w1078805
+561 -
+562 ?1 A regular Starbucks mention cannot support the roastery.
+563 ~1 The named store is on Tianshan Road. The record gives Wujiang Road.
+564 ?1 Unresolved branch.
+565 -
+566 t2417342
+567 - The Shanghai Mart café is distinct from the Hyatt’s dining room.
+568-569 ?1 A chain mention without a clear outlet.
+570-571 -
+572-573 1
+574 -
+575-577 1
+578-582 -
+583 ?1 Unresolved outlet.
+584 -
+585 ?1 The article specifies 138 Huanghe Road. Check against 313 Fengyang Road.
+586-587 1
+588-590 -
+591-593 1
+594-604 -
+605 @50
+606-607 -
+608 1
+609-614 -
+615 @14
+616-617 -
+618 @167
+619-622 -
+623-626 -
+627 1
+628-629 -
+630 ?1 An unnamed jazz bar near East Nanjing Road does not establish the Peace Hotel.
+631 -
+632 1
+633-635 -
+636 1
+637 d8400813
+638 -
+639 @336
+640 ?1 Check the Hongqiao branch against the dated list.
+641 -
+642-644 1
+645 ?1 The source gives level 92, the directory gives level 91. Check bar and restaurant separately.
+646-648 -
+649 @628
+650-652 -
+653 1
+654-656 -
+657 - The Tomorrow Square hotel is distinct from the riverside Marriott Marquis.
+658-662 -
+663 t5260581 The 47th floor of the Radisson at 88 West Nanjing Road.
+664 -
+665 @128
+666 @20
+667 -
+668 ?t4314817 Japanese dining chain. The address does not establish the outlet.
+669 -
+670-671 1
+672 -
+673-674 1
+675-678 -
+679 1
+680 -
+681 ? Shared name with a specialist guide lead. Exact branch unclear.
+682-685 -
+686 ~1 The article names a different mall from the Xujiahui listing.
+687-692 -
+693 ~1 Different branch from West Bund.
+694-695 -
+696 ~1 Different branch from Bund Finance Center.
+697 -
+698 ~1 The guide outlet on Xinhui Road differs from the Jing’an shop.
+699-704 -
+705 1
+706 ~1 The bar occupies the same Bund address as the restaurant. Treat a separate drinks listing cautiously.
+707 t3803001 The story identifies the Waldorf Astoria. The PuLi has an unrelated Long Bar.
+708-710 1
+711 ~t13516148 Another rooftop name at the same hotel. Do not carry over reviews.
+712 -
+713 ?1 The guide refers to the original Jing’an store as well as the wider brand.
+714 -
+715 @167
+716 -
+717 1
+718 ?1 The brand includes multiple cafés.
+719-720 1
+721 -
+722 1
+723 -
+724-725 1
+726 !1 The newer cocktail guide G342 reports a closure.
+727 1
+728 @20
+729 -
+730 t2518812
+731 1
+732 -
+733 1
+734 @713
+735-739 -
+740 1
+741-743 -
+744-747 1
+748 -
+749 w2573753 Xintiandi pin. Distinguish Meilongzhen Plaza.
+750-751 -
+752 ~w389340 This branch was in Xintiandi.
+753-754 1
+755 w372088 The source includes 445 West Nanjing Road.
+756 1
+757 c485529 The Chinese name and 258 Fengxian Road both align.
+758 1
+759 ~c75616 Temple reviews do not establish a particular vegetarian restaurant.
+760 ?1 Multi-branch entry.
+761-762 -
+763-764 1
+765-769 -
+770 1
+771 -
+772 1 Both references identify WYSH, room 201. They differ on the street number.
+773 @283
+774 -
+775 1
+776 @672
+777-778 1
+779 ?1 Check the Tianzifang branch independently.
+780 -
+781 ?1 The road in the headline does not align with the Bund record.
+782 -
+783-784 1
+785 1 The title appears to misspell Atto Primo.
+786 @2
+787 @293
+788-790 1
+791-792 ?1 Multiple shops and no verified outlet.
+793-796 1
+797 -
+798 ~1 The guide discusses Pudong. The record is in Xintiandi.
+799 t2661749
+800 1
+801 ~t4702256 Pudong and the Bund are different sites.
+802 1
+803 ~1 The guide names IFC Mall, while the record is on Xietu Road.
+804 1
+805 -
+806 1
+807 @180
+808 ?1 Separate locations on and near Fuxing Road.
+809 1
+810 1
+811 @712
+812-813 1
+814 -
+815 @662
+816 -
+817-818 1
+819 -
+820 1
+821 t2177921
+822 1
+823 ~c15774335 The guide places this Da Dong on West Nanjing Road. The candidate is iAPM.
+824 -
+825 c43855154 The guide specifies 789 West Nanjing Road.
+826 ~1 The article names HKRI Taikoo Hui. The record is in another building on Hengfeng Road.
+827 ~1 A small shop near Nanyang Road differs from the Sinar Mas location.
+828 -
+829-830 1
+831-833 -
+834-836 1
+837 -
+838 1
+839 @128
+840 ?1 The record is at 2073 Shendu Road. Check against the dumpling specialist.
+841 @62
+842 @88
+843 ~1 The article explicitly points to Dingxi Road. The record is for Guangdong Road.
+844-845 1
+846 ?1 Check the branch against the East Nanjing Road listing.
+847-848 1
+849 ?1 Multiple vegetarian restaurants use this name.
+850 @758
+851 1
+852 -
+853 ?c386400 The historic name also appears at the Central Hotel.
+854-856 1
+857 ~1 Hongqiao and Jiujiang Road are separate outlets.
+858 1
+859 -
+860 @14
+861-862 1
+863 -
+864 ?1 Multiple outlets. Check whether the iAPM branch is specified.
+865 1
+866 ?1 One branch in the article. The street address is unclear.
+867 ?c79467070 Two venues of the smaller Da Dong brand.
+868 @393
+869 1
+870 ?1 The guide describes six shops. No ranking credit for the flagship.
+871 @51
+872 1 The account describes the store by Shimen Road.
+873 1
+874 ?1 The guide describes multiple outlets.
+875 ~1 The Pudong reference cannot support the Tianmu Road location.
+876 ?1 More than one branch.
+877 -
+878 @515
+879 ~1 The article specifies Yueyang Road and the listing gives Jing’an Kerry Centre.
+880 ?1 Multiple branches.
+881-882 -
+883 @50
+884 -
+885 1
+886 @1
+887 ?1 The shop is not identified at street level.
+888-893 -
+894 w66466
+895-896 1
+897 ~1 The cited address is 142 Yuyuan Road. Keep it apart from Zhaojiabang Road.
+898-899 1
+900 w409627
+901 ~1 The article names West Beijing Road. The record is on Guangdong Road.
+902 1
+903 -
+904 - G743 explicitly distinguishes this business from Yang’s Fried Dumpling.
+905-906 -
+907-908 1
+909 ~1 The article gives Middle Jianguo Road, the record Dingxi Road.
+910 1
+911 ?w409627 G750 gives 70 Fuzhou Road, while the listing is on Jiujiang Road.
+912 t2350451
+913 -
+914 @212
+915 t3656598
+916-918 -
+919-921 1
+922 ~1 East Lin Road and South Henan Road are different sites.
+923-924 -
+925 1
+926 ?1 The guide name does not establish the outlet.
+927 @514
+928 ~1 Dingxi and Hongqiao are different sites.
+929 1
+930 w409622
+931-933 -
+934-936 1
+937 c340902
+938 1
+939 @62
+940 @903
+941-942 1
+943 -
+944 @58
+945 @504
+946 ?1 Same street and name, but the listing has a malformed house number.
+947 1
+948 @443
+949 c332539
+950 -
+951 1
+952 @199
+953-955 1
+956 @170
+957 1
+958-959 -
+960 @608
+961 -
+962 @609
+963-965 -
+966 ~1 Anting Road is distinct from the Xinhua Road location.
+967 t3534751
+968-971 -
+972 ?t9755582 The guide names the mall. The listing gives only the city and a different pin.
+973 - A lane café on Julu Road is unrelated to the Bund lounge.
+974 t7223967
+975-976 -
+977 1
+978 - A Taiwanese restaurant in Gubei is distinct from the hotel café.
+979-980 -
+981 ~1 The guide names Pudong. The listing names Changning.
+982-984 1
+985 @197
+986 -
+987 @72
+988 -
+989 ?w479651 The source calls it Jianguo 320. Do not assume that it means 328.
+990 @67
+991 1
+992 ~1 Hongqiao and Pudong are different sites.
+993 1
+994 ?t7178794 The central branch is unclear.
+995 @153
+996 @130
+997 1
+998 -
+999 @733
+1000 ?1 Name resemblance alone does not establish the address.
+1001 1
+1002 ?1 Branch unconfirmed.
+1003-1004 -
+1005 1
+1006 @14
+1007-1008 -
+1009 @445
+1010-1014 1
+1015-1017 -
+1018 ?1 Several Lai Lai restaurants.
+1019-1021 -
+1022 1
+1023-1027 -
+1028 ~1 The Taojiang Road address is separate from Pudong.
+1029 ~1 The cited Datian Road address differs from West Nanjing Road.
+1030 -
+1031 @445
+1032 @50
+1033-1037 -
+1038 ?1 Historical name with more than one address.
+1039-1041 -
+1042 1
+1043 -
+1044 @18
+1045-1046 -
+1047 ?1 An ambiguous map label cannot distinguish Yang’s from Yang Yang’s.
+1048 ~w66466 The Shanbei shop is separate from Ningbo Road.
+1049-1050 -
+1051-1052 1
+1053 -

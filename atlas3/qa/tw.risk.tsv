@@ -1,0 +1,119 @@
+alias	18	w4128159	F	Review	w4128159 Moon Moon Food Qingdao Branch 4.8/25420 Restaurant Chicken restaurant Deli	t12238567 Shuang Yue Food 4.4/65
+alias	141	w52249	S	Review	w52249 Museum of Drinking Water 4.3/5095 Museum Specialty Museums	t2071614 Water Park Museum 3.8/44 Specialty Museums
+alias	203	w126783	S	Review	w126783 Youth Park 4.4/16732 City park Nature & Parks Park Play	t9717262 Qingnian Park 4.2/22 Parks
+apart	201	w79274	E	Review	w79274 National Concert Hall 4.7/9337 Concert hall Concerts & Shows Hist	t561369 National Concert Hall Performances 4.4/146 Theaters
+apart	298	w126709	E	Review	w126709 Taipei Arena 4.5/28918 Function room facility Sights & La	c10758481 台北小巨蛋 4.7/279 夜游观景	t6956608 Taipei Arena 4.2/148 Points of Interest & Landmarks Are
+apart	323	w1479501	F	Review	w1479501 臺虎啜飲室大安 Taihu Daan 4.6/2253 Beer hall Bar	t15555930 Taihu Brewing - Da'an 4.6/15
+apart	400	w126829	R	Review	w126829 Dayeh Takashimaya Taipei Tianmu 4.2/16221 Department store Shopping Shopping	t10200237 Dayeh Takashimaya 3.8/19 Department Stores Shopping Malls
+apart	452	w4515832	S	Review	w4515832 Rainbow Riverside Park 4.4/4911 Park	t15239716 Rainbow Riverside Park 4.1/7 Points of Interest & Landmarks Sce
+apart	639	w126791	S	Review	w126791 樟樹步道 4.4/2759 Hiking area Nature & Parks Hiking	t6554671 Maokong Jhangshu Trail 4.1/18 Hiking Trails
+apart	697	w126746	S	Review	w126746 Baishihu Suspension Bridge 4.2/9578 Bridge Sights & Landmarks Scenic s	t6554061 Bai Shih Lake Bridge 4.1/47 Points of Interest & Landmarks Bri
+apart	868	w4781162	S	Review	w4781162 Yangmingshan Flower Clock 4.3/10271 Garden	c137152295 阳明山花钟 5.0/2	t17591934 Flower Clock 3.0/1 Mountains National Parks
+apart	878	w126771	S	Review	w126771 Jinmianshan Trail 4.6/5743 Hiking area Nature & Parks Hiking	t6978013 Jin Mian Shan Trail 4.3/28 Hiking Trails
+apart	1005	w126760	S	Review	w126760 AMA MUSEUM 4.7/960 Museum War museum History Museums	t12238894 Ama Museum 4.5/26 Specialty Museums History Museums
+apart	1140	w126740	S	Review	w126740 Holy Family Catholic Church 4.7/1294 Catholic church Sights & Landmarks	t11741382 Holy Family Catholic Church, Taipei 4.6/40 Religious Sites Churches & Cathedr
+apart	1386	w126773	S	Review	w126773 Fuyang Eco Park 4.5/3951 Ecological park Nature & Parks Par	t6955757 Fuyang Eco Park 4.4/22 Parks
+apart	1611	w126713	S	Review	w126713 Xiaoyoukeng Recreation Area 4.6/6506 Hiking area Sights & Landmarks Min	t4749955 Xiaoyoukeng Recreation Area 4.4/96 Points of Interest & Landmarks Loo
+apart	1664	w79330	S	Review	w79330 Sulfur Valley Recreation Area 4.4/4242 Hiking area Sights & Landmarks Sce	t6955926 Longfong Valley Liouhuang Valley Recreation Area 3.9/19 Scenic Walking Areas Valleys	c58312754 硫磺谷游憩区 5.0/1
+apart	2157	w944	S	Review	w944 National Taiwan University 4.6/7397 University Sights & Landmarks Educ	t1383174 National Taiwan University 4.3/641 Educational sites
+apart	2203	w723197	S	Review	w723197 Taiwan Insect Museum 4.5/2116 Museum of zoology Museums Specialt	t6554436 Taiwan Insect Museum 3.6/7 Specialty Museums
+apart	3237	w1145153	E	Review	w1145153 Maokong Gondola 4.5/5107 Mountain cable car	t662649 Maokong Gondola 4.3/4671 Trams	c10572530 猫空缆车 4.7/1111 赏花胜地 夜游观景
+apart	4536	w947	S	Review	w947 Yangmingshan National Park 4.5/26035 National park Sights & Landmarks S	t487352 Yangmingshan National Park 4.3/1440 National Parks	c80592 阳明山国家公园 4.8/819 赏花胜地 登高爬山
+apart,different	171	w79371	F	Below	w79371 Lin Dong Fang Beef Noodles 3.8/12578 Noodle shop Restaurant Taiwanese r	t3853302 Lin Dong Fang Niu Rou Mian 4.2/581	c10560931 Lin Dong Fang Beef Noodles 4.7/544 面条
+apart,different	1218	w19885	S	Review	w19885 Chiang Kai-Shek Shilin Residence 4.4/23778 Heritage building Sights & Landmar	c85906 士林官邸正馆 4.8/1210 赏花胜地 园林花园	t6553882 Shilin Official Residence 4.1/125 Points of Interest & Landmarks
+apart,different	1314	w126734	A	Review	w126734 Dadaocheng 4.5/13469 Plaza Sights & Landmarks Scenic sp	t6554105 Dadaocheng Wharf 4.0/129 Piers & Boardwalks Points of Inter	c13423230 大稻埕码头 4.8/123 夜游观景
+apart,different	2947	w126737	S	Review	w126737 Zhishan Garden 4.5/4970 Nature & Parks Garden Park	c94700 至善园 4.8/118 园林花园 公园&植物园	t2229979 Zhishan Garden 4.0/72 Gardens
+apart,type	2127	w79399	S	Review	w79399 Kishu An Forest of Literature 4.3/5840 Heritage building Sights & Landmar	t6553697 Kishu An Forest of Literature 4.3/57 Points of Interest & Landmarks
+different	0	w85248	F	Review	w85248 Mala Hot Pot Ximen Branch 4.3/10861 Hot pot restaurant Restaurant	c23851011 Mala Hot Pot Ximen Branch 4.9/154 火锅
+different	3	w79101	S	Review	w79101 Taipei Tianhou Temple 4.7/1609 Place of worship Sights & Landmark	t1848814 Tianhou Temple 4.1/105 Historic Sites	c13426345 台北天后宫 4.5/80 历史建筑 夜游观景
+different	5	w126749	S	Review	w126749 Taipei Astronomical Museum 4.6/13752 Technology museum Museums Planetar	c13425886 台北市立天文科学教育馆 4.7/208 天文馆 博物馆&展馆	t3354709 Taipei Astronomical Museum 3.9/71 Specialty Museums
+different	5	w79341	S	Review	w79341 National Museum of History 4.3/4537 Museum Art Museums History Museums	t2435700 National Museum of History 4.0/236 Specialty Museums Art Museums	c80597 国立历史博物馆 4.6/136 历史建筑 博物馆&展馆
+different	8	w19900	S	Review	w19900 Taipei Xia Hai City God Temple 4.6/7651 Taoist temple Sights & Landmarks P	t2428957 Taipei Xia Hai City God Temple 4.0/376 Religious Sites	c10520712 台北霞海城隍廟 4.6/81 历史建筑
+different	10	w19892	A	Review	w19892 Huashan 1914 Creative Park 4.5/75361 Concerts & Shows Heritage building	t2465898 Huashan 1914 Creative Park 4.2/767 Art Galleries Points of Interest &	c10520725 华山1914文创园区 4.8/371 赏花胜地 历史建筑
+different	10	w19893	S	Review	w19893 Museum of Contemporary Art Taipei 4.4/7580 Modern art museum Museums Store Ar	t547332 Museum of Contemporary Arts, Taipei 4.0/251 Art Museums	c13452220 当代艺术馆 4.8/109 历史建筑 博物馆&展馆
+different	11	w79400	R	Review	w79400 Guang Hua Digital Plaza 4.3/56140 Electronics store Camera store Cel	t1175747 Guanghua Digital Plaza 3.6/143 Specialty & Gift Shops
+different	13	w462491	F	Review	w462491 Niu Dian Beef Noodles 4.3/4064 Chinese noodle restaurant Noodle s	c13587935 Niu Dian Beef Noodles 4.8/197 牛肉面 面食 面条	t3700274 Niou Dien Beef Noodles 4.0/94
+different	18	w532679	A	Below	w532679 Shida Night Market 4.0/19481 Night market	c98081 师大夜市 4.8/393 城市漫步 夜游观景	t1992534 Shida Night Market 3.8/283 Specialty & Gift Shops
+different	21	d2725346	F	Review	d2725346 Wang Steak Taipei Zhongshan North Branch 4.8/13300 Chophouse restaurant	t6135565 Wang Steak (Zhongshan N. Branch) 4.2/395
+different	23	w126705	S	Review	w126705 Xingtian Temple 4.7/19912 Religious destination Sights & Lan	t1383208 Hsing Tian Kong 4.2/1424 Religious Sites	c85911 行天宫 4.8/192 夜游观景
+different	25	w79372	F	Below	w79372 Yongkang Beef Noodles 3.7/12164 Chinese noodle restaurant Taiwanes	t775866 Yong Kang Beef Noodles 4.0/850	c10560923 Yongkang Beef Noodles 4.7/667
+different	30	w79405	A	Review	w79405 Dihua Street 4.4/19240 Historical landmark	t1383133 Dihua Street 4.2/987 Points of Interest & Landmarks	c10524143 迪化街 4.8/241 城市漫步
+different	31	w82893	R	Review	w82893 Chia Te Bakery 4.2/16210 Confectionery store Bakery Chinese	t2367323 Chia Te Bakery 4.3/587	c10560904 ChiaTe 4.9/256 甜点
+different	33	w79273	E	Review	w79273 National Theater 4.7/7637 Performing arts theater Sights & L	t552578 National Theatre 4.1/155 Architectural Buildings Theaters
+different	35	w126725	S	Review	w126725 National Taiwan Museum 4.6/14254 National museum Museums Heritage m	t2284097 National Taiwan Museum 3.8/392 Specialty Museums	c10520764 台湾博物馆 4.8/240 历史建筑 博物馆&展馆
+different	39	w79251	F	Review	w79251 Alleycat's Pizza 4.5/5401 Pizza restaurant	t8456807 Alleycat's Pizza 3.9/105
+different	43	w79375	A	Review	w79375 Linjiang Night Market 4.2/29097 Night market Traditional market	t2077265 Linjiang Night Market 4.0/278 Flea & Street Markets	c98017 临江街观光夜市 4.8/179 城市漫步 夜游观景
+different	51	w126714	S	Review	w126714 Evergreen Maritime Museum 4.6/3793 Maritime museum Museums Military M	t2071593 Evergreen Maritime Museum 4.1/131 Military Museums History Museums	c22846595 长荣海事博物馆 5.0/25 博物馆&展馆
+different	61	w954	S	Review	w954 Lungshan Temple 4.5/50034 Place of worship Sights & Landmark	t1372926 Longshan Temple 4.2/6971 Religious Sites	c80599 艋舺龙山寺 4.8/670 历史建筑 夜游观景
+different	65	w19894	S	Review	w19894 Taipei Fine Arts Museum 4.6/19483 Art museum Museums Art gallery Cul	c80596 台北市立美术馆 4.8/353 博物馆&展馆 夜游观景	t456227 Taipei Fine Arts Museum 4.1/336 Cultural Tours Art Galleries
+different	71	w84400	S	Review	w84400 National Taiwan Science Education Center 4.3/9825 Science museum Museums Conference	c13425894 台湾科学教育馆 4.7/121 博物馆&展馆	t5892935 National Taiwan Science Education Center 4.1/112 Specialty Museums
+different	113	w82640	A	Review	w82640 Bopiliao Historical Block 4.2/13965 Heritage building Sights & Landmar	t2413762 Bopiliao Ancient Street 3.9/459 Historic Sites	c10520717 剥皮寮历史街区 4.5/201 历史建筑
+different	134	w79339	S	Review	w79339 Taipei Botanical Garden 4.6/12253 Botanical garden Nature & Parks Ga	t321209 The Botanical Garden 4.2/324 Parks Gardens	c10520758 台北植物园 4.9/98 公园&植物园
+different	155	w19888	S	Review	w19888 228 Peace Park 4.2/25268 Memorial park Sights & Landmarks H	t552540 228 Peace Memorial Park 4.0/957 Historic Sites	c85890 二二八和平纪念公园 4.7/191 公园&植物园
+different	216	w443289	A	Review	w443289 Ximending Walking District 4.4/15714 Scenic spot	t7811748 Ximending 4.2/2680 Neighborhoods	c146437358 西门町徒步区 5.0/1
+different	217	w126727	A	Review	w126727 Bamboo Lake 4.3/25238 Hiking area Sights & Landmarks Sce	c96065 竹子湖 4.9/102 自然山水	t6955832 Zhuzihu 4.2/84 Bodies of Water
+different	390	w19890	A	Review	w19890 Songshan Cultural and Creative Park 4.4/53003 Cultural center Art center Exhibit	t4582979 Songshan Cultural and Creative Park 4.2/795 Art Galleries Points of Interest &	c10523535 松山文创园区 4.9/368 历史建筑 夜游观景
+different	434	w5046042	S	Review	w5046042 Shilin Residence Park 4.7/1513 Park	t2425533 C.K.S. Shilin Residence Park 4.1/318 Parks
+different	685	c85951	A	Review	t552576 Maokong mountain 4.1/1099 Trams Mountains	c85951 猫空 4.7/668 赏花胜地 自然山水
+hotel	57	w419968	F	Review	w419968 Le Palais 4.5/3258 Cantonese restaurant Chinese resta	t4505038 Palais de Chine Hotel -Le Palais 4.5/936
+hotel	58	w1188056	F	Review	w1188056 The Dragon 4.4/2169 Cantonese restaurant Cha chaan ten	t7042963 The Dragon - Sheraton Grand Taipei Hotel 4.4/281
+hotel	80	d2726015	F	Review	d2726015 台北晶華酒店栢麗廳 Brasserie 4.4/15400 Cafeteria	t1019516 Brasserie 4.2/365
+no source point	0	t13202904	S	Unlocated	t13202904 Justaiwantour Travel Services 4.9/776 Multi-day Tours City Tours
+perfect	0	d13386239	E	Review	d13386239 Taipei Historic Free Walking Tour Meeting Point - Like 5.0/626 Tourist attraction
+perfect	0	d18132933	S	Review	d18132933 Period Museum 5.0/660 Museum
+perfect	0	d19346989	S	Review	d19346989 陋室五月小風景 5.0/637 Museum
+perfect	0	d19405564	F	Review	d19405564 The park J /西門町酒吧/Shisha 5.0/525 Bar
+perfect	0	d19405582	F	Review	d19405582 碳一串燒 5.0/555 Izakaya restaurant
+perfect	0	w5343983	R	Review	w5343983 EWF Vintage 古著店｜高質感古著服飾 5.0/584 Vintage clothing store
+perfect,unconfirmed	0	d12753437	F	Review	d12753437 Veer Jee's Indian Restaurant 維傑 印度餐廳 5.0/14700 North Indian restaurant
+perfect,unconfirmed	0	d1276671	E	Review	d1276671 Taipei Food Tour / Taipei's Origin & Longshan Temple - 5.0/1300 Tourist attraction
+perfect,unconfirmed	0	d13386168	F	Review	d13386168 Chance Cafe & Bar - Chengdu Branch 5.0/3500 Cocktail bar
+perfect,unconfirmed	0	d13386283	E	Review	d13386283 士林瘋狂彈珠台 5.0/2300 Video arcade LocalBusiness
+perfect,unconfirmed	0	d19124509	F	Review	d19124509 Talking bar 5.0/1100 Bistro
+perfect,unconfirmed	0	d19124564	F	Review	d19124564 Hungry Pig’s Cafe & Bar ｜咖啡｜甜點｜調酒 5.0/1000 Cafe
+perfect,unconfirmed	0	d9167601	E	Review	d9167601 碼頭乾杯 遊艇派對 5.0/3100 Boat tour agency
+perfect,unconfirmed	0	w5090626	F	Review	w5090626 Posino Taipei 5.0/8883 Cocktail bar
+perfect,unconfirmed	0	w6142712	F	Review	w6142712 Taiwanese Handmade Fruit Ice Cream 5.0/6780 Ice cream shop
+perfect,unconfirmed	0	w6839949	E	Review	w6839949 Taipei Old Town - Taiwan Introduction Free Walking Tour 5.0/2250
+scope	11	w5034850	S	Review	w5034850 Lengshuikeng Visitor Center 4.4/10386 Visitor center Scenic spot	c24651185 阳明山冷水坑 4.9/27 自然山水	t6956544 Yang Ming Shan Leng Shui Keng 4.4/25 Bodies of Water Parks
+type	0	w3996595	F	Review	w3996595 Witch House 4.8/3281 Live music venue Coffee shop Game	c47879517 Witch House 5.0/57 酒吧/餐酒馆
+type	1	w116514	F	Review	w116514 Dadaocheng Wharf Container Market 4.5/5835 Bazar Food court Pub	c78410027 大稻埕码头货柜市集 4.9/126 夜游观景
+type	11	w1461747	F	Review	w1461747 HANKO 60 如醉如夢 4.8/7975 Pub Bistro	t10399870 Hanko 60 4.6/25 Bars & Clubs
+type	11	w1718158	R	Review	w1718158 Ruyi Sunny Cake Taipei Kaifeng Store 4.6/2797 Chinese bakery Pastry shop	t13833390 Ruyi Tang (Kaifeng) 4.6/10 Specialty & Gift Shops
+type	19	w3371496	F	Review	w3371496 Remember Me Café 4.5/3332 Cafe Coffee store Live music venue	t9884593 Remember Me Cafe 4.5/19
+type	82	w3577527	F	Review	w3577527 Yangming Spring 4.6/1729 Vegetarian restaurant Art museum G	t6547165 Yangming Spring Heart Five Arts Creative Park 4.9/17
+type,alias	19	w2969278	F	Review	w2969278 St. Paul's Bakery Garden Daan Store 4.8/2542 Bakery	t6142893 Saint Paul Patisserie 4.4/10
+type,different	23	w19898	S	Review	w19898 The Red House 4.3/19997 Heritage building Historical landm	t1024907 Ximen Red House - Ximending 3.9/1756 Specialty & Gift Shops	c10524144 西门红楼 4.7/589 历史建筑 夜游观景
+type,different	57	w3837083	R	Review	w3837083 Miramar 4.4/7345 Shopping mall	c10548367 美丽华百乐园 4.7/292 地标观景 夜游观景	t2103185 Miramar Entertainment Park 3.9/290 Department Stores Shopping Malls
+type,different	131	w396870	R	Review	w396870 Taipei 101 Shopping center 4.4/66867 Shopping mall Shopping Architectur	t552573 Taipei 101 4.1/12369 Architectural Buildings Shopping M	c10758289 台北101大楼 4.7/7013 遛娃宝藏地 亲子同乐
+unconfirmed	0	d10187715	F	Review	d10187715 Moon Moon Food Bade Branch 4.9/22000 Taiwanese restaurant
+unconfirmed	0	d1274758	F	Review	d1274758 OriginBAR 源 4.9/4400 Bar
+unconfirmed	0	d13386122	F	Review	d13386122 Moon Moon Food Da’an Park Shop 4.9/25100 Mandarin restaurant
+unconfirmed	0	d13386153	F	Review	d13386153 Book ing Bar Zhongshan 4.9/1900 Cocktail bar
+unconfirmed	0	d13386156	F	Review	d13386156 OriginBAR 初 ｜大安餐酒館 東區酒吧 法式小酒館 茶酒 4.9/2100 Bar
+unconfirmed	0	d13386185	F	Review	d13386185 Secret Kasasagi Coffee Roasters by reservation only 4.9/1300 Cafe
+unconfirmed	0	d13386276	E	Review	d13386276 小彈珠研究所-西門武昌店 4.9/1300 Video arcade LocalBusiness
+unconfirmed	0	d16194374	F	Review	d16194374 ONCE Cafe&Bar - Xining Branch 4.9/5700 Bar
+unconfirmed	0	d18132869	F	Review	d18132869 Chin Hua Jiao Taipei Guangfu South Branch 4.9/18700 Hot pot restaurant
+unconfirmed	0	d19124521	F	Review	d19124521 Nonsense Cafe & Bar - Wuchang Branch 4.9/3600 Bar
+unconfirmed	0	d19346549	F	Review	d19346549 Lujiba-Chengdu Chuan Chuan Hotpot 4.9/10900 Hot pot restaurant
+unconfirmed	0	d19346596	F	Review	d19346596 手工殿麻辣鍋物 條通店 4.9/3100 Hot pot restaurant
+unconfirmed	0	d19659159	F	Review	d19659159 Katsuya Xinyi Branch 4.9/7000 Tonkatsu restaurant
+unconfirmed	0	d20053177	F	Review	d20053177 Wagyu Shabu 4.9/21700 Hot pot restaurant
+unconfirmed	0	d20053459	F	Review	d20053459 南門鯓丼 4.9/1900 Japanese restaurant
+unconfirmed	0	d20891719	F	Review	d20891719 青花驕麻辣鍋 台北南港車站店 4.9/7200 Hot pot restaurant
+unconfirmed	0	d20891851	F	Review	d20891851 UU Chinchilla Cafe 4.9/5500 Animal cafe
+unconfirmed	0	d21117461	F	Review	d21117461 老井極上燒肉 台北信義店 4.9/14600 Bar & grill
+unconfirmed	0	d2229755	F	Review	d2229755 Intention 4.9/15900 Bar
+unconfirmed	0	d2725985	F	Review	d2725985 東北真不同私房菜館 4.9/5100 Restaurant
+unconfirmed	0	d9167599	E	Review	d9167599 候鳥旅遊網 4.9/6300 Sightseeing tour agency
+unconfirmed	0	d9168022	F	Review	d9168022 Bar THY 桃花源 4.9/1600 Cocktail bar
+unconfirmed	0	t12730201	E	Review	t12730201 Yolo Taiwan 4.9/2184 Private Tours Day Trips
+unconfirmed	0	t4289684	E	Review	t4289684 MyTaiwanTour Travel Services 4.9/1057 City Tours Historic Sites
+unconfirmed	0	t8493850	E	Review	t8493850 Like It Formosa 4.9/1350 City Tours Cultural Tours
+unconfirmed	0	w3486667	F	Review	w3486667 Yosu Arima Sushi 4.9/3031 Sushi restaurant Fine dining resta
+unconfirmed	0	w5139360	F	Review	w5139360 紅玥緬因貓藝廊 Red Moon 4.9/5394 Cat cafe
+unconfirmed	0	w6540193	F	Review	w6540193 Veggienius - Taipei Branch 4.9/13712 Vegetarian restaurant Restaurant
+unconfirmed	0	w8625620	F	Review	w8625620 Magma Hotpot Breeze Xinyi Branch 4.9/1784 Hot pot restaurant Mandarin restau
+unconfirmed	0	w8678628	F	Review	w8678628 Wulao Xinyi 4.9/1715 Hot pot restaurant
+unconfirmed	0	w9979796	F	Review	w9979796 豆花森 4.9/1135 Dessert shop

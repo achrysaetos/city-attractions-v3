@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the guides agree · City Atlas</title>
+<style>
+@font-face{font-family:DM;src:url(data:font/ttf;base64,dmsans_font) format('truetype');font-weight:100 1000;font-display:swap}
+@font-face{font-family:News;src:url(data:font/ttf;base64,newsreader_font) format('truetype');font-weight:200 800;font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#182e29;--pine:#114e40;--quiet:#51645e;--green:#0c7258;--mint:#a0cfba;--bar:#d8d7ce;--line:#d7d9ce;--paper:#f8f7f1;--terra:#a13f28;--snow:#fffefa;--lemon:#e6ea93;--gold:#e0b968;--lilac:#d5cbec}
+body{padding:0;margin:0 auto;background:var(--paper);color:var(--ink);font:15px/1.54 DM,ui-sans-serif,"Noto Sans CJK SC","PingFang SC","Yu Gothic",Arial,sans-serif;-webkit-tap-highlight-color:transparent;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit;accent-color:var(--green);background:var(--snow);border:1px solid #c8cec7;min-height:40px;border-radius:7px;padding:8px 12px;max-width:100%}
+button,summary,select{cursor:pointer}button:hover,select:hover,input:hover{border-color:var(--green)}
+a{color:var(--pine);text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:#91b6a8}
+a:hover{color:#b44529;text-decoration-color:currentColor}
+:focus-visible{outline:3px solid #e1aa41;outline-offset:3px}
+h1,h2,h3,b,p{margin:0}h1,h2,.num{font-family:News,Georgia,serif;font-weight:510;letter-spacing:-.038em;line-height:1.03}
+h1{font-size:clamp(40px,4.8vw,69px);max-width:730px}h2{font-size:clamp(30px,3vw,43px)}h3{font-size:16px;line-height:1.35}
+small,.quiet{color:var(--quiet);font-size:13px}b,strong{font-weight:680}
+.wrap{max-width:1230px;margin:0 auto;padding-inline:clamp(16px,4vw,54px)}
+header{background:var(--ink);color:var(--snow)}header a{color:var(--snow);text-decoration-color:#7f9a8d}header a:hover{color:var(--lemon)}
+.mast,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.mast{padding-block:20px;border-bottom:1px solid #3a5148;line-height:1}
+.logo{display:flex;align-items:center;gap:11px;text-transform:uppercase;font-weight:745;font-size:13px;letter-spacing:.16em}
+.mast nav{display:flex;gap:23px;font-size:13px}
+.logo svg{color:var(--lemon);flex:none}
+.hero{display:grid;gap:36px;grid-template-columns:1.55fr 1fr;padding-block:clamp(31px,3.3vw,52px);align-items:center}
+.hero p{color:#cedbd5;font-size:16px;line-height:1.59;max-width:615px;margin-top:12px}
+.cap,.eyebrow,.label,.tag{font-weight:730;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.cap{color:#c7d9d0;margin:0 0 11px}.eyebrow{color:var(--terra);margin-bottom:10px}.label{color:var(--quiet);display:block;margin:0 0 5px}
+.hero aside{border-left:1px solid #476155;padding-left:clamp(20px,3vw,46px)}
+.hero .num{color:var(--lemon);font-size:clamp(48px,6vw,77px)}.hero aside .sub{font-size:17px;line-height:1.4;color:#f6f5e9;max-width:340px}
+.hero aside .caption{font-size:13px;color:#bacdc2;margin-top:14px}
+section{margin-top:38px}section+section{margin-top:49px}
+.topicbar,.switch,.filters,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.topicbar{border-bottom:1px solid var(--line);padding-block:17px;gap:5px}
+.topicbar button,.switch button{font-size:14px;line-height:1.2;font-weight:620;padding-inline:15px}
+.topicbar button{border-radius:40px;border-color:transparent;background:transparent}
+.topicbar button:hover{background:#edefe6}
+.topicbar button.on,.switch .on{background:var(--pine);border-color:var(--pine);color:white}
+.panel{margin-top:19px;border:1px solid var(--line);background:var(--snow);border-radius:14px;overflow:hidden}
+.captionrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:13px;color:var(--quiet);font-size:14px}
+.note{color:var(--quiet);font-size:14px;line-height:1.65;max-width:80ch}
+.tiletop{font-size:14px;padding:18px 20px;border-bottom:1px solid var(--line);background:#f3f3eb}
+.tiletop b{font-weight:690}
+.numb{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line)}
+.numb>div{background:var(--snow);padding:17px 21px}
+.numb .num{font-size:38px;color:var(--pine);margin:4px 0}
+.swatch{width:11px;height:11px;border-radius:3px;background:var(--bar);display:inline-block;margin-right:5px}
+#cols,.entry{display:grid;align-items:center;grid-template-columns:1.3fr .65fr 2fr .9fr .88fr .83fr .81fr;gap:14px;padding-inline:21px}
+#cols{padding-block:11px;background:#f2f3ee;font-size:12px;font-weight:680;color:var(--quiet);line-height:1.32}
+#cols span:nth-child(n+2),.entry span:nth-child(n+2){text-align:right}
+#cols span:nth-child(3){text-align:left}
+.entry{display:grid;width:100%;min-height:55px;font-size:16px;font-weight:550;text-align:left;border:none;border-radius:0;border-bottom:1px solid #e6e8df}
+.entry>span:first-child{font-weight:680}
+.entry:hover{background:#f3f6ec}.entry.active{background:#e8f1e9;box-shadow:inset 4px 0 var(--green)}
+.entry .topn{font-weight:720;color:var(--green)}.total{font-weight:760;border-bottom:none}
+.bar{display:flex;overflow:hidden;width:100%;height:14px;border-radius:4px;background:var(--bar)}
+.bar i{display:block;height:100%;transition:width .2s}
+.legend{font-size:13px;gap:10px 17px;line-height:1.26;color:var(--quiet);padding:15px 21px}
+.captionrow strong{color:var(--ink)}
+#why{background:#fbf8ed;margin-top:20px;border-left:3px solid var(--gold);padding:15px 19px;font-size:14px;line-height:1.65}
+#why b{color:#743824}
+.subhead{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+#places{scroll-margin:12px}
+.filters{gap:9px;margin:20px auto 12px;align-items:end}.filters label{flex:1 1 142px}.filters label:nth-child(3){flex:1 1 175px}.filters label:first-child{flex:1 1 124px}.filters label.search{flex:1.7 1 199px}
+.filters select,.filters input{width:100%;height:44px;font-size:14px}
+#reset,#csv{height:44px;font-size:14px}
+#csv{background:var(--pine);color:white;border-color:var(--pine);font-weight:640}
+#csv:disabled{background:#77857d}
+#showing{padding:7px 0 13px;color:var(--quiet);font-size:14px}
+#showing strong{color:var(--ink)}
+article{background:var(--snow);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;overflow:hidden}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+article summary{display:grid;align-items:center;grid-template-columns:1.74fr 1fr .72fr auto;gap:20px;padding:18px 21px}
+article summary:hover{background:#f9fbf4}
+.name{font-size:19px;letter-spacing:-.018em;font-weight:670;line-height:1.31;margin-bottom:4px}
+summary .quiet{display:block;line-height:1.46}
+article summary .tag{text-transform:none;letter-spacing:0;font-size:12px;font-weight:675;padding:4px 8px;background:#eceee7;color:#425851;border-radius:4px;display:inline-block;margin-bottom:5px;line-height:1.35}
+article summary .yes{background:#dcefe4;color:#14533f}article summary .editor{background:#fae4d1;color:#843a22}
+article summary .plus{font-size:24px;color:var(--green);line-height:1;transition:transform .15s}
+article details[open] .plus{transform:rotate(45deg)}
+article .story{padding:0 21px 21px;display:grid;grid-template-columns:1fr 1fr;gap:27px}
+article .story p{margin:9px 0}.story a{overflow-wrap:anywhere}.story small{font-size:13px}.story .reason{border-left:3px solid #dda058;padding-left:12px}
+.sources{font-size:14px;border-top:1px solid var(--line);padding-top:13px}
+.sources li+li,.sources details{margin-top:9px}.sources ul{list-style:none;padding:0;margin:10px auto 0}
+.sources summary{display:block;font-size:14px;font-weight:650;color:var(--green);padding:4px 0}.sources summary:before{content:"+  "}.sources [open] summary:before{content:"−  "}
+.subtitle{font-weight:670;margin:8px 0 4px}.inlink{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:14px;margin-top:12px}.txt{min-width:0;overflow-wrap:anywhere}
+#list{min-height:130px}#empty{font-weight:550;padding:32px;background:#edf1eb;border-radius:10px}
+#pages{padding:10px 0;display:flex;align-items:center;gap:15px;justify-content:center}
+#pages button:disabled{opacity:.5;cursor:default}
+#method{border-top:1px solid var(--line);padding-top:28px}#method .two{display:grid;grid-template-columns:1fr 1fr;gap:21px 43px;margin:22px 0}
+#method .two p{color:#334c44;font-size:14px;margin-top:6px;max-width:68ch}
+.folds{border-top:1px solid var(--line);margin-top:18px}.folds details{padding:14px 0;border-bottom:1px solid var(--line)}
+.folds summary{font-weight:690;display:flex;gap:9px;align-items:center;justify-content:space-between}.folds summary::before{content:'+';color:var(--terra);font-size:18px}
+.folds [open]>summary::before{content:'−'}.folds summary span:first-child{flex:1}
+.folds p{max-width:90ch;margin:9px 0;font-size:14px;overflow-wrap:anywhere}
+footer{margin:44px auto 22px;border-top:1px solid var(--line);padding:20px 0;font-size:13px;color:var(--quiet)}
+footer pre{white-space:pre-wrap;font-size:11px}
+.sr{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:825px){
+ #cols,.entry{grid-template-columns:1.45fr .7fr 1.45fr .92fr .86fr .85fr .83fr;gap:8px;padding-inline:14px}
+ .hero{gap:20px} .hero .sub{font-size:15px}
+ #cols{font-size:11px}.entry{font-size:14px}
+ article summary{grid-template-columns:1.36fr .98fr .86fr auto;gap:11px}
+ .filters .search{order:1}.filters button{order:2}
+}
+@media(max-width:680px){
+ .mast{padding:14px 0}.mast nav{gap:12px}.mast nav a:first-child{display:none}
+ .hero{display:block;padding-block:29px 25px}.hero p{font-size:15px;margin-top:8px}
+ .hero aside{border-left:0;border-top:1px solid #476155;margin-top:20px;padding:16px 0 0;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:0 14px}
+ .hero aside .num{grid-row:span 2}.hero aside .sub{font-size:15px}
+ .hero aside .caption{margin-top:5px;font-size:12px}.logo{font-size:11px}
+ .topicbar button,.switch button{font-size:13px;padding-inline:10px}
+ .topicbar{padding-block:10px;gap:2px}.topicbar button{min-height:37px}
+ section,section+section{margin-top:29px}.subhead h2{margin-bottom:2px}
+ .tiletop{padding:13px}.panel{margin-top:14px}#why{padding:12px}
+ .numb>div{padding:12px}.numb .num{font-size:29px}.numb span{line-height:1.32;display:block;font-size:12px}
+ .numb .label{font-size:10px}
+ #cols,.entry{grid-template-columns:1.54fr .7fr .88fr .9fr .87fr .87fr;gap:6px;padding-inline:11px}
+ #cols{font-size:10.5px}#cols span:nth-child(3){display:none}.entry{font-size:13px;padding-block:12px;line-height:1.3}
+ .entry .bar{grid-row:2;grid-column:1/-1;height:7px}
+ .legend{font-size:12px;padding:13px;gap:8px 12px}
+ .filters label,.filters label:first-child,.filters label:nth-child(3){flex:1 1 45%;min-width:0}
+ .filters label.search{flex:2 1 60%;min-width:0}
+ .filters input,.filters select{padding-inline:7px;font-size:14px}
+ .filters{margin-top:16px}.name{font-size:18px}
+ article summary{grid-template-columns:1.1fr 1fr auto;padding:15px 14px;gap:9px}
+ article summary>div:first-child{grid-column:1/3}
+ article summary>div:nth-child(2){grid-column:1}article summary .plus{grid-column:3;grid-row:1/3}
+ article summary>div:nth-child(3){grid-column:2}
+ article .story{grid-template-columns:1fr;padding:0 14px 18px;gap:15px;font-size:14px}
+ #method .two{grid-template-columns:1fr;gap:18px}.folds summary{flex-wrap:wrap;gap:7px}
+ .folds summary span:last-child{font-size:12px}
+}
+@media(max-width:370px){#cols,.entry{padding-inline:7px;gap:4px}.entry{font-size:12px}#cols{font-size:10px}.topicbar button{padding-inline:7px}.switch{gap:3px}.switch button{padding-inline:7px}.logo{font-size:10px}.numb>div{padding:9px}.hero .num{font-size:42px}.mast nav{font-size:12px}}
+@media print{header{background:#fff;color:var(--ink)}header *{color:var(--ink)!important}header nav,button:not(.entry),.filters,.topicbar,#pages{display:none}article{break-inside:avoid}.entry,.bar,.swatch{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{background:white}.hero{padding-block:10px}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+ <div class="mast">
+ <div class="logo"><svg width="33" height="26" viewBox="0 0 33 26" fill="none" aria-hidden="true"><path d="M1.5 5 11.5 1.5l10 4 10-4V21l-10 3.5-10-4-10 4zM11.5 1.5v19m10-15v19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"/><circle cx="16.5" cy="13.2" r="2.5" fill="currentColor"/></svg>City Atlas</div>
+ <nav><a href="#compare">Cities</a><a href="#places">Places</a><a href="#method">Method</a></nav></div>
+ <div class="hero"><div><div class="cap" id="subtitle"></div>
+ <h1>Where the guides agree</h1>
+ <p id="intro"></p></div>
+ <aside><div class="num" id="percent"></div><div class="sub" id="finding"></div><div class="caption" id="revision"></div></aside></div>
+</div></header>
+<main class="wrap">
+ <div class="topicbar" id="topics" aria-label="Category"></div>
+ <section id="compare">
+ <div class="eyebrow" id="kicker">The comparison</div>
+ <div class="subhead"><h2 id="section"></h2><div class="switch" id="tabs" aria-label="Comparison view"></div></div>
+ <div class="captionrow" id="intro2"></div>
+ <div class="panel">
+  <div class="numb" id="metric"></div>
+  <div id="cols" aria-hidden="true"></div><div id="matrix"></div>
+  <div id="legend" class="legend"></div>
+ </div>
+ <p id="why"></p>
+ </section>
+ <section id="places">
+ <div class="eyebrow">Read the decisions</div>
+ <div class="subhead"><h2 id="spot">The places</h2><button id="csv">Export results ↓</button></div>
+ <div class="filters">
+ <label><span class="label">City</span><select id="city"></select></label>
+ <label><span class="label">Category</span><select id="group"></select></label>
+ <label><span class="label">On the list</span><select id="kind"></select></label>
+ <label><span class="label">Guide support</span><select id="support"></select></label>
+ <label class="search"><span class="label">Find a place</span><input type="search" id="q" placeholder="Name or district…" autocomplete="off"></label>
+ <button id="reset">Reset</button>
+ </div>
+ <div role="status" aria-live="polite" id="showing"></div>
+ <div id="list"></div><div id="pages"></div>
+ </section>
+ <section id="method">
+ <div class="eyebrow">What the numbers mean</div><h2>How the two searches met</h2>
+ <div class="two">
+ <div><h3>1 &nbsp; Pick a visit worth making</h3><p>Each original pick had to pass a category-specific test for rating and audience, have a usable location and give a concrete reason to go. These shortlists included editorial judgment and earlier research. The starting data and some readers had prior knowledge of the cities.</p></div>
+ <div><h3>2 &nbsp; Lock the reading lists</h3><p>We recorded named stops from substantial articles about walking areas, sights, food and drink, shops and experiences. Each guide had to yield at least three named stops. Some long and regional guides were sampled. A separate source register was saved before comparing each city. Single-venue pages and background sources were kept apart.</p></div>
+ <div><h3>3 &nbsp; Match the exact visit</h3><p>A general street reference, a tower’s address or the name of another branch is insufficient. We checked aliases, scripts, addresses and the scope of the experience. A second search of the same articles for the original picks found additional recommendations in the text. Those matches involved a targeted search, so the original comparison shows the two counts separately.</p></div>
+ <div><h3>4 &nbsp; Reopen the strongest omissions</h3><p>Multiple publishers, new locations, weak coverage and evidence of a wrong branch or closure prompted closer checks. We also drew up to ten unresolved, single-mention names per category per city using a fixed reproducible order. These spot checks can uncover mistakes. They cannot measure how much of a city was missed.</p></div>
+ <div><h3>When a guide changed a decision</h3><p>A discovery was outside the fixed candidate pool. The guide-led filter includes those discoveries and places that guide research alone brought back for review. A reconsideration was already there. A joint reconsideration also had a separate challenge from another reviewer. Independent checks include additional evidence outside this guide comparison. Any removal concerns the original list, even if the guide sample never mentioned it.</p></div>
+ <div><h3>What counts as agreement</h3><p>At least one counted guide recommends the same visit. We group related publications into editorial families where identified. Articles can borrow from one another. Older, local, institutional and commercial guides can each miss a closure or echo a trend. Agreement is a signal of coverage. It gives no bonus to a review score.</p></div>
+ <div><h3>What a missing match means</h3><p>“Atlas only” means we found no qualifying match in this set. A local recommendation, spelling variant or passage could still have been missed. “Guide leads” shows unselected examples, including matched Area records, cases linked to multiple publisher families and selected unresolved names. Some are parts of walks or refer to larger regions. The count measures records, and several can describe one trip.</p></div>
+ <div><h3>Reading the ratings</h3><p>The star figure and count come from the same leading listing. The combined rating weights distinct platforms by the square root of their counts. Figures are snapshots and some public counts are rounded. Two additions in Singapore use a separately labelled Google rating panel on a guide site. The editorial recommendation and the score can share a host.</p></div>
+ </div>
+ <h3>Inside the reading lists</h3><p class="note">Expand each city to see the publisher mix and how much the result relies on the most prolific sources. Dates use first publication when available and an update otherwise.</p>
+ <div class="folds" id="pubs"></div>
+ </section>
+ <footer><div class="row"><span id="date"></span><a href="#top">Back to top ↑</a></div>
+ <p>Filters and downloads work offline. Article, rating and map links need internet access.</p>
+ <details><summary>Font licences</summary><pre>dmsans_lic</pre><pre>newsreader_lic</pre></details></footer>
+</main>
+<script id="data" type="application/json">DATASET</script>
+<script>
+'use strict';
+const DATA=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), fmt=x=>Number(x).toLocaleString('en-US'), rate=(x,n)=>n?Math.round(100*x/n)+'%':'—';
+const {places:P,labels:G,src:S,cities:C}=DATA,keys=Object.keys(C),langs={en:'English',fr:'French',ja:'Japanese',ko:'Korean','zh-Hans':'Simplified Chinese','zh-Hant':'Traditional Chinese','zh':'Chinese'};
+const clean=s=>String(s||'').toLowerCase().normalize('NFKD').replace(/\p{M}|\p{P}|\s/gu,'');
+const options=(id,x)=>{$(id).innerHTML=Object.entries(x).map(([k,label])=>`<option value="${esc(k)}">${esc(label)}</option>`).join('')};
+const button=(id,k,label,selected)=>`<button data-${id}="${esc(k)}" aria-pressed="${k===selected}" class="${k===selected?'on':''}">${esc(label)}</button>`;
+const selectC={'*':'All cities',...Object.fromEntries(keys.map(c=>[c,C[c].name]))},selectG={'*':'All five',...G},tabs={revised:'Revised list',old:'Original list',delta:'Changes'};
+const filterK={now:'Revised list',yes:'Both searches',no:'Atlas only',old:'Original list',extra:'Found in text',delta:'All changes',plus:'Added',led:'Guide-led additions',new:'Guide discovery',back:'Reconsidered',check:'Independent check',minus:'Removed',leads:'Guide leads'};
+const filterS={'*':'Any',one:'One family',many:'2+ families',x3:'3+ families',recent:'2024–26 source',other:'Beyond top two',zero:'None found'};
+const h=x=>x.h.length>0,extra=x=>x.b&&x.orig.length&&!x.hh.length,add=x=>!x.b&&x.z,drop=x=>x.b&&!x.z,venue=x=>x.z||x.b,change=x=>add(x)||drop(x),cand=x=>!venue(x),back=x=>/reconsideration/.test(x.d),fresh=x=>x.d==='Guide discovery',joint=x=>x.d==='Joint reconsideration',solo=x=>x.d==='Independent check',recent=x=>x.h.some(i=>S[x.c][i].ageClass==='2024–26'),other=x=>x.f.some(f=>!C[x.c].top.includes(f));
+const cnt=(xs,fn)=>xs.filter(fn).length;
+const summary=xs=>{const a=xs.filter(x=>x.b),b=xs.filter(x=>x.z);return{n:b.length,q:cnt(b,h),solo:cnt(b,x=>!h(x)),pair:cnt(b,x=>x.f.length>=2),recent:cnt(b,recent),other:cnt(b,other),o:a.length,reg:cnt(a,x=>x.hh.length),addtext:cnt(a,extra),hit:cnt(a,x=>x.orig.length>0),re:cnt(xs,back),new:cnt(xs,fresh),ind:cnt(xs,solo),joint:cnt(xs,joint),add:cnt(xs,add),sub:cnt(xs,drop)}};
+let tab='revised',page=0,shown=[],N=20;
+for(const x of P)x.search=clean([x.k,x.n,x.l,x.a,x.y,x.r,x.j.join(' '),...x.f].join(' '));
+const serial=(city,all=0)=>P.filter(x=>(!city||city==='*'||city===x.c)&&(all||$('group').value==='*'||$('group').value===x.g));
+function main(){
+ const all=summary(P),n=keys.reduce((a,c)=>a+C[c].n,0),count=keys.length;
+ $('subtitle').textContent=`${count} cities ${count<9?'reviewed so far · interim results':'· five categories'}`;
+ $('intro').innerHTML=`We checked <b>${fmt(n)} city guides and lists</b> against the original picks. Explore what they confirmed, what they missed and which recommendations changed the atlas.`;
+ $('percent').textContent=rate(all.q,all.n);$('finding').innerHTML=`<b>${fmt(all.q)} of ${fmt(all.n)}</b> revised picks have a direct guide match.`;
+ $('revision').textContent=`${fmt(all.solo)} atlas only · ${fmt(all.add)} added · ${fmt(all.sub)} removed`;
+ $('date').textContent='City Atlas   /   Evidence review   ·   '+DATA.version;
+ options('city',selectC);options('group',selectG);options('kind',filterK);options('support',filterS);
+ $('pubs').innerHTML=keys.map(c=>{let r=C[c],s=summary(serial(c,true)),top=r.top.reduce((a,n)=>a+r.pub[n],0);
+ let list=(obj,dict={})=>Object.entries(obj).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([k,v])=>esc(dict[k]||k)+' '+fmt(v)).join(' · ');
+ return `<details><summary><span>${r.name}</span><span>${fmt(r.n)} guides · ${Object.keys(r.pub).length} families</span></summary><p>${fmt(r.mentions)} recorded recommendations. We spot-checked ${r.sample} less prominent names. The two largest publishers by article count supplied ${rate(top,r.n)} of this sample. Leaving out ${r.top.map(esc).join(' and ')}, <b>${fmt(s.other)} of ${fmt(s.n)}</b> revised picks still have a match, compared with ${fmt(s.q)} across the full set. ${fmt(s.recent)} have a source dated 2024–26.</p><p><b>Guide type</b> &nbsp; ${list(r.roles)}</p><p><b>Language</b> &nbsp; ${list(r.lang,langs)}</p><p><b>Publication year</b> &nbsp; ${list(r.vintage)}</p><p><b>Publisher families</b> &nbsp; ${list(r.pub)}</p></details>`}).join('');
+ draw();
+}
+function bars(nums,n,cols){return `<span class="bar" aria-hidden="true">${nums.map((v,i)=>`<i style="width:${n?100*v/n:0}%;background:var(--${cols[i]})"></i>`).join('')}</span>`}
+function draw(){
+ const g=$('group').value,orig=tab==='old',d=tab==='delta',s=summary(serial('*')),grp=g==='*'?'All categories':G[g],updated=$('city').value;
+ $('topics').innerHTML=Object.entries(selectG).map(([k,v])=>button('topic',k,k==='*'?'All categories':v,g)).join('');
+ $('tabs').innerHTML=Object.entries(tabs).map(([k,v])=>button('mode',k,v,tab)).join('');
+ $('section').textContent=grp;
+ $('kicker').textContent=d?'Reasons for adding and removing places':orig?'Before the guide review':'Evidence for the revised picks';
+ $('intro2').textContent=(d?'Every addition cleared the same ratings and visitor tests. Select a city for the reasons.':orig?'The original picks stay fixed. “In text” adds confirmed recommendations that the first list of names missed.':'All picks passed a rating and review-count test. Select a city below to inspect the evidence.');
+ const nums=d?[[s.new,'New to the pool','Discovered through guides'],[s.re,'Reconsidered','Already in the pool'],[s.ind,'Separate checks','Other additions']]:orig?[[s.o,'Original picks','Before comparison'],[s.hit,'With a guide',`${fmt(s.reg)} listed + ${fmt(s.addtext)} in the text`],[s.o-s.hit,'Atlas only','No direct match']]:[[s.q,'Both',rate(s.q,s.n)+' of the list'],[s.solo,'Atlas only','No direct match'],[0,'Guides alone','Admitted without ratings']];
+ $('metric').innerHTML=nums.map(([n,t,z])=>`<div><span class="label">${t}</span><div class="num">${fmt(n)}</div><span class="quiet">${z}</span></div>`).join('');
+ const cs=d?['green','mint','gold']:orig?['green','gold','bar']:['green','mint','bar'],words=d?['New to the pool','Reconsidered','Separate checks']:orig?['Named in the register','Extra matches in text','Atlas only']:['2+ publisher families','One family','Atlas only'];
+ const labels=d?['City','Added','Sources of additions','New','Back','Other','Cut']:orig?['City','Picks','Overlap','Listed','In text','Both','Only']:['City','Picks','Guide support','Both','Only','2+','Share'];
+ $('cols').innerHTML=labels.map(w=>`<span>${w}</span>`).join('');
+ $('legend').innerHTML=words.map((t,i)=>`<span><i class="swatch" style="background:var(--${cs[i]})"></i>${t}</span>`).join('')+(d?'':orig?'<span>Only = atlas only</span>':'<span>Share = both ÷ picks</span>');
+ $('matrix').innerHTML=[...keys,'*'].map(c=>{
+  const z=summary(serial(c)),name=c==='*'?'Total':C[c].name;
+  const val=d?[z.add,z.new,z.re,z.ind,z.sub]:orig?[z.o,z.reg,z.addtext,z.hit,z.o-z.hit]:[z.n,z.q,z.solo,z.pair,rate(z.q,z.n)];
+  const pieces=d?[z.new,z.re,z.ind]:orig?[z.reg,z.addtext,z.o-z.hit]:[z.pair,z.q-z.pair,z.solo];
+  let aria=labels.filter((x,i)=>i!==0&&i!==2).map((l,i)=>l+' '+val[i]).join(', ');
+  return `<button class="entry ${c===updated?'active':''} ${c==='*'?'total':''}" data-city="${c}" aria-label="${name}. ${aria}. Explore places." aria-pressed="${c===updated}"><span>${name}</span><span>${fmt(val[0])}</span>${bars(pieces,val[0],cs)}${val.slice(1).map((v,i)=>`<span class="${(i===0&&!orig||i===2&&orig)?'topn':''}">${typeof v==='number'?fmt(v):v}</span>`).join('')}</button>`;
+ }).join('');
+ $('why').innerHTML=d?`<b>${fmt(s.add)} added, ${fmt(s.sub)} removed.</b> “Back” includes ${fmt(s.joint)} flagged by both a guide and another reviewer. “Other” covers separate checks. The counts describe what led to a change. An added place can also have a guide match.`:orig?`<b>${fmt(s.hit)} of ${fmt(s.o)} original picks had a direct guide recommendation.</b> The second search contributed ${fmt(s.addtext)} by checking the original picks against the articles’ full text. This is a targeted recheck. The headline above always shows all revised picks.`:`<b>${fmt(s.pair)} of ${fmt(s.n)} picks have two or more publisher families.</b> Excluding each city’s two most prolific families leaves ${fmt(s.other)} direct matches. The searches can share sources, and some publications repeat one another. Read the percentages as coverage. They tell us little about your personal odds of enjoying a visit.`;
+ resetPage();
+}
+
+const byK={now:x=>x.z,yes:x=>x.z&&h(x),no:x=>x.z&&!h(x),old:x=>x.b,extra,delta:change,plus:add,led:x=>fresh(x)||back(x)&&!joint(x),new:fresh,back,check:solo,minus:drop,leads:cand};
+const byS={'*':x=>true,one:x=>x.f.length===1,many:x=>x.f.length>=2,x3:x=>x.f.length>=3,recent,other,zero:x=>!h(x)};
+const deltaOrder=['Guide discovery','Guide reconsideration','Joint reconsideration','Independent check','Removed'];
+const curr=x=>x.b&&['old','extra'].includes($('kind').value)?x.o:x.i||x.o;
+function resetPage(){
+ page=0;
+ const k=$('kind').value,s=$('support').value,q=clean($('q').value),c=$('city').value;
+ let a=serial(c).filter(x=>!!byK[k](x)&&byS[s](x)&&x.search.includes(q));
+ a.sort((a,b)=>(k==='leads'?b.f.length-a.f.length:k==='delta'?deltaOrder.indexOf(a.d)-deltaOrder.indexOf(b.d):0)||keys.indexOf(a.c)-keys.indexOf(b.c)||curr(a)-curr(b)||a.n.localeCompare(b.n));
+ shown=a;$('spot').textContent=selectC[c]+' · '+selectG[$('group').value];
+ list();
+}
+const link=(u,txt)=>/^https?:\/\//i.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(txt)} ↗</a>`:'';
+function source(x,k){
+ const a=S[x.c][k],d=a.published||a.modified;
+ return `<li>${link(a.url,a.title)}<small class="quiet">${esc(a.publisher)}${a.family===a.publisher?'':' · '+esc(a.family)} · ${esc(langs[a.language]||a.language)} · ${esc(d?d+(a.published?'':' update'):'Undated')} · ${esc(a.role)}</small>${x.add[k]?`<small class="quiet">Found in the text. ${esc(x.add[k])}</small>`:''}</li>`;
+}
+function details(x){
+ const ids=[...x.h].sort((i,j)=>{let v=S[x.c];return (v[j].published||v[j].modified).localeCompare(v[i].published||v[i].modified)||v[i].publisher.localeCompare(v[j].publisher)});
+ const sourced=ids.length?`<ul>${ids.slice(0,3).map(id=>source(x,id)).join('')}</ul>${ids.length>3?`<details><summary>${ids.length-3} more ${ids.length===4?'article':'articles'}</summary><ul>${ids.slice(3).map(id=>source(x,id)).join('')}</ul></details>`:''}`:`<p>No direct recommendation was confirmed for this visit in the guide sample.${x.j.length?' Related names in the articles include '+esc(x.j.join(', '))+'.':''}</p>`;
+ return `<div class="story">
+ <div class="txt">${x.r?`<p class="reason">${esc(x.r)}</p>`:''}
+ ${x.y?`<p>${esc(x.y)}</p>`:''}
+ ${Object.entries(x.scope||{}).map(([i,why])=>`<p><b>Excluded mention</b> · <a href="${esc(S[x.c][i].url)}" target="_blank" rel="noopener noreferrer">${esc(S[x.c][i].publisher)}</a> · ${esc(why)}</p>`).join('')}
+ ${x.t?`<p class="quiet">${Number(x.t).toFixed(Math.abs(10*x.t-Math.round(x.t*10))<1e-8?1:2)} out of 5 from ${esc(x.v)} · ${esc(x.w)}<br>Combined rating ${Number(x.q).toFixed(3)}${x.e?' · '+esc(x.e)+' path':''}</p>`:''}
+ ${venue(x)?`<p class="quiet">${[x.b?'Original #'+x.o:'',x.z?'Revised #'+x.i:'',x.p].filter(Boolean).join(' · ')}</p>`:''}
+ <div class="inlink">${[link(x.u,'Rating source'),link(x.s,'Visitor information'),link(x.m,'Map')].join('')}</div>
+ </div><div class="sources txt"><b>${ids.length?`${ids.length} ${ids.length===1?'guide':'guides'} · ${x.f.length} ${x.f.length===1?'publisher family':'publisher families'}`:'Guide check'}</b>${sourced}</div></div>`;
+}
+function card(x,i){
+ const state=cand(x)||change(x)?x.d:h(x)?'Both searches':'Atlas only';
+ let fam=x.f.length,tag=(!x.z&&x.b||add(x))?'editor':x.z&&fam?'yes':'';
+ const code=extra(x)?'Found in article text':fam?fam+(fam>1?' publisher families':' publisher family'):'No direct guide match';
+ return `<article><details data-index="${i}"><summary>
+ <div class="txt"><div class="name">${esc(x.n)}</div><span class="quiet">${[C[x.c].name,G[x.g],x.a].filter(Boolean).map(esc).join(' · ')}</span>${x.l&&x.l!==x.n?`<span class="quiet">${esc(x.l)}</span>`:''}</div>
+ <div class="txt"><span class="tag ${tag}">${esc(state)}</span><span class="quiet">${code}</span></div>
+ <div>${x.t?`<b>${Number(x.t).toFixed(Math.abs(10*x.t-Math.round(x.t*10))<1e-8?1:2)} ★</b><span class="quiet">${esc(x.v)} ratings</span>`:'<span class="quiet">Unresolved listing</span>'}</div>
+ <span class="plus" aria-hidden="true">+</span></summary></details></article>`;
+}
+function list(){
+ const total=shown.length,n=Math.ceil(total/N),a=page*N,k=$('kind').value;
+ $('csv').disabled=total===0;
+ $('showing').innerHTML=`<strong>${fmt(total)} ${total===1?'result':'results'}</strong> · ${esc(filterK[k])}${n>1?' · Showing '+fmt(a+1)+'–'+fmt(Math.min(a+N,total)):''}${k==='leads'?' · Selected examples outside the revised list. Several records can describe one trip.':''}`;
+ $('list').innerHTML=shown.slice(a,a+N).map((x,i)=>card(x,a+i)).join('')||'<div id="empty">No places match this combination. Clear a filter or try another name.</div>';
+ $('list').querySelectorAll('details').forEach(el=>el.ontoggle=()=>{if(el.open&&!el.querySelector('.story'))el.insertAdjacentHTML('beforeend',details(shown[Number(el.dataset.index)]))});
+ $('pages').innerHTML=n>1?`<button data-step="-1" ${page===0?'disabled':''}>Previous</button><span>${page+1} of ${n}</span><button data-step="1" ${page===n-1?'disabled':''}>Next</button>`:'';
+}
+function setTab(t){
+ tab=t;$('kind').value={revised:'now',old:'old',delta:'delta'}[t];$('support').value='*';$('q').value='';draw()
+}
+$('topics').onclick=e=>{if(e.target.dataset.topic){$('group').value=e.target.dataset.topic;draw()}};
+$('tabs').onclick=e=>{if(e.target.dataset.mode)setTab(e.target.dataset.mode)};
+$('matrix').onclick=e=>{
+ const target=e.target.closest('[data-city]');if(!target)return;
+ $('city').value=target.dataset.city;setTab(tab);$('places').scrollIntoView()
+};
+for(const id of ['group','city'])$(id).onchange=draw;
+$('kind').onchange=()=>{
+ const k=$('kind').value;
+ tab=['old','extra'].includes(k)?'old':['delta','plus','minus','led','new','back','check'].includes(k)?'delta':'revised';draw();
+};
+$('support').onchange=resetPage;$('q').oninput=resetPage;
+$('reset').onclick=()=>{$('group').value='*';$('city').value='*';setTab('revised')};
+$('pages').onclick=e=>{if(e.target.dataset.step){page+=Number(e.target.dataset.step);list();$('places').scrollIntoView()}};
+$('csv').onclick=()=>{
+ const field=v=>{let s=String(v??'').replace(/[\n\r]+/g,' ');return '"'+(/^\s*[=+\-@]/.test(s)?"'":'')+s.replaceAll('"','""')+'"'};
+ const a=[['City','Record','Category','Place','Local name','District','Original rank','Revised rank','Decision','Decision reason','Reason to go','Original list of guide names','Additional match in text','Publisher families','Guide articles','Lead stars','Lead count','Combined rating','Source','Rating page','Visit','Map','Families','Guide URLs']];
+ for(const x of shown)a.push([C[x.c].name,x.c+'-'+x.k,G[x.g],x.n,x.l,x.a,x.o||'',x.i||'',x.d,x.r,x.y,x.b?(x.hh.length?'Yes':'No'):'',extra(x)?'Yes':'',x.f.length,x.h.length,x.t,x.v,x.q,x.w,x.u,x.s,x.m,x.f.join(' | '),x.h.map(i=>S[x.c][i].url).join(' | ')]);
+ const blob=new Blob(['\ufeff'+a.map(row=>row.map(field).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8;'}),u=URL.createObjectURL(blob),t=document.createElement('a');
+ t.href=u;t.download='Guide-overlap-'+[$('city').value,$('group').value,$('kind').value].map(s=>s==='*'?'all':s).join('-')+'.csv';t.click();setTimeout(()=>URL.revokeObjectURL(u),2000)
+};
+main();
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+A8,15,141,181 =c10523549
+A9,21,22,25,169,203,205,219 =c10524169 Wangfujing for shopping and walking. Treat defunct night or snack markets separately.
+A41,56,108,149,204 !c10524169 Historical market descriptions are not current recommendations for the main street.
+A10,160 =c22879290
+A12,52,153,207,227,305 =t324160
+A14 =w7190260
+A16,40,179,252,279 =t4429996
+A17,19 =t4430000
+A18 =t4467218 The alley, without assurances about individual businesses.
+A20,307 =t548083
+A23,32 =c15131522
+A24 =t4479571
+A26 - Beiluoguxiang is north of the road and distinct from Nanluoguxiang.
+A29 =t546265
+A30,182,196,254 $ Eight hutongs as a district.
+A33 =t10667453
+A38,129,202,222 =c10524273
+A83 *18
+A86,212 =t4467215
+A92 *12 The two lakes of the Shichahai walk.
+A155,161 =t6473822
+S3,155,159,517,825,934 =w19700 The square is a separate visit from the gate.
+S13 *23
+S20 *16 Confirm the open sections. No crossing to other Great Wall sections is inferred.
+S25 - No corresponding Li Dazhao residence in the pool.
+S27 =c90855
+S29 =c90782
+S38 =t1797671
+S53 =d21618033
+S56 *49
+S58,407,803 =t456974
+S59 =t1793478
+S61 =w1075500 Current opening uncertain.
+S63,339,434,552 - The memorial in his former home differs from the theatre.
+S64 - No match to the former newspaper office.
+S65 =w124938
+S66 =t561803
+S67,68 ~*66 Two features in Taoranting Park.
+S69 - No match to the university’s former site.
+S73 =c90830
+S74,252,679,787 *61
+S76 ~*7 Temple in the park.
+S78,512 =d10148216
+S79,106,150,180 =t1556623 Historic descriptions do not establish open access.
+S373 ~t1556623 One tower on the Jiankou route.
+S342 ~c10523549 Island in Houhai.
+S360 *92 Gate to the south of the square.
+S413 *17 Changping.
+S690 ~*92 Separate archery tower.
+F1 ?c13471417 The brand used multiple courtyards.
+R1,4 =t325810
+R3 =c10521081
+R5,7 =t321012
+E1/F316 =c88036
+E3 =c101912
+E4,54,140 =c10758233

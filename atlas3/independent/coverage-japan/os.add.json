@@ -1,0 +1,60 @@
+[
+ {
+  "key": "c10562733",
+  "joint": "w1073517",
+  "kind": "r",
+  "name": "本家 柴藤",
+  "native": "本家 柴藤",
+  "r": 4.8,
+  "v": 139,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "2 Chome-5-2 Koraibashi, Chuo Ward, Osaka, 541-0043日本",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/osaka293/10562733.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p3.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p3.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "柴藤流鳗鱼饭",
+   "蛋包鳗",
+   "八幡卷",
+   "鳗鱼火锅",
+   "鳗鱼饭",
+   "鳗白烧（大）"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c17739135",
+  "joint": "w409198",
+  "kind": "r",
+  "name": "道顿堀 今井 本店",
+  "native": "道顿堀 今井 本店",
+  "r": 4.7,
+  "v": 100,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "1 Chome-7-22 Dotonbori, Chuo Ward, Osaka, 542-0071日本",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/osaka293/17739135.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "炸天妇罗",
+   "鱼生刺身",
+   "配菜",
+   "豆腐皮乌冬面",
+   "砂锅乌冬面",
+   "天妇罗炸虾"
+  ],
+  "lat": null,
+  "lon": null
+ }
+]

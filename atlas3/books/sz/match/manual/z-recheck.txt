@@ -1,0 +1,28 @@
+A48 =t1873410 The city’s central business district. Only 20 responses and no usable pin.
+A14,175,202,207 =c136593065 The original Guanlan market settlement.
+A63 ~*43 A shopping lane within MixC World.
+A87 ~c18134227 The shore has a separate review listing from the village.
+A79 ~*26 A food lane within the pedestrian area.
+A167 ?t5287487 A whole road cannot safely inherit a review of one short pedestrian section.
+S401 ~c83276 A peak inside the Yuanshan scenic area.
+S459 ?w10961644 The retro collection fits but the spur station differs from the address in the official guide G530.
+S630 =t2051281 The protected site at 1 Hongshulin Road. Reservations and strict quotas apply.
+S648 =w10961644 The museum point sits within 81 metres of the named furniture town. G530 confirms the name.
+S523 =c83284
+S173 ~*21 The beach is a feature of OCT Harbour.
+S490 ~*31 Offshore islet.
+F650 =c136207314 House E15 in Haibeiwan.
+F1001 =c31530112 A31 in Block A.
+F351 =c144853057 No. 2081 Nanxin Road.
+R280,350 =c13652824 The two guides call the same outlet village by different names.
+R300,318 =c18178515 Bao’an branch on Jian’an First Road. Ignore the similarly named pin in Longhua.
+R50 ?w1855537 The Baohua and New Baima markets in Dongmen are easy to confuse. Another listing points to Bao’an.
+R86 ~*43 The brand sits inside the Nanshan mall.
+R153 ~w7686473 Specific shop at Pink Street. Mall ratings cannot apply to it.
+E161,198 ~c136593065 Review figures describe the old precinct, with no specific light show.
+E199 ~*33 The separate light show is unverified.
+E169 ~c131504736 Cinema alone.
+E96 ~c10568443 Cinema alone.
+E163 ~c57154326 Water area within the park.
+E150,164 ~c38047576 Both refer to the water park alone.
+E49 ~t8090201 The occasional performance is different from an architecture stop.

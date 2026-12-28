@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/zh-HK/activity/161623-kp-fun-shen-zhen/",
+  "title": "KP-FUN潮玩遊樂街區 | 深圳首店 - Klook",
+  "sha256": "d8bb07fe2bafa7ba1fc342bb0a5d886e976d95bb698d94f5d73b3e0ea88a70c4",
+  "links": {
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/": "深圳"
+  },
+  "visible_characters": 471,
+  "structured": [
+    {
+      "@type": "Product",
+      "name": "KP-FUN潮玩遊樂街區 | 深圳首店 - Klook",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "深圳",
+        "addressCountry": "CN",
+        "streetAddress": "Zhongzhou Wan"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 22.52847,
+        "longitude": 114.02887
+      },
+      "sku": "161623",
+      "rating": {
+        "ratingValue": 4.6,
+        "reviewCount": 223,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    }
+  ],
+  "facts": [
+    "首頁 中國內地 廣東省 深圳 KP-FUN潮玩遊樂街區 | 深圳首店",
+    "中國內地",
+    "KP-FUN潮玩遊樂街區 | 深圳首店",
+    "4.6 / 5 223則評價 7K+ 人參加過 Zhongzhou Wan加入我的最愛",
+    "4.6 / 5 223則評價 7K+ 人參加過 Zhongzhou Wan",
+    "4.6 / 5 223則評價 7K+ 人參加過",
+    "4.6 / 5 223則評價",
+    "4.6 / 5",
+    "223則評價",
+    "活動介紹",
+    "KP-FUN潮玩遊樂街區作為深圳現象級沉浸式遊樂綜合體，以顛覆性設計將賽博朋克美學注入7000㎡立體空間打造集：次元世代數字遊樂場（VR機甲/全息競技/光影迷宮/）社交型潮玩實驗室（互動藝術裝置/網紅打卡矩陣）多元場景社交空間（主題團建/潮玩賽事/派對定製）三位一體的未來娛樂新地標",
+    "打造集：次元世代數字遊樂場（VR機甲/全息競技/光影迷宮/）社交型潮玩實驗室（互動藝術裝置/網紅打卡矩陣）多元場景社交空間（主題團建/潮玩賽事/派對定製）三位一體的未來娛樂新地標",
+    "電競 無動力競速光輪 保齡球 保齡球 炫動摩托 桌球 射箭 MR卡丁車 真人CS K歌房 飛鏢 籃球機 電競膠囊房 AR競技",
+    "保齡球",
+    "射箭",
+    "MR卡丁車",
+    "飛鏢",
+    "籃球機",
+    "AR競技"
+  ],
+  "summary": "KP-FUN潮玩遊樂街區 | 深圳首店",
+  "cards": {},
+  "single_card_notes": {},
+  "displayed_scores": [
+    {
+      "label": "experience-section-item score_participants",
+      "text": "4.6 / 5 223則評價 7K+ 人參加過 Zhongzhou Wan加入我的最愛"
+    },
+    {
+      "label": "k-section score_participants auto-width-section-class experiences-activity-dto score_participants",
+      "text": "4.6 / 5 223則評價 7K+ 人參加過 Zhongzhou Wan加入我的最愛"
+    },
+    {
+      "label": "common-score-wrap common-score normal desktop",
+      "text": "4.6 / 5 223則評價 7K+ 人參加過"
+    },
+    {
+      "label": "common-score__item-box",
+      "text": "4.6 / 5 223則評價"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.6 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.6"
+    },
+    {
+      "label": "review-count review-count__clickable",
+      "text": "223則評價"
+    },
+    {
+      "label": "common-score__item-box",
+      "text": "7K+ 人參加過"
+    }
+  ],
+  "page_marks": [
+    "4.6 / 5 223則評價"
+  ],
+  "coordinates": [
+    "latitude\":22.52847",
+    "longitude\":114.02887"
+  ],
+  "place_notes": [
+    "4.6 / 5 223則評價 7K+ 人參加過 Zhongzhou Wan",
+    "4.6 / 5 223則評價 7K+ 人參加過",
+    "4.6 / 5 223則評價",
+    "4.6 / 5",
+    "223則評價",
+    "活動介紹",
+    "電競 無動力競速光輪 保齡球 保齡球 炫動摩托 桌球 射箭 MR卡丁車 真人CS K歌房 飛鏢 籃球機 電競膠囊房 AR競技",
+    "MR卡丁車"
+  ],
+  "listed_addresses": []
+}

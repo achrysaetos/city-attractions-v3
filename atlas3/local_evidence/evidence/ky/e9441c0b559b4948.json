@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.kkday.com/zh-tw/category/jp-kyoto/workshops/list",
+  "title": "Top 95 京都 工作坊 - 2026 更新 - KKday",
+  "sha256": "d0e7de702afe1b8725993511da690c2aafe49b1ce70721077fa49855a1f004ee",
+  "city": "ky",
+  "category": "directory",
+  "related": {
+    "https://www.kkday.com/zh-tw/destination/jp-kyoto": "京都",
+    "https://www.kkday.com/zh-tw/product/139998": "日本京都宇治｜抹茶茶道製作體驗（含日式甜點・高級宇治抹茶） 4.7 (115)・2K+ 個已訂購 中文導覽 8天前可免費取消 連續 32 則好評 NT$ 336",
+    "https://www.kkday.com/zh-tw/product/932874": "京都南座｜火影忍者 NARUTO 真人舞台劇門票｜光雕投影忍術秀 立即確認 NT$ 3,670 起",
+    "https://www.kkday.com/zh-tw/product/580701": "歲末倒數狂歡祭 京都清水｜瑞光窯 電動陶藝拉胚體驗 立即確認 免費取消 明日可用 NT$ 591 起 NT$ 917 36% OFF",
+    "https://www.kkday.com/zh-tw/product/596430": "京都宇治｜惠心院宇治抹茶香香薰手作體驗 立即確認 免費取消 NT$ 1,570 起",
+    "https://www.kkday.com/zh-tw/product/575142": "京都龜岡京馬車觀光體驗｜前往保津川遊船碼頭悠閒馬車之旅 3.0 (3)・50+ 個已訂購 立即確認 NT$ 408",
+    "https://www.kkday.com/zh-tw/product/933527": "京都祇園八坂相撲秀｜零距離觀賽・挑戰力士撒鹽體驗（含飲品） 立即確認 免費取消 今日可用 NT$ 1,223 起 NT$ 2,446 50% OFF",
+    "https://www.kkday.com/zh-tw/product/560232": "京都十二單著裝體驗：衣紋道千年技法・含自由拍照時間（烏丸御池 雅ゆき） 5.0 (3) 中文導覽 免費取消 NT$ 3,364",
+    "https://www.kkday.com/zh-tw/product/1947-kyoto-higashiyama-rickshaw-tour-hokan-ji-temple-yasaka-shrine-japan": "京都人力車體驗：法觀寺・八坂神社 4.8 (61)・200+ 個已訂購 信賴商家 免費取消 明日可用 文化古蹟 連續 49 則好評 NT$ 1,042 起",
+    "https://www.kkday.com/zh-tw/product/615941": "【日本京都體驗】Musubi Coin Ring 復古硬幣戒指 DIY 工作坊 立即確認 免費取消 今日可用 NT$ 612",
+    "https://www.kkday.com/zh-tw/product/560932": "【京都上京區】用手工編織（織布機編織）製作可愛的飾品！ 「西陣織布機」傳統工匠們提供貼心支持！ 5.0 (4) 中文導覽 免費取消 NT$ 815",
+    "https://www.kkday.com/zh-tw/product/561068": "[京都·東山]日式甜點製作體驗課程「觀春堂東店」（東山清水寺會場） 4.8 (108) 中文導覽 免費取消 NT$ 673",
+    "https://www.kkday.com/zh-tw/product/561055": "【京都，右京】日式點心製作體驗課「勘春堂嵯峨野店」～製作4種日式點心（嵯峨野嵯山店） 4.9 (12) 中文導覽 免費取消 NT$ 673",
+    "https://www.kkday.com/zh-tw/product/559694": "京都硬幣戒指製作體驗：約 15,000 種硬幣任選，自己做一枚紀念戒（四條 SWING BY） 4.9 (13) 中文導覽 免費取消 明日可用 NT$ 1,203",
+    "https://www.kkday.com/zh-tw/product/676575": "京都夜生活體驗｜Macho Macho 肌肉酒吧：無限暢飲＆肌肉表演 立即確認 免費取消 明日可用 NT$ 1,223 起",
+    "https://www.kkday.com/zh-tw/product/590778": "京都：HASHI LAB 筷子手作體驗工作坊 4.0 (1) 立即確認 免費取消 今日可用 NT$ 811",
+    "https://www.kkday.com/zh-tw/product/568219": "Rio狗狗咖啡廳互動體驗｜新宿・原宿・秋葉原・淺草店・京都店 4.5 (2) 立即確認 免費取消 今日可用 NT$ 347 起",
+    "https://www.kkday.com/zh-tw/product/609405": "【日本京都】Chopsticks Studio 嵐山手工筷子 DIY 體驗（含刻字） 立即確認 免費取消 今日可用 NT$ 408",
+    "https://www.kkday.com/zh-tw/product/601404": "京都宇治奈良 2 天 1 夜導覽：伏見稻荷・清水寺・平等院・奈良公園，含住宿與門票（宇治出發） 中文導覽 免費取消 NT$ 3,058 起",
+    "https://www.kkday.com/zh-tw/product/533933": "京都祇園折鶴屋和服體驗：正統茶道・日式書法・舞妓茶宴 5.0 (3) 立即確認 免費取消 NT$ 1,570 起",
+    "https://www.kkday.com/zh-tw/product/561161": "京都吉他一對一課程：古典・佛朗明哥・民謠・電吉他任選，空手上課（伏見 Studio Johnny） 中文導覽 免費取消 NT$ 408 起",
+    "https://www.kkday.com/zh-tw/product/249783": "京都祇園角門票｜傳統文化入門公演",
+    "https://www.kkday.com/zh-tw/category/kr-busan/workshops/list": "釜山·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-taipei/workshops/list": "台北·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-tokyo/workshops/list": "東京·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-yilan/workshops/list": "宜蘭·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-new-taipei-city/workshops/list": "新北市·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-nantou/workshops/list": "南投·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-hsinchu/workshops/list": "新竹·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-taichung/workshops/list": "台中·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-osaka/workshops/list": "大阪·工作坊",
+    "https://www.kkday.com/zh-tw/category/kr-seoul/workshops/list": "首爾·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-okinawa-main-island/workshops/list": "沖繩本島·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-fukuoka-prefecture/workshops/list": "福岡·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-hualien/workshops/list": "花蓮·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-kaohsiung/workshops/list": "高雄·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-aichi-prefecture/workshops/list": "愛知縣·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-kagawa-prefecture/workshops/list": "香川縣·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-tainan/workshops/list": "台南·工作坊",
+    "https://www.kkday.com/zh-tw/category/th-chiang-mai/workshops/list": "清邁·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-ishikawa-prefecture/workshops/list": "石川縣·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-taoyuan/workshops/list": "桃園·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-okinawa-islands/workshops/list": "沖繩離島·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-oita-prefecture/workshops/list": "大分縣·工作坊",
+    "https://www.kkday.com/zh-tw/category/hk-kwun-tong/workshops/list": "觀塘·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-pingtung/workshops/list": "屏東·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-yamanashi-prefecture/workshops/list": "山梨·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-chiba-prefecture/workshops/list": "千葉·工作坊",
+    "https://www.kkday.com/zh-tw/category/vn-ho-chi-minh-city/workshops/list": "胡志明市·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-okayama-prefecture/workshops/list": "岡山·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-akita-prefecture/workshops/list": "秋田·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-hyogo-prefecture/workshops/list": "兵庫縣·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-japan/workshops/list": "工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/transport/list": "京都·交通",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/experiences/list": "京都·行程＆體驗",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/sightseeing-tours/list": "京都·觀光行程",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/day-tours/list": "京都·半/一日遊",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/airport-transfers/list": "京都·機場交通",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/public-airport-transfers/list": "京都·機場鐵路與巴士",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/transport-cards-passes/list": "京都·交通卡＆通票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/attraction-tickets/list": "京都·景點門票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/charter-services/list": "京都·包車",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/private-charter-services/list": "京都·專車服務",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/attraction-passes/list": "京都·景點通票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/japan-jr-pass/list": "京都·日本 JR Pass",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/cultural-experiences/list": "京都·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/costume-rental/list": "京都·服裝租借",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/other-transportation-passes/list": "京都·其他交通通票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/wifi-sim-cards/list": "京都·WiFi & SIM 卡",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/esim/list": "京都·eSIM",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/railway/list": "京都·鐵路",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/other-railways/list": "京都·其他鐵路",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/travel-services/list": "京都·旅行服務",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/luggage-services/list": "京都·行李服務",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/museums-art-galleries/list": "京都·博物館 & 美術館",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/restaurants/list": "京都·美食",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/flights/list": "京都·機票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/flight-tickets/list": "京都·機票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/observation-decks/list": "京都·觀景台",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/exhibition-events/list": "京都·展演活動",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/exhibitions/list": "京都·展覽",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/multi-day-tours/list": "京都·多日遊",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/shopping-discount-vouchers/list": "京都·購物折扣券"
+  },
+  "card_data": [
+    {
+      "name": "mipig小豬咖啡廳體驗預約｜東京・大阪・福岡・札幌",
+      "prod_oid": 526484,
+      "rating_count": 35,
+      "rating_star": 4.17,
+      "sale_status": 1
+    },
+    {
+      "name": "日本京都宇治｜抹茶茶道製作體驗（含日式甜點・高級宇治抹茶）",
+      "prod_oid": 139998,
+      "rating_count": 115,
+      "rating_star": 4.69,
+      "sale_status": 1
+    },
+    {
+      "name": "京都南座｜火影忍者 NARUTO 真人舞台劇門票｜光雕投影忍術秀",
+      "prod_oid": 932874,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都清水｜瑞光窯 電動陶藝拉胚體驗",
+      "prod_oid": 580701,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都宇治｜惠心院宇治抹茶香香薰手作體驗",
+      "prod_oid": 596430,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都龜岡京馬車觀光體驗｜前往保津川遊船碼頭悠閒馬車之旅",
+      "prod_oid": 575142,
+      "rating_count": 3,
+      "rating_star": 3,
+      "sale_status": 1
+    },
+    {
+      "name": "京都祇園八坂相撲秀｜零距離觀賽・挑戰力士撒鹽體驗（含飲品）",
+      "prod_oid": 933527,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都十二單著裝體驗：衣紋道千年技法・含自由拍照時間（烏丸御池 雅ゆき）",
+      "prod_oid": 560232,
+      "rating_count": 3,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "京都人力車體驗：法觀寺・八坂神社",
+      "prod_oid": 1947,
+      "rating_count": 61,
+      "rating_star": 4.84,
+      "sale_status": 1
+    },
+    {
+      "name": "【日本京都體驗】Musubi Coin Ring 復古硬幣戒指 DIY 工作坊",
+      "prod_oid": 615941,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "【京都上京區】用手工編織（織布機編織）製作可愛的飾品！ 「西陣織布機」傳統工匠們提供貼心支持！",
+      "prod_oid": 560932,
+      "rating_count": 4,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "[京都·東山]日式甜點製作體驗課程「觀春堂東店」（東山清水寺會場）",
+      "prod_oid": 561068,
+      "rating_count": 108,
+      "rating_star": 4.81,
+      "sale_status": 1
+    },
+    {
+      "name": "【京都，右京】日式點心製作體驗課「勘春堂嵯峨野店」～製作4種日式點心（嵯峨野嵯山店）",
+      "prod_oid": 561055,
+      "rating_count": 12,
+      "rating_star": 4.92,
+      "sale_status": 1
+    },
+    {
+      "name": "京都硬幣戒指製作體驗：約 15,000 種硬幣任選，自己做一枚紀念戒（四條 SWING BY）",
+      "prod_oid": 559694,
+      "rating_count": 13,
+      "rating_star": 4.92,
+      "sale_status": 1
+    },
+    {
+      "name": "京都夜生活體驗｜Macho Macho 肌肉酒吧：無限暢飲＆肌肉表演",
+      "prod_oid": 676575,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都：HASHI LAB 筷子手作體驗工作坊",
+      "prod_oid": 590778,
+      "rating_count": 1,
+      "rating_star": 4,
+      "sale_status": 1
+    },
+    {
+      "name": "Rio狗狗咖啡廳互動體驗｜新宿・原宿・秋葉原・淺草店・京都店",
+      "prod_oid": 568219,
+      "rating_count": 2,
+      "rating_star": 4.5,
+      "sale_status": 1
+    },
+    {
+      "name": "【日本京都】Chopsticks Studio 嵐山手工筷子 DIY 體驗（含刻字）",
+      "prod_oid": 609405,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都宇治奈良 2 天 1 夜導覽：伏見稻荷・清水寺・平等院・奈良公園，含住宿與門票（宇治出發）",
+      "prod_oid": 601404,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都祇園折鶴屋和服體驗：正統茶道・日式書法・舞妓茶宴",
+      "prod_oid": 533933,
+      "rating_count": 3,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "京都吉他一對一課程：古典・佛朗明哥・民謠・電吉他任選，空手上課（伏見 Studio Johnny）",
+      "prod_oid": 561161,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    }
+  ],
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "mipig小豬咖啡廳體驗預約｜東京・大阪・福岡・札幌",
+      "url": "https://www.kkday.com/zh-tw/product/526484",
+      "rating": {
+        "ratingValue": "4.17",
+        "reviewCount": "35",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "日本京都宇治｜抹茶茶道製作體驗（含日式甜點・高級宇治抹茶）",
+      "url": "https://www.kkday.com/zh-tw/product/139998",
+      "rating": {
+        "ratingValue": "4.69",
+        "reviewCount": "115",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都龜岡京馬車觀光體驗｜前往保津川遊船碼頭悠閒馬車之旅",
+      "url": "https://www.kkday.com/zh-tw/product/575142",
+      "rating": {
+        "ratingValue": "3",
+        "reviewCount": "3",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都十二單著裝體驗：衣紋道千年技法・含自由拍照時間（烏丸御池 雅ゆき）",
+      "url": "https://www.kkday.com/zh-tw/product/560232",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "3",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都人力車體驗：法觀寺・八坂神社",
+      "url": "https://www.kkday.com/zh-tw/product/1947-kyoto-higashiyama-rickshaw-tour-hokan-ji-temple-yasaka-shrine-japan",
+      "rating": {
+        "ratingValue": "4.84",
+        "reviewCount": "61",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【京都上京區】用手工編織（織布機編織）製作可愛的飾品！ 「西陣織布機」傳統工匠們提供貼心支持！",
+      "url": "https://www.kkday.com/zh-tw/product/560932",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "4",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "[京都·東山]日式甜點製作體驗課程「觀春堂東店」（東山清水寺會場）",
+      "url": "https://www.kkday.com/zh-tw/product/561068",
+      "rating": {
+        "ratingValue": "4.81",
+        "reviewCount": "108",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【京都，右京】日式點心製作體驗課「勘春堂嵯峨野店」～製作4種日式點心（嵯峨野嵯山店）",
+      "url": "https://www.kkday.com/zh-tw/product/561055",
+      "rating": {
+        "ratingValue": "4.92",
+        "reviewCount": "12",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都硬幣戒指製作體驗：約 15,000 種硬幣任選，自己做一枚紀念戒（四條 SWING BY）",
+      "url": "https://www.kkday.com/zh-tw/product/559694",
+      "rating": {
+        "ratingValue": "4.92",
+        "reviewCount": "13",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都：HASHI LAB 筷子手作體驗工作坊",
+      "url": "https://www.kkday.com/zh-tw/product/590778",
+      "rating": {
+        "ratingValue": "4",
+        "reviewCount": "1",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Rio狗狗咖啡廳互動體驗｜新宿・原宿・秋葉原・淺草店・京都店",
+      "url": "https://www.kkday.com/zh-tw/product/568219",
+      "rating": {
+        "ratingValue": "4.5",
+        "reviewCount": "2",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都祇園折鶴屋和服體驗：正統茶道・日式書法・舞妓茶宴",
+      "url": "https://www.kkday.com/zh-tw/product/533933",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "3",
+        "bestRating": 5
+      }
+    }
+  ]
+}

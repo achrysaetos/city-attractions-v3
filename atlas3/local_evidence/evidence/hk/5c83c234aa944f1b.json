@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/activity/9-pink-dolphin-sighting-tour-hong-kong/",
+  "title": "Pink Dolphin Sighting Tour - Klook",
+  "sha256": "9d49dcd9d4651ceb2a4f82bfd274e87e7ddb1cd9b3df41558b789652183dac0f",
+  "city": "hk",
+  "category": "detail",
+  "related": {},
+  "card_labels": {},
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "Pink Dolphin Sighting Tour - Klook",
+      "sku": "9",
+      "url": "https://www.klook.com/activity/9-pink-dolphin-sighting-tour-hong-kong/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hong Kong",
+        "addressCountry": "HK",
+        "streetAddress": "Tai O"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 22.2523195,
+        "longitude": 113.8661195
+      },
+      "rating": {
+        "ratingValue": 4.8,
+        "reviewCount": 212,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "description": "Pink Dolphin Sighting Tour Sight the beautiful Indo-Pacific Humpback Dolphins in Hong Kong's waters with this half-day trip. These pink creatures are",
+      "brand": {
+        "name": "Klook"
+      },
+      "offer": {
+        "priceCurrency": "USD",
+        "price": 85.09,
+        "availability": "http://schema.org/InStock"
+      }
+    }
+  ],
+  "scores": [
+    "4.8 / 5 212 reviews 4K+ booked Tai O",
+    "4.8 / 5 212 reviews 4K+ booked",
+    "4.8 / 5 212 reviews",
+    "4.8 / 5",
+    "212 reviews"
+  ],
+  "listed_provider": [],
+  "visitor_facts": [
+    "Chinese/English/Japanese Join in group Optional hotel pick up 4hr 10min Duration",
+    "Chinese/English/Japanese",
+    "Join in group",
+    "Optional hotel pick up",
+    "4hr 10min Duration",
+    "See the dolphins all year round with a 97% sightseeing record! Learn from experienced multi-lingual guides as they conduct talks on the environmental outlook for this beautiful species Support responsible ecotourism - the tour follows a code of conduct to minimize disturbing the dolphins See more",
+    "See the dolphins all year round with a 97% sightseeing record! Learn from experienced multi-lingual guides as they conduct talks on the environmental outlook for this beautiful species Support responsible ecotourism - the tour follows a code of conduct to minimize disturbing the dolphins",
+    "Learn from experienced multi-lingual guides as they conduct talks on the environmental outlook for this beautiful species",
+    "Support responsible ecotourism - the tour follows a code of conduct to minimize disturbing the dolphins"
+  ],
+  "summary": "Pink Dolphin Sighting Tour Sight the beautiful Indo-Pacific Humpback Dolphins in Hong Kong's waters with this half-day trip. These pink creatures are",
+  "venue_labels": [
+    "streetAddress Tai O",
+    "street_address Tai O"
+  ],
+  "public_location_text": [],
+  "rating_attribution": []
+}

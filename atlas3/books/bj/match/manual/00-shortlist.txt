@@ -1,0 +1,100 @@
+# Each position after * refers to the sealed first shortlist. Do not infer any particular wall section, gate, or branch from generic names.
+S8,36,77,538,863,914,10,14,542,686 *1
+S523,429,96,1,154,160,26 *2
+S39,122,341,474,366 *3
+S489 - Chaodou Hutong is a separate mansion.
+S19,35,418,837,16,18 *4
+S147,473 $ Great Wall section not specified.
+S515,4,75,152,650,684,120,530,736,207,426,114,966,157,544 *5
+S151,654,2,115,158,539,121,964,528,206 *6
+E175/S6,34,162,941 *7
+S12,166,124,527,746,102,149,47,51,70 *9
+S579 ~*2 A palace within the Forbidden City. The character in the middle is different from the name of the lama temple.
+S7,42,153,269,610,524,395,165 *11
+A1,50,60,67,192,133 *12
+E21 ~*12 Ice cycling at the lake is a seasonal activity.
+S33,963,536,142 *15
+S715 ~*15 Temple within the park.
+S11 *16
+S5 *17
+A3,46,57,191,199,58 *18
+S364,49,109 *19
+A11,27,44,80,171,274,28,215 *20
+S52,555,737,50,71,554 *23 Temple and college share the same visitor circuit. Both parts are named stops of this combined visit.
+S553 ~*23 The arch is one feature of the college.
+S15,345,457,940 *25
+S30,37,40,60,163,491,526 ~*25 The pair also includes the separate Bell Tower across the square.
+A68,193 $ Larger neighbourhood.
+S22,41,752/A165 *27 The Olympic Village wording in the article identifies a walk along the stadium precinct.
+S425,519,935 *28
+S57,231,427,145,97,131 *31
+A234 *32
+A147,255,262,214/S771 *34
+A34,221,298/R2,8,70,49,34 *35 One public market.
+S9,254 *37
+S227 *41
+S54,540,143,677 *43
+A13,130 *44
+S265,786 *45
+S46,655,740,361 *47
+S87,136,704,862 *48
+S21,835 *49
+S375,911,917,864 *50
+S177,423 ?*50 The wall near Huanghuacheng also has other routes. These accounts do not specify the lakeside park.
+S922 *51
+S161,529/E12,60,104,35 *53
+S422,438,72,386,545 *54
+A303,2,31,210,248 *55
+A151 ~*55 The street name alone does not establish a night market.
+S48,258,831 *56
+S32,135,245 *57
+S652,28,141 *63 The former Beijing Botanical Garden now constitutes the North Garden.
+S683,129 ~*63 Garden complex also includes the South Garden.
+S17,660,742 *64
+S658,682,815,783 *66
+S637 *67
+A170,7,198,206,220,286,238 *70
+A37,328 ~*70 Wider Qianmen.
+S687,768,612,969 *71
+S785 *72
+S130 *73
+A4,53 *74
+S564,666 *75
+S23,698,362 *76
+S603,123 *81
+S651,756 *82
+A5,39,42,116,143,225,302,250,209 *84
+S522,970 *87
+S257 *89
+S100,146 *90
+S119,657,613 *91
+S516,753 *92
+S481,430,55,324 *98
+S759 *99
+A35,36,76,178,194,213,292,135,249 *100
+A6,304 *102
+S368 *106
+S99,304 *107
+S45,83,85 *108
+S134,323 *111
+S667 *112
+S175,371 *114
+S43,919 *118
+S790 *119
+S380,416 ~*119 Archaeological site and museum are separately entered.
+S24,767,834,621 *120 The walk starts at the South Garden.
+S346 ~*122 Yunju Temple below the hill.
+S510 ~*34 Shijingshan at Shougang Park in western Beijing.
+S31 *126
+S132,816 *128
+S211 - Yanshou is a different temple.
+S367,305,974 *133
+S205 *135
+S44 *138
+S480,845 *142
+A177,45,75,82,119,195,223,237,299,55 *147
+A89,277,123 *148
+S421 *150
+S620 *154
+S101 *155
+S148 ?*158 The name may refer to the eastern shed or the museum at the former station near Qianmen.

@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/activity/122869-tokyo-sushi-making-experience-japanese-cooking-class/",
+  "title": "Tokyo Sushi Making Experience & Japanese Cooking Class - Klook",
+  "sha256": "3bbb77e263e15a15cd0c6ed856e370848671040d4d709cf106ddff7e159901b2",
+  "city": "ty",
+  "category": "detail",
+  "related": {
+    "https://www.klook.com/destination/c28-tokyo/": "Tokyo"
+  },
+  "card_labels": {},
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "Tokyo Sushi Making Experience & Japanese Cooking Class - Klook",
+      "sku": "122869",
+      "url": "https://www.klook.com/activity/122869-tokyo-sushi-making-experience-japanese-cooking-class/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Tokyo",
+        "addressCountry": "JP",
+        "streetAddress": "S-PLAZA弥生Ⅱ"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 35.666467,
+        "longitude": 139.756757
+      },
+      "rating": {
+        "ratingValue": 4.9,
+        "reviewCount": 339,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "description": "Tokyo Sushi Making Experience & Japanese Cooking Class",
+      "brand": {
+        "name": "Klook"
+      },
+      "offer": {
+        "priceCurrency": "USD",
+        "price": 37.45,
+        "availability": "http://schema.org/InStock"
+      }
+    }
+  ],
+  "scores": [
+    "4.9 / 5 339 reviews 5K+ booked S-PLAZA弥生Ⅱ",
+    "4.9 / 5 339 reviews 5K+ booked",
+    "4.9 / 5 339 reviews",
+    "4.9 / 5",
+    "339 reviews"
+  ],
+  "listed_provider": [],
+  "visitor_facts": [
+    "Home Japan Tokyo Minato Tokyo Sushi Making Experience & Japanese Cooking Class",
+    "Tokyo Sushi Making Experience & Japanese Cooking Class",
+    "Chinese/English Join in group Meet at location 1hr 30min Duration",
+    "Chinese/English",
+    "Join in group",
+    "Meet at location",
+    "1hr 30min Duration",
+    "You can enjoy learning how to make maki sushi and temari sushi, or maki sushi and nigiri sushi",
+    "Our friendly and knowledgeable staff, fluent in English, will assist you with pleasure",
+    "Our cooking class is located in the heart of Tokyo, in Shinbashi",
+    "As an option, you can also add sake, shochu, and other beverages",
+    "What to expect",
+    "Wouldn't you love to easily learn how to make beautiful and delicious-looking sushi? During your stay in Tokyo, you can enjoy learning how to make sushi in a short amount of time.",
+    "There are various types of sushi in Japan, and in this class, you can choose from two courses:",
+    "Course A: Maki Sushi & Temari Sushi (Temari Sushi is very easy to make and looks beautiful Sushi.)",
+    "Course B: Maki Sushi & Nigiri Sushi (Nigiri Sushi is the most popular type of sushi in Japan.)",
+    "The memories you make in this sushi class in Shinbashi, Tokyo will surely be unforgettable. When you return from your trip to Japan, take home your sushi-making skills and impress your family and friends who love sushi by making it for them!"
+  ],
+  "summary": "Tokyo Sushi Making Experience & Japanese Cooking Class",
+  "venue_labels": [
+    "streetAddress S-PLAZA弥生Ⅱ",
+    "street_address S-PLAZA弥生Ⅱ"
+  ],
+  "public_location_text": [],
+  "rating_attribution": []
+}

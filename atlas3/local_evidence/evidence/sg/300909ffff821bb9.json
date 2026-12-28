@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/en-SG/activity/46016-singapore-ceramic-workshop-experience-singapore-diy-workshop/",
+  "title": "Ceramic and Pottery Workshop in Orchard Gateway - Klook",
+  "sha256": "17f34d201f1305bffcb75159240af67c2ddca50925a344206de79cad1eb35458",
+  "city": "sg",
+  "category": "detail",
+  "related": {
+    "https://www.klook.com/en-SG/destination/co1015-singapore/": "Singapore",
+    "https://www.klook.com/en-SG/destination/c6-singapore/": "Singapore"
+  },
+  "card_labels": {},
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "Ceramic and Pottery Workshop in Orchard Gateway - Klook",
+      "sku": "46016",
+      "url": "https://www.klook.com/en-SG/activity/46016-singapore-ceramic-workshop-experience-singapore-diy-workshop/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Singapore",
+        "addressCountry": "SG",
+        "streetAddress": "#03-19, Orchard Gateway, Singapore 230858"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 1.352083,
+        "longitude": 103.819837
+      },
+      "rating": {
+        "ratingValue": 4.7,
+        "reviewCount": 1223,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "description": "Ceramics, coming from an ancient era, is such an attractive and mysterious artwork. Making them seems like a difficult project, but now, everyone can have the opportunity to touch this traditional style of art and have his or her own masterpiece. Taoz Ceramics Studio offers local peop",
+      "brand": {
+        "name": "Klook"
+      },
+      "offer": {
+        "priceCurrency": "SGD",
+        "price": 34,
+        "availability": "http://schema.org/InStock"
+      }
+    }
+  ],
+  "scores": [
+    "4.7 / 5 1.2K reviews 20K+ booked #03-19, Orchard Gateway, Singapore 230858",
+    "4.7 / 5 1.2K reviews 20K+ booked",
+    "4.7 / 5 1.2K reviews",
+    "4.7 / 5"
+  ],
+  "listed_provider": [],
+  "visitor_facts": [
+    "Home Singapore Singapore Ceramic and Pottery Workshop in Orchard Gateway",
+    "Ceramic and Pottery Workshop in Orchard Gateway",
+    "English/Mandarin Join in group 30min - 1hr Duration",
+    "English/Mandarin",
+    "Join in group",
+    "30min - 1hr Duration",
+    "Unleash your creativity & transform a lump of clay into art in this shop located conveniently in town",
+    "Get tips and tricks as you go through the entire process from passionate pottery instructors at Taoz Ceramic",
+    "Choose between a cup, bowl or vase and take your craft home as a decoration piece",
+    "What to expect",
+    "pottery making",
+    "Stimulate imagination and creativity, help you create unique Chinese arts",
+    "You can spend the day or discover your talent in this magical Ceramics Studio",
+    "Provide you with not only space but also the appropriate training and tools for you to succeed",
+    "working on a pottery wheel",
+    "Attend your workshop at the Orchard Gateway outlet"
+  ],
+  "summary": "Ceramics, coming from an ancient era, is such an attractive and mysterious artwork. Making them seems like a difficult project, but now, everyone can have the opportunity to touch this traditional style of art and have his or her own masterpiece. Taoz Ceramics",
+  "venue_labels": [],
+  "public_location_text": [],
+  "rating_attribution": []
+}

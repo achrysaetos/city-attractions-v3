@@ -1,0 +1,48 @@
+{
+  "city": "Osaka",
+  "firstRequest": "2026-12-27T06:18:40+00:00",
+  "started": "2026-12-27T06:23:13+00:00",
+  "sealed": "2026-12-27T07:56:28+00:00",
+  "baseline": "dd163eadfababc46dad1ba30a50947276738ff64bc1e2330cb0158f7e0ea7c88",
+  "policy": "a036f4c7627e2bf7d6801e652525a30f92f26ee11b4fe5bc77214d3ada0dfd90",
+  "attempts": 565,
+  "reused": 0,
+  "usablePublicPages": 507,
+  "articles": 278,
+  "mentions": 2896,
+  "publisherLabels": 26,
+  "families": 25,
+  "roles": {
+    "Local reporting": 123,
+    "Travel editorial": 89,
+    "Operator": 40,
+    "Government or institution": 21,
+    "Specialist": 5
+  },
+  "language": {
+    "en": 191,
+    "ja": 87
+  },
+  "topic": {
+    "F": 1176,
+    "S": 635,
+    "A": 406,
+    "R": 373,
+    "E": 306
+  },
+  "vintage": {
+    "2024–26": 162,
+    "2020–23": 47,
+    "Before 2020": 44,
+    "Undated": 25
+  },
+  "ageEvidence": {
+    "First publication": 215,
+    "Update only": 38,
+    "Undated": 25
+  },
+  "otherSources": 61,
+  "otherMentions": 279,
+  "flags": 244,
+  "pagesUsed": 340
+}

@@ -1,0 +1,6 @@
+wd(49,'SSSASSASSS',r='1-10',take="Attraction profiles only. Excludes the information office.")
+wd(67,'F')
+wd(72,'FFFEEEEE')
+fod(60,'RRRARRRR RRRRARRRRRAR RARRR',take="All 25 shops, arcades and markets in the Kyoto list. Temple and shrine leads refer to their market days.",note="Several department stores and traditional businesses may have moved or closed.")
+fod(65,'FEE FEEF',add="Kiyamachi",addtypes="A",take="Seven venue capsules and the nightlife area highlighted in the introduction.")
+fod(70,'E',note="Venues and recurring programs. Check current seasons and tickets.")

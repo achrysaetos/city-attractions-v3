@@ -1,0 +1,46 @@
+kyG01	Nijo Castle	direct	w19783	Selected	-	Painted screens, gilded transoms and a raised audience chamber show how the shoguns made rank visible to everyone entering Ninomaru Palace.
+kyG02	Kyoto Railway Museum	direct	w790	Selected	-	A 1914 roundhouse and turntable hold a fan of steam engines alongside galleries tracing the development of the bullet train.
+kyG03	Sento Palace	direct	w125645	Selected	-	The retreat of retired emperors survives in a pair of ponds, a wisteria-covered bridge and a shoreline paved with rounded stones.
+kyG04	Nishiki Market	direct	w19796	Selected	-	Under a roof of colored glass, shops specialize in everything from brined Kyoto vegetables to sheets of yuba lifted from warm soy milk.
+kyG05	Kyoto Imperial Palace	direct	w11788311	Below	The palace and the larger national garden have separate records.	The palace has its own reviews, separate from the public park. Its largest source rates it 4.1. The Shishinden hall is also behind screens during restoration.
+kyG06	Pontocho	direct	w4823861	Selected	-	A single narrow lane of lanterns and curtained entrances hides dining rooms that open out over the Kamo River in the warmer months.
+kyG07	Nijo Jinya	direct	w125893	Below	-	All four paths fall short. The Standard path still needs at least 500 reviews and a combined rating of 4.30.
+kyG08	Honganji Temples	related	w125601 w125607	Related only	The guide combines two temple complexes. Each is assessed separately.	-
+kyG09	teamLab Biovortex	direct	d16530439	Selected	-	Across four floors visitors move through shifting fields of light, watch written characters become images and walk among monoliths covered in living moss.
+kyG10	Kyoto Manga Museum	direct	w19789	Below	-	All four paths fall short. The Wide path still needs a combined rating of 4.16.
+kyG11	Kyoto Aquarium	direct	w19795	Below	-	All four paths fall short. The Wide path still needs a combined rating of 4.16.
+kyG12	Kyoto Station	direct	w125596	Below	The station building is the architectural visit. The train stop has a separate rating.	All four paths fall short. The Wide path still needs 4.2 lead stars.
+kyG13	Kyoto Tower	direct	w43353	Below	-	All four paths fall short. The Wide path still needs a combined rating of 4.16.
+kyG14	Kiyomizudera	direct	w777	Selected	-	An interlocking timber frame carries the great wooden stage out over a wooded slope with the rooftops of Kyoto far below.
+kyG15	Higashiyama	related	w777 w36788	Related only	The temple approach and historic shopping lanes cover a narrower walk within the district.	-
+kyW01	Higashiyama Ward	broad	-	Broad region	A district or broad region on the map. Test individual walks and venues within it separately.	-
+kyW02	Nakagyo Ward	broad	-	Broad region	A district or broad region on the map. Test individual walks and venues within it separately.	-
+kyW03	Shimogyo Ward	broad	-	Broad region	A district or broad region on the map. Test individual walks and venues within it separately.	-
+kyW04	Sakyo Ward	broad	-	Broad region	A district or broad region on the map. Test individual walks and venues within it separately.	-
+kyW05	Gion	direct	c10559113	Selected	-	Shijo’s sweet shops give way to the red lattices and curved bamboo guards of the teahouses on Hanamikoji.
+kyW06	Fushimi Ward	broad	-	Broad region	A district or broad region on the map. Test individual walks and venues within it separately.	-
+kyW07	Uji	outside	-	Outside	Uji is a separate city in Kyoto Prefecture.	-
+kyW08	Kamigyo Ward	broad	-	Broad region	A district or broad region on the map. Test individual walks and venues within it separately.	-
+kyW09	Inaricho	gap	-	Evidence gap	No confident paired rating for this exact neighborhood or street in the search.	-
+kyR01	Takashimaya, Shijo	direct	w116739	Below	The T8 wing has a separate listing.	All four paths fall short. The Wide path still needs 4.2 lead stars and a combined rating of 4.14.
+kyR02	Daimaru, Shijo	direct	w40211	Below	-	All four paths fall short. The Wide path still needs 4.2 lead stars and a combined rating of 4.14.
+kyR03	Porta	direct	w125633	Below	-	All four paths fall short. The Wide path still needs 4.2 lead stars and a combined rating of 4.14.
+kyR04	Aeon Mall Kyoto	direct	w125641	Below	-	All four paths fall short. The Wide path still needs 4.2 lead stars and a combined rating of 4.14.
+kyR05	Bic Camera Kyoto Station	gap	-	Evidence gap	The guide references a Bic Camera at the station. No matching currently open shop is established.	-
+kyR06	JR Kyoto Isetan	direct	w114932	Below	-	All four paths fall short. The Wide path still needs 4.2 lead stars and a combined rating of 4.14.
+kyR07	Kyoto Handicraft Center	direct	w425892	Below	-	All four paths fall short. The Standard path still needs 4.3 lead stars and a combined rating of 4.22.
+kyR08	Shijo Street	direct	w43144	Below	-	All four paths fall short. The Standard path still needs at least 375 reviews.
+kyR09	Teramachi	direct	w40208	Selected	The covered Teramachi arcade by Shinkyogoku is the relevant stretch. The Senmontenkai shops farther north are separate.	Temple suppliers still work along this arcade. Compare the polished prayer beads at Yasuda Nenju with the braided silk cords at Ito Kumihimo.
+kyR10	Shinkyogoku	direct	w487752	Selected	-	Seven temples and a shrine share this busy shopping arcade with game centers and fashion shops, and the merchants publish a temple seal route.
+kyR11	Nishiki Market	direct	w19796	Selected	-	Under a roof of colored glass, shops specialize in everything from brined Kyoto vegetables to sheets of yuba lifted from warm soy milk.
+kyR12	Kyoto Station	direct	w125596	Below	The station building as a destination. Commuter scores are separate.	All four paths fall short. The Wide path still needs 4.2 lead stars.
+kyE01	teamLab Biovortex Kyoto	direct	d16530439	Selected	-	Across four floors visitors move through shifting fields of light, watch written characters become images and walk among monoliths covered in living moss.
+kyE02	Hozugawa River Boat Ride	outside	w114902	Outside	The city has the arrival landing. Boats depart from Kameoka outside Kyoto City.	-
+kyE03	Vintage coin ring workshop	gap	-	Evidence gap	-	-
+kyE04	Teramachi kimono and matcha ceremony	gap	-	Evidence gap	Teramachi is insufficient to identify a specific kimono and tea provider.	-
+kyE05	Kyoto sumo show and challenge	related	t34045482	Related only	The advertised show uses the third floor. Kyoto Sumo Club gives a fifth-floor address and a longer banquet program.	-
+kyE06	Samurai Ninja Museum Kyoto	direct	w780	Selected	-	An English-language tour of armor and weapons ends with a chance to try a samurai costume and aim a throwing star at a target.
+kyE07	Gion chopstick-making workshop	possible	p33986333	possible	The Gion class and engraving option match, but the description does not identify ZEN by name. The atlas uses the separate address-specific workshop record.	-
+kyE08	Ookini kimono experience	gap	-	Evidence gap	-	-
+kyE09	Osaka sumo audience challenge	outside	-	Outside	The live sumo show is in Osaka.	-
+kyE10	Kintsugi workshop in Gion	gap	-	Evidence gap	-	-

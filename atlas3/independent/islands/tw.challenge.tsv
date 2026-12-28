@@ -1,0 +1,276 @@
+1	w443289	Selected, direct match.
+2	w19898	Market building only. The surrounding public square and bar strip lack independent area evidence.
+3	w723259 t15338541	Bangka Old Street, a narrower route. The Monga listing on Raohe Street is a business in the wrong district.
+4	w82640	Selected, direct match.
+5	w19889	Below the paired A threshold at 3.9 from 9,057 on the largest listing.
+6	w126772	Selected, direct match.
+7	w419964	Selected, direct match.
+8	w79405	Dihua Section 1 is the public trading-street visit, distinct from the wharf.
+9	w126734 w116514	Waterfront and separate container terrace. Keep the wharf walk as the primary visit.
+10	w470214	Selected, direct match.
+11	w79397	Selected, direct match.
+12	-	Dalongdong Baoan Temple cannot supply ratings for a street.
+13	w4011351	Selected, direct match.
+14	w528030	Selected, direct match.
+15	w126742 w402650	Separate temple and basement food-court evidence. The market district is the stronger single outing.
+16	w5011600	Below the paired A threshold at 4.0 from 5,702 on the largest listing.
+17	t23516510	Chifeng Street has only one review. Zhongshan metro station is a transit score.
+18	w5156426	Selected, direct match.
+19	-	No reliable matching place in the evidence pool.
+20	w19892	Selected, direct match.
+21	w19890	Selected, direct match.
+22	w4616389	Selected, direct match.
+23	t10791548	District listing only 27. Department store audiences do not transfer to the street.
+24	-	No reliable matching place in the evidence pool.
+25	w79375	Selected, direct match.
+26	w79089	Selected, direct match.
+27	w84072	Below the paired A threshold at 3.9 from 8,600 on the largest listing.
+28	w126779	The bridge has independent evidence but shares the return walk from Raohe.
+29	w1145204	Selected, direct match.
+30	w126840	The main market at 81 Xinyi moved to a temporary address. Do not transfer its prior 6,140 ratings.
+31	w532679	Below the paired A threshold at 4.0 from 19,481 on the largest listing.
+32	w419970	Selected, direct match.
+33	w32918	Selected, direct match.
+34	w837242	Selected, direct match.
+35	w59588	Selected, direct match.
+36	t2454431	Below the paired A threshold at 3.6 from 67 on the largest listing.
+37	w79400 w126735	Independently rated shopping buildings, no separate district evidence.
+38	t552542	The 4.1 from 2,179 on the area falls short of Wide. Other names point to active stations or hotels.
+39	w126727	Selected, direct match.
+40	c85951	Selected, direct match.
+41	t8385910	Below the paired A threshold at 3.6 from 5 on the largest listing.
+42	-	New Taipei, outside the Taipei City boundary.
+43	-	New Taipei, outside the Taipei City boundary.
+44	-	New Taipei, outside the Taipei City boundary.
+45	-	New Taipei, outside the Taipei City boundary.
+46	-	New Taipei, outside the Taipei City boundary.
+47	-	New Taipei, outside the Taipei City boundary.
+48	-	New Taipei, outside the Taipei City boundary.
+49	-	New Taipei, outside the Taipei City boundary.
+50	-	New Taipei, outside the Taipei City boundary.
+51	-	New Taipei, outside the Taipei City boundary.
+52	-	New Taipei, outside the Taipei City boundary.
+53	-	New Taipei, outside the Taipei City boundary.
+54	-	New Taipei, outside the Taipei City boundary.
+55	-	New Taipei, outside the Taipei City boundary.
+56	-	New Taipei, outside the Taipei City boundary.
+57	-	New Taipei, outside the Taipei City boundary.
+58	-	New Taipei, outside the Taipei City boundary.
+59	-	New Taipei, outside the Taipei City boundary.
+60	-	New Taipei, outside the Taipei City boundary.
+61	-	New Taipei, outside the Taipei City boundary.
+62	-	Keelung, outside Taipei City.
+63	w116931	Selected, direct match.
+64	w948 w471706	One memorial and plaza visit.
+65	w79102	Temporary closure signal on the museum. The active matching name is an MRT station.
+66	w953	Selected, direct match.
+67	w126737	Strong independent garden listing with 4,970 reviews. Test as a separate outdoor visit.
+68	w126725	Selected, direct match.
+69	w32913	Selected, direct match.
+70	w4907332	Selected, direct match.
+71	w19894	Selected, direct match.
+72	w19893	Selected, direct match.
+73	w126761	Below the paired S threshold at 4.4 from 867 on the largest listing.
+74	w32916	Selected, direct match.
+75	w126749	Selected, direct match.
+76	w84400	Selected, direct match.
+77	w79341	Selected, direct match.
+78	w79339	Selected, direct match.
+79	w19884	Selected, direct match.
+80	w942	Selected, direct match.
+81	w954	Selected, direct match.
+82	w19896	Below the paired S threshold at 4.3 from 2,189 on the largest listing.
+83	w19897	Below the paired S threshold at 4.5 from 655 on the largest listing.
+84	w19900	Selected, direct match.
+85	w126705	Selected, direct match.
+86	w949	Selected, direct match.
+87	w946	Selected, direct match.
+88	w941	Selected, direct match.
+89	w79411	Selected, direct match.
+90	w19898	Selected, direct match.
+91	w79409	Selected, direct match.
+92	w19888 w5184820 w126732	The park, municipal museum and national museum are separate. Municipal building is short at 977.
+93	w126706	Selected, direct match.
+94	t561796	Below the paired S threshold at 3.6 from 173 on the largest listing.
+95	-	No reliable matching place in the evidence pool.
+96	-	No reliable matching place in the evidence pool.
+97	w944	Selected, direct match.
+98	w79349	Selected, direct match.
+99	t6453630 w126717 w126798	Park-wide support is weaker than the components. Rose beds and farmers’ market already represent key visits.
+100	w951	Selected, direct match.
+101	w126707	Selected, direct match.
+102	w813538	Viable lake circuit but close in purpose to more distinctive Dahu Park.
+103	w126785	Selected, direct match.
+104	w126758	Selected, direct match.
+105	d2723778	Overlaps the Dadaocheng Wharf waterfront route.
+106	w4515832	The opposite bank complements the Raohe walk. Limited incremental purpose beyond a second riverside park.
+107	w5046042 d8619835 w19885	Distinct garden and main residence evidence. A single estate visit suffices.
+108	w126704	Selected, direct match.
+109	t10423250	Small separate museum audience. Hotel ratings cannot stand in for a lobby attraction.
+110	w79346	Selected, direct match.
+111	w79239	Major temporary closure signal on the lead, requiring current reopening evidence.
+112	w79238	Selected, direct match.
+113	w126720	Selected, direct match.
+114	w82639	Below the paired S threshold at 4.3 from 2,066 on the largest listing.
+115	w947	Selected, direct match.
+116	w538203	Selected, direct match.
+117	w126713	Selected, direct match.
+118	w461643	Selected, direct match.
+119	w5034850 w79298	The visitor centre draws traffic but its ratings cannot establish the separate spring bath.
+120	t6554043 d1276841	Ecology garden has five reviews. Nearby historic hill is rated separately from this and the palace garden.
+121	w79224	Selected, direct match.
+122	w430756 t6554702	Chinese and English trail names may refer to different access paths. Xinyi’s alternative hike is viable but rivals Elephant Mountain.
+123	w126782	Selected, direct match.
+124	w126771	Selected, direct match.
+125	w467138	Selected, direct match.
+126	w126762	Below the paired S threshold at 4.2 from 2,272 on the largest listing.
+127	w950	Selected, direct match.
+128	-	Outside Taipei City in New Taipei.
+129	-	Outside Taipei City in New Taipei.
+130	-	Outside Taipei City in New Taipei.
+131	-	Outside Taipei City in New Taipei.
+132	-	Outside Taipei City in New Taipei.
+133	-	Outside Taipei City in New Taipei.
+134	-	Outside Taipei City in New Taipei.
+135	-	Outside Taipei City in New Taipei.
+136	-	Outside Taipei City in New Taipei.
+137	-	Outside Taipei City in New Taipei.
+138	-	Outside Taipei City in New Taipei.
+139	-	Outside Taipei City in New Taipei.
+140	-	Keelung, outside Taipei City.
+141	w387864	194 Xinyi Road. A different shop from the seated Xinsheng branch at 277.
+142	w2585625 w2321241	Xinyi A4 and Xinsheng are separate locations. The latter has a useful flagship-area visit.
+143	w380694	Strong alternative branch at Taipei 101. Keep one Din Tai Fung.
+144	w440348	Below the paired F threshold at 3.8 from 9,232 on the largest listing.
+145	-	No reliable matching place in the evidence pool.
+146	w79373	Below the paired F threshold at 4.1 from 24,765 on the largest listing.
+147	w749748	Below the paired F threshold at 3.8 from 813 on the largest listing.
+148	-	No reliable matching place in the evidence pool.
+149	-	No reliable matching place in the evidence pool.
+150	w79372	Below the paired F threshold at 3.7 from 12,164 on the largest listing.
+151	w79371	Below the paired F threshold at 3.8 from 12,578 on the largest listing.
+152	w441297	Below the paired F threshold at 4.0 from 11,575 on the largest listing.
+153	w471703	Below the paired F threshold at 3.9 from 4,286 on the largest listing.
+154	w462491	Selected, direct match.
+155	w532676	Below the paired F threshold at 4.2 from 3,903 on the largest listing.
+156	w79337	Below the paired F threshold at 3.7 from 16,615 on the largest listing.
+157	w532787	Below the paired F threshold at 4.2 from 6,448 on the largest listing.
+158	w4874527	Below the paired F threshold at 4.0 from 14,668 on the largest listing.
+159	w433020	Below the paired F threshold at 3.5 from 905 on the largest listing.
+160	w82881	Below the paired F threshold at 4.1 from 18,747 on the largest listing.
+161	w117076	Below the paired F threshold at 4.1 from 8,602 on the largest listing.
+162	w462485	Below the paired F threshold at 4.0 from 5,841 on the largest listing.
+163	t6031326	Shilin listing only. No direct support for the Raohe pepper bun stall.
+164	-	No reliable matching place in the evidence pool.
+165	w116517	Below the paired F threshold at 3.6 from 4,481 on the largest listing.
+166	w440356	Below the paired F threshold at 3.9 from 4,801 on the largest listing.
+167	w4874890	Below the paired F threshold at 3.5 from 3,184 on the largest listing.
+168	-	No reliable matching place in the evidence pool.
+169	t6183986	Below the paired F threshold at 3.8 from 59 on the largest listing.
+170	w436575	Below the paired F threshold at 4.0 from 7,166 on the largest listing.
+171	w5020107	Below the paired F threshold at 4.3 from 3,029 on the largest listing.
+172	-	No reliable matching place in the evidence pool.
+173	w467493	Selected, direct match.
+174	-	No reliable matching place in the evidence pool.
+175	w4128159	Selected, direct match.
+176	w2605844 w2331548 w5038186	Main, Zhongxiao and Signature are distinct. None clears the food test.
+177	w419965	Below the paired F threshold at 4.1 from 2,500 on the largest listing.
+178	w1481919	Strong near miss with lead 4.3 from 4,829. The two smaller platforms do not meet Agreement.
+179	w79401	Restaurant closure signal takes precedence over smaller historical reviews.
+180	w387725	Below the paired F threshold at 4.2 from 1,804 on the largest listing.
+181	w442564	Below the paired F threshold at 4.3 from 907 on the largest listing.
+182	w436770	Below the paired F threshold at 4.2 from 1,771 on the largest listing.
+183	w1136800	Below the paired F threshold at 4.1 from 840 on the largest listing.
+184	w419968	Selected, direct match.
+185	w419966	Closure signal on the former Taipei restaurant.
+186	w82892	Below the paired F threshold at 4.0 from 13,513 on the largest listing.
+187	w462492 w528035 t6141058	Branches fall below the paired threshold.
+188	-	Taichung control, outside Taipei City.
+189	w79296	Xinsheng branch only. The older Yongkang site has no reliable current match.
+190	-	No reliable matching place in the evidence pool.
+191	w532675 w85248 w3250817	Multiple qualifying locations. More specific broth and tofu traditions covered by Taihodien and Wulao.
+192	w440959	Strong chain alternative, but limited additional visit after the selected hot pots.
+193	w82853	Below the paired F threshold at 3.7 from 5,313 on the largest listing.
+194	w65664	Closure signal for this location.
+195	w82895	Closure signal for this location.
+196	w1136811	Below the paired F threshold at 4.3 from 3,772 on the largest listing.
+197	w99001	Selected, direct match.
+198	-	No reliable matching place in the evidence pool.
+199	-	No reliable matching place in the evidence pool.
+200	t1818680	Below the paired F threshold at 4.2 from 52 on the largest listing.
+201	w82893	16,210 at 4.2 and combined 4.281. Still misses the leading 4.3 floor.
+202	w83242	Selected, direct match.
+203	w1718151	Selected, direct match.
+204	w444420	Below the paired F threshold at 4.1 from 2,144 on the largest listing.
+205	w528162	Below the paired F threshold at 4.2 from 22,209 on the largest listing.
+206	w470209	Temporary closure signal and insufficient historical scores.
+207	w471694	Selected, direct match.
+208	-	No reliable matching place in the evidence pool.
+209	-	Jiufen, outside Taipei City in New Taipei.
+210	-	Jiufen, outside Taipei City in New Taipei.
+211	-	Jiufen, outside Taipei City in New Taipei.
+212	-	No reliable matching place in the evidence pool.
+213	w1819052	Below the paired F threshold at 4.0 from 6,688 on the largest listing.
+214	w436870	Selected, direct match.
+215	w445447	Selected, direct match.
+216	w1506474	Specialist-level support but less differentiated than current coffee visits.
+217	w419943	Below the paired F threshold at 4.4 from 1,822 on the largest listing.
+218	w419948	Selected, direct match.
+219	w419947	Closure signal for this location.
+220	-	No reliable matching place in the evidence pool.
+221	w419955	Selected, direct match.
+222	w79250	Former Xinyi store permanently closed, distinct from current Songyan.
+223	w454355	Selected, direct match.
+224	w856493	The 24-hour Songyan location provides the stronger standalone Eslite visit.
+225	-	No reliable matching place in the evidence pool.
+226	-	No reliable matching place in the evidence pool.
+227	-	No reliable matching place in the evidence pool.
+228	-	No reliable matching place in the evidence pool.
+229	w4781320	Strong underground bookshop covered by Zhongshan corridor. Avoid additional Eslite rank.
+230	-	No reliable matching place in the evidence pool.
+231	-	No reliable matching place in the evidence pool.
+232	t3749568	Below the paired R threshold at 4.5 from 135 on the largest listing.
+233	w430425	Below the paired R threshold at 4.3 from 403 on the largest listing.
+234	d2723510	Selected, direct match.
+235	w5656944	Below the paired R threshold at 3.9 from 213 on the largest listing.
+236	-	Tainan city control, outside Taipei City.
+237	w79400	Selected, direct match.
+238	w126735	Selected, direct match.
+239	-	No reliable matching place in the evidence pool.
+240	w126726	Selected, direct match.
+241	w396870	Distinct from the observatory, but passing mall traffic and chain stores weaken the shopping case.
+242	w434570	The rooftop terrace better distinguishes the location than ordinary luxury shopping.
+243	w84098 w444167 d8277750 d9167727	Several substantial buildings with independent scores. Do not aggregate as a single flagship visit.
+244	w442643	Upscale mall alternative with limited evidence for a unique retail visit.
+245	w1323588	Former Xinyi shop listed with temporary closure. The military village has separate evidence.
+246	-	No reliable matching place in the evidence pool.
+247	t27540795	Below the paired R threshold at 4.0 from 3 on the largest listing.
+248	w1145153	Selected, direct match.
+249	w952	Selected, direct match.
+250	w813530	Selected, direct match.
+251	w79240	Public bath carries temporary closure and low ratings.
+252	c149283833	Spa-specific review count insufficient. Avoid resort review transfer.
+253	t7916783	Restaurant-only listing does not establish a bath visit.
+254	t13292884	Restaurant evidence only, not public bathing.
+255	w3969702	Below the paired E threshold at 4.2 from 3,334 on the largest listing.
+256	w551241	Collection evidence below threshold. No separately qualifying programme.
+257	t10797072	General hot spring area only, insufficient count.
+258	c140042904	Tunnel-specific audience far below minimum.
+259	w79273 w79274	Two separately rated performance halls on opposite sides of the square.
+260	w4652926	Below the paired E threshold at 4.1 from 5,881 on the largest listing.
+261	w1577630	Selected, direct match.
+262	w116926	Selected, direct match.
+263	w19898	Building listing only. No independent evidence for a recurring performance.
+264	w126709	Arena reviews do not establish public skating at the adjoining rink.
+265	w6498234	Selected, direct match.
+266	t15009215	Perfect 286 remains short of the exceptional floor of 330 in Taipei.
+267	-	No reliable matching place in the evidence pool.
+268	t8493850 d13386239	High operator score and a narrower perfect meeting-point listing. Existing Old Town route competes for this visit.
+269	d9167610	The specific crossing lacks evidence of a sustained sightseeing schedule despite its strong score.
+270	-	New Taipei excursions outside the Taipei City boundary.
+271	-	New Taipei excursions outside the Taipei City boundary.
+272	-	New Taipei excursions outside the Taipei City boundary.
+273	-	New Taipei excursions outside the Taipei City boundary.
+274	-	New Taipei excursions outside the Taipei City boundary.
+275	-	New Taipei excursions outside the Taipei City boundary.
+276	-	New Taipei excursions outside the Taipei City boundary.

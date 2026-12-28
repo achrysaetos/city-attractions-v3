@@ -1,0 +1,187 @@
+[R]
+1 ~t12357127 A design label and a café associated with the name need separate audience evidence.
+2-4 1
+5 - The traditional art shop and the Duoyun Books outlets are different visits.
+6 1
+7 c10566077
+8-10 1
+11/12 -
+13 1
+14 ~w2573750 The building has several destinations. Evidence for its architecture does not represent individual shops.
+15 1
+16 ?w8329148 Check the address. Older guides identify a different road from the directory card.
+17 -
+18 1
+19 ~c131913150 Gate M’s Fengchao listing covers just one part of the converted industrial complex.
+20-22 1
+23 c10568717
+24-30 1
+31 c18176716 China Resources Times Square in Pudong is separate from the Huaihai Road complex.
+32 t3362132 Historic retail entry. Verify current operation before planning a trip.
+33-36 1
+37 @16
+38 @17
+39 w126630 The listed textile gallery has conflicting location evidence. Check current access.
+40-44 -
+45-46 1
+47 t33368286
+48-49 1
+50 -
+51 ?t8425446 The guide gives Julu Road. Another article has 360 Kangding Road.
+52 -
+53 ?t3362155 The guide locates Parkson on Shaanxi Road. The Tianshan branch is a different location.
+54 1
+55 ~c10566028 A display or concession cannot use the department store’s reviews.
+56 -
+57 c10568716
+58 -
+59 @16
+60 -
+61 1
+62 -
+63 w6607066
+64 -
+65/66 -
+67 1
+68 -
+69-70 1
+71 -
+72 ~w8442102 The available listing specifies Phase 2.
+73 -
+74-75 1
+76 -
+77 1
+78 ?c10568678 The English label on this Huaihai Road list is inconsistent with the Wing On site on East Nanjing Road.
+79 ?t3362142 Multiple stores operated in the city. A street alone is insufficient to identify this historical branch.
+80 @53
+81/82 -
+83 1
+84/85/86 -
+87 @12
+88 c11146833 The food counter is the reason to stop at this East Nanjing Road address.
+89/90/91 -
+92 ~t3362132 A former department store and its parent building need separate retail evidence.
+93 c10568705
+94 ? The brand is given without conclusive shop-level audience evidence.
+95 1
+96 c18176913
+97-98 1
+99-104 -
+105 t2554735
+106-107 1
+108 @84
+109 -
+110 @58
+111 w10474650
+112-115 -
+116 ~t17477492 Tsutaya is a shop in the Columbia Circle complex.
+117-127 -
+128 ? Multiple branches without a specified outlet.
+129 t3362157
+130-131 1
+132 ? Brand-level recommendation. A branch on East Nanjing Road needs direct evidence.
+133-136 1
+137 ? The guide gives two possible addresses. No clear single shop.
+138 @12
+139 ?t568818 The guide gives a mall outlet. The listing may refer to the Fuzhou Road flagship.
+140 -
+141 ?w9143701 The listing on West Nanjing Road is different from the guide’s East Nanjing Road address.
+142 t3656098
+143-145 1
+146 @23
+147 t3362144
+148-157 1
+158/159/160 -
+161 @19
+162 @93
+163 @32
+164 ~c10566028 This watch shop is a tenant. A department store’s rating belongs to the whole store.
+165-168 1
+169 -
+170 1
+171 -
+172 1
+173 ? Two branches are described elsewhere. The brand alone does not tell us which to visit.
+174-176 -
+177 1
+178 ~c10524093 A named building in the bazaar. The district’s popularity does not establish demand for that building.
+179-181 1
+182-189 -
+190-194 1
+195-199 -
+200 @62
+201/202 -
+203 @82
+204 -
+205 @58
+206/207/208 -
+209 1
+210 1
+211 -
+212 - G714 describes a renovation at the time of writing. Check current use of the premises.
+213-215 -
+216 w3632507 The historical store address requires current operating evidence.
+217-224 -
+225 -
+226-230 1
+231 c32131662
+232-233 1
+234 @32
+235-237 1
+238 c10569207
+239-245 - A small shop in Yuyuan Old Street needs evidence for the individual merchant.
+246 1
+247 -
+248-249 1
+250-251 -
+252 @5
+253 -
+254 ?w1078948 The historical shop on West Fuxing Road differs from the Songshan Road listing.
+255 1
+256 -
+257 @16
+258-259 -
+260 @50
+261-262 -
+263 ?t10251864 The guide points to Lane 181 Taicang Road. The listing gives a South Huangpi Road address at Xintiandi.
+264-267 -
+268 1
+269 ~c13460589 K11 hosts numerous retailers. Its ratings cannot stand in for a perfume shop.
+270 1
+271 ~w126633 A tenant of Reel needs its own evidence.
+272 @238
+273-276 1
+277 ~w126524 The IFC shopping centre and its individual perfume sales counters have separate visitor draws.
+278-279 -
+280 @39
+281 ?t8425446 Verify which branch or historical location the name describes.
+282/283 -
+284 1
+285 -
+286 @41
+287 -
+288 @52
+289 @58
+290 ~c76144 The shop inside the museum is a separate retail proposition. No shop-specific evidence.
+291 ?t10251864 The brand has had several premises in the city.
+292 @50
+293 1
+294 ?w1078948 Verify the address and current retail operation.
+295 @253
+296 1
+297 @218
+298 t10251864
+299-304 -
+305 @218
+306 -
+307 @12
+308/309 -
+310 @27
+311 ?c10568717 A shared store name does not identify a specific branch.
+312 @53
+313 ?t3362160 Several branches use this name. The old guide does not identify a current store.
+314 ?c32470226 The historical building and the newer shopping centre have similar trading names.
+315 1
+316 t3631330
+317 @19
+318 @7

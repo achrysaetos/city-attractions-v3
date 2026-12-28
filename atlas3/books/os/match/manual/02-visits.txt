@@ -1,0 +1,37 @@
+E1,26,32,73,83,96,190 *2
+R5,24,26,70,132,258 *8
+E9,14,24,49,228 *9
+F900 *10
+E131 *15
+F605 *18
+F543,786,1099,1102,1117 *19
+F48,343,408,914 ?*19 A Namba or chain reference cannot identify the Sennichimae main shop.
+F72,542,787,788,789 ~*19 Other branches.
+F264,341,1054 *21
+F1021 ~*21 The station branch has a different address.
+F1067 *23
+F497,580,1069 ?*23 There are multiple Maidreamin locations in the district.
+E211 *28
+E50,265 *30 The Osaka Comedy Club identifies ROR as its former name.
+E237 *32
+F645 *33
+E121 *35
+F913 *36
+E224 *40
+E2,4,12,72,84,98,182,192 *41
+E57,119,266 *52 The Piccadilly dance club in the old Umeda cinema building.
+F921 *54
+F943 ~*67 A different Zagin branch on Minamisenba.
+F922,937/E30,122 *72
+F254 *74
+F286 *75
+E41,46 *76
+F121,983 *77
+R124 *83
+F641 *88
+R212 *96
+F257 *98
+R129,139,239 *99 The 13th floor at Osaka Station, before the building name changed to Lucua South.
+R193,292 ~*99 Shinsaibashi DX is a different shop.
+F701 *100
+F894,977 *102

@@ -1,0 +1,58 @@
+S4 *7
+S54,36 ~*7 A plaza inside the park.
+S569 *7 Summit walk.
+S121 *13
+S185 ~*13 South gate only.
+A32,43 *16 General electronics district.
+E91 *18
+A238 *49
+S470,471 ~*24 Specific hiking trails.
+A78,52 ~*26 Food and clothes only.
+R245 *27 Visits the electronics traders inside SEG Plaza.
+F86 *39 No. 405 in Sangda Industrial Zone, Zhenxing Road.
+R56 *43 The named Chinese mall in Nanshan resolves the MixC label.
+S221,235,473 ~*6 A longer cycle route stops at more than one park.
+A3,82,86,109,160,240 =c94560231 OH Bay public waterfront.
+R320,351 ~c94560231 Shopping only.
+A6,30,152 =c18126843
+A10,11 - Independent art villages with no safe match to a reviewed street.
+S7 =t8090201
+S10,15,155,418 =c75870 Xiaomeisha beach and resort. Separate from the ocean park.
+E9,40,43,54,57 =c10558971 The marine park in Xiaomeisha.
+S13,60 =c83252 Futian park only.
+S31 - In Pingshan, a different district from the main Central Park.
+S16,26,237,352,625,666 =c56683113
+S18,63,82,274,291 =c76828
+S19,40 - Jian'gangshan has no matching place listing.
+S20,21,23,24 - No secure match for this named trail or park.
+S22 =c34372728
+S25 =c31658137
+S27,568 =w21881
+S28 - A temple in Huanggang Village.
+S29 =c69260348
+S30 - The atrium is part of the station.
+S32,33,34 - Specific hiking features or routes without their own matches.
+S35,177,360,643 =c83253
+S38 =c52023293
+S39 - Distinct church in Bao’an.
+S41,491 =c34289155
+S98,449,518,635 =c10558972
+S126,169,492,644 =c92626
+S528,551 =c56809576
+S59,134,264 =w7064528
+S68,143,275 =c31671068
+S514 =c25250546
+S265 =c117061681
+S448 =c143166513
+F1,2 - Independent cafés. Similar English spellings alone are not reliable.
+F4,5,6 - No confirmed visit for the given branch.
+F343 =c10561566
+R1,307 =c18178702
+R2,10,60,78,79,84,88 =c10568443
+R3,181,311,358 =c131504736
+R4,6,148,274 =w7686473
+R5 - The Qianhai location differs from the club in Longgang.
+R7 =w8316711
+R9 ~c15066904 A shopping complex at the Universiade site.
+R15,31,53,260 =c10568432
+R38,73 - More than one MixC in Shenzhen.

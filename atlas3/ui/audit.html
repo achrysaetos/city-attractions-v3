@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Search the decisions behind the nine-city travel atlas. Compare reviews, guide coverage, omissions and sensitivity.">
+<title>What made the cut · City Atlas</title>
+<style>
+@font-face{font-family:DM;src:url(data:font/ttf;base64,{{dmsans}}) format('truetype');font-weight:100 1000;font-display:swap}
+@font-face{font-family:News;src:url(data:font/ttf;base64,{{newsreader}}) format('truetype');font-weight:200 800;font-display:swap}
+__AUDIT_CSS__
+</style></head>
+<body>
+<a class="skip" href="#lookup">Search the decisions</a>
+<header id="top">
+ <div class="cap"><span class="mark"><svg viewBox="0 0 48 48" width="31" height="31" aria-hidden="true"><path d="M3 9 17 4 31 10 45 5V39L31 44 17 38 3 43ZM17 4V38M31 10V44" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M5 32L16 18L30 28L42 14" fill="none" stroke="#f5b379" stroke-width="3"/></svg> City Atlas</span><span>Research notes &nbsp; / &nbsp; December 2026</span></div>
+ <div class="headline">
+ <div><h1>What made the cut</h1><p>A visit needs a real audience, strong reviews and a reason to make room for it in a short trip. Here you can see which test a place passed, where it fell short and how much the verdict depends on the data.</p></div>
+ <div class="mast"><b>{{n}}</b><span>ranked visits in nine cities</span><a href="#lookup">Look up a decision ↓</a></div>
+ </div>
+</header>
+<nav aria-label="Report sections"><div><a href="#cities">Cities</a><a href="#lookup">Search</a><a href="#finds">Discoveries</a><a href="#guides">Guide overlap</a><a href="#risks">Blind spots</a><a href="#rules">Rules</a><a href="#sources">Sources</a></div></nav>
+<main>
+<section id="cities">
+ <span class="kicker">01 &nbsp; / &nbsp; The selection</span>
+ <h2>Different cities, different depths</h2>
+ <p class="lead">The best starting point for a short trip is the {{sign}} signature visits. Use the rest to follow a specific interest or build a day around one district.</p>
+ {{selected}}
+ <div class="two">
+ <div><h3>Why the counts vary</h3><p>Each city had a ceiling of 500 and no target. A small total can mean a thinner pool of public ratings, weaker coverage of a category or many interchangeable candidates. It says little about how much there is to do in the city.</p></div>
+ <div><h3>What a district means here</h3><p>{{total_area}} areas qualified as visits with their own reviews. The {{walknote}} extra notes connect names such as Harajuku and Little India to an outing even when the broader neighborhood has no suitable rating. A district label on a restaurant simply locates it.</p></div>
+ </div>
+ <p class="quiet">Boundaries follow the Shanghai, Shenzhen and Beijing city jurisdictions, Tokyo Metropolis, Kyoto City, Osaka City, Taipei City, Hong Kong SAR and Singapore. Nearby destinations outside those boundaries are excluded. For example, Taipei excludes New Taipei City.</p>
+</section>
+<section id="lookup">
+ <span class="kicker">02 &nbsp; / &nbsp; Decision search</span>
+ <h2>Missing a favorite?</h2>
+ <p class="lead">Search {{records}} screened records and {{names}} additional guide leads. Open a result for the underlying ratings. A place can appear under more than one name, and a building and its observation deck may have separate records.</p>
+ <div class="presets" role="group" aria-label="Suggested searches">
+  <button data-mode="notable">Frequently mentioned omissions</button><button data-mode="visitor">Good numbers, declined</button><button data-mode="close">Close to passing</button><button data-mode="fragile">Sensitive picks</button><button data-mode="strong">Strongest evidence</button>
+ </div>
+ <form id="filters">
+  <label class="query">Name, district or ID<input id="term" type="search" placeholder="Try Taipei 101, 浅草 or Běijīng…" autocomplete="off"></label>
+  <label>City<select id="city"></select></label>
+  <label>Category<select id="type"></select></label>
+  <label class="outcome">Decision or test<select id="mode"></select></label>
+  <label>Sort by<select id="order"></select></label>
+  <button type="reset" id="reset">Clear</button>
+ </form>
+ <div class="hitsline"><div role="status" aria-live="polite" id="count">Loading decisions…</div><div id="pages"></div></div>
+ <p id="scope" class="quiet"></p>
+ <div id="results"></div>
+ <div class="endline"><button class="link" id="back">↑ Back to filters</button><div id="pagefoot"></div></div>
+ <p class="quiet">These records come from the working pool. Some are aliases, suppliers or near-duplicates. A missing result can also mean we never obtained a usable listing for that name. The larger guide register includes unresolved mentions. Ratings can change or disappear after a page was recorded.</p>
+ <noscript>Enable JavaScript to use this search. The report tables remain available. The full archive includes the searchable data in Evidence/Decisions.csv.</noscript>
+</section>
+<section id="finds">
+ <span class="kicker">03 &nbsp; / &nbsp; Nine decisions worth revisiting</span>
+ <h2>What the second pass caught</h2>
+ <p class="lead">Choose a name to see the evidence. Each city pairs a discovery or reconsideration with a stop that looks like an omission.</p>
+ <div class="cases">
+ <article><h3>Shanghai</h3><p>Five publisher families drew attention back to [[sh-c10520131]]. It has a distinct walk and enough reviews of the street itself.</p><p>For [[sh-c24591219]], look for the separately rated 118th-floor deck. Counting the tower as well would duplicate the view.</p></article>
+ <article><h3>Tokyo</h3><p>A Shinagawa walk and the merchants’ directory gave [[ty-w551300]] a concrete itinerary under the arcade, with a fish shop and a patisserie.</p><p>[[ty-t1373790]] would have cleared the test on Google alone. Tripadvisor and Jalan supplied thousands of less favorable reviews.</p></article>
+ <article><h3>Kyoto</h3><p>Morning light and lines of upright stones changed the case for a separate visit to [[ky-d6383719]], even with other gardens by the same designer.</p><p>[[ky-w1384599]] is part of the Arashiyama approach. The river view already earns its place on that walk.</p></article>
+ <article><h3>Osaka</h3><p>A seat at [[os-w462629]] gives a view of the braised tendon and thick layer of scallions going onto the griddle. Three publisher families name it.</p><p>[[os-c10524207]] has extensive guide coverage and much more mixed reviews. The outing west of the arcade still takes in this part of town.</p></article>
+ <article><h3>Shenzhen</h3><p>The eastern trail above the reservoirs helped [[sz-c10558972]] stand apart from other summit hikes.</p><p>[[sz-c10568443]] draws a crowd. The shops and adjoining nightlife offered too little to distinguish a visit to the mall itself.</p></article>
+ <article><h3>Beijing</h3><p>Reporting on the two addresses and the courtyard duck meal brought [[bj-d10025921]] back into consideration.</p><p>[[bj-w19700]] appears in many guides. The most reviewed listing falls below the star requirement. Its historical significance may still make it essential for you.</p></article>
+ <article><h3>Taipei</h3><p>Market records confirmed the late-afternoon change of vendors at [[tw-w126711]]. It rewards walking the same stretch twice.</p><p>The building listing for [[tw-t552573]] has a weaker leading rating. The observation deck qualifies on its own reviews.</p></article>
+ <article><h3>Hong Kong</h3><p>Two booking sites and a precise departure point established the case for [[hk-kl22655]].</p><p>[[hk-w30900]] is a good place to look around on the Jordan walk. Strong footfall comes with substantial negative feedback.</p></article>
+ <article><h3>Singapore</h3><p>A check of lightly mentioned names led to [[sg-g22916]]. Different address descriptions had obscured the same fishing pier.</p><p>[[sg-c80616]] has a mixed district rating. The morning route connects specific stops around Tekka Centre and Campbell Lane.</p></article>
+ </div>
+</section>
+<section id="guides">
+ <span class="kicker">04 &nbsp; / &nbsp; Two ways to find a place</span>
+ <h2>Overlap is different from discovery</h2>
+ <p class="lead">{{both}} of {{n}} picks ({{bothshare}}) have both review evidence and a direct guide match. {{solo}} have the required ratings and no confirmed match in the collected guides. No guide alone could qualify a visit.</p>
+ <div class="profile"><div><span class="dim">Ratings only</span><strong>{{solo}}</strong></div><div><span class="dim">One publishing family</span><strong>{{most}}</strong></div><div><span class="dim">Two or more families</span><strong>{{mult}}</strong></div><div class="bar" aria-hidden="true"><i style="flex:{{solo}}"></i><i style="flex:{{most}}"></i><i style="flex:{{mult}}"></i></div></div>
+ {{overlap}}
+ <h3>What happened to the names that kept coming up?</h3>
+ <p>In a separate check, {{repeated}} name groups appeared across at least three publishing families. {{repeatexact}} matched a candidate directly, {{repeatarea}} pointed to a related place or wider district, {{repeatgap}} had an uncertain identity or no confirmed listing, and one was a former venue. A repeated name is a lead. An article only counts toward a ranked visit’s guide support after the specific visit is confirmed.</p>
+ {{repeats}}
+ <p>The {{repeatids}} distinct matched records include {{repeatyes}} selections and {{repeatno}} below the review thresholds. I rechecked the other {{repeathold}}. For {{repeatroute}}, a nearby ranked stop or walk covers the reason to go. Another {{repeatbetter}} have a more precise visit, such as a tower’s observation deck. For {{repeatalt}}, a different outing offered a stronger case. <button class="link" data-check="repeats">See all {{repeathold}} decisions and alternatives</button>.</p>
+ <p class="quiet">A name must recur within the same spelling group, topic and place context to enter this check. Several different names can refer to one visit. Taipei has particularly few repeated groups under this definition. This check cannot establish completeness.</p>
+ <h3>Which decisions actually changed?</h3>
+ <p>The pre-comparison list had {{initial}} picks. The fixed register directly matched {{reg}} of them. Targeted readings added {{text}} more matches with existing picks. These are confirmations. The separate decision review added {{added}} visits and removed {{removed}}.</p>
+ {{delta}}
+ <div class="two">
+ <div><h3>{{guidechange}} additions involved guides</h3><p><b>Discovered</b> counts {{discover}} genuinely new candidates, Bedok Jetty and Eden Café at Chinese Garden. <b>Revisited</b> counts {{reconsider}} places already in the rating pool that guides brought back for another look. <b>Joint</b> counts {{joint}} where a different check also raised the same candidate.</p></div>
+ <div><h3>{{independent}} came from other checks</h3><p>Additional venue listings, specialist searches, branch corrections and closer reading of activities prompted these entries. Some also appear in articles. A later guide match does not change how the visit was found.</p></div>
+ </div>
+ <h3>What a match establishes</h3>
+ <p>We recorded the city lists before comparing them with separately assembled registers. A match identifies the same visit or branch. A market does not vouch for its food stalls, and a sightseeing ticket does not establish the quality of every attraction it includes.</p>
+ <p>{{guides}} distinct guide and list pages contributed to the registers. {{articlehits}} link to at least one final pick. Long or regional lists can be sampled. {{ref}} background sources are kept separate. The sources include local journalism, visitor bureaus, specialist guides, commercial lists and {{operators}} operator pages. {{newest}} articles carry a date in 2024–26, {{old}} predate 2020 and {{undated}} have no usable date. Dates are publisher metadata.</p>
+ <details><summary>How much matching was reviewed?</summary>
+ <p>The {{mentions}} recorded guide mentions form {{nameset}} groups of similar names, topics and locations. A single place can form several groups. {{manual}} groups received an editorial identity decision, {{literal}} had a literal match under the matching rules and {{searchonly}} remained at the search stage. Every direct register match credited to a shortlist pick was checked. Targeted article readings are separately recorded.</p>
+ <p>Ten unresolved single-mention groups were drawn per city and topic from {{eligiblepool}} eligible groups. Of {{samples}} checks, {{samplematch}} linked directly to a candidate and {{samplekept}} linked to a final pick. One produced the Bedok Jetty discovery. The draw gave each city and topic equal sample size, even when their pools differed. It cannot estimate how many worthwhile places are still missing.</p>
+ <p>Some sources reuse the same reporting, reviews or recommendations. We grouped related editions and publishers where identifiable. The first rankings were withheld from guide collection, yet both searches share public sources, earlier place records and their coverage biases.</p></details>
+</section>
+<section id="risks">
+ <span class="kicker">05 &nbsp; / &nbsp; Errors that matter</span>
+ <h2>Where the list is most likely wrong</h2>
+ <p class="lead">I would rely on it most for established sights and practical ways to explore central neighborhoods. Small kitchens, specialist shops and individual workshops are easier to miss. Shenzhen has the thinnest evidence of the nine cities.</p>
+ <h3>Three separate reasons to leave a place out</h3>
+ <p>There were {{records}} candidate records after linking listings, including unmatched providers and out-of-scope entries. {{located}} had a usable location and fit the five categories. Of these, {{eligible}} cleared the numerical test. The visitor review kept {{rate}} of those. No rejected visit was cut simply to keep the list short.</p>
+ {{funnel}}
+ <h3>What the independent spot checks exposed</h3>
+ {{controltable}}
+ <p>The sharpest warning comes from the Michelin Bib Gourmand lists for Taipei, Hong Kong and Singapore. In this separate comparison, {{bdir}} of {{bib}} names had exact matches, {{blow}} of those fell below a numerical cutoff and {{bpick}} were ranked. {{bgap}} lacked a confirmed record in this test. A guide can identify a wonderful meal with very little comparable public feedback.</p>
+ <p>We checked the remaining 120 Bib Gourmand names against the expanded directory and guide records. Five more branch matches were plausible enough to test. None met the food thresholds. The supplement keeps the evidence separate from the original comparison. An unverified restaurant can still be an excellent choice.</p>
+ <p>A second check of {{localn}} Taipei listings from the local food guide iFoodie found {{localmatch}} direct matches. {{localunder}} missed a review threshold and {{localkeep}} made the final list. Community ratings on that site informed discovery only. These specific lists emphasize local food knowledge. They do not represent a random sample of a city’s food.</p>
+ <p class="quiet">The control checks above use selected source lists. The city and neighborhood tests cover nine cities. Shopping and activities cover seven each. The Bib Gourmand check covers three. The neighborhood test deliberately includes broad names without a paired rating on the source page. The larger guide study uses a different set of pages and a different denominator.</p>
+ <h3>False positives and false negatives by category</h3>
+ {{categories}}
+ <div class="risks">
+ <article><h4>Areas</h4><p>Require a public starting point and at least two things to notice or do along a walk. A busy interchange can look popular by accident. A great neighborhood can lack any common listing, or its weakest stretch can pull down the entire street. Search its extra area note and nearby stops.</p></article>
+ <article><h4>Sights</h4><p>Look for a distinctive collection, practice, landscape, view or surviving feature. Merge repeat views and compare adjoining grounds, towers and decks. Free photo stops can attract disproportionate traffic. Short opening seasons, religious hours and access limits hide worthwhile interiors.</p></article>
+ <article><h4>Food &amp; Drink</h4><p>Verify a branch, a preparation worth ordering and a reason to choose it over alternatives. A polished room or its hotel can skew ratings. Modest stalls often lack a listing or divide their audience across spellings. A hall chosen to eat in belongs here. A market chosen for a walk belongs in Areas.</p></article>
+ <article><h4>Shops</h4><p>Require unusual stock, craft, curation, design or an exceptional flagship. A transit mall can rank highly on convenience. Small workshops and historic shops receive few casual visitor reviews. A shopping street stands or falls on its own evidence as an Area.</p></article>
+ <article><h4>Experiences</h4><p>Check a recurring activity, venue or specific program with a usable meeting point. A supplier may offer several unrelated tours. Packages, generic rentals and transport transfers need a stronger case. New or hard-to-book programs can be missed, and reviews from self-selecting guests can run high.</p></article>
+ </div>
+ <h3>How easily could the numbers move?</h3>
+ <p>{{single}} choices depend on a single review platform. A decrease of 0.1 stars on a single listing could knock {{sensitive}} of the {{n}} selections below a cutoff. In the other direction, {{up}} of the rejected records could qualify for visitor review if one rating rose by 0.1, and {{more}} could qualify with 25% more reviews on every listing. The two groups overlap. <button class="link" data-check="close">Inspect those near misses</button>.</p>
+ {{sensitivity}}
+ <div class="two">
+ <div><h3>For a shorter, safer list</h3><p>Start with Signature visits in the atlas. For agreement across platforms, try <button class="link" data-check="strong">Strongest support</button>. Those {{strict}} picks still pass if any one platform is removed, withstand a 0.1 drop on any single rating, have at least two supporting platforms and have less than 0.4 stars between highest and lowest.</p></div>
+ <div><h3>For a broader discovery list</h3><p>Look at <button class="link" data-check="notable">frequently mentioned omissions</button> and compare the reason for the decision with your interests. {{omit}} below-threshold cases would pass with one platform left out. Throwing away the least flattering rating would systematically overstate their case.</p></div>
+ </div>
+ <details><summary>What the stress tests change</summary>
+ <p>Each trial holds all other inputs constant. The rating test changes one platform at a time by 0.1. The volume tests reduce all counts to 80% rounded down or increase them to 125% rounded up. The loss test removes one platform at a time and only calls a place resilient if every removal passes. A lone platform cannot establish that resilience. A 0.4 spread compares the highest and lowest averages, regardless of sample size.</p>
+ <p>The ranking comparison changes the weights from 20 points for volume and 70 for ratings to 70 for volume and 20 for ratings. Agreement remains worth ten. {{swing}} visits move at least ten positions between trials. The order is reproducible given the inputs, but a difference of a few places often has little practical meaning.</p>
+ <p>Some listings display rounded review counts. {{rounded}} leading figures are approximate. Directory checks matched {{rechecks}} readings, including {{sightcheck}} for ranked places. Readings from different pages can disagree even on the same day. {{variants}} selections have recorded alternative readings that change admission. These appear under the atlas filter for a second reading. A small change can also switch which platform has the largest count.</p>
+ </details>
+</section>
+<section id="rules">
+ <span class="kicker">06 &nbsp; / &nbsp; How the ranking works</span>
+ <h2>One decision per visit</h2>
+ <p class="lead">A listing supplies a rating and its own review count. The rating, volume and guide support belong to the specific thing a traveler can visit. A guide mention earns no points.</p>
+ <ol class="steps">
+ <li><h3>Build the pool</h3><p>The first readers worked without earlier ranks and inclusion decisions. They started with public listings, earlier location evidence and {{leads}} search ideas in the five categories. Local names, maps, street walks, dish and craft searches, specialist operators and later guide checks broadened the pool. The initial records still influence what is easy to find.</p></li>
+ <li><h3>Make the comparison fairer</h3><p>For a city’s reference count <b>B</b>, take the 60th percentile of the largest review counts in the fixed mapped starting pool, removing closure signals. Round to hundreds and limit the result to 100–1,000. This adjusts for differences in available platforms. It also inherits the strengths and weaknesses of that pool.</p></li>
+ <li><h3>Keep each platform’s rating and count together</h3><p>Take at most one listing per underlying platform. The largest count <b>N</b> determines the leading rating. Combined stars <b>Q</b> equal the sum of each rating times the square root of its own count, divided by the sum of the square roots. A smaller source still matters. Counts from different platforms are never added to establish popularity.</p></li>
+ <li><h3>Require one complete path and apply a veto</h3><p>Take the higher of the absolute minimum and the city reference times the factor, rounded up. Require the lead stars and combined stars on the same row. Agreement also needs two platforms each at the stated star level with at least 100 reviews. A source with 100 or more reviews blocks every path if it falls below 3.5, or below 3.9 with at least a quarter of N. Testing uses unrounded values.</p></li>
+ </ol>
+ <details id="cutoffs"><summary>See all 20 numerical paths</summary>
+ <p>Standard is the ordinary route. Wide allows lower stars for large audiences. Agreement requires cross-platform support. Exceptional requires especially strong ratings for smaller audiences. For example, a Tokyo sight has B of 600. Its Standard route needs 600 reviews, at least 4.4 leading stars and at least 4.30 combined.</p>
+ {{paths}}
+ </details>
+ <ol class="steps" start="5">
+ <li><h3>Ask what a traveler would regret missing</h3><p>Distinctiveness and payoff each receive 0, 1 or 2. Neither can be zero and at least one must be 2. Distinctiveness rewards a city signature or an unusual example. Payoff accounts for travel time, cost, queues, access and alternatives. An ordinary branch, interchangeable viewpoint or generic provider can have outstanding ratings and still fail. A district and its stops each require a separate case.</p>
+ <p>Two 2s make a Signature visit. A 2 for distinctiveness and 1 for payoff means For enthusiasts. The reverse means Strong all-round visit. These are editorial judgments based on public evidence. The judgments cannot be inferred from the ratings.</p></li>
+ <li><h3>Order the qualifying visits</h3><p>Signature visits come first. The other two grades share the next group. Within each group, the index awards up to 45 points each for adjusted rating and volume, plus 10 for agreement. Ties favor the larger leading count, then higher combined stars, then stable ID.</p></li>
+ </ol>
+ <details><summary>Reproduce the index</summary>
+ <p>Limit each fraction below to the range 0–1. The adjusted rating uses an editorial baseline equivalent to 80 reviews at 4.0 stars, with strength set by N. This adjustment only affects order.</p>
+ <div class="math">Adjusted = (N × Q + 320) ÷ (N + 80)<br>Rating = 45 × clamp((Adjusted − floor) ÷ (4.90 − floor))<br>Volume = 45 × clamp(log₂(1 + N ÷ B) ÷ 6)<br>Agreement = 5 × min(2, supporting platforms)<br>Index = Rating + Volume + Agreement</div>
+ <p>Rating floors are 4.04 for Areas, 4.16 for Sights, 4.26 for Food &amp; Drink, 4.14 for Shops and 4.22 for Experiences. A supporting platform meets the category’s two-source star threshold and has at least 100 reviews. The index is stored to eight decimal places. Eligibility is assessed before ranking.</p>
+ </details>
+</section>
+<section id="sources">
+ <span class="kicker">07 &nbsp; / &nbsp; Source notes</span>
+ <h2>How to check the evidence</h2>
+ <p>Data were collected on {{dates}}. Some public pages were cached or reflected earlier periods. The {{ratingrecords}} rating and count pairs used across the working pool include {{responses}} attached to ranked visits. Some records may be duplicate physical destinations with different scopes. The counts of records and sources are different from counts of unique travelers.</p>
+ <div class="two">
+ <div><h3>Venue evidence</h3><p>The expandable records above link to the source pages. Sources include Ctrip, Tripadvisor, Jalan, Google ratings shown by directories such as Wanderlog and Top-Rated.Online, and specific activities on Viator, Klook, KKday and GetYourGuide. Tripadvisor and Viator share a review family. The same Google listing from multiple directories counts once.</p></div>
+ <div><h3>Files in the complete archive</h3><p>Use the ID shown with a decision to look it up in <code>Evidence/Decisions.csv</code> and <code>Evidence/All-listings.csv</code>. The <code>Guides</code> folder links decisions to individual articles. The <code>Checks</code> folder includes neighborhood and food controls, location checks and alternative readings. A local verification script recalculates the ratings.</p></div>
+ </div>
+ <p>These are desk-researched suggestions. Access, queues, restrictions, construction, holiday closures and reservation requirements can change. Check the venue before a special journey. A local name or public address can be more useful than a map pin. No coverage percentage for all worthwhile places is known.</p>
+ <p class="quiet">District and map references use data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">Open Database License</a>. Publishers and platforms retain their respective rights.</p>
+ <details><summary>Type licenses</summary><pre>{{dmsans_lic}}</pre><pre>{{newsreader_lic}}</pre></details>
+</section>
+</main>
+<footer><div><span>City Atlas &nbsp; / &nbsp; December 2026</span><a href="#top">Back to top ↑</a></div></footer>
+<script id="DATA" type="application/json">__AUDIT_DATA__</script>
+<script>__AUDIT_JS__</script></body></html>

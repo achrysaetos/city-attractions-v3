@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/activity/145935-donggang-city-gourmet-spa/",
+  "title": "East Point City Food and Spa Club | Luohu Port - Klook",
+  "sha256": "2b4de08efe550e4960e4c099ce0a6eb8979de13b587a32394a5660aa77c21c66",
+  "links": {},
+  "visible_characters": 2753,
+  "structured": [
+    {
+      "@type": "Product",
+      "name": "East Point City Food and Spa Club | Luohu Port - Klook",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Shenzhen",
+        "addressCountry": "CN",
+        "streetAddress": "East Port City Food and Spa Club (Luohu Port)"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 22.531132,
+        "longitude": 114.117585
+      },
+      "sku": "145935",
+      "rating": {
+        "ratingValue": 4.6,
+        "reviewCount": 382,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    }
+  ],
+  "facts": [
+    "East Point City Food and Spa Club | Luohu Port",
+    "4.6 / 5 382 reviews 7K+ booked East Port City Food and Spa Club (Luohu Port)Save to wishlist",
+    "4.6 / 5 382 reviews 7K+ booked East Port City Food and Spa Club (Luohu Port)",
+    "4.6 / 5 382 reviews 7K+ booked",
+    "4.6 / 5 382 reviews",
+    "4.6 / 5",
+    "What to expect",
+    "Location",
+    "Contact us"
+  ],
+  "summary": "East Point City Food and Spa",
+  "cards": {},
+  "single_card_notes": {},
+  "displayed_scores": [
+    {
+      "label": "common-score-wrap common-score normal desktop",
+      "text": "4.6 / 5 382 reviews 7K+ booked"
+    },
+    {
+      "label": "common-score__item-box",
+      "text": "4.6 / 5 382 reviews"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.6 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.6"
+    },
+    {
+      "label": "review-count review-count__clickable",
+      "text": "382 reviews"
+    },
+    {
+      "label": "common-score__item-box",
+      "text": "7K+ booked"
+    }
+  ],
+  "page_marks": [
+    "4.6 / 5"
+  ],
+  "coordinates": [
+    "latitude\":22.531132",
+    "longitude\":114.117585"
+  ],
+  "place_notes": [
+    "Home Mainland China Guangdong Shenzhen Luohu District East Point City Food and Spa Club | Luohu Port",
+    "Mainland China",
+    "East Point City Food and Spa Club | Luohu Port",
+    "4.6 / 5 382 reviews 7K+ booked East Port City Food and Spa Club (Luohu Port)",
+    "4.6 / 5 382 reviews 7K+ booked",
+    "4.6 / 5 382 reviews",
+    "4.6 / 5",
+    "7K+ booked",
+    "East Port City Food and Spa Club (Luohu Port)",
+    "Store address: 3rd-5th Floor, Shenzhen Railway Station Hotel, Luohu Port, Shenzhen",
+    "It cleverly combines gourmet enjoyment with spa relaxation, creating an unprecedented sensory feast for guests.",
+    "What to expect",
+    "【Grand Opening Offer】East Point City Food & Spa Club",
+    "Location"
+  ],
+  "listed_addresses": []
+}

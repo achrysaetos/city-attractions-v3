@@ -1,0 +1,49 @@
+{
+  "city": "Hong Kong",
+  "firstRequest": "2026-12-27T06:18:27+00:00",
+  "started": "2026-12-27T06:23:13+00:00",
+  "sealed": "2026-12-27T07:33:43+00:00",
+  "baseline": "100a645503abe7ebef995866622203cf9487abf85e142b2b4dddadc165f05174",
+  "policy": "a036f4c7627e2bf7d6801e652525a30f92f26ee11b4fe5bc77214d3ada0dfd90",
+  "attempts": 523,
+  "reused": 109,
+  "usablePublicPages": 478,
+  "articles": 214,
+  "mentions": 2906,
+  "publisherLabels": 26,
+  "families": 26,
+  "roles": {
+    "Local reporting": 111,
+    "Travel editorial": 50,
+    "Specialist": 33,
+    "Government or institution": 13,
+    "Operator": 4,
+    "Marketplace": 3
+  },
+  "language": {
+    "en": 171,
+    "zh-Hant": 43
+  },
+  "topic": {
+    "F": 1148,
+    "S": 678,
+    "E": 440,
+    "A": 401,
+    "R": 239
+  },
+  "vintage": {
+    "2024–26": 129,
+    "Undated": 34,
+    "2020–23": 28,
+    "Before 2020": 23
+  },
+  "ageEvidence": {
+    "First publication": 165,
+    "Undated": 34,
+    "Update only": 15
+  },
+  "otherSources": 10,
+  "otherMentions": 81,
+  "flags": 50,
+  "pagesUsed": 230
+}

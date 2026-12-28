@@ -1,0 +1,137 @@
+LOST	c13587543	F	Kani Douraku Shinjuku Main Branch	4.2	1600	4.497	Shinjuku	ASR
+LOW	d10290270	R	Tokyo Radio Department Store Shops	4.2	731	4.2	Chiyoda	A
+LOW	d10975333	S	Hinohara Toy Museum	4.5	414	4.5	Hinohara	A
+LOW	d12091117	E	Jinata Onsen	4.4	156	4.4	Niijima	-
+LOW	d13533780	S	Kameido Tenjin Wisteria Frames	4.3	783	4.3	Koto	AR
+LOW	d13837533	R	Sanrio Gift Gate Asakusa	4.4	596	4.4	Taito	A
+LOW	d14464697	R	Tokyo Midtown Yaesu	4.1	2000	4.1	Chuo	A
+LOW	d1499378	R	Oriental Bazaar	4.2	1000	4.2	Shibuya	A
+LOW	d15988916	S	Azabudai Hills Mori JP Tower	4.3	2000	4.3	Minato	AR
+LOW	d18526476	F	No Room For Squares - Jazz	4.7	235	4.7	Setagaya	ASRE
+LOW	d19115720	E	Shelter Shimokitazawa	4.4	1000	4.4	Setagaya	ASR
+LOW	d21490624	R	Cutlery Tsubaya	4.5	502	4.5	Taito	A
+LOW	d3036185	S	Yayoi Museum	4.2	929	4.2	Bunkyo	A
+LOW	d6575753	S	Kikyō-mon Gate	4.3	1000	4.3	Chiyoda	AR
+LOW	t10791486	S	Tokyo Garden Terrace Kioicho	4.1	6700	4.09	Chiyoda	A
+LOW	t1373670	S	Todoroki Valley	4.2	1300	4.128	Setagaya	A
+LOW	t13773470	F	Mugi to Olive Ginza	4.1	3100	4.1	Chuo	A
+LOW	t1679390	F	RIGOLETTO WINE AND BAR	4.1	1700	4.1	Chiyoda	A
+LOW	t3387591	E	Maenohara Onsen Sayano Yudokoro	4.2	6800	4.2	Itabashi	ASR
+LOW	t657907	E	LaQua	4.0	568	4.099	Bunkyo	-
+LOW	t7344463	F	Eggs 'n Things Odaiba	4.1	2100	4.058	Minato	A
+LOW	t7788009	F	Final Fantasy Eorzea Cafe	4.5	1800	4.397	Chiyoda	ASRE
+LOW	t877385	F	Jomon Roppongi	4.2	1400	4.272	Minato	ASR
+NEW	d10002312	R	glänta kichijoji	5.0	7800	5.0	Musashino	ASFRE
+NEW	d10002313	R	Gold Plaza	4.9	535	4.9	Musashino	ASFRE
+NEW	d10303207	A	ほねごり接骨院・はりきゅう院 八王子台町院	4.7	549	4.7	Hachioji	ASFRE
+NEW	d10553659	R	Ginza Paris Okachimachi	5.0	1300	5.0	Taito	ASFRE
+NEW	d10871711	S	Onda River Cherry Blossoms	4.6	270	4.6	Machida	ASR
+NEW	d12340106	S	泊海水浴場	4.6	228	4.6	Niijima	ASR
+NEW	d13412107	S	EX THEATER ROPPONGI	4.2	3700	4.2	Minato	ASR
+NEW	d13447500	S	Seiko House Ginza Clock Tower	4.6	668	4.6	Chuo	ASRE
+NEW	d13455398	R	Lu Gang	4.3	1000	4.3	Setagaya	AR
+NEW	d13500172	S	Robot Base Tokyo	5.0	341	5.0	Sumida	ASFRE
+NEW	d13520622	S	The Giant 3D Cat	4.4	3300	4.4	Shinjuku	ASFRE
+NEW	d13520777	S	Ginkgo Trees, Hongo Campus, University of Tokyo	4.8	234	4.8	Bunkyo	ASRE
+NEW	d13836347	F	MAGIC BAR fortune ASAKUSA（マジックバーフォーチュン浅草）	5.0	357	5.0	Taito	ASFRE
+NEW	d13836692	F	INE COFFEE GALLERY asakusa	5.0	461	5.0	Taito	ASFRE
+NEW	d13837523	S	Marishiten Tokudaiji Temple	4.4	1600	4.4	Taito	ASR
+NEW	d13837610	R	BAR TIMES STORE	5.0	655	5.0	Taito	ASFRE
+NEW	d13837646	S	Extinct Media Museum	4.7	230	4.7	Chiyoda	ASRE
+NEW	d13837647	S	Tokyo Asakusa Rickshaw Tours	5.0	10000	5.0	Taito	ASFRE
+NEW	d13837652	S	SKYTREE GALLERY	4.6	595	4.6	Sumida	ASR
+NEW	d13837831	R	MUSASHI JAPAN Minami Kappabashi Knife Shop	4.9	1300	4.9	Taito	ASFRE
+NEW	d13838131	R	AQROS Ikebukuro	4.6	323	4.6	Toshima	ASR
+NEW	d13838141	R	The Dive Factory	4.9	388	4.9	Mitaka	ASFRE
+NEW	d13858062	R	KOMEHYO Shinjuku	4.9	1700	4.9	Shinjuku	ASFRE
+NEW	d13858080	R	Ginzo	4.9	845	4.9	Shinjuku	ASFRE
+NEW	d13858092	R	KOMEHYO SHINJUKU WOMEN	4.9	1400	4.9	Shinjuku	ASFRE
+NEW	d13858094	R	KOMEHYO SHINJUKU MEN	4.6	540	4.6	Shinjuku	ASR
+NEW	d13912465	R	OKURA Ueno Okachimachi	5.0	829	5.0	Taito	ASFRE
+NEW	d13912470	R	Bijoupiko	4.7	392	4.7	Taito	ASFRE
+NEW	d14223715	F	ARUKU COFFEE & GALLERY	4.9	364	4.9	Toshima	ASFRE
+NEW	d14464754	R	Jemukyassuruyukizaki Tokyo Honten	4.9	213	4.9	Minato	ASRE
+NEW	d14637962	R	Atlantis Vintage Tokyo	4.8	498	4.8	Suginami	ASFRE
+NEW	d14637966	R	れんず RENZU	4.8	635	4.8	Nakano	ASFRE
+NEW	d14853109	R	Maker's Watch Knot 吉祥寺ギャラリーショップ	4.7	556	4.7	Musashino	ASFRE
+NEW	d14853122	R	トレファクスタイル 三鷹店	4.5	680	4.5	Musashino	ASRE
+NEW	d14853125	R	unu glänta shimokitazawa	4.9	550	4.9	Setagaya	ASFRE
+NEW	d1499377	R	TAMASHII NATIONS STORE TOKYO	4.5	1500	4.5	Chiyoda	ASFRE
+NEW	d15268930	R	HALAL-YA ASAKUSA FLAGSHIP STORE / Japanese halal souvenir store	5.0	1300	5.0	Taito	ASFRE
+NEW	d15269038	R	BEEP Akihabara	4.5	915	4.5	Chiyoda	ASFRE
+NEW	d15579977	S	Odaiba Retro Museum	4.7	354	4.7	Minato	ASFRE
+NEW	d15747771	F	Takemura	4.5	1500	4.5	Chiyoda	ASFRE
+NEW	d15862039	F	Happiness is KATSUDON Nihonbashi	4.5	1300	4.5	Chuo	ASFRE
+NEW	d15862292	E	まちモビ（Machi Mobi）未来型モビリティお散歩ツアー	4.9	209	4.9	Chuo	ASRE
+NEW	d15922968	S	Ōmiharashidai Viewpoint (Mt. Takao)	4.5	1200	4.5	Hachioji	ASFRE
+NEW	d16326902	A	Tokyo Skytree Town Glamping & BBQ	4.4	2700	4.4	Sumida	ASRE
+NEW	d16359962	R	PERFECT BEER KITCHEN MONNAKA	4.8	516	4.8	Koto	ASFRE
+NEW	d16360273	S	CREVIA BASE Tokyo	4.4	773	4.4	Koto	ASR
+NEW	d18360100	S	Kochikame Memorial Museum	4.6	403	4.6	Katsushika	ASR
+NEW	d18526477	F	SHISHA CAFE NORTH VILLAGE	4.9	688	4.9	Setagaya	ASFRE
+NEW	d18561268	S	LINE CUBE SHIBUYA	4.3	3600	4.3	Shibuya	ASFRE
+NEW	d19359242	S	Rose Garden	4.4	1000	4.4	Chofu	ASR
+NEW	d21254153	R	NUIR VINTAGE SHIBUYA	5.0	3800	5.0	Shibuya	ASFRE
+NEW	d21254158	E	SHIBUYA KART	4.9	2000	4.9	Shinagawa	ASFRE
+NEW	d21254269	S	Akiba Kart Shibuya	4.9	2500	4.9	Shibuya	ASFRE
+NEW	d21331171	F	Tokyo Sumo Club Entertainment	4.9	314	4.9	Minato	ASFRE
+NEW	d21360883	F	Tokyo Festival Restaurant -Bon Dance IZAKAYA-	4.9	372	4.9	Shinjuku	ASFRE
+NEW	d21360960	E	JAPANKART Shinjuku Branch	5.0	2100	5.0	Shinjuku	ASFRE
+NEW	d21490695	E	ZEN Chopsticks Studio, Asakusa	5.0	9000	5.0	Taito	ASFRE
+NEW	d21490705	R	MUSASHI JAPAN Kappabashi Knife & Sake Shop	4.9	1800	4.9	Taito	ASFRE
+NEW	d21609496	R	TIME ZONE Nakano Broadway	4.9	341	4.9	Nakano	ASFRE
+NEW	d21609500	R	WATCHNIAN Nakano 2nd Store	5.0	364	5.0	Nakano	ASFRE
+NEW	d21609501	R	Time Walker	5.0	487	5.0	Nakano	ASFRE
+NEW	d21609503	R	Fire Kids - Watch Shop	5.0	1600	5.0	Nakano	ASFRE
+NEW	d21691260	F	SORANOIRO GINZA FLAGSHIP STORE そらのいろ 銀座本店（vegan & gluten-free ramen）	4.7	637	4.7	Chuo	ASFRE
+NEW	d21691350	S	Gallery Siacca	4.9	305	4.9	Chuo	ASFRE
+NEW	d3037909	S	Cotton Club	4.4	1300	4.4	Chiyoda	ASR
+NEW	d3047484	S	NTV Big Clock	4.4	1600	4.4	Minato	ASR
+NEW	d3315383	S	Jazz SPOT Intro	4.8	930	4.8	Shinjuku	ASFRE
+NEW	d3315657	R	niko and ... TOKYO	4.3	1000	4.3	Shibuya	AR
+NEW	d3316062	R	Yodobashi Akiba camera	4.2	26900	4.2	Chiyoda	ASR
+NEW	d3316601	R	Sanrio NISHIGINZA店	4.3	1000	4.3	Chiyoda	AR
+NEW	d4357266	S	Myoho-ji	4.4	1100	4.4	Suginami	ASR
+NEW	d4380100	R	Torino iru Cafe	4.5	1100	4.5	Bunkyo	ASFRE
+NEW	d4435295	R	MARUZEN Marunouchi	4.4	8300	4.4	Chiyoda	ASFRE
+NEW	d4567180	R	Daiso	4.2	3700	4.2	Shibuya	ASR
+NEW	d4798308	S	Open Lawn Space, Hikarigaoka Park	4.4	684	4.4	Nerima	ASR
+NEW	d5723970	R	amiami Akihabara Figure Tower	4.3	1000	4.3	Chiyoda	AR
+NEW	d5738218	R	Pokémon Center Skytree	4.3	3500	4.3	Sumida	ASFRE
+NEW	d5738254	R	AMORE Omotesando	4.9	2700	4.9	Shibuya	ASFRE
+NEW	d5738280	R	Super Potato	4.3	4000	4.3	Chiyoda	ASFRE
+NEW	d5738290	R	Evisu Daikanyama Tokyo	4.7	429	4.7	Shibuya	ASFRE
+NEW	d5738336	R	TOMATO Fabrics (Main Shop)	4.3	1200	4.3	Arakawa	AR
+NEW	d6144566	S	Hanzomon Museum	4.6	533	4.6	Chiyoda	ASR
+NEW	d7163888	R	Punk Doily	4.9	247	4.9	Setagaya	ASRE
+NEW	d7643679	R	Torinoirukafe Yanaka Honten	4.8	853	4.8	Taito	ASFRE
+NEW	d8481255	E	JapanKart	4.8	1000	4.8	Sumida	ASFRE
+NEW	d8699635	R	Daikokuya Brand Museum Machida Pawn Shop	4.7	355	4.7	Machida	ASFRE
+NEW	d8777219	R	MITUBACI TOKYO Flagship	5.0	2700	5.0	Setagaya	ASFRE
+NEW	d8777502	R	Ginza Karen	4.7	1400	4.7	Chuo	ASFRE
+NEW	d8777800	R	Eslite Spectrum Nihonbashi	4.3	1300	4.3	Chuo	AR
+NEW	d9224148	S	Tokyo Sky Tree Tembo Galleria	4.4	712	4.4	Sumida	ASR
+NEW	d9224254	S	Oshima Park Zoo	4.4	633	4.4	Oshima	ASR
+NEW	d9392771	S	Ozaki Flower Park	4.2	4300	4.2	Nerima	ASR
+NEW	d9675779	R	Kotobukiya	4.3	2400	4.3	Chiyoda	ASRE
+NEW	d9952221	R	Mandarake Nakano	4.3	2500	4.3	Nakano	ASRE
+OK	c10572510	A	Akihabara Electric Town	4.5	9500	4.399	Chiyoda	ASFRE
+OK	t12550724	E	Street Kart Akihabara #1	4.9	3788	4.9	Taito	ASFRE
+OK	t12596283	E	STREET KART Tokyo	5.0	18400	4.964	Koto	ASFRE
+OK	t12615643	S	Street Kart Shibuya	4.9	4736	4.9	Shibuya	ASFRE
+OK	t27107871	F	savoy kaminarimon	4.8	748	4.884	Taito	ASFRE
+OK	t28137303	R	BRAND COLLECT SHIBUYA	5.0	2300	5.0	Shibuya	ASFRE
+OK	t28137341	R	nane asakusa (なね浅草店)	5.0	2600	4.954	Taito	ASFRE
+OK	t32854602	S	BAC Asakusa	5.0	1144	5.0	Taito	ASFRE
+OK	t7372434	S	Ebisuya Asakusa Rickshaw	5.0	6300	5.0	Taito	ASFRE
+OK	t8642806	E	STREET KART Shinagawa	4.9	2557	4.9	Shinagawa	ASFRE
+PASS	t14933011	R	Pokémon Center DX	4.5	4400	4.463	Chuo	ASFRE
+PASS	t1678525	F	Yoroiya	4.4	2800	4.4	Taito	ASFRE
+PASS	t1698731	F	Izakaya Sanzoku	4.7	675	4.7	Minato	ASFRE
+PASS	t17779762	F	Music Bar LIVEHOLIC Shimokitazawa	4.9	496	4.9	Setagaya	ASFRE
+PASS	t23794835	F	Muscle Girls	4.7	622	4.7	Toshima	ASFRE
+PASS	t25255693	F	Sushi Mitsuyoshi	4.8	607	4.864	Shinjuku	ASFRE
+PASS	t30222910	F	Sushi Kenshin Ebisu Tokyo	4.8	422	4.877	Shibuya	ASFRE
+PASS	t32494959	F	Sushi Inase	4.8	463	4.88	Shibuya	ASFRE
+PASS	t7788446	S	Setagaya Literary Museum	4.4	1800	4.352	Setagaya	ASR
+PASS	t8148431	S	Nissan Crossing	4.4	3700	4.338	Chuo	ASFRE

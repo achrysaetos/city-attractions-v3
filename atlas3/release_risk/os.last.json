@@ -1,0 +1,62 @@
+[
+ {
+  "key": "j109735918",
+  "name": "難波八阪神社",
+  "url": "https://www.jalan.net/kankou/spt_27111ag2132003287/",
+  "r": 4.0,
+  "v": 64,
+  "native": "難波八阪神社",
+  "source": "Jalan",
+  "platform": "j",
+  "cat": [
+   "その他神社・神宮・寺院"
+  ],
+  "kind": "s",
+  "listpage": "https://www.jalan.net/kankou/270000/g1_20/",
+  "date": "2026-12-26",
+  "addr": "",
+  "lat": null,
+  "lon": null,
+  "joint": "w119408"
+ },
+ {
+  "key": "j3675798109",
+  "name": "MIRACLE WORLD",
+  "url": "https://www.jalan.net/kankou/spt_guide000000231399/",
+  "r": 5.0,
+  "v": 2,
+  "cat": [
+   "テーマパーク・遊園地・レジャーランド"
+  ],
+  "kind": "s",
+  "native": "MIRACLE WORLD",
+  "platform": "j",
+  "source": "Jalan",
+  "listpage": "https://www.jalan.net/kankou/270000/272900/",
+  "date": "2026-12-27",
+  "addr": "",
+  "lat": null,
+  "lon": null,
+  "joint": "d18921845"
+ },
+ {
+  "key": "j3517837296",
+  "name": "SAORI豊崎長屋",
+  "url": "https://www.jalan.net/kankou/spt_guide000000185119/",
+  "r": 4.8,
+  "v": 22,
+  "cat": [
+   "織物"
+  ],
+  "kind": "s",
+  "native": "SAORI豊崎長屋",
+  "platform": "j",
+  "source": "Jalan",
+  "listpage": "https://www.jalan.net/kankou/270000/g1_A7/",
+  "date": "2026-12-27",
+  "addr": "",
+  "lat": null,
+  "lon": null,
+  "joint": "kl86721"
+ }
+]

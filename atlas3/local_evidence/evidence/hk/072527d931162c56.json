@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.kkday.com/zh-hk/category/hk-hong-kong/sightseeing-tours/list",
+  "title": "Top 115 香港 觀光行程 - 2026 更新 - KKday",
+  "sha256": "5635a1d91a887c2992a30de656b91188e8c2ec1d364731a91b894b6e143835ad",
+  "city": "hk",
+  "category": "directory",
+  "related": {
+    "https://www.kkday.com/zh-hk/destination/hk-hong-kong": "香港",
+    "https://www.kkday.com/zh-hk/product/155271-open-top-bus-christmas-lights-night-tour-tsim-sha-tsui-seaside-nathan-road": "PayMe高達$280折扣 2026聖誕好去處｜特色開蓬巴士聖誕燈飾夜遊尖沙咀海旁、彌敦道鬧市 4.5 (768)・8K+ 個已訂購 保證成團 中文導覽 即買即用 連續 53 則好評 HK$ 148 HK$ 268 45% OFF",
+    "https://www.kkday.com/zh-hk/product/152308-fireworks-yacht-sightseeing-tour-open-top-bus-private-yacht-yau-ma-tei": "PayMe高達$280折扣 煙花遊艇觀光之旅｜油麻地上船｜船上零食 + 無限暢飲香檳、啤酒、汽水｜KKday獨家早鳥優惠｜12.31除夕煙花船維港遊 4.1 (75)・500+ 個已訂購 保證成團 中文導覽 拼團 HK$ 788 起 HK$ 888 11% OFF",
+    "https://www.kkday.com/zh-hk/product/135976-tsim-sha-tsui-nathan-road-kowloon-big-bus-night-tour-hong-kong": "香港 Big Bus Tours｜尖沙咀夜遊之旅｜ 開篷巴士遊九龍、尖沙咀全景、彌敦道 4.0 (106)・1K+ 個已訂購 保證成團 中文導覽 睡飽出發(9:00後) HK$ 345",
+    "https://www.kkday.com/zh-hk/product/19917-hong-kong-victoria-harbour-night-cruise-dreamer-night-cruise-star-chaser": "PayMe高達$280折扣 夜遊維多利亞港・船上專人專業照相（西式豪華遊艇） 4.5 (670)・7K+ 個已訂購 保證成團 明日可用 即買即用 連續 53 則好評 HK$ 96 起 HK$ 298 68% OFF",
+    "https://www.kkday.com/zh-hk/product/284713": "PayMe高達$280折扣 香港維多利亞港豪華遊艇遊船之旅｜無限供應啤酒、飲料和小吃 4.8 (52)・500+ 個已訂購 保證成團 今日可用 即買即用 連續 46 則好評 HK$ 75 起 HK$ 168 55% OFF",
+    "https://www.kkday.com/zh-hk/product/577018": "PayMe高達$280折扣 【1人成團】香港地質公園四洞火山觀光4小時導賞團｜遊艇觀光｜西貢出發 4.8 (12)・50+ 個已訂購 保證成團 中文導覽 拼團 HK$ 480",
+    "https://www.kkday.com/zh-hk/product/105080": "洋紫荊維港遊 Harbour Cruise Bauhinia｜12月31日香港跨年倒數煙花活動 4.2 (177)・900+ 個已訂購 保證成團 拼團 連續 24 則好評 HK$ 330 起 HK$ 484 32% OFF",
+    "https://www.kkday.com/zh-hk/product/22886": "PayMe高達$280折扣 張保仔號遊船｜ Aqua Luna 4.7 (398)・5K+ 個已訂購 保證成團 明日可用 連續 118 則好評 HK$ 310 起",
+    "https://www.kkday.com/zh-hk/product/250792": "PayMe高達$280折扣 【KKday獨家75折優惠】鐵迷必去｜香港輕鐵體驗｜體驗迷你模擬駕駛器｜屯門｜香港｜12月-2027年2月多日期出發｜12月19日 *保證成團* 4.6 (45)・300+ 個已訂購 中文導覽 睡飽出發(9:00後) 拼團 HK$ 258 HK$ 308 16% OFF",
+    "https://www.kkday.com/zh-hk/product/24165-aberdeen-fishing-village-boat-tour": "PayMe高達$280折扣 【香港漁人碼頭門票】香港仔觀光船遊 | 罕有水上艇仔粉 | 浪遊漁港1773 尋找舊香港 4.5 (257)・1K+ 個已訂購 保證成團 中文導覽 明日可用 連續 34 則好評 HK$ 65 起",
+    "https://www.kkday.com/zh-hk/product/155360-victoria-habour-cruise-symphony-of-lights-75-minutes-free-drink-honk-kong": "PayMe高達$280折扣 維多利亞港遊船之旅｜璀璨夜遊｜船上免費任飲 ｜12月31日香港跨年倒數 煙花匯演維港夜遊｜永安號 4.4 (84)・1K+ 個已訂購 保證成團 明日可用 HK$ 80 起 HK$ 160 50% OFF",
+    "https://www.kkday.com/zh-hk/product/104299": "Star Ferry 香港天星小輪｜天星維港遊・日間遊／夕陽遊／璀璨夜景遊 4.5 (90)・700+ 個已訂購 保證成團 中文導覽 今日可用 連續 28 則好評 HK$ 172 起",
+    "https://www.kkday.com/zh-hk/product/103985": "【南丫島好去處】南丫島龍蝦瀨尿蝦招牌宴｜滋味海鮮半天遊套票（「南丫天虹」滋味得獎海鮮午餐連來回船票） 4.5 (130)・500+ 個已訂購 拼團 連續 23 則好評 HK$ 358 起",
+    "https://www.kkday.com/zh-hk/product/159722": "PayMe高達$280折扣 【東方威尼斯】大澳觀光小艇遊船票｜遊覽大澳全景｜船主講解行程 4.3 (70)・600+ 個已訂購 保證成團 明日可用 即買即用 連續 22 則好評 HK$ 45 HK$ 50 10% OFF",
+    "https://www.kkday.com/zh-hk/product/529545": "香港海洋公園一日遊：熊貓參觀、門票與單程接送 3.2 (9)・100+ 個已訂購 中文導覽 睡飽出發(9:00後) 拼團 HK$ 447 起",
+    "https://www.kkday.com/zh-hk/product/164745": "大澳特色食品 (茶粿/咸蛋/糯米糍/豆腐花) 工作坊｜送大澳觀光小艇遊船票（價值 HK$50） 4.8 (24)・100+ 個已訂購 保證成團 今日可用 即買即用 連續 24 則好評 HK$ 168 起",
+    "https://www.kkday.com/zh-hk/category/es-spain/sightseeing-tours/list": "西班牙·觀光行程",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/restaurants/list": "香港·美食",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/transport/list": "香港·交通",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/attraction-tickets/list": "香港·景點門票",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/airport-transfers/list": "香港·機場交通",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/public-airport-transfers/list": "香港·機場鐵路與巴士",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/experiences/list": "香港·行程＆體驗",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/day-tours/list": "香港·半/一日遊",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/amusement-parks/list": "香港·樂園",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/wifi-sim-cards/list": "香港·Wi-Fi & SIM 卡",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/esim/list": "香港·eSIM",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/ferries/list": "香港·渡輪",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/aquariums-zoos/list": "香港·水族館 & 動物園",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/exhibition-events/list": "香港·展演活動",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/exhibitions/list": "香港·展覽",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/indoor-playgrounds/list": "香港·室內遊戲",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/buses/list": "香港·巴士",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/shopping/list": "香港·購物",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/gift-certificates/list": "香港·禮券",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/natural-landscapes/list": "香港·自然風景",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/accommodation/list": "香港·住宿",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/festivals-carnivals/list": "香港·節慶 & 嘉年華",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/cultural-experiences/list": "香港·文化體驗",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/relaxation-beauty/list": "香港·身心放鬆",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/spa-massages/list": "香港·Spa & 按摩",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/souvenirs/list": "香港·伴手禮",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/museums-art-galleries/list": "香港·博物館 & 美術館",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/workshops/list": "香港·工作坊",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/other-transportation-passes/list": "香港·其他交通通票",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/transport-cards-passes/list": "香港·交通卡＆通行證",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/sim-cards/list": "香港·SIM卡"
+  },
+  "card_data": [
+    {
+      "name": "2026聖誕好去處｜特色開蓬巴士聖誕燈飾夜遊尖沙咀海旁、彌敦道鬧市",
+      "prod_oid": 155271,
+      "rating_count": 768,
+      "rating_star": 4.49,
+      "sale_status": 1
+    },
+    {
+      "name": "2026聖誕好去處｜「觀光城巴」隨上隨下開篷巴士",
+      "prod_oid": 161178,
+      "rating_count": 95,
+      "rating_star": 3.96,
+      "sale_status": 1
+    },
+    {
+      "name": "煙花遊艇觀光之旅｜油麻地上船｜船上零食 + 無限暢飲香檳、啤酒、汽水｜KKday獨家早鳥優惠｜12.31除夕煙花船維港遊",
+      "prod_oid": 152308,
+      "rating_count": 75,
+      "rating_star": 4.09,
+      "sale_status": 1
+    },
+    {
+      "name": "香港 Big Bus Tours｜尖沙咀夜遊之旅｜ 開篷巴士遊九龍、尖沙咀全景、彌敦道",
+      "prod_oid": 135976,
+      "rating_count": 106,
+      "rating_star": 4,
+      "sale_status": 1
+    },
+    {
+      "name": "【直闖禁地｜名額有限｜探索沙頭角禁地一日遊】暢遊沙頭角十景十食 + 沙頭角海山酒樓盆菜午膳 + 坪輋士多啤梨農莊/鶴藪時令水果農莊",
+      "prod_oid": 158811,
+      "rating_count": 301,
+      "rating_star": 4.68,
+      "sale_status": 1
+    },
+    {
+      "name": "夜遊維多利亞港・船上專人專業照相（西式豪華遊艇）",
+      "prod_oid": 19917,
+      "rating_count": 670,
+      "rating_star": 4.48,
+      "sale_status": 1
+    },
+    {
+      "name": "香港維多利亞港豪華遊艇遊船之旅｜無限供應啤酒、飲料和小吃",
+      "prod_oid": 284713,
+      "rating_count": 52,
+      "rating_star": 4.79,
+      "sale_status": 1
+    },
+    {
+      "name": "【1人成團】香港地質公園四洞火山觀光4小時導賞團｜遊艇觀光｜西貢出發",
+      "prod_oid": 577018,
+      "rating_count": 12,
+      "rating_star": 4.83,
+      "sale_status": 1
+    },
+    {
+      "name": "洋紫荊維港遊 Harbour Cruise Bauhinia｜12月31日香港跨年倒數煙花活動",
+      "prod_oid": 105080,
+      "rating_count": 177,
+      "rating_star": 4.16,
+      "sale_status": 1
+    },
+    {
+      "name": "張保仔號遊船｜ Aqua Luna",
+      "prod_oid": 22886,
+      "rating_count": 398,
+      "rating_star": 4.73,
+      "sale_status": 1
+    },
+    {
+      "name": "【KKday獨家75折優惠】鐵迷必去｜香港輕鐵體驗｜體驗迷你模擬駕駛器｜屯門｜香港｜12月-2027年2月多日期出發｜12月19日 *保證成團*",
+      "prod_oid": 250792,
+      "rating_count": 45,
+      "rating_star": 4.6,
+      "sale_status": 1
+    },
+    {
+      "name": "【香港漁人碼頭門票】香港仔觀光船遊 | 罕有水上艇仔粉 | 浪遊漁港1773 尋找舊香港",
+      "prod_oid": 24165,
+      "rating_count": 257,
+      "rating_star": 4.45,
+      "sale_status": 1
+    },
+    {
+      "name": "維多利亞港遊船之旅｜璀璨夜遊｜船上免費任飲 ｜12月31日香港跨年倒數 煙花匯演維港夜遊｜永安號",
+      "prod_oid": 155360,
+      "rating_count": 84,
+      "rating_star": 4.38,
+      "sale_status": 1
+    },
+    {
+      "name": "【秋冬紅葉遊】大棠賞紅葉、士多啤梨園、工業旅遊合興記花生糖、屏山鄧族文物館、流浮山鮑魚海鮮餐親子一天遊",
+      "prod_oid": 105592,
+      "rating_count": 10,
+      "rating_star": 3.4,
+      "sale_status": 1
+    },
+    {
+      "name": "Star Ferry 香港天星小輪｜天星維港遊・日間遊／夕陽遊／璀璨夜景遊",
+      "prod_oid": 104299,
+      "rating_count": 90,
+      "rating_star": 4.51,
+      "sale_status": 1
+    },
+    {
+      "name": "【秘境探訪 · 採摘之旅】暢遊沙頭角禁區 + 農莊採摘 (每位送時令蔬果半磅) ｜海山酒樓盆菜午膳",
+      "prod_oid": 569480,
+      "rating_count": 6,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "【南丫島好去處】南丫島龍蝦瀨尿蝦招牌宴｜滋味海鮮半天遊套票（「南丫天虹」滋味得獎海鮮午餐連來回船票）",
+      "prod_oid": 103985,
+      "rating_count": 130,
+      "rating_star": 4.45,
+      "sale_status": 1
+    },
+    {
+      "name": "【東方威尼斯】大澳觀光小艇遊船票｜遊覽大澳全景｜船主講解行程",
+      "prod_oid": 159722,
+      "rating_count": 70,
+      "rating_star": 4.27,
+      "sale_status": 1
+    },
+    {
+      "name": "香港海洋公園一日遊：熊貓參觀、門票與單程接送",
+      "prod_oid": 529545,
+      "rating_count": 9,
+      "rating_star": 3.22,
+      "sale_status": 1
+    },
+    {
+      "name": "香港文化體驗｜迷你霓虹燈工作坊 @ PMQ 元創方",
+      "prod_oid": 772815,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "大澳特色食品 (茶粿/咸蛋/糯米糍/豆腐花) 工作坊｜送大澳觀光小艇遊船票（價值 HK$50）",
+      "prod_oid": 164745,
+      "rating_count": 24,
+      "rating_star": 4.83,
+      "sale_status": 1
+    }
+  ],
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "2026聖誕好去處｜特色開蓬巴士聖誕燈飾夜遊尖沙咀海旁、彌敦道鬧市",
+      "url": "https://www.kkday.com/zh-hk/product/155271-open-top-bus-christmas-lights-night-tour-tsim-sha-tsui-seaside-nathan-road",
+      "rating": {
+        "ratingValue": "4.49",
+        "reviewCount": "768",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "2026聖誕好去處｜「觀光城巴」隨上隨下開篷巴士",
+      "url": "https://www.kkday.com/zh-hk/product/161178",
+      "rating": {
+        "ratingValue": "3.96",
+        "reviewCount": "95",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "煙花遊艇觀光之旅｜油麻地上船｜船上零食 + 無限暢飲香檳、啤酒、汽水｜KKday獨家早鳥優惠｜12.31除夕煙花船維港遊",
+      "url": "https://www.kkday.com/zh-hk/product/152308-fireworks-yacht-sightseeing-tour-open-top-bus-private-yacht-yau-ma-tei",
+      "rating": {
+        "ratingValue": "4.09",
+        "reviewCount": "75",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "香港 Big Bus Tours｜尖沙咀夜遊之旅｜ 開篷巴士遊九龍、尖沙咀全景、彌敦道",
+      "url": "https://www.kkday.com/zh-hk/product/135976-tsim-sha-tsui-nathan-road-kowloon-big-bus-night-tour-hong-kong",
+      "rating": {
+        "ratingValue": "4",
+        "reviewCount": "106",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【直闖禁地｜名額有限｜探索沙頭角禁地一日遊】暢遊沙頭角十景十食 + 沙頭角海山酒樓盆菜午膳 + 坪輋士多啤梨農莊/鶴藪時令水果農莊",
+      "url": "https://www.kkday.com/zh-hk/product/158811-sha-tau-kok-day-tour-poon-choi-lunch-hoi-shan-restaurant-fruit-picking-ping-che-hok-tau-farm",
+      "rating": {
+        "ratingValue": "4.68",
+        "reviewCount": "301",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "夜遊維多利亞港・船上專人專業照相（西式豪華遊艇）",
+      "url": "https://www.kkday.com/zh-hk/product/19917-hong-kong-victoria-harbour-night-cruise-dreamer-night-cruise-star-chaser",
+      "rating": {
+        "ratingValue": "4.48",
+        "reviewCount": "670",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "香港維多利亞港豪華遊艇遊船之旅｜無限供應啤酒、飲料和小吃",
+      "url": "https://www.kkday.com/zh-hk/product/284713",
+      "rating": {
+        "ratingValue": "4.79",
+        "reviewCount": "52",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【1人成團】香港地質公園四洞火山觀光4小時導賞團｜遊艇觀光｜西貢出發",
+      "url": "https://www.kkday.com/zh-hk/product/577018",
+      "rating": {
+        "ratingValue": "4.83",
+        "reviewCount": "12",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "洋紫荊維港遊 Harbour Cruise Bauhinia｜12月31日香港跨年倒數煙花活動",
+      "url": "https://www.kkday.com/zh-hk/product/105080",
+      "rating": {
+        "ratingValue": "4.16",
+        "reviewCount": "177",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "張保仔號遊船｜ Aqua Luna",
+      "url": "https://www.kkday.com/zh-hk/product/22886",
+      "rating": {
+        "ratingValue": "4.73",
+        "reviewCount": "398",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【KKday獨家75折優惠】鐵迷必去｜香港輕鐵體驗｜體驗迷你模擬駕駛器｜屯門｜香港｜12月-2027年2月多日期出發｜12月19日 *保證成團*",
+      "url": "https://www.kkday.com/zh-hk/product/250792",
+      "rating": {
+        "ratingValue": "4.6",
+        "reviewCount": "45",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【香港漁人碼頭門票】香港仔觀光船遊 | 罕有水上艇仔粉 | 浪遊漁港1773 尋找舊香港",
+      "url": "https://www.kkday.com/zh-hk/product/24165-aberdeen-fishing-village-boat-tour",
+      "rating": {
+        "ratingValue": "4.45",
+        "reviewCount": "257",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "維多利亞港遊船之旅｜璀璨夜遊｜船上免費任飲 ｜12月31日香港跨年倒數 煙花匯演維港夜遊｜永安號",
+      "url": "https://www.kkday.com/zh-hk/product/155360-victoria-habour-cruise-symphony-of-lights-75-minutes-free-drink-honk-kong",
+      "rating": {
+        "ratingValue": "4.38",
+        "reviewCount": "84",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【秋冬紅葉遊】大棠賞紅葉、士多啤梨園、工業旅遊合興記花生糖、屏山鄧族文物館、流浮山鮑魚海鮮餐親子一天遊",
+      "url": "https://www.kkday.com/zh-hk/product/105592",
+      "rating": {
+        "ratingValue": "3.4",
+        "reviewCount": "10",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Star Ferry 香港天星小輪｜天星維港遊・日間遊／夕陽遊／璀璨夜景遊",
+      "url": "https://www.kkday.com/zh-hk/product/104299",
+      "rating": {
+        "ratingValue": "4.51",
+        "reviewCount": "90",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【秘境探訪 · 採摘之旅】暢遊沙頭角禁區 + 農莊採摘 (每位送時令蔬果半磅) ｜海山酒樓盆菜午膳",
+      "url": "https://www.kkday.com/zh-hk/product/569480",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "6",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【南丫島好去處】南丫島龍蝦瀨尿蝦招牌宴｜滋味海鮮半天遊套票（「南丫天虹」滋味得獎海鮮午餐連來回船票）",
+      "url": "https://www.kkday.com/zh-hk/product/103985",
+      "rating": {
+        "ratingValue": "4.45",
+        "reviewCount": "130",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【東方威尼斯】大澳觀光小艇遊船票｜遊覽大澳全景｜船主講解行程",
+      "url": "https://www.kkday.com/zh-hk/product/159722",
+      "rating": {
+        "ratingValue": "4.27",
+        "reviewCount": "70",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "香港海洋公園一日遊：熊貓參觀、門票與單程接送",
+      "url": "https://www.kkday.com/zh-hk/product/529545",
+      "rating": {
+        "ratingValue": "3.22",
+        "reviewCount": "9",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大澳特色食品 (茶粿/咸蛋/糯米糍/豆腐花) 工作坊｜送大澳觀光小艇遊船票（價值 HK$50）",
+      "url": "https://www.kkday.com/zh-hk/product/164745",
+      "rating": {
+        "ratingValue": "4.83",
+        "reviewCount": "24",
+        "bestRating": 5
+      }
+    }
+  ]
+}

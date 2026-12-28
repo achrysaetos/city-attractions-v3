@@ -1,0 +1,271 @@
+1	1	R	w387748	Jewel Changi Airport	4.8	99780	4.77	92.116	22	Changi	w387748,t17237163,c61141429	type
+2	1	S	w19189	Gardens by the Bay	4.7	159986	4.7	87.817	22	Marina South	w19189,t2149128,c94795	-
+3	2	S	w19194	Singapore Botanic Gardens	4.7	47018	4.72	86.743	22	Tanglin	w19194,t310900,c76133	-
+4	3	S	w67869	Cloud Forest	4.8	32104	4.76	85.525	22	Marina South	w67869,t4400781,c31691473	-
+5	4	S	w30593	Singapore Zoo	4.6	52322	4.59	80.142	22	Central Water Catchment	w30593,t324542,c76136	-
+6	5	S	w119275	Merlion Park	4.6	77541	4.52	76.763	22	Downtown Core	w119275,t644919,c87228	-
+7	6	S	w2287429	National Orchid Garden	4.7	14041	4.74	75.259	22	Tanglin	t317453,w2287429,c18467223	-
+8	1	E	w19193	Universal Studios Singapore	4.6	112594	4.51	74.404	22	Southern Islands	w14507725,c89732,t2439664	apart
+9	7	S	w60561	East Coast Park	4.6	32330	4.56	73.459	22	Marine Parade	w60561,t317426,c77051	-
+10	8	S	w28072	Singapore Oceanarium	4.6	34074	4.53	72.209	22	Southern Islands	w28072,c101913,t4009739	-
+11	2	E	p14017877	Lion City Bike Tour of Singapore	5.0	5825	5.0	71.762	22	Downtown Core	p14017877	perfect unconfirmed
+12	9	S	w19196	National Gallery Singapore	4.6	17152	4.59	68.128	22	Downtown Core	w19196,c98355,t8077179	-
+13	3	E	w26564	Esplanade – Theatres on the Bay	4.6	20485	4.58	67.842	22	Downtown Core	w26564,t324752,c82035	-
+14	10	S	w5143873	Bird Paradise	4.7	9774	4.66	67.04	22	Central Water Catchment	w5143873,c76137,t25417906	-
+15	11	S	w19198	Marina Bay Sands SkyPark Observation Deck	4.4	17073	4.57	67.026	22	Downtown Core	t1837767,w19198,c15131377	-
+16	12	S	w19201	Sultan Mosque	4.7	14309	4.59	66.538	22	Rochor	w19201,t317468,c76127	-
+17	1	F	w7595662	Mutiara Seafood	4.8	2908	4.84	64.613	22	Geylang	w7595662,t33255624	-
+18	4	E	t3573947	Food Playground	5.0	2499	5.0	64.378	22	Outram	t3573947,w5951562	alias perfect
+19	5	E	w12498027	Rainforest Wild Adventure	4.7	7289	4.69	64.236	22	Central Water Catchment	w12498027,t32997024,c149671899	-
+20	6	E	w78808	Wings of Time Fireworks Symphony	4.6	20607	4.52	64.069	22	Southern Islands	w78808,c13384526,t1371247	-
+21	13	S	w19195	Buddha Tooth Relic Temple and Museum	4.6	12491	4.57	64.0	22	Outram	w19195,t1438273,c10521776	-
+22	1	A	w393402	Marina Bay Waterfront Promenade	4.6	4452	4.66	61.183	22	Downtown Core	t1888876,w393402	-
+23	2	A	w67877	Orchard Road	4.2	13616	4.45	61.15	22	Orchard	t317454,c10524197,w67877	different
+24	14	S	w67860	Fort Canning Park	4.6	12161	4.53	60.969	22	Museum	w67860,t324755,c22846209	-
+25	15	S	w19203	National Museum of Singapore	4.5	16857	4.45	59.978	22	Museum	w19203,t324550,c76129	-
+26	7	E	w773344	Singapore Cable Car	4.7	8000	4.61	59.962	22	Bukit Merah	w773344,t315470,c10570019	-
+27	16	S	w19205	Chinatown Heritage Centre	4.6	4492	4.67	59.375	22	Outram	w19205,t324540,c81836	-
+28	17	S	w74861	Bukit Timah Nature Reserve	4.6	8465	4.53	57.57	22	Bukit Panjang	w74861,t315472,c136725047	different
+29	18	S	t23731383	Hell’s Museum at Haw Par Villa	4.9	1205	4.84	57.387	22	Queenstown	t23731383,d9146361,c139020109	-
+30	3	A	c80615	Chinatown	4.2	14644	4.34	56.399	22	Outram	t317415,c80615	-
+31	19	S	w19219	Asian Civilisations Museum	4.6	6460	4.55	56.015	22	Downtown Core	w19219,t310896,c22846290	-
+32	8	E	w763665	Spectra at Marina Bay Sands	4.7	6150	4.57	55.085	22	Downtown Core	w763665,t2281850,c33777693	-
+33	2	F	w67911	Maxwell Food Centre	4.4	24533	4.39	54.86	22	Downtown Core	w67911,t13078277,c10560868	different
+34	20	S	w212734	Sungei Buloh Wetland Reserve	4.6	4755	4.56	53.846	22	Lim Chu Kang	w212734,t315468,c13086720	-
+35	3	F	w26560	Lau Pa Sat	4.4	39687	4.36	53.152	22	Downtown Core	w26560,t5791814	type
+36	4	F	w121140	Old Airport Road Food Centre	4.4	12778	4.45	52.394	22	Geylang	w121140,t1146830,c13588162	different
+37	21	S	d6306321	Sri Veeramakaliamman Temple	4.6	9100	4.5	51.642	22	Rochor	d6306321,t317472,c58268082	-
+38	22	S	w30610	The Southern Ridges	4.6	3481	4.57	51.445	22	Bukit Merah	w30610,t1523862,c22846251	-
+39	23	S	w19199	Night Safari	4.3	35332	4.18	51.354	22	Central Water Catchment	w19199,t324761,c10758318	-
+40	5	F	w429481	Song Fa Bak Kut Teh on New Bridge Road	4.4	8283	4.48	50.289	22	Singapore River	w429481,c10560876	-
+41	24	S	w75235	TreeTop Walk	4.6	3764	4.61	49.637	22	Central Water Catchment	w75235,c56032774	-
+42	6	F	w1869689	Mama Diam	4.7	2638	4.7	49.301	22	Rochor	w1869689	-
+43	4	A	w7156270	Tekka Centre	4.2	23004	4.17	47.179	22	Rochor	w7156270,t2338971	type
+44	9	E	d6306918	Garden Rhapsody	4.7	1800	4.7	46.681	22	Marina South	d6306918,c33778769,t20088625	-
+45	7	F	w393499	Odette	4.7	1527	4.73	46.251	22	Downtown Core	w393499,c27241801	type
+46	8	F	w758735	MTR Singapore	4.5	4684	4.5	46.034	22	Kallang	w758735,t4304406	-
+47	10	E	w116888	The Intan	4.8	615	4.75	45.115	22	Geylang	t7791180,w116888	-
+48	25	S	w212760	Sri Mariamman Temple	4.5	5946	4.38	44.766	22	Outram	w212760,t324753,c81833	-
+49	5	A	w212790	Geylang Serai Market	4.3	10966	4.26	44.49	22	Geylang	w212790,t317432	-
+50	26	S	w19210	Fort Siloso	4.6	2637	4.49	43.957	22	Southern Islands	w19210,t324747	-
+51	6	A	w28070	Pulau Ubin	4.6	1020	4.57	43.76	22	North-Eastern Islands	w28070,c77054	-
+52	27	S	w19204	Peranakan Museum	4.5	2680	4.48	43.469	22	Museum	w19204,t1491151,c22847653	-
+53	9	F	w376546	ATLAS at Parkview Square	4.5	4898	4.44	42.404	22	Downtown Core	w376546,t12358656	-
+54	10	F	w751662	PUTIEN on Kitchener Road	4.7	2759	4.57	41.169	22	Kallang	w751662,t2322961	different
+55	11	F	t23824089	Zhup Zhup by One Prawn & Co	4.8	547	4.8	40.93	22	Geylang	t23824089	-
+56	12	F	w26558	Native	4.7	1000	4.7	40.377	22	Outram	w26558	-
+57	7	A	w67910	Chinatown Complex	4.2	9025	4.2	39.253	22	Outram	w67910	-
+58	2	R	w1101331	Mustafa Centre	4.4	13891	4.21	39.175	22	Kallang	w1101331,t2139541	different
+59	13	F	w835154	Hjh Maimunah on Jalan Pisang	4.5	3403	4.5	37.998	22	Rochor	w835154	-
+60	28	S	w19206	Thian Hock Keng	4.5	2422	4.39	37.561	22	Outram	w19206,t317402,c81834	-
+61	29	S	w30671	Battlebox	4.7	538	4.7	37.398	22	Museum	w30671	-
+62	3	R	w5722404	The Shoppes at Marina Bay Sands	4.3	2314	4.38	37.261	22	Downtown Core	t2138910,w5722404	-
+63	30	S	w30690	Former Ford Factory	4.5	1494	4.54	36.817	22	Bukit Batok	w30690,t14149881	-
+64	11	E	w79491	Singapore River Cruise	4.4	1654	4.47	36.11	22	Singapore River	w79491,c33387929	-
+65	8	A	t3512383	Haji Lane	4.2	1138	4.36	34.119	22	Rochor	t3512383,c10524277	-
+66	14	F	w7582283	Great Nanyang Heritage Cafe on Craig Road	4.5	2170	4.5	33.902	22	Outram	w7582283	-
+67	4	R	d8914725	Bras Basah Complex	4.2	8400	4.2	33.71	22	Downtown Core	d8914725	-
+68	15	F	w75232	Swee Choon on Jalan Besar	4.3	11659	4.26	33.656	22	Rochor	w75232,t2538124	-
+69	16	F	w417126	Hong Lim Market & Food Centre	4.3	6663	4.3	30.594	22	Outram	w417126	-
+70	17	F	w1015659	Haig Road Putu Piring at Geylang Serai	4.5	1418	4.5	30.234	22	Geylang	w1015659	-
+71	31	S	w30710	Koon Seng Road Peranakan Houses	4.4	1561	4.4	29.293	22	Geylang	w30710,t15684468	-
+72	18	F	w398872	Keng Eng Kee Seafood at Alexandra Village	4.3	5441	4.31	29.088	22	Bukit Merah	w398872,c17030629	-
+73	12	E	w1727456	Aramsa – The Garden Spa	4.9	7530	4.9	78.58	21	Bishan	w1727456,t2202718	-
+74	9	A	w67862	Clarke Quay	4.5	46286	4.5	76.701	12	Singapore River	w67862,t324756,c76123	-
+75	32	S	w67868	Flower Dome	4.7	27027	4.62	74.776	21	Marina South	w67868,t4400784,c31691476	-
+76	10	A	w19192	Sentosa	4.7	9715	4.74	73.109	12	Southern Islands	w19192,c82520	-
+77	13	E	t23613758	Scentopia	4.9	4743	4.88	72.897	21	Southern Islands	w2109495,t23613758,c141554987	-
+78	14	E	w19197	Singapore Flyer	4.6	24566	4.57	69.161	12	Downtown Core	w19197,t678639,c10758467	-
+79	15	E	w67907	Mega Adventure Singapore	4.8	5465	4.78	67.718	21	Southern Islands	w67907,c96370	scope
+80	5	R	w546222	ION Orchard	4.5	30286	4.45	66.799	12	Orchard	w546222,t2139448	type
+81	16	E	w410532	Royal Albatross	4.9	4796	4.86	66.51	21	Southern Islands	w410532,c134011252	type
+82	19	F	w478583	The Dim Sum Place on North Bridge Road	4.7	11397	4.66	66.147	21	Rochor	w478583,t13322650	-
+83	17	E	p14105505	Michelin and Local Hawker Food Tour with Nine Tastings	5.0	2953	5.0	65.735	12	Outram	p14105505	perfect unconfirmed
+84	33	S	w212737	Marina Barrage	4.7	8964	4.61	62.741	12	Marina South	w212737,t1823698,c22847623	different
+85	20	F	w1253595	The Ramen Stall at North Bridge Road	4.7	8872	4.65	62.633	12	Rochor	w1253595,t8507071,c31102868	different
+86	21	F	w10527418	Fortuna Trattoria on Craig Road	4.7	9308	4.7	61.795	21	Outram	w10527418	-
+87	18	E	w6814901	Aqua Adventure at HomeTeamNS Bedok Reservoir	4.9	2698	4.86	60.822	12	Bedok	w6814901,c142847590	-
+88	22	F	w13161679	MODU at Mandarin Gallery	4.7	9083	4.69	60.653	21	Orchard	w13161679,t32880100	-
+89	19	E	w75551	Skyline Luge Singapore	4.6	9965	4.58	60.618	12	Southern Islands	w75551,c10758882,t1626904	apart
+90	20	E	d17396283	The Magic Bar	5.0	1400	5.0	60.152	21	Singapore River	d17396283	perfect unconfirmed
+91	23	F	w410649	NOX Dine in the Dark	4.8	3027	4.75	59.35	21	Outram	t4611806,w410649	-
+92	34	S	d6306339	Sri Srinivasa Perumal Temple	4.8	5700	4.7	59.018	21	Kallang	d6306339,t317471,c22846238	different
+93	21	E	d21364739	The Mind Cafe Mega Store	4.7	2200	4.79	59.018	21	Rochor	d21364739,t2089644	-
+94	35	S	w28073	Science Centre Singapore	4.6	10895	4.5	58.281	12	Jurong East	w28073,c13086709,t446423	different
+95	36	S	d6306937	Kwan Im Thong Hood Cho Temple	4.7	8300	4.62	57.693	21	Rochor	d6306937,t386878,c22846286	different
+96	22	E	w1785382	The Sundowner	5.0	930	5.0	57.679	21	Bukit Panjang	w1785382	perfect
+97	23	E	w1857197	Flight Experience at Singapore Flyer	4.9	1147	4.86	57.622	21	Downtown Core	t1382651,w1857197	-
+98	24	F	w1869678	Picanhas’ on Club Street	4.8	4635	4.74	57.413	21	Outram	w1869678,t22996780	-
+99	25	F	w8005076	Làng Nướng 1980’s on Hamilton Road	4.8	2835	4.81	57.41	21	Kallang	w8005076,t28099507	-
+100	26	F	w475479	Shisen Hanten by Chen Kentaro	4.8	2903	4.8	57.054	21	Orchard	w475479	-
+101	24	E	d15951084	Motion Art Space	4.9	1400	4.9	56.933	21	Rochor	d15951084	unconfirmed
+102	37	S	w19190	Helix Bridge	4.7	5453	4.59	56.82	21	Downtown Core	w19190,t2138898,c98710	-
+103	38	S	w19212	CHIJMES	4.5	13262	4.44	56.676	12	Downtown Core	w19212,t338376,c94457	-
+104	27	F	w12823349	Yu Cun Claypot Curry Fish Head at Sultan Gate	4.8	2578	4.8	55.903	21	Rochor	w12823349	-
+105	28	F	d21364733	Abundance in Redhill	4.7	5000	4.7	55.508	21	Bukit Merah	d21364733	-
+106	29	F	w548916	Lime at PARKROYAL COLLECTION Pickering	4.7	12404	4.57	55.346	12	Outram	w548916,t4007798	different
+107	30	F	w5735480	Laifaba in Bukit Batok	4.7	4712	4.7	55.265	21	Bukit Batok	w5735480,t20079071	apart
+108	39	S	t27497331	Sentosa Sensoryscape	5.0	799	4.96	55.188	21	Southern Islands	t27497331,c145057536	perfect
+109	40	S	w74610	ArtScience Museum	4.4	18590	4.36	55.098	12	Downtown Core	w74610,t2138895,c13345853	different
+110	41	S	w979134	Jurong Lake Gardens	4.6	6522	4.61	54.485	12	Jurong East	w979134,c22846276,t17412134	apart
+111	31	F	d1915781	G7 Frog Porridge & Live Seafood	4.6	8900	4.6	54.366	21	Kallang	d1915781	-
+112	42	S	w28071	River Wonders	4.5	12404	4.41	53.93	21	Central Water Catchment	w28071,c98700,t4089881	different
+113	32	F	w1076579	Bar-Roque Grill	4.7	1759	4.75	53.675	21	Downtown Core	w1076579,t4504877	-
+114	25	E	w2423439	Changi Experience Studio	4.8	901	4.83	53.521	21	Changi	w2423439,t20053968,c70375337	-
+115	33	F	w442250	Kinki at Customs House	4.7	3876	4.69	52.077	12	Downtown Core	w442250,c31107700	-
+116	43	S	w212776	Bishan–Ang Mo Kio Park	4.5	9081	4.5	51.654	21	Bishan	w212776,t4578243,c31691614	-
+117	26	E	p20231637	Singapore Wet Market Visit and Hands-On Cooking Class	5.0	468	5.0	51.487	21	Kallang	p20231637	-
+118	34	F	t17806127	KOMA at Marina Bay Sands	4.8	4480	4.58	51.29	21	Downtown Core	t17806127,w402776,c81895974	different
+119	44	S	t386880	MacRitchie Nature Trail	4.6	1869	4.66	51.203	12	Central Water Catchment	t386880,w2195540	-
+120	35	F	w4783500	Chow Zan Dessert in Bugis	4.7	3136	4.7	50.95	21	Downtown Core	w4783500	-
+121	45	S	w74614	Madame Tussauds Singapore	4.4	11055	4.37	50.66	12	Southern Islands	w74614,t7178019,c15043697	-
+122	36	F	w6253668	La Bottega Enoteca	4.7	3497	4.68	50.518	21	Marine Parade	w6253668,t23768463	-
+123	37	F	d16238837	1918 Heritage Bar at The Alkaff Mansion	4.8	1400	4.8	50.08	21	Bukit Merah	d16238837	-
+124	38	F	t796940	Summer Pavilion at the Ritz-Carlton	4.8	1652	4.7	49.923	21	Downtown Core	t796940,w1075645,c17032955	-
+125	27	E	w1706123	Victoria Concert Hall	4.7	2555	4.7	49.913	21	Downtown Core	w1706123	-
+126	39	F	w1076658	Canchita at Dempsey Hill	4.7	1612	4.7	49.717	21	Tanglin	w1076658,t23422847	-
+127	28	E	t2349033	National Stadium	4.6	6500	4.56	49.615	21	Kallang	d8633318,t2349033,c22846263	different
+128	40	F	d16828062	Aleeya at Wanderlust	4.8	1300	4.8	49.379	21	Rochor	d16828062	-
+129	41	F	t2234445	Yixing Xuan Teahouse	4.9	500	4.86	48.889	21	Outram	d21364752,t2234445	type
+130	6	R	w67905	Bugis Street	4.4	22035	4.28	48.537	12	Rochor	w67905,t2301715	-
+131	42	F	d17494375	The Mirabilis Bar at Mount Faber Peak	4.9	624	4.9	48.508	21	Bukit Merah	d17494375	-
+132	43	F	w395844	Nylon Coffee in Everton Park	4.7	2346	4.7	48.194	21	Bukit Merah	w395844	-
+133	46	S	w212749	Lee Kong Chian Natural History Museum	4.6	2730	4.55	48.077	21	Queenstown	w212749,c22846231,t8015325	-
+134	11	A	w67863	Singapore River	4.4	2180	4.53	48.01	12	Singapore River	t4283466,c81831,w67863	-
+135	44	F	w1076563	IndoChili on Zion Road	4.7	2890	4.6	48.0	21	Tanglin	w1076563,t4355646	-
+136	45	F	w495824	VEGANBURG at Jalan Eunos	4.6	4595	4.6	47.76	21	Bedok	w495824	-
+137	29	E	w78807	Adventure Cove Waterpark	4.5	7753	4.42	47.75	12	Southern Islands	w78807,c15490538,t3747640	apart different
+138	46	F	w1076131	2am Dessertbar	4.7	2236	4.7	47.744	21	Queenstown	w1076131	-
+139	47	F	w121170	Spago Bar & Lounge at Marina Bay Sands	4.8	2978	4.59	47.7	12	Downtown Core	t13110781,w121170	-
+140	30	E	d19096507	HOME Dusk Live House at Clarke Quay	4.8	1000	4.8	47.546	21	Singapore River	d19096507	-
+141	48	F	w4350219	SG Taps on Duxton Hill	4.8	1035	4.8	47.215	21	Outram	w4350219	-
+142	49	F	d17257242	Veera Flavours in Little India	4.7	2100	4.7	47.159	21	Rochor	d17257242	-
+143	31	E	p23981000	Singapore Food & Bike Tour – Katong	5.0	327	5.0	46.964	21	Geylang	p23981000	-
+144	47	S	w212768	Changi Beach Park	4.5	7853	4.45	46.746	21	Changi	w212768,t3459679,c18604627	-
+145	48	S	d9146382	Sri Thendayuthapani Temple	4.8	1500	4.71	46.605	21	Museum	d9146382,t2341793	-
+146	50	F	g22601	Eden Café at Chinese Garden	4.6	4009	4.6	46.437	21	Jurong East	g22601	no source point
+147	12	A	w67928	Tiong Bahru Market	4.3	10961	4.3	46.392	21	Bukit Merah	w67928	-
+148	7	R	w536218	Funan	4.5	8570	4.4	45.738	12	Downtown Core	w536218,t2139508	hotel different
+149	13	A	d3650372	Boat Quay	4.5	5200	4.33	45.628	21	Singapore River	d3650372,t317397,c81830	-
+150	51	F	w1076340	Meadesmoore	4.6	907	4.72	45.615	21	Outram	w1076340,t24982726	-
+151	52	F	w74866	RedDot BrewHouse in Dempsey	4.6	3173	4.62	45.435	21	Tanglin	w74866,c17033188	-
+152	32	E	w212784	Far East Organization Children’s Garden	4.7	1669	4.68	44.974	12	Marina South	w212784,t10040709	-
+153	49	S	w212732	Kranji War Memorial	4.6	1007	4.65	44.837	21	Sungei Kadut	t386877,w212732	-
+154	33	E	c10570070	Singapore DUCKtours	4.6	2938	4.6	44.787	21	Downtown Core	c10570070	-
+155	53	F	w1076612	Whitegrass at CHIJMES	4.7	710	4.74	44.721	21	Downtown Core	w1076612,t10005598,c30647630	-
+156	50	S	w212877	Singapore Navy Museum	4.7	1246	4.7	44.672	21	Changi Bay	w212877,t5892197	-
+157	54	F	w6816212	Lavi Taco at Pearl’s Hill Terrace	4.7	1601	4.7	44.654	21	Outram	w6816212	-
+158	55	F	w2741192	Alaturka on Bussorah Street	4.6	3238	4.6	44.396	12	Rochor	w2741192	-
+159	34	E	d16235303	Brass Lion Distillery	4.9	405	4.9	44.196	21	Queenstown	d16235303	-
+160	56	F	w3553458	Gayatri Restaurant on Race Course Road	4.6	5616	4.52	44.009	21	Rochor	w3553458,t793312	-
+161	57	F	w376544	Manhattan at Conrad Singapore Orchard	4.7	1125	4.66	43.975	21	Orchard	w376544,t6591993	-
+162	8	R	t324771	Tea Chapter	4.9	360	4.9	43.952	21	Outram	t324771	no source point
+163	51	S	w5357876	Rifle Range Nature Park	4.7	1070	4.71	43.857	21	Bukit Panjang	w5357876,t33881732	-
+164	14	A	w393650	Dempsey Hill	4.5	2398	4.43	43.718	21	Tanglin	w393650,t4784621	type
+165	58	F	d3650034	Soup Restaurant at VivoCity	4.6	3000	4.6	43.677	21	Bukit Merah	d3650034	-
+166	9	R	w7699403	Perk by Kate	4.9	344	4.9	43.448	21	Outram	w7699403	-
+167	59	F	w6770728	Ume San 100	4.7	1382	4.7	43.312	21	Rochor	w6770728	-
+168	52	S	w212739	Kong Meng San Phor Kark See Monastery	4.5	1920	4.52	42.915	21	Bishan	w212739,t386876	-
+169	53	S	d16282092	Burmese Buddhist Temple	4.7	993	4.7	42.709	21	Novena	d16282092	-
+170	60	F	w8566041	HighHouse	4.7	1291	4.7	42.692	21	Downtown Core	w8566041	-
+171	61	F	w535269	HolyCrab	4.6	1822	4.58	42.637	21	Downtown Core	w535269,t12550070	apart
+172	10	R	w4003365	Curbside Crafters	4.8	492	4.8	42.173	21	Rochor	w4003365	-
+173	54	S	w212818	Woodlands Waterfront Park	4.5	4059	4.47	42.01	21	Woodlands	w212818,c61792955,t6677798	-
+174	62	F	d9048756	Hopscotch at Gillman Barracks	4.6	2500	4.6	41.98	21	Bukit Merah	d9048756	-
+175	55	S	w212837	The Gem Museum	4.8	484	4.8	41.675	21	Rochor	w212837,t9724660	-
+176	56	S	w1588999	Labrador Nature Reserve	4.6	1887	4.5	41.656	21	Bukit Merah	w1588999,t2344142	apart
+177	11	R	t7218608	Mohan’s Custom Tailors	4.8	464	4.8	41.612	21	Orchard	t7218608	no source point
+178	63	F	d18560037	3 Meals a Day at Sim Lim Square	4.6	2300	4.6	41.214	21	Rochor	d18560037	-
+179	57	S	w89978	Church of St Teresa	4.7	833	4.7	41.197	21	Bukit Merah	w89978	-
+180	64	F	w1948279	Kulon Bakmi on Bali Lane	4.7	1057	4.7	40.879	21	Rochor	w1948279	-
+181	65	F	w1076418	Mustard	4.7	3064	4.55	40.757	21	Rochor	w1076418,t2538734	different
+182	66	F	w4080099	Al-Tasneem	4.6	2185	4.6	40.746	12	Rochor	w4080099	-
+183	58	S	w212795	Singapore Musical Box Museum	4.8	432	4.8	40.56	21	Singapore River	w212795,t9604652	-
+184	67	F	w1076210	Republic at The Ritz-Carlton	4.7	618	4.69	40.537	21	Downtown Core	t23429413,w1076210,c136061867	-
+185	68	F	w835294	Signs A Taste of Vietnam Pho	4.7	1013	4.7	40.494	21	Orchard	w835294	-
+186	69	F	w14494468	The Black Pearl at Odeon 333	4.7	1012	4.7	40.485	21	Downtown Core	w14494468	-
+187	70	F	t8056412	Vatan Se on Tanjong Katong Road	4.8	520	4.8	40.403	21	Marine Parade	t8056412	-
+188	71	F	d13504179	CHOCOELF in Chinatown	4.7	1000	4.7	40.377	21	Outram	d13504179	-
+189	35	E	w393474	Admiralty Park	4.5	4094	4.48	40.355	21	Woodlands	w393474,t7396418,c56061616	-
+190	36	E	w3837689	Wild Rice at Funan	4.8	462	4.8	40.051	21	Downtown Core	w3837689	-
+191	72	F	w1076198	Restaurant JAG at STPI	4.8	729	4.73	39.621	21	Singapore River	w1076198,c121142884	-
+192	73	F	w9328497	Katong Mei Wei at East Village	4.7	903	4.7	39.45	21	Bedok	w9328497	-
+193	74	F	w2612249	Kaarla Wood-Fire Grill & Bar	4.7	895	4.7	39.369	21	Downtown Core	w2612249	-
+194	75	F	w444783	Jigger & Pony	4.6	1874	4.6	39.359	21	Downtown Core	w444783	-
+195	76	F	d9048831	49 Seats at The Centrepoint	4.5	3900	4.5	39.281	21	Orchard	d9048831	-
+196	59	S	w30651	Indian Heritage Centre	4.5	1805	4.46	39.178	21	Rochor	w30651,t8072555,c31693444	different
+197	60	S	w212783	Red Dot Design Museum	4.4	5921	4.28	39.079	21	Downtown Core	w212783,c10523051,t1937005	different
+198	77	F	w979207	Kafe Utu	4.6	1774	4.6	38.868	21	Outram	w979207	-
+199	78	F	w2114499	LingZhi Greens at Palais Renaissance	4.6	1760	4.6	38.798	21	Orchard	w2114499	-
+200	61	S	g22916	Bedok Jetty	4.6	1221	4.6	38.789	21	Bedok	g22916	no source point
+201	37	E	p13181842	Withlocals – Ten Tastings of Three Cultures	4.7	740	4.7	38.738	12	Rochor	p13181842	-
+202	79	F	w1020301	Kings Cart Coffee Factory on Joo Chiat Road	4.6	1747	4.6	38.732	21	Marine Parade	w1020301	-
+203	15	A	w67899	Arab Street	4.1	2371	4.33	38.529	21	Rochor	t324757,w67899,c10524198	-
+204	62	S	w571753	Children’s Museum Singapore	4.6	1136	4.52	38.388	21	Museum	w571753,t446422,c13089638	-
+205	80	F	w1075945	Ms Durian	4.6	1676	4.6	38.363	21	Rochor	w1075945	-
+206	81	F	w1075893	Apartment Coffee	4.6	1610	4.6	38.007	21	Rochor	w1075893	-
+207	63	S	w418605	Chek Jawa Wetlands	4.6	1093	4.6	37.87	21	North-Eastern Islands	w418605	-
+208	12	R	w3815125	Beyond The Vines at Takashimaya	4.8	314	4.8	37.699	21	Orchard	w3815125	-
+209	82	F	w388231	Changi Village Hawker Centre	4.3	14069	4.29	37.628	21	Changi	w388231,t12934535	-
+210	83	F	w427912	Les Amis	4.6	975	4.58	37.556	21	Orchard	w427912,t1102463,c486864	type
+211	64	S	w212804	Punggol Waterway Park	4.5	2651	4.46	37.39	12	Punggol	w212804,t9580678	-
+212	38	E	c30437900	AltitudeX Sentosa	4.4	2644	4.42	37.345	12	Southern Islands	w19211,c30437900	-
+213	84	F	w1076108	PS.Cafe at Harding Road	4.4	6503	4.4	37.303	12	Tanglin	w1076108	-
+214	65	S	w212736	Chinese Garden	4.4	3622	4.41	37.12	21	Jurong East	w212736,c149751164	-
+215	85	F	w75245	East Coast Lagoon Food Village	4.3	11498	4.31	37.081	21	Bedok	w75245,c17029779	-
+216	39	E	c139031000	Formula One Singapore Grand Prix	4.8	344	4.8	36.896	21	Downtown Core	c139031000	-
+217	86	F	d1914879	Alleybar, Emerald Hill	4.6	1400	4.6	36.778	21	Orchard	d1914879	-
+218	40	E	w402468	Skypark Sentosa by AJ Hackett	4.6	1153	4.6	36.494	21	Southern Islands	w402468,c36681023	-
+219	41	E	w212915	Hay Dairies	4.5	2368	4.5	36.401	21	Lim Chu Kang	w212915	-
+220	87	F	d17257266	The Malayan Council, Dunlop Street	4.7	637	4.7	36.237	21	Rochor	d17257266	-
+221	66	S	w958269	UOB Innovation Hub at NTU	4.7	471	4.7	36.212	21	Western Water Catchment	w958269	-
+222	88	F	w410245	Tipo Pasta Bar at Aliwal Arts Centre	4.4	5653	4.4	35.932	12	Rochor	w410245	-
+223	67	S	w212813	Singapore Maritime Gallery	4.7	712	4.62	35.697	21	Straits View	w212813,t4432790	-
+224	13	R	d3648203	TANGS at Tang Plaza	4.3	5600	4.3	35.617	21	Orchard	d3648203	-
+225	68	S	d6306216	Hajjah Fatimah Mosque	4.7	999	4.57	35.173	21	Kallang	d6306216,t338358	-
+226	89	F	w7706659	Gu Zao Ren Taiwan Porridge on Changi Road	4.4	1382	4.5	35.058	21	Bedok	w7706659,t11655465	-
+227	90	F	w400986	Springleaf Prata Place at The Rail Mall	4.4	5087	4.4	34.912	21	Bukit Panjang	w400986	-
+228	69	S	w67919	Jacob Ballas Children’s Garden	4.5	1951	4.46	34.879	12	Tanglin	w67919,t4355521	-
+229	70	S	d6306194	Gallop Extension at Singapore Botanic Gardens	4.7	402	4.7	34.768	21	Tanglin	d6306194	-
+230	42	E	w3896230	Sentosa Golf Club	4.7	890	4.6	34.574	21	Southern Islands	w3896230,t446420	-
+231	43	E	c140771862	Christmas Wonderland at Gardens by the Bay	4.4	3898	4.4	34.488	21	Marina South	c140771862	-
+232	91	F	w2093412	Yang Ming Seafood in Bishan	4.5	2310	4.5	34.458	21	Bishan	w2093412	-
+233	92	F	w1253841	Mr Biryani on Chander Road	4.4	3196	4.38	34.325	12	Rochor	w1253841,t22872420	apart
+234	93	F	w6787227	Fico at East Coast Park	4.5	3296	4.45	34.294	21	Bedok	w6787227,t27101723	-
+235	94	F	w398645	Ocean Restaurant	4.5	1465	4.48	34.133	21	Southern Islands	t3856603,w398645,c17278061	-
+236	95	F	w1253287	Awfully Chocolate Bakery & Cafe in Katong	4.4	4591	4.4	33.93	21	Marine Parade	w1253287	-
+237	96	F	w402156	Birds of Paradise in Katong	4.5	2174	4.5	33.918	21	Marine Parade	w402156	-
+238	97	F	w3757577	Tan Ser Seng Herbal Soup in Geylang	4.5	2172	4.5	33.91	21	Geylang	w3757577	-
+239	98	F	w2515093	WakuWaku Yakiniku	4.7	490	4.7	33.733	21	Rochor	w2515093	-
+240	71	S	w212788	Abdul Gafoor Mosque	4.6	1409	4.49	33.661	21	Rochor	w212788,t317393	-
+241	99	F	w402940	Basilico at Conrad Singapore Orchard	4.5	1690	4.45	33.647	21	Orchard	w402940,t1466538	-
+242	100	F	w1434387	The White Label at The Sultan	4.5	2037	4.5	33.344	21	Rochor	w1434387	-
+243	101	F	w3996447	Offtrack	4.7	459	4.7	33.091	21	Singapore River	w3996447,c140834921	-
+244	72	S	w19214	St Andrew’s Cathedral	4.5	1584	4.38	33.009	12	Downtown Core	w19214,c76126,t446427	-
+245	73	S	w212934	Dairy Farm Nature Park	4.5	1261	4.49	32.761	21	Bukit Panjang	w212934,t14052790	-
+246	102	F	d9049019	Restaurant Aisyah on Arab Street	4.5	1900	4.5	32.735	21	Rochor	d9049019	-
+247	74	S	w1725853	Thomson Nature Park	4.5	1164	4.5	32.701	21	Ang Mo Kio	w1725853	-
+248	103	F	w1077068	StraitsKitchen	4.5	1714	4.5	31.844	12	Orchard	w1077068	-
+249	104	F	w1253501	Firangi Superstar	4.5	1080	4.48	31.454	21	Outram	w1253501,t23237404	-
+250	75	S	w212912	STPI Creative Workshop and Gallery	4.6	495	4.6	31.422	21	Singapore River	w212912	-
+251	105	F	w427951	National Kitchen by Violet Oon	4.4	1786	4.41	31.184	21	Downtown Core	w427951,t9596660,c30651650	-
+252	76	S	w75219	Yueh Hai Ching Temple	4.6	804	4.52	30.885	21	Downtown Core	w75219,t7613367	-
+253	106	F	w3873681	PeraMakan on Owen Road	4.5	1505	4.5	30.736	12	Kallang	w3873681	-
+254	77	S	w571767	Singapore Air Force Museum	4.5	1361	4.44	30.733	21	Paya Lebar	w571767,t562179	-
+255	107	F	w75222	Golden Mile Food Centre	4.3	7513	4.28	30.542	21	Kallang	w75222,t9735073	-
+256	108	F	w2224743	The Gogijip on Tras Street	4.5	1447	4.5	30.404	12	Outram	w2224743,t17323529	-
+257	109	F	d3649324	Alexandra Village Food Centre	4.3	6400	4.3	30.201	21	Bukit Merah	d3649324	-
+258	16	A	w212817	Gillman Barracks	4.4	1663	4.32	30.107	21	Bukit Merah	w212817,t4355460	-
+259	110	F	w853647	Shang Palace at Shangri-La	4.6	901	4.48	30.096	21	Tanglin	t797464,w853647,c486769	-
+260	111	F	w2339495	Alice Boulangerie at Icon Village	4.5	1380	4.5	30.006	21	Downtown Core	w2339495	-
+261	78	S	w1833279	Pasir Ris Park Mangrove Boardwalk	4.6	411	4.6	29.882	12	Pasir Ris	w1833279	-
+262	112	F	w1075640	Esquina	4.5	1312	4.42	29.222	21	Outram	w1075640,t3175589	-
+263	79	S	w78875	The Pinnacle@Duxton	4.4	1030	4.37	29.207	21	Outram	w78875,t3512810	scope
+264	113	F	d3650499	Sawadee Thai Cuisine	4.5	1200	4.43	29.155	21	Downtown Core	d3650499,t5860834	-
+265	114	F	w783753	Lagnaa Barefoot Dining	4.6	2160	4.42	28.476	21	Rochor	w783753,t858408	-
+266	115	F	w1076823	Herbivore in Fortune Centre	4.4	1363	4.4	28.261	21	Rochor	w1076823,t2659021	-
+267	116	F	w1253667	Shabestan at Robertson Quay	4.5	2252	4.41	27.862	21	Singapore River	w1253667,t5010628	-
+268	44	E	w505002	Canopy Park at Jewel Changi	4.4	1264	4.36	27.641	12	Changi	w505002,c71519160,t16824916	different
+269	14	R	w212958	Queensway Shopping Centre	4.2	3906	4.2	26.441	21	Queenstown	w212958	-
+270	80	S	w803758	Little Guilin at Bukit Batok Town Park	4.4	1528	4.33	25.056	21	Bukit Batok	w803758,t4355523	-
+271	81	S	w571766	Coney Island Park	4.4	961	4.32	21.243	21	Punggol	w571766,t8720312	apart

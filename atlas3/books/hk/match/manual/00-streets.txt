@@ -1,0 +1,33 @@
+A13,81,99 *7
+A10,60,198/S197 *9
+A18,212/S462,66,234 *11
+S52 ~*11 The former police station is one part of Tai Kwun.
+A47,87,187,200,227 *18
+A51 $*18 West Kowloon extends beyond the cultural district.
+A203,270/S283,98 ~*18 The waterfront and Art Park are components of the wider visit.
+A5,184,133 *22
+E103 ~*22 A particular hiking route across the island.
+E7,18,33,142,252,390 *27
+A50,103 *30
+A134 $*30 The peninsula includes far more than the town.
+A20,100 *32
+A56 ~*32 A single market on the island.
+A17,42,55 *35
+A104,280,241,242 ~*35 A component of the walk through Tai O.
+A4,61,221 *42
+A14,82 *49
+A3,57 *52
+A34,71,150,155,179,261 *76
+A44 =w36974 The street has its own record, distinct from the entire flower market.
+S325/R64 *83
+S526 *86
+A37,46 *121
+A175 *137
+A145 *147
+A35 *152
+A26 *159
+A63,74,140,153,156,159,178 ~*159 The sneaker section covers one part of the street.
+R58,112,190/S504 *21
+A19,135,189,244/S265 *41
+R7,5,12,27,32,100/S332 *66
+S157 *110

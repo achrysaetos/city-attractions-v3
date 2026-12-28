@@ -1,0 +1,84 @@
+CITY ATLAS   /   SOURCES AND CREDITS
+December 2026
+
+Map data © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+
+The simplified OpenStreetMap basemaps, OpenStreetMap station and label data and other OpenStreetMap-derived geographic data in this release are available under the Open Database License (ODbL) 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+The offline maps use December 2026 extracts from Geofabrik.
+https://download.geofabrik.de/asia.html
+
+City-Atlas.html includes the simplified geometry, rail stations and labels used in the maps. START.html uses excerpts from those layers. To obtain the map data as GeoJSON, run the following from the extracted folder with Python 3.9 or later. Choose a new directory. The script works offline.
+
+    python3 Method/Map-layers.py Basemaps
+
+These are display layers. Use the files already in Maps for the ranked locations. Retain credit to OpenStreetMap contributors and the ODbL license notice with OpenStreetMap-derived data. Other source rights remain with their respective owners.
+
+
+LOCATION REFERENCES
+
+Mainland China districts, DataV
+https://datav.aliyun.com/portal/school/atlas/area_selector
+
+Taipei City and Hong Kong districts, OpenStreetMap contributors
+https://www.openstreetmap.org/relation/1293250
+https://www.openstreetmap.org/copyright
+
+Tokyo, dataofjapan
+https://github.com/dataofjapan/land
+
+Kyoto and Osaka, JapanCityGeoJson
+https://github.com/niiyz/JapanCityGeoJson
+
+Selected Japanese address references, Geospatial Information Authority of Japan
+https://www.gsi.go.jp/ENGLISH/
+
+Singapore, Urban Redevelopment Authority, Master Plan 2019 Subzone Boundary, via data.gov.sg. Contains information from this dataset made available under the Singapore Open Data Licence.
+https://data.gov.sg/datasets/d_8594ae9ff96d0c708bc2af633048edfb/view
+https://data.gov.sg/open-data-licence
+
+Other pins and program starts use listings, official venue pages, visitor information and map references recorded in Places.csv. Longitude and latitude in point exports use WGS84. Mainland map links may use local coordinates. Entrances, station choices and street labels are approximate.
+
+
+REVIEWS AND VISITOR INFORMATION
+
+Selected-listings.csv gives the source, listing, displayed rating, count, access date and available links for each observation used for a ranked visit. Evidence/All-listings.csv also includes listings excluded from scoring. The rating sources and directories include the following.
+
+Ctrip and Trip.com
+https://you.ctrip.com/
+https://www.trip.com/
+
+Tripadvisor and Viator
+https://www.tripadvisor.com/
+https://www.viator.com/
+
+Jalan
+https://www.jalan.net/
+
+Google Maps ratings shown in public directories or articles
+https://wanderlog.com/
+https://www.top-rated.online/
+https://thesmartlocal.com/
+
+Activity listings
+https://www.klook.com/
+https://www.kkday.com/
+https://www.getyourguide.com/
+
+Article and list sources are credited by title, publisher and URL in Guides/Register.csv. Guides/Article-links.csv connects article recommendations to specific visits. The independent comparisons in Checks/Guide-comparison.csv and the Bib folder include specialist lists and Michelin Guide references. Checks/Research-notes.csv records further research, including operator information and local publications. Specialist scales and distinctions supply context. They contribute no review counts or points to the ranking.
+
+The review snapshot covers 26–28 December 2026. Retrieval dates may differ from publication dates and the periods reflected in cached pages. The files give facts, links and editorial descriptions. They do not reproduce the source reviews or entire articles. Public sources can change, move or require sign-in. The publishers and operators have no implied affiliation with this atlas.
+
+
+TYPE AND SEARCH
+
+DM Sans, Newsreader and the Noto Sans Japanese, Simplified Chinese and Traditional Chinese typefaces are used under the SIL Open Font License. Copyright notices and license texts accompany this release in Method/Fonts. Local scripts in a browser can also use fonts on your device.
+
+Some search variants and readings were generated using OpenCC, pypinyin and pykakasi. Conversions can be approximate, especially for proper names and regional pronunciations. Try a shorter name, local spelling or district if a match fails.
+
+
+TRAVEL USE
+
+The notes, translations, groupings, routes and rankings are editorial and based on public information. No firsthand visit or endorsement is implied. Confirm operation, show schedules, booking requirements, transport, accessibility, weather and safety with current local sources before traveling. The displayed straight lines, schematic routes and station distances are for orientation.

@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.kkday.com/zh-tw/category/tw-taipei/workshops/list",
+  "title": "Top 25 台北 工作坊 - 2026 更新 - KKday",
+  "sha256": "71d32fa67131e4455cb2f584fb097df87b2120a70b8963f00cd227d838217f3b",
+  "city": "tw",
+  "category": "directory",
+  "related": {
+    "https://www.kkday.com/zh-tw/destination/tw-taipei": "台北",
+    "https://www.kkday.com/zh-tw/product/250488-kkday-the-grand-hotel-taipei-new-years-eve": "歲末倒數狂歡祭 【2027 跨年推薦】 台北圓山跨年夜派對｜圓山大飯店｜KKday獨家 4.1 (56)・600+ 個已訂購 立即確認 台北文化體驗熱賣 No.3 NT$ 1,499",
+    "https://www.kkday.com/zh-tw/product/634599": "台北｜PaPark 爬爬客親子樂園｜南港·土城 3.6 (5)・300+ 個已訂購 立即確認 今日可用 即買即用 主題樂園 NT$ 399 起 NT$ 449 11% OFF",
+    "https://www.kkday.com/zh-tw/product/12030": "台北手作｜HUBOX 手作復古工業風燈具 DIY 課程體驗｜鄰近台北松菸 4.9 (459)・2K+ 個已訂購 信賴商家 立即確認 中文導覽 免費取消 連續 141 則好評 NT$ 1,290 起",
+    "https://www.kkday.com/zh-tw/product/11829-kuo-yuan-ye-pastry-museum-tour-pastry-diy-taipei": "台北｜郭元益糕餅博物館·鳳梨酥手作體驗｜士林館 4.8 (2,158)・10K+ 個已訂購 中文導覽 免費取消 文化古蹟 台北文化體驗熱賣 No.2 NT$ 560 起",
+    "https://www.kkday.com/zh-tw/product/137363": "【手作體驗】台北｜土耳其馬賽克燈DIY｜贈全台獨家土耳其傳統服飾換裝｜網紅圖佳推薦｜1人成行 5.0 (126)・200+ 個已訂購 信賴商家 立即確認 中文導覽 免費取消 連續 126 則好評 NT$ 899 起 NT$ 980 8% OFF",
+    "https://www.kkday.com/zh-tw/product/102041": "台北東門＆新竹｜Mosaic Art Studio・土耳其馬賽克燈 DIY 4.9 (320)・1K+ 個已訂購 立即確認 免費取消 連續 129 則好評 NT$ 882 起",
+    "https://www.kkday.com/zh-tw/product/124328": "台北｜VIC WANG 金工私塾｜對戒・婚戒・閨蜜戒指手作體驗 4.8 (91)・400+ 個已訂購 信賴商家 明日可用 連續 24 則好評 NT$ 2,080 起",
+    "https://www.kkday.com/zh-tw/product/39551": "台北手作清新米糠皂｜LIKEDO DIY 體驗 4.9 (31)・100+ 個已訂購 立即確認 免費取消 連續 21 則好評 NT$ 350",
+    "https://www.kkday.com/zh-tw/product/772110": "花意空間｜DIY花藝課程｜台北大直 4.5 (4) 免費取消 NT$ 680 起",
+    "https://www.kkday.com/zh-tw/product/136431-turkish-coffee-workshop-taipei-main-station": "台北車站｜土耳其沙煮咖啡工作坊體驗｜Turkish Coffee Workshop 5.0 (7)・25+ 個已訂購 信賴商家 立即確認 中文導覽 免費取消 NT$ 780",
+    "https://www.kkday.com/zh-tw/product/113967-likedo-diy-experience-wool-felt-handmade-soap-taipei-taiwan": "台北羊毛氈織手工皂－毛毛造皂｜LIKEDO DIY 體驗 4.9 (85)・200+ 個已訂購 立即確認 免費取消 連續 85 則好評 NT$ 650",
+    "https://www.kkday.com/zh-tw/product/142920": "【手作課程推薦】台北｜Tufting 簇絨槍｜小紅花手作地毯課｜BIG 手作包包 立即確認 中文導覽 9天前可免費取消 NT$ 2,800 起 NT$ 3,500 20% OFF",
+    "https://www.kkday.com/zh-tw/product/22160-art64-design-taiwan-silver-jewelry-handmade-experience": "ART64 六四設計｜台灣在地品牌｜銀飾手作體驗系列 4.8 (39)・100+ 個已訂購 立即確認 中文導覽 連續 29 則好評 NT$ 2,900 起",
+    "https://www.kkday.com/zh-tw/product/165076-vic-wang-metalworking-workshop-gemstone-silver-clay-ring-making-taipei": "台北｜VIC WANG 金工私塾｜寶石銀黏土戒指手作體驗 5.0 (19)・100+ 個已訂購 信賴商家 明日可用 NT$ 1,743 起 NT$ 1,880 7% OFF",
+    "https://www.kkday.com/zh-tw/product/39549": "台北沐浴乳、洗髮乳 DIY 課程｜ LIKEDO DIY 體驗 4.6 (5)・25+ 個已訂購 立即確認 免費取消 NT$ 590 起",
+    "https://www.kkday.com/zh-tw/product/22350-dadaocheng-private-workshop-jewelry-crafting-dihua-street-taipei": "大稻埕私塾老宅金工手作｜台北迪化街銀飾手作課程體驗 5.0 (22)・100+ 個已訂購 立即確認 中文導覽 連續 22 則好評 NT$ 4,980",
+    "https://www.kkday.com/zh-tw/product/115587-taipei-mosaic-art-house-turkish-lamp-workshop-taiwan": "台北車站｜土耳其馬賽克燈 DIY 手作體驗｜Mosaic Art House 5.0 (18)・75+ 個已訂購 信賴商家 立即確認 中文導覽 免費取消 NT$ 900",
+    "https://www.kkday.com/zh-tw/product/22988": "大稻埕私塾老宅金工手作｜台北迪化街盤飾小品手作課程 5.0 (9)・25+ 個已訂購 立即確認 中文導覽 NT$ 2,980 起",
+    "https://www.kkday.com/zh-tw/product/185567": "台北｜VIC WANG 金工私塾｜初階入門可調式戒指 4.8 (13)・75+ 個已訂購 信賴商家 立即確認 明日可用 NT$ 1,215 起",
+    "https://www.kkday.com/zh-tw/product/115641": "台北車站｜土耳其傳統浮水畫體驗｜Turkish Ebru (Marbling) Workshop 5.0 (1) 信賴商家 中文導覽 NT$ 980",
+    "https://www.kkday.com/zh-tw/category/kr-busan/workshops/list": "釜山·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-tokyo/workshops/list": "東京·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-yilan/workshops/list": "宜蘭·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-new-taipei-city/workshops/list": "新北市·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-nantou/workshops/list": "南投·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/workshops/list": "京都·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-hsinchu/workshops/list": "新竹·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-taichung/workshops/list": "台中·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-osaka/workshops/list": "大阪·工作坊",
+    "https://www.kkday.com/zh-tw/category/kr-seoul/workshops/list": "首爾·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-okinawa-main-island/workshops/list": "沖繩本島·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-fukuoka-prefecture/workshops/list": "福岡·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-hualien/workshops/list": "花蓮·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-kaohsiung/workshops/list": "高雄·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-aichi-prefecture/workshops/list": "愛知縣·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-kagawa-prefecture/workshops/list": "香川縣·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-tainan/workshops/list": "台南·工作坊",
+    "https://www.kkday.com/zh-tw/category/th-chiang-mai/workshops/list": "清邁·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-ishikawa-prefecture/workshops/list": "石川縣·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-taoyuan/workshops/list": "桃園·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-okinawa-islands/workshops/list": "沖繩離島·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-oita-prefecture/workshops/list": "大分縣·工作坊",
+    "https://www.kkday.com/zh-tw/category/hk-kwun-tong/workshops/list": "觀塘·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-pingtung/workshops/list": "屏東·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-yamanashi-prefecture/workshops/list": "山梨·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-chiba-prefecture/workshops/list": "千葉·工作坊",
+    "https://www.kkday.com/zh-tw/category/vn-ho-chi-minh-city/workshops/list": "胡志明市·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-okayama-prefecture/workshops/list": "岡山·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-akita-prefecture/workshops/list": "秋田·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-hyogo-prefecture/workshops/list": "兵庫縣·工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-taiwan/workshops/list": "工作坊",
+    "https://www.kkday.com/zh-tw/category/tw-taipei/hot-springs/list": "台北·溫泉泡湯",
+    "https://www.kkday.com/zh-tw/category/tw-taipei/spa-massages/list": "台北·Spa & 按摩",
+    "https://www.kkday.com/zh-tw/category/tw-taipei/cultural-experiences/list": "台北·文化體驗"
+  },
+  "card_data": [
+    {
+      "name": "【2027 跨年推薦】 台北圓山跨年夜派對｜圓山大飯店｜KKday獨家",
+      "prod_oid": 250488,
+      "rating_count": 56,
+      "rating_star": 4.07,
+      "sale_status": 1
+    },
+    {
+      "name": "台北｜PaPark 爬爬客親子樂園｜南港·土城",
+      "prod_oid": 634599,
+      "rating_count": 5,
+      "rating_star": 3.6,
+      "sale_status": 1
+    },
+    {
+      "name": "新北｜HIGH5 建築樂園門票｜中和環球館",
+      "prod_oid": 287153,
+      "rating_count": 47,
+      "rating_star": 4.4,
+      "sale_status": 1
+    },
+    {
+      "name": "台北手作｜HUBOX 手作復古工業風燈具 DIY 課程體驗｜鄰近台北松菸",
+      "prod_oid": 12030,
+      "rating_count": 459,
+      "rating_star": 4.92,
+      "sale_status": 1
+    },
+    {
+      "name": "台北｜郭元益糕餅博物館·鳳梨酥手作體驗｜士林館",
+      "prod_oid": 11829,
+      "rating_count": 2158,
+      "rating_star": 4.85,
+      "sale_status": 1
+    },
+    {
+      "name": "【手作體驗】台北｜土耳其馬賽克燈DIY｜贈全台獨家土耳其傳統服飾換裝｜網紅圖佳推薦｜1人成行",
+      "prod_oid": 137363,
+      "rating_count": 126,
+      "rating_star": 4.99,
+      "sale_status": 1
+    },
+    {
+      "name": "台北東門＆新竹｜Mosaic Art Studio・土耳其馬賽克燈 DIY",
+      "prod_oid": 102041,
+      "rating_count": 320,
+      "rating_star": 4.92,
+      "sale_status": 1
+    },
+    {
+      "name": "台北｜VIC WANG 金工私塾｜對戒・婚戒・閨蜜戒指手作體驗",
+      "prod_oid": 124328,
+      "rating_count": 91,
+      "rating_star": 4.77,
+      "sale_status": 1
+    },
+    {
+      "name": "台北手作清新米糠皂｜LIKEDO DIY 體驗",
+      "prod_oid": 39551,
+      "rating_count": 31,
+      "rating_star": 4.94,
+      "sale_status": 1
+    },
+    {
+      "name": "花意空間｜DIY花藝課程｜台北大直",
+      "prod_oid": 772110,
+      "rating_count": 4,
+      "rating_star": 4.5,
+      "sale_status": 1
+    },
+    {
+      "name": "台北車站｜土耳其沙煮咖啡工作坊體驗｜Turkish Coffee Workshop",
+      "prod_oid": 136431,
+      "rating_count": 7,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "台北羊毛氈織手工皂－毛毛造皂｜LIKEDO DIY 體驗",
+      "prod_oid": 113967,
+      "rating_count": 85,
+      "rating_star": 4.94,
+      "sale_status": 1
+    },
+    {
+      "name": "【手作課程推薦】台北｜Tufting 簇絨槍｜小紅花手作地毯課｜BIG 手作包包",
+      "prod_oid": 142920,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "ART64 六四設計｜台灣在地品牌｜銀飾手作體驗系列",
+      "prod_oid": 22160,
+      "rating_count": 39,
+      "rating_star": 4.85,
+      "sale_status": 1
+    },
+    {
+      "name": "台北｜VIC WANG 金工私塾｜寶石銀黏土戒指手作體驗",
+      "prod_oid": 165076,
+      "rating_count": 19,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "台北沐浴乳、洗髮乳 DIY 課程｜ LIKEDO DIY 體驗",
+      "prod_oid": 39549,
+      "rating_count": 5,
+      "rating_star": 4.6,
+      "sale_status": 1
+    },
+    {
+      "name": "大稻埕私塾老宅金工手作｜台北迪化街銀飾手作課程體驗",
+      "prod_oid": 22350,
+      "rating_count": 22,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "台北車站｜土耳其馬賽克燈 DIY 手作體驗｜Mosaic Art House",
+      "prod_oid": 115587,
+      "rating_count": 18,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "大稻埕私塾老宅金工手作｜台北迪化街盤飾小品手作課程",
+      "prod_oid": 22988,
+      "rating_count": 9,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "台北｜VIC WANG 金工私塾｜初階入門可調式戒指",
+      "prod_oid": 185567,
+      "rating_count": 13,
+      "rating_star": 4.85,
+      "sale_status": 1
+    },
+    {
+      "name": "台北車站｜土耳其傳統浮水畫體驗｜Turkish Ebru (Marbling)  Workshop",
+      "prod_oid": 115641,
+      "rating_count": 1,
+      "rating_star": 5,
+      "sale_status": 1
+    }
+  ],
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "【2027 跨年推薦】 台北圓山跨年夜派對｜圓山大飯店｜KKday獨家",
+      "url": "https://www.kkday.com/zh-tw/product/250488-kkday-the-grand-hotel-taipei-new-years-eve",
+      "rating": {
+        "ratingValue": "4.07",
+        "reviewCount": "56",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北｜PaPark 爬爬客親子樂園｜南港·土城",
+      "url": "https://www.kkday.com/zh-tw/product/634599",
+      "rating": {
+        "ratingValue": "3.6",
+        "reviewCount": "5",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "新北｜HIGH5 建築樂園門票｜中和環球館",
+      "url": "https://www.kkday.com/zh-tw/product/287153",
+      "rating": {
+        "ratingValue": "4.4",
+        "reviewCount": "47",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北手作｜HUBOX 手作復古工業風燈具 DIY 課程體驗｜鄰近台北松菸",
+      "url": "https://www.kkday.com/zh-tw/product/12030",
+      "rating": {
+        "ratingValue": "4.92",
+        "reviewCount": "459",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北｜郭元益糕餅博物館·鳳梨酥手作體驗｜士林館",
+      "url": "https://www.kkday.com/zh-tw/product/11829-kuo-yuan-ye-pastry-museum-tour-pastry-diy-taipei",
+      "rating": {
+        "ratingValue": "4.85",
+        "reviewCount": "2158",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【手作體驗】台北｜土耳其馬賽克燈DIY｜贈全台獨家土耳其傳統服飾換裝｜網紅圖佳推薦｜1人成行",
+      "url": "https://www.kkday.com/zh-tw/product/137363",
+      "rating": {
+        "ratingValue": "4.99",
+        "reviewCount": "126",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北東門＆新竹｜Mosaic Art Studio・土耳其馬賽克燈 DIY",
+      "url": "https://www.kkday.com/zh-tw/product/102041",
+      "rating": {
+        "ratingValue": "4.92",
+        "reviewCount": "320",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北｜VIC WANG 金工私塾｜對戒・婚戒・閨蜜戒指手作體驗",
+      "url": "https://www.kkday.com/zh-tw/product/124328",
+      "rating": {
+        "ratingValue": "4.77",
+        "reviewCount": "91",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北手作清新米糠皂｜LIKEDO DIY 體驗",
+      "url": "https://www.kkday.com/zh-tw/product/39551",
+      "rating": {
+        "ratingValue": "4.94",
+        "reviewCount": "31",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "花意空間｜DIY花藝課程｜台北大直",
+      "url": "https://www.kkday.com/zh-tw/product/772110",
+      "rating": {
+        "ratingValue": "4.5",
+        "reviewCount": "4",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北車站｜土耳其沙煮咖啡工作坊體驗｜Turkish Coffee Workshop",
+      "url": "https://www.kkday.com/zh-tw/product/136431-turkish-coffee-workshop-taipei-main-station",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "7",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北羊毛氈織手工皂－毛毛造皂｜LIKEDO DIY 體驗",
+      "url": "https://www.kkday.com/zh-tw/product/113967-likedo-diy-experience-wool-felt-handmade-soap-taipei-taiwan",
+      "rating": {
+        "ratingValue": "4.94",
+        "reviewCount": "85",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "ART64 六四設計｜台灣在地品牌｜銀飾手作體驗系列",
+      "url": "https://www.kkday.com/zh-tw/product/22160-art64-design-taiwan-silver-jewelry-handmade-experience",
+      "rating": {
+        "ratingValue": "4.85",
+        "reviewCount": "39",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北｜VIC WANG 金工私塾｜寶石銀黏土戒指手作體驗",
+      "url": "https://www.kkday.com/zh-tw/product/165076-vic-wang-metalworking-workshop-gemstone-silver-clay-ring-making-taipei",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "19",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北沐浴乳、洗髮乳 DIY 課程｜ LIKEDO DIY 體驗",
+      "url": "https://www.kkday.com/zh-tw/product/39549",
+      "rating": {
+        "ratingValue": "4.6",
+        "reviewCount": "5",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大稻埕私塾老宅金工手作｜台北迪化街銀飾手作課程體驗",
+      "url": "https://www.kkday.com/zh-tw/product/22350-dadaocheng-private-workshop-jewelry-crafting-dihua-street-taipei",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "22",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北車站｜土耳其馬賽克燈 DIY 手作體驗｜Mosaic Art House",
+      "url": "https://www.kkday.com/zh-tw/product/115587-taipei-mosaic-art-house-turkish-lamp-workshop-taiwan",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "18",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大稻埕私塾老宅金工手作｜台北迪化街盤飾小品手作課程",
+      "url": "https://www.kkday.com/zh-tw/product/22988",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "9",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北｜VIC WANG 金工私塾｜初階入門可調式戒指",
+      "url": "https://www.kkday.com/zh-tw/product/185567",
+      "rating": {
+        "ratingValue": "4.85",
+        "reviewCount": "13",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "台北車站｜土耳其傳統浮水畫體驗｜Turkish Ebru (Marbling)  Workshop",
+      "url": "https://www.kkday.com/zh-tw/product/115641",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "1",
+        "bestRating": 5
+      }
+    }
+  ]
+}

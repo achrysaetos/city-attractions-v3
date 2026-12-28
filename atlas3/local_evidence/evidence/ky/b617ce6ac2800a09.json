@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/zh-TW/activity/190642-kyoto-gion-kintsugi-making-traditional-workshop/",
+  "title": "京都祇園體驗 金繼工藝工作坊 - Klook",
+  "sha256": "dc72444c5238d025793dad1cdc905d89608abaaef15921bc62bc429a1c9d1030",
+  "city": "ky",
+  "category": "detail",
+  "related": {
+    "https://www.klook.com/zh-TW/destination/c30-kyoto/": "京都"
+  },
+  "card_labels": {},
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "京都祇園體驗 金繼工藝工作坊 - Klook",
+      "sku": "190642",
+      "url": "https://www.klook.com/zh-TW/activity/190642-kyoto-gion-kintsugi-making-traditional-workshop/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "京都",
+        "addressCountry": "JP",
+        "streetAddress": "高辻三原大樓"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 35.0002841,
+        "longitude": 135.7586381
+      },
+      "rating": {
+        "ratingValue": 4.9,
+        "reviewCount": 1561,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "description": "Klook 客路旅行",
+      "brand": {
+        "name": "Klook"
+      },
+      "offer": {
+        "priceCurrency": "TWD",
+        "price": 675,
+        "availability": "http://schema.org/InStock"
+      }
+    }
+  ],
+  "scores": [
+    "4.9 / 5 1.6K則評價 5K+ 人參加過 高辻三原大樓 加入我的最愛",
+    "4.9 / 5 1.6K則評價 5K+ 人參加過 高辻三原大樓",
+    "4.9 / 5 1.6K則評價 5K+ 人參加過",
+    "4.9 / 5 1.6K則評價",
+    "4.9 / 5"
+  ],
+  "listed_provider": [],
+  "visitor_facts": [
+    "首頁 日本 京都 京都祇園體驗 金繼工藝工作坊",
+    "京都祇園體驗 金繼工藝工作坊",
+    "英語/日語 湊團導覽 自行於指定地點集合 行程時長：1小時",
+    "自行於指定地點集合",
+    "行程時長：1小時",
+    "4.9 / 5 1.6K則評價 5K+ 人參加過 高辻三原大樓 加入我的最愛",
+    "在京都祇園附近的工房體驗金繼 用漆和金粉修復破損的器皿，使其煥然一新 有熟練工匠的協助，讓您安心體驗 體驗日本文化「化腐朽為神奇」的學習時光 完成的作品可作為紀念品帶回家 盤子有免費的，也有需要額外付費的 查看更多",
+    "在京都祇園附近的工房體驗金繼 用漆和金粉修復破損的器皿，使其煥然一新 有熟練工匠的協助，讓您安心體驗 體驗日本文化「化腐朽為神奇」的學習時光 完成的作品可作為紀念品帶回家 盤子有免費的，也有需要額外付費的",
+    "在京都祇園附近的工房體驗金繼",
+    "有熟練工匠的協助，讓您安心體驗",
+    "體驗日本文化「化腐朽為神奇」的學習時光",
+    "盤子有免費的，也有需要額外付費的",
+    "活動介紹",
+    "在京都、祇園、河原町附近的工坊，體驗日本的傳統技法「金繼」。 用漆和金粉修復破損的陶器，賦予其嶄新的美感。",
+    "在經驗豐富的講師指導下，親手拿起茶碗或盤子仔細作業，也能學習將傷痕視為「個性」的金繼思維。 在接觸歷史和日本的美學意識的同時，完成世界上獨一無二的藝術作品，是一場靜謐而深奧的文化體驗。",
+    "在京都祇園體驗金繼工藝的工作坊",
+    "聯絡我們",
+    "對活動有疑問？Klook 幫你線上解惑！"
+  ],
+  "summary": "Klook 客路旅行",
+  "rating_attribution": []
+}

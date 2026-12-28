@@ -1,0 +1,346 @@
+[
+ {
+  "key": "c102600",
+  "name": "东荟城名店仓",
+  "native": "东荟城名店仓",
+  "joint": "w1806281",
+  "kind": "p",
+  "cat": [
+   "Shopping"
+  ],
+  "r": 4.2,
+  "v": 825,
+  "url": "https://you.ctrip.com/sight/hongkong38/136722559.html#:~:text=%E4%B8%9C%E8%8D%9F%E5%9F%8E%E5%90%8D%E5%BA%97%E4%BB%93",
+  "source": "Ctrip",
+  "listpage": "https://you.ctrip.com/shopping/38/109524.html",
+  "ratingpage": "https://you.ctrip.com/sight/hongkong38/136722559.html#:~:text=%E4%B8%9C%E8%8D%9F%E5%9F%8E%E5%90%8D%E5%BA%97%E4%BB%93",
+  "date": "2026-12-27",
+  "card": "c136722559",
+  "distance": "直线距离5.3km",
+  "addr": "",
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c10566390",
+  "name": "又一城",
+  "native": "又一城",
+  "joint": "w121639",
+  "kind": "p",
+  "cat": [
+   "Shopping"
+  ],
+  "r": 4.6,
+  "v": 151,
+  "url": "https://you.ctrip.com/sight/hongkong38/1711627.html#:~:text=%E5%8F%88%E4%B8%80%E5%9F%8E",
+  "source": "Ctrip",
+  "listpage": "https://you.ctrip.com/shopping/38/109684.html",
+  "ratingpage": "https://you.ctrip.com/sight/hongkong38/1711627.html#:~:text=%E5%8F%88%E4%B8%80%E5%9F%8E",
+  "date": "2026-12-27",
+  "card": "c22847746",
+  "distance": "直线距离201m",
+  "addr": "",
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c10566317",
+  "name": "新城市广场（第一期）",
+  "native": "新城市广场（第一期）",
+  "joint": "w117548",
+  "kind": "p",
+  "cat": [
+   "Shopping"
+  ],
+  "r": 4.5,
+  "v": 122,
+  "url": "https://you.ctrip.com/sight/hongkong38/1408055.html#:~:text=%E6%96%B0%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%9C%BA%EF%BC%88%E7%AC%AC%E4%B8%80%E6%9C%9F%EF%BC%89",
+  "source": "Ctrip",
+  "listpage": "https://you.ctrip.com/shopping/38/782305.html",
+  "ratingpage": "https://you.ctrip.com/sight/hongkong38/1408055.html#:~:text=%E6%96%B0%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%9C%BA%EF%BC%88%E7%AC%AC%E4%B8%80%E6%9C%9F%EF%BC%89",
+  "date": "2026-12-27",
+  "card": "c10644823",
+  "distance": "直线距离156m",
+  "addr": "",
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "v42990P5",
+  "joint": "v42990P5",
+  "source": "Viator · program",
+  "platform": "t",
+  "name": "Dark Side of Hong Kong - Kowloon Caged Homes Walking Tour",
+  "native": "九龍住屋導賞（太子站集合）",
+  "cat": [
+   "Guided activity"
+  ],
+  "kind": "v",
+  "r": 4.8,
+  "v": 704,
+  "url": "https://www.viator.com/tours/Hong-Kong-SAR/Afternoon-Kowloon-Walking-Tour/d35959-42990P5",
+  "listpage": "https://www.viator.com/Hong-Kong-SAR/d35959-ttd",
+  "date": "2026-12-27",
+  "lat": 22.3250731,
+  "lon": 114.1676565,
+  "addr": "Prince Edward station, Exit D inside concourse · 太子站D出口大堂",
+  "website": "",
+  "operator": "Hong Kong Free Tours"
+ },
+ {
+  "key": "v9910P14",
+  "joint": "v9910P14",
+  "source": "Viator · program",
+  "platform": "t",
+  "name": "Small Group Kowloon Michelin Rated Street Food and Culture Tour",
+  "native": "九龍街頭美食導賞（深水埗站集合）",
+  "cat": [
+   "Guided activity"
+  ],
+  "kind": "v",
+  "r": 4.9,
+  "v": 249,
+  "url": "https://www.viator.com/tours/Hong-Kong-SAR/Small-Group-Tour-Hong-Kong-Night-Tour-of-Kowloon/d35959-9910P14",
+  "listpage": "https://www.viator.com/Hong-Kong-SAR-tours/Cooking-Classes/d35959-g6-c19",
+  "date": "2026-12-27",
+  "lat": 22.330698,
+  "lon": 114.162385,
+  "addr": "Sham Shui Po station, inside at Exit A · 深水埗站A出口大堂",
+  "website": "https://www.hellohongkong.com.hk/group-kowloon-tour",
+  "operator": "Hello Hong Kong"
+ },
+ {
+  "key": "kl22655",
+  "joint": "kl22655",
+  "kind": "v",
+  "name": "Aberdeen 1773 sampan and houseboat tour",
+  "native": "浪遊漁港1773 香港仔漁港遊",
+  "cat": [
+   "Bookable activity"
+  ],
+  "r": 4.5,
+  "v": 424,
+  "addr": "香港仔漁人碼頭6號碼頭，香港仔填海區2A區B30253A號",
+  "lat": 22.247364,
+  "lon": 114.1535512,
+  "url": "https://www.klook.com/zh-HK/activity/22655-aberdeen-boat-tour-houseboat-visit-hong-kong/",
+  "date": "2026-12-27",
+  "source": "Klook",
+  "platform": "kl",
+  "listpage": "https://www.klook.com/zh-HK/activity/22655-aberdeen-boat-tour-houseboat-visit-hong-kong/",
+  "website": "",
+  "offering": "浪遊漁港1773｜香港仔漁村深度遊 +《食神》取景地太白海鮮舫 + 地道艇仔粉 - Klook",
+  "scope": "The rated group boat program includes a fishing-family houseboat. Duration and food vary by option."
+ },
+ {
+  "key": "kk24165",
+  "joint": "kl22655",
+  "kind": "v",
+  "name": "Aberdeen 1773 sampan and houseboat tour",
+  "native": "浪遊漁港1773 香港仔漁港遊",
+  "cat": [
+   "Bookable activity"
+  ],
+  "r": 4.45,
+  "v": 257,
+  "addr": "香港仔漁人碼頭6號碼頭，香港仔填海區2A區B30253A號",
+  "lat": 22.247364,
+  "lon": 114.1535512,
+  "url": "https://www.kkday.com/zh-hk/product/24165-aberdeen-fishing-village-boat-tour",
+  "date": "2026-12-27",
+  "source": "KKday",
+  "platform": "kk",
+  "listpage": "https://www.kkday.com/zh-hk/product/24165-aberdeen-fishing-village-boat-tour",
+  "website": "",
+  "offering": "【香港漁人碼頭門票】香港仔觀光船遊 | 罕有水上艇仔粉 | 浪遊漁港1773 尋找舊香港",
+  "scope": "Scheduled covered-boat ride with recorded commentary and a visit to 曬家艇, with optional noodles. The title says ticket. Both main options describe the guided voyage."
+ },
+ {
+  "key": "kl71574",
+  "joint": "kl71574",
+  "kind": "v",
+  "name": "Dirty Hand Studio bangle workshop",
+  "native": "葵芳 Dirty Hand Studio 金工手鐲工作坊",
+  "cat": [
+   "Bookable activity"
+  ],
+  "r": 4.9,
+  "v": 322,
+  "addr": "葵芳大連排道162–170號金龍工業中心第二座",
+  "lat": 22.35821,
+  "lon": 114.131094,
+  "url": "https://www.klook.com/activity/71574-hk-71574-dirty-hand-studio-workshop-2022/",
+  "date": "2026-12-27",
+  "source": "Klook",
+  "platform": "kl",
+  "listpage": "https://www.klook.com/activity/71574-hk-71574-dirty-hand-studio-workshop-2022/",
+  "website": "",
+  "offering": "Dirty Hand Studio - Bangle Workshop | \"Leave your message\" Copper Bangle, Sterling Silver Bangle Workshop | Kwai Chung  - Klook",
+  "scope": "Bangle workshop at the Kwai Fong studio. Copper and silver choices and the twisted bracelet option share one overall rating."
+ },
+ {
+  "key": "t25454334",
+  "name": "Maggie Choo's Hong Kong",
+  "native": "",
+  "r": 4.4,
+  "v": 13,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d25454334-Reviews-Maggie_Choo_s_Hong_Kong-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Bars & Clubs"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c20-Hong_Kong.html",
+  "joint": "w6971387",
+  "source": "Tripadvisor",
+  "platform": "t"
+ },
+ {
+  "key": "c15139077",
+  "joint": "w37337",
+  "kind": "r",
+  "name": "OZONE顶楼酒吧",
+  "native": "OZONE顶楼酒吧",
+  "r": 4.6,
+  "v": 32,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "环球贸易广场(ICC) 118/F, The Ritz-Carlton, Hong Kong, 1 Austin Rd W, Tsim Sha Tsui, 香港",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/hongkong38/15139077.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p10.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p10.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "mini burger",
+   "smoked salmon",
+   "荔枝味鸡尾酒",
+   "Chocolate Lava Cake",
+   "Roasted German Pork Knuckles with Dark Beer",
+   "炖牛脸肉"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c17025760",
+  "joint": "w1081494",
+  "kind": "r",
+  "name": "ÉPURE",
+  "native": "",
+  "r": 4.8,
+  "v": 13,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "Shop 403, Level 4, Ocean Centre, Harbour City, Canton Rd, Tsim Sha Tsui, Kowloon, 香港",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/hongkong38/17025760.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p11.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p11.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "龙虾沙拉",
+   "银鳕鱼",
+   "鹅肝",
+   "黑蒜烤生蚝",
+   "海鲜酥皮配龙虾汁",
+   "蘑菇汤"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c130489059",
+  "joint": "w1081148",
+  "kind": "r",
+  "name": "Rajasthan Rifles",
+  "native": "",
+  "r": 4,
+  "v": 6,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "Shop G01 G/F, The Peak Galleria, 118 Peak Rd, Central, Hong Kong Island, 香港",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/hongkong38/130489059.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p15.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p15.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "Samosa",
+   "Plain Naan",
+   "Club Sandwich",
+   "Garlic Nann",
+   "Beef Kebab",
+   "Fish Curry"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c47854140",
+  "joint": "d1722441",
+  "kind": "r",
+  "name": "New Punjab Club",
+  "native": "",
+  "r": 4.2,
+  "v": 15,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "香港中環雲咸街34號, World Wide Commercial Building",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/hongkong38/47854140.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p16.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p16.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "酸奶配印度咖喱角",
+   "烤鸡",
+   "咖喱鸡",
+   "烤鱼",
+   "KEEMA PAU",
+   "Butter Naan"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c17026408",
+  "joint": "w416514",
+  "kind": "r",
+  "name": "口利福",
+  "native": "口利福",
+  "r": 4,
+  "v": 7,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "香港中環伊利近街3-5號蘇豪",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/hongkong38/17026408.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p18.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p18.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "虾多士",
+   "鸡肉蔬菜沙拉",
+   "烤牛肋排",
+   "烧味拼盘",
+   "Not small dishes 中的牛肉",
+   "早餐2.0"
+  ],
+  "lat": null,
+  "lon": null
+ }
+]

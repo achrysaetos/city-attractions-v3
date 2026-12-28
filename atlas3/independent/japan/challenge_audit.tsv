@@ -1,0 +1,1284 @@
+City	Ordinal	Category	Lead	Local aliases	Locked observations	Original caution	Matched candidates and band	Direct link status	Frozen picks	Review flags
+ky	1	A	Nishiki Market	錦市場|錦小路通	w19796	-	w19796 Nishiki Market Standard	Linked to draft	w19796	-
+ky	2	A	Teramachi Kyogoku shopping street	寺町京極商店街|寺町通	w40208 w474189 w4904239	Compare arcade to longer road and northern specialist shops	w40208 Teramachi Shopping Street Standard | w474189 Teramachi-dori - | w4904239 Teramachi Senmontenkai Shopping Street -	Candidate with band	-	Add
+ky	3	A	Shinkyogoku arcade	新京極商店街|新京極通	w487752	-	w487752 Shinkyogoku Shopping Street Union Standard	Linked to draft	w487752	-
+ky	4	A	Sanjo shopping arcade	京都三条会商店街|三条会商店街	t19797064	Check which Sanjo arcade	t19797064 Kyoto Sanjo Shopping Street -	Candidate without band	-	-
+ky	5	A	Furukawacho arcade	古川町商店街	-	No unambiguous record found	-	No candidate link	-	-
+ky	6	A	Pontocho	先斗町|先斗町通	w4823861	-	w4823861 Pontocho District Standard	Linked to draft	w4823861	-
+ky	7	A	Kiyamachi street	木屋町通|高瀬川	t3837245	-	t3837245 Kiyamachi Street -	Candidate without band	-	-
+ky	8	A	Kamogawa delta and river walk	鴨川デルタ|鴨川公園|鴨川河川敷	d14700450 w394941 d5645513	Distinguish delta from river path	d14700450 Kamogawa Delta Standard | w394941 Kamo River Standard | d5645513 Kamogawa Park Standard	Linked to draft	d14700450 w394941	Revise
+ky	9	A	Takasegawa Ichino Funairi canal	高瀬川一之船入	t1386082 t4089692 w125670	Landing versus whole waterway	t1386082 Takasegawa Ichino Funairi - | t4089692 Takasegawa - | w125670 Takase River -	Candidate without band	-	-
+ky	10	A	Gion area	祇園|祇園町	c10559113	-	c10559113 祇园 Standard	Linked to draft	c10559113	Revise
+ky	11	A	Hanamikoji Street	花見小路通	w15090007	-	w15090007 花见小路 Standard	Candidate with band	-	Revise
+ky	12	A	Gion Shirakawa	祇園白川|白川南通|巽橋|辰巳大明神	w4809115 w387888 w1816861	Related walks and bridge	w4809115 Shirakawa Canal Standard | w387888 Shinbashi Dori - | w1816861 Tatsumi Bridge -	Linked to draft	w4809115	-
+ky	13	A	Miyagawacho	宮川町	-	Theatre only at 1950	-	No candidate link	-	-
+ky	14	A	Ishibei Koji	石塀小路	t1384155	-	t1384155 Ishibe Alley Standard	Linked to draft	t1384155	-
+ky	15	A	Nene no michi	ねねの道	t3747679	-	t3747679 Nenenokomichi -	Candidate without band	-	-
+ky	16	A	Ninenzaka	二寧坂|二年坂	w36788 c89541	Joint slope listing overlaps with 17	w36788 Ninenzaka Standard | c89541 三年坂二年坂 Standard	Candidate with band	-	Revise
+ky	17	A	Sannenzaka	産寧坂|三年坂	w36789 c89541	Joint slope listing overlaps with 16	w36789 Sannenzaka Standard | c89541 三年坂二年坂 Standard	Linked to draft	w36789	Revise
+ky	18	A	Matsubara and Kiyomizu-zaka	松原通|清水坂	t548248	-	t548248 Kiyomizu-Zaka Street -	Candidate without band	-	-
+ky	19	A	Chawanzaka	茶わん坂|茶碗坂	w40046	-	w40046 Chawanzaka -	Candidate without band	-	-
+ky	20	A	Yasaka Dori	八坂通	-	Pagoda only	-	No candidate link	-	-
+ky	21	A	Gojozaka ceramics	五条坂	-	No unambiguous record found	-	No candidate link	-	-
+ky	22	A	Philosopher's Path	哲学の道	w817244	-	w817244 Philosophers Path Standard	Linked to draft	w817244	-
+ky	23	A	Keage Incline	蹴上インクライン	w125611	-	w125611 Keage Incline Standard	Linked to draft	w125611	-
+ky	24	A	Okazaki Canal	岡崎疏水|琵琶湖疏水	w16008418	-	w16008418 Okazaki canal -	Candidate without band	-	-
+ky	25	A	Sanjodori modern architecture	三条通|三条名店街	t8149096	-	t8149096 Nostalgic Architectural Structure at Sanjodori -	Candidate without band	-	-
+ky	26	A	Shirakawa canal near Higashiyama Station	白川一本橋|行者橋	-	Lower Shirakawa rated at 12	-	No candidate link	-	-
+ky	27	A	Demachi Masugata arcade	出町桝形商店街	d5645679	-	d5645679 Demachi Masugata Shopping Street Standard	Linked to draft	d5645679	-
+ky	28	A	Nishijin textile quarter	西陣|西陣織	-	Textile center only	-	No candidate link	-	-
+ky	29	A	Kitano Tenmangu market	天神市|天神さん	t8041175	-	t8041175 Flea Market Kitano Tenmangu Shrine -	Candidate without band	-	-
+ky	30	A	Kamishichiken	上七軒	-	Theater only	-	No candidate link	-	-
+ky	31	A	Ichijo Yokai street	大将軍商店街|妖怪ストリート	w2211829	-	w2211829 Taishogun Shopping Street - Ichijo Yokai Street -	Candidate without band	-	-
+ky	32	A	Shimabara	島原|島原大門|角屋	-	No unambiguous record found	-	No candidate link	-	-
+ky	33	A	Toji Kobo market	弘法市|弘法さん	-	Temple only	-	No candidate link	-	-
+ky	34	A	Chionji handicraft market	百万遍さんの手づくり市	-	No unambiguous record found	-	No candidate link	-	-
+ky	35	A	Kyoto station rooftop and architecture	京都駅ビル|大階段|空中径路	w125596	Station building	w125596 Kyoto Station Building -	Candidate without band	-	-
+ky	36	A	Arashiyama	嵐山	w19782	-	w19782 Arashiyama Standard	Linked to draft	w19782	-
+ky	37	A	Arashiyama Bamboo Forest	竹林の小径|嵐山竹林	w6120054	-	w6120054 Arashiyama Bamboo Forest Wide	Linked to draft	w6120054	-
+ky	38	A	Saga Toriimoto preserved street	嵯峨鳥居本|清滝街道	t19380186	-	t19380186 Saga Toriimoto Traditional Buildings Preservation Area -	Candidate without band	-	-
+ky	39	A	Hozu and Katsura river banks	嵐山公園|渡月橋|桂川	w1384599	Bridge only	w1384599 Togetsukyō Bridge Standard	Candidate with band	-	-
+ky	40	A	Fushimi sake district	伏見酒蔵|伏見酒蔵小路|伏見桃山	-	Sake hall separately rated at 242	-	No candidate link	-	-
+ky	41	A	Ryoma Dori and canal	竜馬通り商店街|坂本龍馬|濠川	-	No unambiguous record found	-	No candidate link	-	-
+ky	42	A	Fushimi Otesuji	伏見大手筋商店街	-	No unambiguous record found	-	No candidate link	-	-
+ky	43	A	Fushimi Inari approach	伏見稲荷参道商店街|裏参道	-	Shrine distinct from commercial approach	-	No candidate link	-	-
+ky	44	A	Ohara village	大原|大原女の小径	t1386116 w5771128	Compare village aliases	t1386116 大原 - | w5771128 Ohara -	Candidate without band	-	-
+ky	45	A	Kurama to Kibune trail	鞍馬山|木の根道|貴船	w125591	Mountain	w125591 Mt. Kurama Standard	Candidate with band	-	-
+ky	46	A	Kibune village	貴船川|貴船の川床	t8724813	River	t8724813 Kibune River -	Candidate without band	-	-
+ky	47	A	Takao Kiyotaki riverside	高雄|清滝	w125795 t1386102	Check aliases on river	w125795 Kiyotaki River - | t1386102 Kiyotaki River -	Candidate without band	-	-
+ky	48	A	Miyama Kayabuki no Sato	美山かやぶきの里	-	Outside Kyoto city	-	No candidate link	-	-
+ky	49	A	Uji bridge and tea streets	宇治橋通り|平等院表参道	-	Uji	-	No candidate link	-	-
+ky	50	S	Kiyomizudera	清水寺	w777	-	w777 Kiyomizu-dera Standard	Linked to draft	w777	-
+ky	51	S	Jishu Shrine	地主神社	t1386178	-	t1386178 Jishu Shrine -	Candidate without band	-	-
+ky	52	S	Yasaka pagoda	法観寺|八坂の塔	w115685	-	w115685 Hōkan-ji Temple (Yasaka Pagoda) Standard	Linked to draft	w115685	-
+ky	53	S	Kodaiji	高台寺	w43150	-	w43150 Kōdaiji Temple Standard	Linked to draft	w43150	-
+ky	54	S	Entokuin	圓徳院	w125619	-	w125619 Entoku-in Temple Standard	Candidate with band	-	-
+ky	55	S	Yasaka Shrine	八坂神社	w5254	-	w5254 Yasaka Shrine Standard	Linked to draft	w5254	-
+ky	56	S	Maruyama Park	円山公園	w40165	-	w40165 Maruyama Park Wide	Linked to draft	w40165	-
+ky	57	S	Chionin	知恩院	w31862	-	w31862 Chionin Temple Standard	Linked to draft	w31862	-
+ky	58	S	Shorenin	青蓮院	w785	-	w785 Shōrenin Temple Standard	Linked to draft	w785	-
+ky	59	S	Shogunzuka viewpoint	将軍塚青龍殿	t1386124 w469819	Check which view possible	t1386124 Shogunzuka Seiryuden Temple - | w469819 Shōgunzuka Mound -	Candidate without band	-	Investigate
+ky	60	S	Kenninji	建仁寺	w787	-	w787 Kenninji Temple Standard	Linked to draft	w787	-
+ky	61	S	Rokuharamitsuji	六波羅蜜寺	d10204741	-	d10204741 Rokuharamitsuji Temple Wide	Linked to draft	d10204741	-
+ky	62	S	Rokudo Chinnoji	六道珍皇寺	t3207587	-	t3207587 Rokudochinnoji Temple -	Candidate without band	-	-
+ky	63	S	Yasui Konpiragu	安井金比羅宮	c10354613	-	c10354613 安井金比羅宮 -	Candidate without band	-	-
+ky	64	S	Sanjusangendo	三十三間堂	w782	-	w782 Sanjūsangendō Temple Standard	Linked to draft	w782	-
+ky	65	S	Kyoto National Museum	京都国立博物館	w19787	-	w19787 Kyoto National Museum Wide	Linked to draft	w19787	-
+ky	66	S	Chishakuin	智積院	w125592 t9564079	Temple and garden	w125592 Chishaku-in Temple Standard | t9564079 Chishakuin Temple Garden -	Linked to draft	w125592	-
+ky	67	S	Tofukuji	東福寺	w31861	-	w31861 Tōfuku-ji Temple Standard	Linked to draft	w31861	-
+ky	68	S	Komyoin	光明院	d6383719	-	d6383719 Komyo-in Temple Standard	Candidate with band	-	-
+ky	69	S	Sennyuji	泉涌寺	w125636	-	w125636 Sennyū-ji Temple Agreement	Linked to draft	w125636	-
+ky	70	S	Fushimi Inari Taisha summit walk	伏見稲荷大社|千本鳥居|稲荷山	w776 c112755834	Shrine and subsidiary hill	w776 Fushimi Inari Taisha Standard | c112755834 稲荷山 (Mt.Inari)(Mt.Inari) -	Linked to draft	w776	-
+ky	71	S	Daigoji	醍醐寺	w43239	-	w43239 Daigo-ji Standard	Linked to draft	w43239	-
+ky	72	S	Bishamondo	毘沙門堂	w125642	-	w125642 Bishamondō Temple Wide	Linked to draft	w125642	-
+ky	73	S	Gekkeikan Okura Sake Museum	月桂冠大倉記念館	w125621	-	w125621 Gekkeikan Ōkura Sake Museum Wide	Linked to draft	w125621	Revise
+ky	74	S	Fushimi Momoyama Castle	伏見桃山城	t1951788	-	t1951788 Fushimi Momoyama Castle -	Candidate without band	-	-
+ky	75	S	Fujinomori Shrine	藤森神社	t1965525	-	t1965525 藤森神社 -	Candidate without band	-	-
+ky	76	S	Jonangu	城南宮	w125614	-	w125614 Jōnangū Shrine Wide	Linked to draft	w125614	-
+ky	77	S	Nijo Castle	二条城|二の丸御殿	w19783 c142822403	Castle and palace	w19783 Nijō Castle Standard | c142822403 Nijō Castle Ninomaru Goten Palace -	Linked to draft	w19783	-
+ky	78	S	Kyoto Imperial Palace	京都御所|京都御苑	w11788311	-	w11788311 Kyoto Imperial Palace -	Candidate without band	-	-
+ky	79	S	Sento Imperial Palace	仙洞御所	w125645	-	w125645 Kyoto Sento Imperial Palace Standard	Linked to draft	w125645	Revise
+ky	80	S	Kyoto State Guest House	京都迎賓館	w125675	-	w125675 Kyoto State Guest House Exceptional	Linked to draft	w125675	-
+ky	81	S	Kyoto International Manga Museum	京都国際マンガミュージアム	w19789	-	w19789 Kyoto International Manga Museum -	Candidate without band	-	-
+ky	82	S	Museum of Kyoto	京都文化博物館	w19790	-	w19790 The Museum of Kyoto -	Candidate without band	-	-
+ky	83	S	Rokkakudo	六角堂|頂法寺	w125637	-	w125637 Chōhō-ji (Rokkaku-dō) Temple Wide	Linked to draft	w125637	-
+ky	84	S	Nishiki Tenmangu	錦天満宮	w125638	-	w125638 Nishiki Tenmangu Shrine Wide	Candidate with band	-	-
+ky	85	S	Samurai and Ninja Museum	サムライ忍者ミュージアム	w780	-	w780 SAMURAI NINJA MUSEUM Kyoto Standard	Linked to draft	w780	-
+ky	86	S	Kyoto Museum of Crafts and Design	京都伝統産業ミュージアム	w125595	-	w125595 Kyoto Museum of Crafts and Design Agreement	Linked to draft	w125595	-
+ky	87	S	Kyoto Kyocera Museum	京都市京セラ美術館	w125660	-	w125660 Kyoto City KYOCERA Museum of Art Standard	Linked to draft	w125660	-
+ky	88	S	National Museum of Modern Art Kyoto	京都国立近代美術館	w114904	-	w114904 The National Museum of Modern Art, Kyoto -	Candidate without band	-	-
+ky	89	S	Heian Shrine garden	平安神宮|神苑	w19786 w883279	Shrine and garden	w19786 Heian-jingū Shrine Standard | w883279 平安神宮神苑 -	Linked to draft	w19786	-
+ky	90	S	Nanzenji	南禅寺	w31878	-	w31878 Nanzen-ji Standard	Linked to draft	w31878	-
+ky	91	S	Suirokaku aqueduct	水路閣	t7707056	-	t7707056 Waterway Pavilion Standard	Candidate with band	-	-
+ky	92	S	Nanzenin	南禅院	t1386115	-	t1386115 Nanzenin Garden -	Candidate without band	-	-
+ky	93	S	Tenjuan	天授庵	w115750	-	w115750 Tenjuan Standard	Linked to draft	w115750	-
+ky	94	S	Konchiin	金地院	w125618	-	w125618 Konchi-in Temple Standard	Candidate with band	-	Add
+ky	95	S	Murin-an	無鄰菴	w125612	-	w125612 Murin-an Garden Agreement	Linked to draft	w125612	-
+ky	96	S	Eikando Zenrinji	永観堂|禅林寺	w781	-	w781 Eikandō Temple Standard	Linked to draft	w781	-
+ky	97	S	Honenin	法然院	w40225	-	w40225 Hōnenin Temple Standard	Linked to draft	w40225	-
+ky	98	S	Ginkakuji	銀閣寺|慈照寺	w19785	-	w19785 Ginkaku-ji Standard	Linked to draft	w19785	-
+ky	99	S	Shinnyodo	真如堂|真正極楽寺	w125594	-	w125594 Shinshō Gokurakuji (Shinnyodō) Temple Standard	Linked to draft	w125594	-
+ky	100	S	Yoshida Shrine	吉田神社	w125667	-	w125667 Yoshida Shrine -	Candidate without band	-	-
+ky	101	S	Kurodani	金戒光明寺	w125620	-	w125620 Konkai Kōmyō-ji Temple Wide	Candidate with band	-	-
+ky	102	S	Shimogamo Shrine	下鴨神社|糺の森	w19791	-	w19791 Shimogamo Shrine Standard	Linked to draft	w19791	-
+ky	103	S	Kamigamo Shrine	上賀茂神社	w19792	-	w19792 Kamigamo Shrine Standard	Linked to draft	w19792	-
+ky	104	S	Kyoto Botanical Garden	京都府立植物園	w125598	-	w125598 Kyoto Botanical Gardens Standard	Linked to draft	w125598	-
+ky	105	S	Garden of Fine Arts	陶板名画の庭	w125683	-	w125683 Garden of Fine Arts Kyoto -	Candidate without band	-	-
+ky	106	S	Kinkakuji	金閣寺|鹿苑寺	w778	-	w778 Kinkaku-ji Standard	Linked to draft	w778	-
+ky	107	S	Ryoanji	龍安寺	w19788	-	w19788 Ryōan-ji Standard	Linked to draft	w19788	-
+ky	108	S	Ninnaji	仁和寺	w792	-	w792 Ninna-ji Standard	Linked to draft	w792	-
+ky	109	S	Myoshinji Taizoin	妙心寺|退蔵院	w125644 w115740	Separate subtemple and precinct	w125644 Taizō-in Temple Standard | w115740 Myōshin-ji Temple Standard	Linked to draft	w115740 w125644	-
+ky	110	S	Daitokuji	大徳寺	w31864	-	w31864 Daitoku-ji Wide	Linked to draft	w31864	-
+ky	111	S	Daisenin	大仙院	t7915437	-	t7915437 Daisen-in Temple -	Candidate without band	-	-
+ky	112	S	Koto-in	高桐院	t1386130	-	t1386130 Koto-in -	Candidate without band	-	-
+ky	113	S	Zuihoin	瑞峯院	t1386129	-	t1386129 Zuihoin -	Candidate without band	-	-
+ky	114	S	Ryogenin	龍源院	t321208	-	t321208 Ryogen-in Temple -	Candidate without band	-	-
+ky	115	S	Imamiya Shrine	今宮神社	t1386128	-	t1386128 今宮神社 -	Candidate without band	-	-
+ky	116	S	Kitano Tenmangu	北野天満宮	w117627	-	w117627 Kitano Tenman-gu Standard	Linked to draft	w117627	-
+ky	117	S	Hirano Shrine	平野神社	w125622	-	w125622 Hirano Shrine Wide	Linked to draft	w125622	-
+ky	118	S	Seimei Shrine	晴明神社	w125628	-	w125628 Seimei Shrine Wide	Linked to draft	w125628	-
+ky	119	S	Kenkun Shrine	建勲神社	t7170487	-	t7170487 Kenkun Shrine -	Candidate without band	-	-
+ky	120	S	Nishijin Textile Center	西陣織会館	w125694	-	w125694 Nishijin Textile Center -	Candidate without band	-	-
+ky	121	S	Kyoto Railway Museum	京都鉄道博物館	w790	-	w790 Kyoto Railway Museum Standard	Linked to draft	w790	-
+ky	122	S	Kyoto Aquarium	京都水族館	w19795	-	w19795 Kyoto Aquarium -	Candidate without band	-	-
+ky	123	S	Kyoto Tower	京都タワー	w43353	-	w43353 Nidec Kyoto Tower -	Candidate without band	-	-
+ky	124	S	Nishi Honganji	西本願寺	w125601	-	w125601 Nishi Hongan-ji Temple Standard	Linked to draft	w125601	-
+ky	125	S	Higashi Honganji	東本願寺	w125607	-	w125607 Higashi Hongan-ji Standard	Linked to draft	w125607	-
+ky	126	S	Shoseien	渉成園	w125608	-	w125608 Shōseien Garden -	Candidate without band	-	-
+ky	127	S	Toji	東寺|教王護国寺	w19794	-	w19794 To-ji Temple Standard	Linked to draft	w19794	-
+ky	128	S	Sumiya Motenashi Museum	角屋もてなしの文化美術館	w1789008	-	w1789008 Sumiya Cultural Art Museum -	Candidate without band	-	-
+ky	129	S	Katsura Imperial Villa	桂離宮	w783	-	w783 Katsura Imperial Villa Standard	Linked to draft	w783	Revise
+ky	130	S	Saihoji Moss Temple	西芳寺|苔寺	w28259	-	w28259 Saihōji (Kokedera) Temple Standard	Linked to draft	w28259	Revise
+ky	131	S	Suzumushidera	鈴虫寺|華厳寺	d6362563	-	d6362563 Kegonji (Suzumushidera) Temple Wide	Linked to draft	d6362563	-
+ky	132	S	Matsunoo Taisha	松尾大社	t1371484	-	t1371484 松尾大社 -	Candidate without band	-	-
+ky	133	S	Jizoin	地蔵院|竹の寺	t1386186 w125698	Check aliases	t1386186 Jizoin (Bamboo Temple) - | w125698 Jizo-in Temple (Take-no-tera) -	Candidate without band	-	Merge
+ky	134	S	Yoshiminedera	善峯寺	w125606	-	w125606 Yoshiminedera Temple Standard	Linked to draft	w125606	-
+ky	135	S	Oharano Shrine	大原野神社	t7892149	-	t7892149 Oharano Shrine -	Candidate without band	-	-
+ky	136	S	Tenryuji	天龍寺|曹源池庭園	w28261 w422536	Temple and garden	w28261 Tenryu-ji Standard | w422536 Sogenchi Teien Standard	Linked to draft	w28261	-
+ky	137	S	Hogon-in	宝厳院	-	No unambiguous record found	-	No candidate link	-	-
+ky	138	S	Okochi Sanso	大河内山荘庭園	w31912	-	w31912 Okochi Sanso Garden Standard	Linked to draft	w31912	-
+ky	139	S	Arashiyama Monkey Park Iwatayama	嵐山モンキーパーク	w794	-	w794 Arashiyama Monkey Park Iwatayama Standard	Linked to draft	w794	-
+ky	140	S	Jojakkoji	常寂光寺	w125597	-	w125597 Jōjakkōji Temple Standard	Linked to draft	w125597	-
+ky	141	S	Nisonin	二尊院	w125629	-	w125629 Nisonin Temple Agreement	Candidate with band	-	-
+ky	142	S	Gioji	祇王寺	w43233	-	w43233 Giōji Temple Standard	Linked to draft	w43233	-
+ky	143	S	Adashino Nenbutsuji	化野念仏寺	w28256	-	w28256 Adashino Nenbutsuji Temple Wide	Linked to draft	w28256	-
+ky	144	S	Otagi Nenbutsuji	愛宕念仏寺	w784	-	w784 Otagi Nenbutsuji Standard	Linked to draft	w784	-
+ky	145	S	Daikakuji	大覚寺	w125602	-	w125602 Daikaku-ji Temple Standard	Linked to draft	w125602	-
+ky	146	S	Osawa Pond	大沢池	-	At Daikakuji	-	No candidate link	-	-
+ky	147	S	Seiryoji	清凉寺|嵯峨釈迦堂	d13529615	-	d13529615 Seiryōji (Saga Shakadō) Temple Wide	Candidate with band	-	-
+ky	148	S	Hokyoin	宝筐院	w125724	-	w125724 Hōkyō-in -	Candidate without band	-	-
+ky	149	S	Rokuoin	鹿王院	t5814080	-	t5814080 Rokuoin Temple -	Candidate without band	-	-
+ky	150	S	Kimono Forest	キモノフォレスト	w43309	-	w43309 Kimono Forest -	Candidate without band	-	-
+ky	151	S	Jingoji	神護寺	w125604	-	w125604 Jingo-ji Temple Agreement	Linked to draft	w125604	-
+ky	152	S	Kozanji	高山寺	t1386108	-	t1386108 Kōsan-ji Temple -	Candidate without band	-	-
+ky	153	S	Saimyoji	西明寺	w125776	-	w125776 Saimyō-ji Temple -	Candidate without band	-	-
+ky	154	S	Sanzenin	三千院	w788	-	w788 Sanzen-in Temple Standard	Linked to draft	w788	-
+ky	155	S	Hosenin	宝泉院	w795	-	w795 Hosen-in Standard	Linked to draft	w795	-
+ky	156	S	Jakkoin	寂光院	w125662	-	w125662 Jakkō-in Temple -	Candidate without band	-	-
+ky	157	S	Kifune Shrine	貴船神社	w36862	-	w36862 Kifune Shrine Standard	Linked to draft	w36862	-
+ky	158	S	Kuramadera	鞍馬寺	w31860	-	w31860 Kuramadera Temple Standard	Linked to draft	w31860	-
+ky	159	S	Shisendo	詩仙堂	w125610	-	w125610 Shisendo Jozan-ji Agreement	Linked to draft	w125610	-
+ky	160	S	Manshuin	曼殊院	t1386153	-	t1386153 Manshuin Temple -	Candidate without band	-	-
+ky	161	S	Enkoji	圓光寺	w125593	-	w125593 Enkōji Standard	Linked to draft	w125593	-
+ky	162	S	Shugakuin Imperial Villa	修学院離宮	w786	-	w786 Shugakuin Imperial Villa Standard	Linked to draft	w786	Revise
+ky	163	S	Rurikoin	瑠璃光院	-	No unambiguous record found	-	No candidate link	-	-
+ky	164	S	Sekizan Zenin	赤山禅院	t1386156	-	t1386156 Sekizanzenin -	Candidate without band	-	-
+ky	165	S	Daimonjiyama	大文字山	w125609	-	w125609 Daimonjiyama Exceptional	Linked to draft	w125609	-
+ky	166	S	Enryakuji	延暦寺	-	Otsu	-	No candidate link	-	-
+ky	167	S	Byodoin	平等院	-	Uji	-	No candidate link	-	-
+ky	168	S	Nintendo Museum	ニンテンドーミュージアム	-	Uji	-	No candidate link	-	-
+ky	169	F	Kikunoi Honten	菊乃井本店	w422022	-	w422022 Kikunoi Honten Agreement	Linked to draft	w422022	-
+ky	170	F	Gion Sasaki	祇園さゝ木	w1073205	-	w1073205 Gion Sasaki -	Candidate without band	-	-
+ky	171	F	Hyotei	瓢亭	w377907	-	w377907 Hyotei -	Candidate without band	-	-
+ky	172	F	Nakamura	一子相伝なかむら	-	Gion namesake 1299 at different address	-	No candidate link	-	-
+ky	173	F	Kitcho Arashiyama	吉兆嵐山	w416735	-	w416735 Kyoto Kitcho Arashiyama -	Candidate without band	-	-
+ky	174	F	Roan Kikunoi	露庵菊乃井	w401460	-	w401460 Kikunoi Roan Agreement	Linked to draft	w401460	-
+ky	175	F	Gion Karyo	祇園迦陵	w401200	-	w401200 Gion Karyo -	Candidate without band	-	-
+ky	176	F	Gion Owatari	祇園大渡	w883258	-	w883258 Owatari -	Candidate without band	-	-
+ky	177	F	Gion Mame-tora	祇をん豆寅	w401172	-	w401172 Gion Mametora -	Candidate without band	-	-
+ky	178	F	Mishima-tei	三嶋亭	w116741	-	w116741 Mishima-Tei (Original) -	Candidate without band	-	-
+ky	179	F	Moritaya Kiyamachi	モリタ屋木屋町	t1172529	-	t1172529 Moritaya - Kiyamachi Agreement	Linked to draft	t1172529	-
+ky	180	F	Hiro Yakiniku	京の焼肉処弘	d2314315 w393278 w114926 t6645719 d2314423	Compare main and specialty branches	d2314315 Kyo-no-Yakinikudokoro HIRO Senbon-sanjo Main Branch - Kyoto Wagyu Beef Restaurant - Standard | w393278 Kyo-no-Yakinikudokoro HIRO Sanjo-kiyamachi Branch - Kyoto Wagyu Beef Restaurant - - | w114926 Kyoto Kaiseki Yakiniku (BBQ) HIRO Gion Yamana-an Standard | t6645719 Kyoto Kaiseki Yakiniku (BBQ) HIRO - Pontocho - | d2314423 Yakiniku HIRO Shijo-kiyamachi Standard	Linked to draft	d2314315	-
+ky	181	F	Izuu	いづう	w883270	-	w883270 Izuu -	Candidate without band	-	-
+ky	182	F	Izuju	いづ重	w369970	-	w369970 Izuju Sushi -	Candidate without band	-	-
+ky	183	F	Hisago	ひさご	-	No unambiguous record found	-	No candidate link	-	-
+ky	184	F	Omen Ginkakuji	おめん銀閣寺本店	w114935	-	w114935 Omen Ginkaku-ji Agreement	Linked to draft	w114935	-
+ky	185	F	Yamamoto Menzou	山元麺蔵	w114943	-	w114943 Yamamoto Menzou Wide	Linked to draft	w114943	-
+ky	186	F	Okakita	岡北	w114942	-	w114942 Kyoudon Kisoba Okakita Agreement	Linked to draft	w114942	-
+ky	187	F	Honke Owariya	本家尾張屋	-	No unambiguous record found	-	No candidate link	-	-
+ky	188	F	Nishin soba Matsuba	総本家にしんそば松葉	w1072930	-	w1072930 Sohonke Nishin-Soba Matsuba -	Candidate without band	-	-
+ky	189	F	Kanei	かね井	-	No unambiguous record found	-	No candidate link	-	-
+ky	190	F	Soba Nicora	蕎麦屋にこら	-	No unambiguous record found	-	No candidate link	-	-
+ky	191	F	Kyo Udon Kisaki	㐂さ起	t1702479	-	t1702479 Kisaki -	Candidate without band	-	-
+ky	192	F	Okutan Kiyomizu	奥丹清水	w367739	-	w367739 Okutan Kiyomizu -	Candidate without band	-	-
+ky	193	F	Okutan Nanzenji	奥丹南禅寺	-	No unambiguous record found	-	No candidate link	-	-
+ky	194	F	Junsei Nanzenji	南禅寺順正	w367728	-	w367728 Junsei -	Candidate without band	-	-
+ky	195	F	Shoraian	松籟庵	w35532	-	w35532 Shoraian Standard	Linked to draft	w35532	-
+ky	196	F	Shigetsu	篩月	w114939	-	w114939 Shigetsu Agreement	Linked to draft	w114939	-
+ky	197	F	Yudofu Sagano	湯豆腐嵯峨野	w476226	-	w476226 Yudofu Sagano Agreement	Candidate with band	-	-
+ky	198	F	Yuba Seike	ゆば泉|清水五条坂ゆば泉	-	No unambiguous record found	-	No candidate link	-	-
+ky	199	F	Gion Tanto	祇園たんと	w379464	-	w379464 Gion Tanto Agreement	Candidate with band	-	-
+ky	200	F	Kichi Kichi Omurice	ザ・洋食屋キチキチ	w92040	-	w92040 Kichi Kichi Omurice -	Candidate without band	-	-
+ky	201	F	Katsukura Sanjo	かつくら三条本店	w437345	-	w437345 Katsukura Tonkatsu Sanjo Main Store Standard	Linked to draft	w437345	Drop
+ky	202	F	Men-ya Inoichi	麺屋猪一	w431805	-	w431805 Men-ya Inoichi Wide	Linked to draft	w431805	-
+ky	203	F	Honke Daiichi Asahi	本家第一旭	w83846	-	w83846 Honke Daiichi Asahi Honten -	Candidate without band	-	-
+ky	204	F	Shinpuku Saikan Honten	新福菜館本店	w114933	-	w114933 Shinpuku Saikan - Main Shop -	Candidate without band	-	-
+ky	205	F	Ramen Muraji	祇園麺処むらじ	w43313	-	w43313 RAMEN MURAJI Standard	Linked to draft	w43313	-
+ky	206	F	Wajouryoumen Sugari	和醸良麺すがり	w116746	-	w116746 Wajoryomen Sugari -	Candidate without band	-	-
+ky	207	F	Menbaka Fire Ramen	めん馬鹿一代	w401380	-	w401380 Menbaka -	Candidate without band	-	-
+ky	208	F	Tenkaippin Sohonten	天下一品総本店	w367732	-	w367732 Tenkaippin Main Shop -	Candidate without band	-	-
+ky	209	F	Ramen Touhichi	らぁ麺とうひち	w367755	-	w367755 Ramen Touhichi -	Candidate without band	-	-
+ky	210	F	Menya gokkei	麺屋極鶏	w420176	-	w420176 Men-ya Gokkei -	Candidate without band	-	-
+ky	211	F	Gyoza ChaoChao Kiyamachi	餃々三条木屋町	w83843	-	w83843 Chao Chao Gyoza - Sanjo Kiyamachi Standard	Candidate with band	-	-
+ky	212	F	Gyoza Hohei	ぎょうざ歩兵	w43312	-	w43312 Gyoza Hohei -	Candidate without band	-	-
+ky	213	F	Ichiwa aburi mochi	一文字屋和輔|一和	-	No unambiguous record found	-	No candidate link	-	-
+ky	214	F	Kazariya aburi mochi	かざりや	-	No unambiguous record found	-	No candidate link	-	-
+ky	215	F	Demachi Futaba	出町ふたば	w470842	-	w470842 Demachi Futaba Wide	Linked to draft	w470842	-
+ky	216	F	Kagizen Yoshifusa	鍵善良房	w116737	-	w116737 Kagizen Yoshifusa Shijo Main Branch Agreement	Linked to draft	w116737	-
+ky	217	F	Saryo Tsujiri Gion	茶寮都路里	w367742	-	w367742 Saryo Tsujiri Tea House, Gion Main Store Wide	Linked to draft	w367742	-
+ky	218	F	Gion Koishi	祇園小石	-	No unambiguous record found	-	No candidate link	-	-
+ky	219	F	Gion Kinana	祇園きなな	w466917	-	w466917 Gion Kinana -	Candidate without band	-	-
+ky	220	F	Gion Komori	ぎをん小森	-	No unambiguous record found	-	No candidate link	-	-
+ky	221	F	Nakamura Tokichi	中村藤吉	w385758 w8202995	Station and Shijo branches	w385758 Nakamura Tokichi - Kyoto Station - | w8202995 Nakamura Tokichi Shijo -	Candidate without band	-	-
+ky	222	F	Itoh Kyuemon	伊藤久右衛門	w9336315	-	w9336315 Itoh Kyuemon -	Candidate without band	-	-
+ky	223	F	Saryo Housen	茶寮宝泉	-	No unambiguous record found	-	No candidate link	-	-
+ky	224	F	Toraya Karyo Kyoto Ichijo	虎屋菓寮	w116738 w1072905	Check teahouse vs retail	w116738 Toraya Kyoto Ichijo - | w1072905 Toraya Kyoto Ichijo Store Standard	Linked to draft	w1072905	-
+ky	225	F	Tsujirihei	辻利兵衛	-	No unambiguous record found	-	No candidate link	-	-
+ky	226	F	Ippodo Kaboku Tearoom	一保堂|嘉木	w368965	Shared address with 249	w368965 Ippodo Tea Kyoto Main Store Standard	Linked to draft	w368965	-
+ky	227	F	Tsuruya Yoshinobu confectionery counter	鶴屋吉信|菓遊茶屋	w2334110	-	w2334110 Tsuruya Yoshinobu - Main Shop -	Candidate without band	-	-
+ky	228	F	Nakamura-ken	中村軒	w367756	-	w367756 Nakamuraken -	Candidate without band	-	-
+ky	229	F	Awamochidokoro Sawaya	粟餅所澤屋	w2611493	-	w2611493 Awamochi-dokoro Sawaya Standard	Linked to draft	w2611493	-
+ky	230	F	Salon de the au Grenier d'Or	オ・グルニエ・ドール	-	Past operation	-	No candidate link	-	-
+ky	231	F	Inoda Coffee Honten	イノダコーヒ本店	w905255	-	w905255 Inoda Coffee - Main Shop Wide	Linked to draft	w905255	-
+ky	232	F	Smart Coffee	スマート珈琲店	w377002	-	w377002 Smart Coffee Wide	Linked to draft	w377002	Revise
+ky	233	F	Somushi	素夢子古茶家	-	No unambiguous record found	-	No candidate link	-	-
+ky	234	F	Salon de The Francois	フランソア喫茶室	w895541	-	w895541 Salon de thé François -	Candidate without band	-	-
+ky	235	F	Kissa Soiree	喫茶ソワレ	-	No unambiguous record found	-	No candidate link	-	-
+ky	236	F	Arabica Arashiyama	アラビカ京都嵐山	w396651	-	w396651 % ARABICA Kyoto Arashiyama -	Candidate without band	-	-
+ky	237	F	Weekenders Coffee	ウィークエンダーズコーヒー	-	No unambiguous record found	-	No candidate link	-	-
+ky	238	F	Kurasu Kyoto	クラス京都	w859646	-	w859646 Kurasu Kyoto Stand Standard	Candidate with band	-	-
+ky	239	F	Walden Woods	ウォールデンウッズキョウト	w419692	-	w419692 Walden Woods Kyoto -	Candidate without band	-	-
+ky	240	F	Vermillion cafe	バーミリオンカフェ	w462532	-	w462532 Vermillion Cafe Standard	Candidate with band	-	-
+ky	241	F	Torisei Honten	鳥せい本店	w3553466	-	w3553466 Torisei -	Candidate without band	-	-
+ky	242	F	Fushimi Sakagura Koji	伏見酒蔵小路	w125680	-	w125680 Fushimi Sake Village -	Candidate without band	-	-
+ky	243	F	Kyo bar K6	バーケイシックス	w479728	-	w479728 Bar K6 -	Candidate without band	-	-
+ky	244	F	Bar Rocking Chair	バー ロッキングチェア	w380662	-	w380662 Rocking chair -	Candidate without band	-	-
+ky	245	F	L'Escamoteur	レスカモトゥール	w83851	-	w83851 L'Escamoteur Standard	Linked to draft	w83851	-
+ky	246	F	Bee's Knees	ビーズニーズ	w1073017	-	w1073017 BEE’S KNEES -	Candidate without band	-	-
+ky	247	R	Aritsugu Kyoto	有次|錦有次	w857236	-	w857236 Aritsugu (Knives) Nishiki Market Standard	Linked to draft	w857236	-
+ky	248	R	Kikuichimonji	菊一文字	-	No unambiguous record found	-	No candidate link	-	-
+ky	249	R	Ippodo main tea store	一保堂茶舗京都本店	w368965	-	w368965 Ippodo Tea Kyoto Main Store Standard	Linked to draft	w368965	-
+ky	250	R	Marukyu Koyamaen Nishinotoin	丸久小山園西洞院店	w872752	-	w872752 Marukyu Koyamaen - Nishinotoin / Sabo Moto-an -	Candidate without band	-	-
+ky	251	R	Fukujuen Kyoto	福寿園京都本店	-	No unambiguous record found	-	No candidate link	-	-
+ky	252	R	Gion Tsujiri	祇園辻利	w470054	-	w470054 Gion Tsujiri Main Store Standard	Candidate with band	-	-
+ky	253	R	Honke Nishio Yatsuhashi	本家西尾八ッ橋	j2551530329	-	j2551530329 本家西尾八ッ橋 本店 -	Candidate without band	-	-
+ky	254	R	Shogoin Yatsuhashi	聖護院八ッ橋	w5071976	-	w5071976 Shogoin Yatsuhashi Sohonten Main Store -	Candidate without band	-	-
+ky	255	R	Malebranche Kitayama	マールブランシュ北山本店	-	Department store branch only	-	No candidate link	-	-
+ky	256	R	Yojiya	よーじや	w883268	-	w883268 Yojiya -	Candidate without band	-	-
+ky	257	R	Jusanya	十三や	-	No unambiguous record found	-	No candidate link	-	-
+ky	258	R	SOU SOU	SOU・SOU	-	No unambiguous record found	-	No candidate link	-	-
+ky	259	R	Ichizawa Shinzaburo Hanpu	一澤信三郎帆布	w114914	-	w114914 Ichizawa Shinzaburo Hanpu Standard	Linked to draft	w114914	-
+ky	260	R	Kyukyodo	鳩居堂	t8261568	-	t8261568 Kyukyodo Standard	Linked to draft	t8261568	-
+ky	261	R	Shoyeido incense	松栄堂薫習館	-	No unambiguous record found	-	No candidate link	-	-
+ky	262	R	Lisn	リスン京都	-	No unambiguous record found	-	No candidate link	-	-
+ky	263	R	Nijiyura	にじゆら	-	No unambiguous record found	-	No candidate link	-	-
+ky	264	R	Eirakuya	永楽屋細辻伊兵衛	-	No unambiguous record found	-	No candidate link	-	-
+ky	265	R	Karacho	唐長	-	No unambiguous record found	-	No candidate link	-	-
+ky	266	R	Musubi wrapping cloth	むす美	t10712347	-	t10712347 musubi kyoto Sanjo-Shin-kyogoku Store -	Candidate without band	-	-
+ky	267	R	Chidoriya	ちどりや	-	No unambiguous record found	-	No candidate link	-	-
+ky	268	R	Hakuhodo flagship	白鳳堂	-	No unambiguous record found	-	No candidate link	-	-
+ky	269	R	Asahi-do	朝日堂	-	No unambiguous record found	-	No candidate link	-	-
+ky	270	R	Kyoto Handicraft Center	京都ハンディクラフトセンター	w425892	-	w425892 Kyoto Handicraft Center -	Candidate without band	-	-
+ky	271	R	Kyoto Traditional Crafts Shop	京都伝統産業	-	Museum distinct	-	No candidate link	-	-
+ky	272	R	Bamboo shop Kohchosai Kosuga	公長齋小菅	-	No unambiguous record found	-	No candidate link	-	-
+ky	273	R	Uragū	裏具	-	No unambiguous record found	-	No candidate link	-	-
+ky	274	R	Keibunsha Ichijoji	恵文社一乗寺店	-	No unambiguous record found	-	No candidate link	-	-
+ky	275	R	Cocon Karasuma	ココン烏丸	w1760138	-	w1760138 COCON KARASUMA -	Candidate without band	-	-
+ky	276	R	Angers Kawaramachi	アンジェ河原町	-	No unambiguous record found	-	No candidate link	-	-
+ky	277	R	Traveler's Factory Kyoto	トラベラーズファクトリー京都	-	No unambiguous record found	-	No candidate link	-	-
+ky	278	R	Nintendo Kyoto store	ニンテンドーキョウト	-	No unambiguous record found	-	No candidate link	-	-
+ky	279	R	Kyoto Pokemon Center	ポケモンセンターキョウト	t10724091	-	t10724091 Pokémon Center Kyoto Standard	Candidate with band	-	-
+ky	280	R	Takashimaya Kyoto	京都高島屋|T8	w116739 d14565468	Parent and annex	w116739 Kyoto Takashimaya Shopping Center - | d14565468 Kyoto Takashimaya Shopping Center - T8 -	Candidate without band	-	-
+ky	281	R	Isetan JR Kyoto	ジェイアール京都伊勢丹	w114932	-	w114932 JR Kyoto Isetan -	Candidate without band	-	-
+ky	282	R	Kyoto Porta	京都ポルタ	-	Outlet listings	-	No candidate link	-	-
+ky	283	E	Hozugawa boat descent	保津川下り	w114902	Drop-off only. Embark in Kameoka	w114902 Hozugawa River Boat Ride End Point Standard	Candidate with band	-	-
+ky	284	E	Sagano Romantic Train	嵯峨野トロッコ列車	c89516	-	c89516 岚山嵯峨野观光小火车 Wide	Linked to draft	c89516	Revise
+ky	285	E	Oigawa boating Arashiyama	嵐山通船	-	No unambiguous record found	-	No candidate link	-	-
+ky	286	E	Fushimi Jikkokubune boat ride	伏見十石舟	c10758789	-	c10758789 伏见十石舟 -	Candidate without band	-	-
+ky	287	E	Lake Biwa Canal Cruise	びわ湖疏水船	t14088085	-	t14088085 The Lake Biwa Canal Cruise -	Candidate without band	-	-
+ky	288	E	Kyoto riverbank dining Kibune	貴船川床|ひろ文	w461111	-	w461111 Hirobun -	Candidate without band	-	-
+ky	289	E	Toei Kyoto Studio Park	東映太秦映画村	w43165	-	w43165 Uzumasa Kyoto Village -	Candidate without band	-	-
+ky	290	E	Gion Corner	ギオンコーナー	w31863	-	w31863 Gion Corner -	Candidate without band	-	-
+ky	291	E	Miyako Odori	都をどり|祇園甲部歌舞練場	t325722	Dance theater	t325722 Gion Kōbu Kaburenjō Standard	Linked to draft	t325722	-
+ky	292	E	Minamiza kabuki	南座	w125652	-	w125652 Minamiza Theater Wide	Linked to draft	w125652	-
+ky	293	E	Kyoto Kanze Kaikan Noh	京都観世会館	-	No unambiguous record found	-	No candidate link	-	-
+ky	294	E	Samurai Kenbu Theater	サムライ剣舞シアター	-	No unambiguous record found	-	No candidate link	-	-
+ky	295	E	Gear Kyoto	ギア京都	c58286149	-	c58286149 齿轮-GEAR-专门剧场 Art Complex 1928 -	Candidate without band	-	-
+ky	296	E	Kyoto Concert Hall	京都コンサートホール	w1706070	-	w1706070 Kyoto Concert Hall Wide	Linked to draft	w1706070	-
+ky	297	E	Kyoto cooking class Uzuki	うづき	-	No unambiguous record found	-	No candidate link	-	-
+ky	298	E	Camellia tea ceremony	茶道体験カメリア	t6433641 t12457899	Two venues	t6433641 Camellia Tea Ceremony FLOWER Standard | t12457899 Camellia Tea Ceremony GARDEN -	Linked to draft	t6433641	Revise
+ky	299	E	Tea ceremony En	茶道体験えん	-	No unambiguous record found	-	No candidate link	-	-
+ky	300	E	Maikoya Kyoto tea ceremony	舞妓屋	w435502 w3765984	Distinguish city locations	w435502 Kimono Tea Ceremony MAIKOYA Nishiki Standard | w3765984 Kimono Tea Ceremony MAIKOYA Gion Kiyomizu Standard	Candidate with band	-	-
+ky	301	E	Kyoto Samurai Experience	京都侍体験	t11727379	-	t11727379 Kyoto Samurai Experience Standard	Linked to draft	t11727379	-
+ky	302	E	Kyoto Shibori Museum	京都絞り工芸館	w1813617	-	w1813617 Kyoto Shibori Museum Exceptional	Linked to draft	w1813617	-
+ky	303	E	Kashogama pottery class	嘉祥窯陶芸教室	-	No unambiguous record found	-	No candidate link	-	-
+ky	304	E	Kyoto Yuzen Marumasu Nishimuraya	丸益西村屋	j2331153838	-	j2331153838 Marumasu Nishimuraya Agreement	Linked to draft	j2331153838	-
+ky	305	E	Kanshundo confectionery class	甘春堂	w3577330	Establish workshop support separately	w3577330 Shichijo Kanshundo -	Candidate without band	-	-
+ky	306	E	Funaoka Onsen	船岡温泉	w367935	-	w367935 Funaoka Onsen -	Candidate without band	-	-
+ky	307	E	Kurama Onsen	くらま温泉	t548225 t9652286	Check baths vs restaurant	t548225 Kurama Onsen - | t9652286 Kurama Onsen -	Candidate without band	-	-
+ky	308	E	Tenzan no Yu	さがの温泉天山の湯	w409167	-	w409167 Tenzan no Yu -	Candidate without band	-	-
+ky	309	E	TeamLab Biovortex Kyoto	チームラボバイオヴォルテックス京都	d16530439	-	d16530439 teamLab Biovortex Kyoto Standard	Linked to draft	d16530439	-
+ky	310	E	Nintendo Museum workshop	ニンテンドーミュージアム	-	Uji	-	No candidate link	-	-
+os	1	A	Dotonbori	道頓堀|道頓堀商店街	w852 t33317911	District compared with street	w852 Dotonbori Standard | t33317911 Dotonbori Street -	Linked to draft	w852	Revise
+os	2	A	Tombori Riverwalk	とんぼりリバーウォーク|戎橋	t1407267 w37114	Riverwalk and bridge	t1407267 Tombori River Walk - | w37114 Ebisu Bridge Wide	Candidate with band	-	-
+os	3	A	Dotonbori Uranamba	裏なんば|裏難波	-	Wider Minami distinct	-	No candidate link	-	-
+os	4	A	Hozenji Yokocho	法善寺横丁	w469698 w376080	Check shared alley	w469698 Hozenji-yokocho - | w376080 Hozenji Yokocho Standard	Linked to draft	w376080	-
+os	5	A	Shinsaibashi-suji	心斎橋筋商店街	w870 t16658308	Street versus district	w870 Shinsaibashi-Suji Shopping Street Standard | t16658308 Shinsaibashi -	Linked to draft	w870	-
+os	6	A	Ebisubashi-suji	戎橋筋商店街	w525401	-	w525401 Ebisu Bashi-Suji Shopping Street Standard	Candidate with band	-	Add
+os	7	A	Namba Center-gai	なんばセンター街商店街	-	No unambiguous record found	-	No candidate link	-	-
+os	8	A	Kuromon Ichiba	黒門市場	w26973	-	w26973 Kuromon Market Wide	Linked to draft	w26973	-
+os	9	A	Sennichimae Doguyasuji	千日前道具屋筋商店街	w37111	-	w37111 Sennichimae Doguyasuji - Cookware Shopping Street Standard	Linked to draft	w37111	-
+os	10	A	Sennichimae arcade	千日前商店街	t19117359	-	t19117359 Sennichimae Shopping Street -	Candidate without band	-	-
+os	11	A	Nipponbashi Den Den Town	日本橋でんでんタウン|日本橋オタロード	w37316	-	w37316 Nipponbashi Denden Town Standard	Linked to draft	w37316	-
+os	12	A	Amerikamura	アメリカ村|三角公園	c10524207	-	c10524207 American Village -	Candidate without band	-	-
+os	13	A	Horie Orange Street	堀江公園|立花通り|オレンジストリート	t1407303 w7586120	Street versus south end	t1407303 Orange Street - | w7586120 Orange street/Osaka start of south entrance -	Candidate without band	-	-
+os	14	A	Midosuji	御堂筋	w37109	-	w37109 御堂筋 -	Candidate without band	-	-
+os	15	A	Minami Senba	南船場	t1407213	-	t1407213 Minami Senba -	Candidate without band	-	-
+os	16	A	Shinsekai	新世界|通天閣本通商店街	w55973 w55975 t8593281 c85129	Check core and narrower arcades	w55973 Shinsekai Standard | w55975 Shinsekai Market Standard | t8593281 Tsutenkaku Hondori Shopping Street - | c85129 新世界本通商店街 Exceptional	Linked to draft	w55973	Add Revise
+os	17	A	Janjan Yokocho	ジャンジャン横丁|南陽通商店街	w126113	-	w126113 Janjan-Yokocho (Nanyo-dori Shopping Street) Wide	Candidate with band	-	Revise
+os	18	A	Tennoji Park Tenshiba	てんしば	t10613681 w28266	Inner lawn versus wider park	t10613681 Tenshiba - | w28266 Tennoji Park -	Candidate without band	-	-
+os	19	A	Tenjinbashisuji shopping street	天神橋筋商店街	w37106 w785778	Check street extent	w37106 Tenjinbashi-suji Shopping Street Standard | w785778 Tenjin-bashi-suji -	Linked to draft	w37106	-
+os	20	A	Tenma lantern district	天満市場|天満駅|天満裏参道|天満ちょうちん通り	-	No unambiguous record found	-	No candidate link	-	-
+os	21	A	Tenjinbashi and Minamimorimachi	大阪天満宮|南森町	-	Shrine only	-	No candidate link	-	-
+os	22	A	Nakazakicho cafes	中崎町	-	Station only	-	No candidate link	-	-
+os	23	A	Nakatsu old alleys	中津商店街	-	No unambiguous record found	-	No candidate link	-	-
+os	24	A	Ohatsutenjin dori	お初天神通り商店街	-	Shrine and Urasando separate	-	No candidate link	-	-
+os	25	A	Ohatsutenjin Urasando	お初天神裏参道	w2485840	-	w2485840 Ohatsutenjin Urasando -	Candidate without band	-	-
+os	26	A	Kitashinchi	北新地	j3331518214	-	j3331518214 北新地 -	Candidate without band	-	-
+os	27	A	Whity Umeda	ホワイティうめだ	w126120	-	w126120 Whity Umeda -	Candidate without band	-	-
+os	28	A	Shin Umeda Food Street	新梅田食道街	w551024	-	w551024 Shin-Umeda Shokudogai Street -	Candidate without band	-	-
+os	29	A	Hankyu Higashidori	阪急東通商店街	w1759953	-	w1759953 Hankyu Higashi-Dori Shopping Street -	Candidate without band	-	-
+os	30	A	Osaka Ekimae Buildings	大阪駅前第3ビル|大阪駅前第2ビル	c56812881	Building four	c56812881 Osaka Ekimae Building 4 -	Candidate without band	-	-
+os	31	A	Nakanoshima riverside	中之島公園|中之島バラ園	w865	-	w865 Nakanoshima Park Wide	Linked to draft	w865	-
+os	32	A	Kitahama waterside	北浜テラス|北浜レトロ|土佐堀川	-	No unambiguous record found	-	No candidate link	-	-
+os	33	A	Doshomachi and Semba	道修町|生駒ビルヂング|船場	-	No unambiguous record found	-	No candidate link	-	-
+os	34	A	Fukushima alleys	福島聖天通商店街|福島駅	-	No unambiguous record found	-	No candidate link	-	-
+os	35	A	Grand Green Osaka	グラングリーン大阪|うめきた公園	t33221470	-	t33221470 Grand Green Osaka -	Candidate without band	-	-
+os	36	A	Utsubo Park and Kyomachibori	靱公園|京町堀	w126091	Park only	w126091 Utsubo Park -	Candidate without band	-	-
+os	37	A	Tsuruhashi Market	鶴橋商店街|鶴橋市場	j3080663197 c22950719 t8450063	Broader market versus fish section	j3080663197 大阪鶴橋市場 - | c22950719 鹤桥商业街 - | t8450063 Tsuruhashi Fish Market -	Candidate without band	-	-
+os	38	A	Ikuno Osaka Koreatown	生野コリアタウン|大阪コリアタウン|御幸通商店街	w126087	-	w126087 Osaka Ikuno Korea Town -	Candidate without band	-	-
+os	39	A	Karahori arcade and side streets	空堀商店街|からほり	t7115807	-	t7115807 空堀商店街 -	Candidate without band	-	-
+os	40	A	Matsuyamachi toy district	松屋町筋商店街	-	No unambiguous record found	-	No candidate link	-	-
+os	41	A	Semba Shinsaibashi-suji	せんば心斎橋筋商店街	t9785443	-	t9785443 Semba Shinsaibashisuji Shotengai -	Candidate without band	-	-
+os	42	A	Semba Center Building	船場センタービル	t4372921	-	t4372921 Semba Center Building -	Candidate without band	-	-
+os	43	A	Sennichimae Ura Namba alleys	味園ビル|相合橋筋	-	No unambiguous record found	-	No candidate link	-	-
+os	44	A	Juso Shonben Yokocho	十三トリス|十三東駅前商店街|しょんべん横丁	-	No unambiguous record found	-	No candidate link	-	-
+os	45	A	Kyobashi shotengai	京橋商店街|京橋一番街	-	No unambiguous record found	-	No candidate link	-	-
+os	46	A	Shinsekai Dobutsuen-mae shopping street	動物園前一番街|飛田本通商店街	t12831471	Check precise street	t12831471 Nishinari Dobutsuen-mae Deep Osaka Street -	Candidate without band	-	-
+os	47	A	Kizu Wholesale Market	木津卸売市場|大阪木津市場	w126162	-	w126162 Osaka Kizu Wholesale Market -	Candidate without band	-	-
+os	48	A	Osaka Central Wholesale Market	大阪市中央卸売市場	w450521 w247894 t23860543	Verify public section versus wholesale	w450521 Osaka Municipal Central Wholesale Market - | w247894 Osaka Central Wholesale Market Annex - | t23860543 Osaka Municipal Wholesale Market -	Candidate without band	-	-
+os	49	A	Kaihinkan harbor village	天保山ハーバービレッジ	w55901 c133973676	Check aliases	w55901 Tempozan Harbor Village Standard | c133973676 天保山港口村 -	Candidate with band	-	Merge
+os	50	A	Taisho Okinawa district	平尾商店街|サンクス平尾	-	No unambiguous record found	-	No candidate link	-	-
+os	51	A	Kyomachibori Nishi-nagahori	新町|立売堀	-	No unambiguous record found	-	No candidate link	-	-
+os	52	A	Showacho Teranishi houses	寺西家阿倍野長屋	-	No unambiguous record found	-	No candidate link	-	-
+os	53	A	Komagawa arcade	駒川商店街	-	No unambiguous record found	-	No candidate link	-	-
+os	54	A	Senbayashi arcade	千林商店街	t10002683	-	t10002683 Sembayashi Shopping Street -	Candidate without band	-	-
+os	55	A	Sumiyoshi Taisha and tram street	住吉大社|阪堺線	-	Shrine distinct	-	No candidate link	-	-
+os	56	A	Tamatsukuri Sanada trail	真田丸|三光神社	-	No unambiguous record found	-	No candidate link	-	-
+os	57	A	Osaka Castle approach	ミライザ大阪城|城テラス	w126140	Miraiza building	w126140 Miraiza Osaka-Jo -	Candidate without band	-	-
+os	58	S	Osaka Castle Park	大阪城公園	w856	-	w856 Osaka Castle Park Standard	Candidate with band	-	-
+os	59	S	Osaka Castle Museum	大阪城天守閣	w19834 w495253	Check castle tower aliases	w19834 Osaka Castle Standard | w495253 Osaka Castle Museum Standard	Linked to draft	w19834	-
+os	60	S	Nishinomaru Garden	西の丸庭園	w126118	-	w126118 Nishinomaru Garden -	Candidate without band	-	-
+os	61	S	Hokoku Shrine	豊國神社	w126114	-	w126114 Hokoku Shrine -	Candidate without band	-	-
+os	62	S	Osaka Museum of History	大阪歴史博物館	w19837	-	w19837 Osaka Museum of History Wide	Linked to draft	w19837	Revise
+os	63	S	Naniwanomiya Palace	難波宮跡	-	No unambiguous record found	-	No candidate link	-	-
+os	64	S	Osaka International Peace Center	ピースおおさか	w19844	-	w19844 PEACE OSAKA (International Peace Center) -	Candidate without band	-	-
+os	65	S	Japan Mint and cherry blossom walk	造幣局|造幣博物館|桜の通り抜け	w862 w55571	Museum versus head office	w862 Mint Museum Agreement | w55571 Japan Mint Head Office -	Linked to draft	w862	-
+os	66	S	Kema Sakuranomiya Park	毛馬桜之宮公園	w860	-	w860 Kema Sakuranomiya Park Wide	Linked to draft	w860	-
+os	67	S	Osaka Museum of Housing and Living	大阪くらしの今昔館	w19838	-	w19838 Osaka Municipal Housing Museum "Osaka Museum of Housing and Living" Wide	Linked to draft	w19838	-
+os	68	S	Osaka Tenmangu Shrine	大阪天満宮	w116064	-	w116064 Osaka Tenmangu Shrine Wide	Linked to draft	w116064	-
+os	69	S	Nakanoshima Museum of Art	大阪中之島美術館	w2305260	-	w2305260 Nakanoshima Museum of Art, Osaka (NAKKA) Standard	Linked to draft	w2305260	Revise
+os	70	S	National Museum of Art Osaka	国立国際美術館	w19846	-	w19846 The National Museum of Art, Osaka -	Candidate without band	-	-
+os	71	S	Museum of Oriental Ceramics	大阪市立東洋陶磁美術館	w854	-	w854 Osaka Shiritsu Toyo Toji Museum -	Candidate without band	-	Revise
+os	72	S	Osaka Science Museum	大阪市立科学館	w19847	-	w19847 Osaka Science Museum Wide	Linked to draft	w19847	Revise
+os	73	S	Osaka City Central Public Hall	大阪市中央公会堂	w55459	-	w55459 Osaka City Central Public Hall Wide	Linked to draft	w55459	-
+os	74	S	Nakanoshima Library	大阪府立中之島図書館	w126104	-	w126104 Osaka Prefectural Nakanoshima Library -	Candidate without band	-	-
+os	75	S	Children's Book Forest	こども本の森中之島	w853742	-	w853742 Nakanoshima Children's Book Forest Standard	Linked to draft	w853742	Revise
+os	76	S	Tekijuku	適塾	w126100	-	w126100 Tekijuku -	Candidate without band	-	-
+os	77	S	Sukunahikona Shrine	少彦名神社	t6107119	-	t6107119 Sukunahikona Shrine -	Candidate without band	-	-
+os	78	S	Yuki Museum	湯木美術館	w480190	-	w480190 Yuki Museum of Art -	Candidate without band	-	-
+os	79	S	Umeda Sky Building	梅田スカイビル|空中庭園展望台	w115127 w866	Observatory versus building	w115127 Kuchu Teien Observatory Standard | w866 Umeda Sky Building Standard	Linked to draft	w115127	Revise
+os	80	S	Tsuyunoten Shrine	露天神社|お初天神	w126103	-	w126103 Tsuyuno Shrine (Ohatsu Tenjin) -	Candidate without band	-	-
+os	81	S	Kids Plaza Osaka	キッズプラザ大阪	w855	-	w855 Kids Plaza Osaka Standard	Linked to draft	w855	Revise
+os	82	S	Osaka Museum of Natural History	大阪市立自然史博物館	w126146	-	w126146 Osaka Museum of Natural History Wide	Linked to draft	w126146	Revise
+os	83	S	Nagai Botanical Garden	長居植物園	w126233	-	w126233 Nagai Botanical Garden Wide	Linked to draft	w126233	Revise
+os	84	S	Osaka City Museum of Fine Arts	大阪市立美術館	w126122	-	w126122 Osaka City Museum of Fine Arts -	Candidate without band	-	-
+os	85	S	Keitakuen Garden	慶沢園	w126141	-	w126141 Keitakuen Garden -	Candidate without band	-	-
+os	86	S	Tennoji Zoo	天王寺動物園	w19842	-	w19842 Tennoji Zoo -	Candidate without band	-	-
+os	87	S	Chausuyama	茶臼山	t10521867	-	t10521867 Chausuyama -	Candidate without band	-	-
+os	88	S	Shitennoji Temple	四天王寺	w19835	-	w19835 Shitennō-ji Wide	Linked to draft	w19835	-
+os	89	S	Isshinji	一心寺	w19841	-	w19841 Isshin-ji Temple Wide	Linked to draft	w19841	-
+os	90	S	Kiyomizudera Osaka	清水寺|玉出の滝	c55982560	-	c55982560 大阪清水寺 -	Candidate without band	-	-
+os	91	S	Sumiyoshi Taisha	住吉大社|反橋	w858	-	w858 Sumiyoshi Taisha Standard	Linked to draft	w858	-
+os	92	S	Sumiyoshi Park	住吉公園	w126157	-	w126157 Sumiyoshi Park -	Candidate without band	-	-
+os	93	S	Abeno Harukas 300	あべのハルカス|ハルカス300	w869 w868	Observatory versus building	w869 Harukas 300 Standard | w868 Abeno Harukas Wide	Linked to draft	w869	-
+os	94	S	Abeno Harukas Art Museum	あべのハルカス美術館	w57297	-	w57297 Abeno Harukas Art Museum -	Candidate without band	-	-
+os	95	S	Tsutenkaku	通天閣	w55659	-	w55659 Tsutenkaku -	Candidate without band	-	-
+os	96	S	Namba Yasaka Shrine	難波八阪神社	w119408	-	w119408 Namba Yasaka Jinja Standard	Linked to draft	w119408	-
+os	97	S	Hozenji Temple	法善寺|水掛不動尊	w19836	-	w19836 Hozen-ji Standard	Candidate with band	-	-
+os	98	S	Namba Parks Garden	なんばパークスガーデン|パークスガーデン	w57129	Mall	w57129 Namba Parks -	Candidate without band	-	-
+os	99	S	Kamigata Ukiyoe Museum	上方浮世絵館	w126208	-	w126208 Kamigata Ukiyo-e Museum -	Candidate without band	-	-
+os	100	S	Glico running man	道頓堀グリコサイン	w126098	-	w126098 Glico Sign Dotonbori Standard	Candidate with band	-	Revise
+os	101	S	Japan Folk Art Museum Osaka	日本民家集落博物館	-	Toyonaka	-	No candidate link	-	-
+os	102	S	Osaka Aquarium Kaiyukan	海遊館	w857	-	w857 Osaka Aquarium Kaiyukan Standard	Linked to draft	w857	-
+os	103	S	Glion Museum	ジーライオンミュージアム	w126232	-	w126232 G-LION MUSEUM -	Candidate without band	-	-
+os	104	S	Mount Tempo	天保山	w459168	Park	w459168 Tempozan Park -	Candidate without band	-	-
+os	105	S	Maishima Seaside Park	大阪まいしまシーサイドパーク	t17427579	-	t17427579 Osaka Maishima Seaside Park -	Candidate without band	-	-
+os	106	S	Konosuke Matsushita Museum	パナソニックミュージアム	-	Kadoma	-	No candidate link	-	-
+os	107	S	Tsurumi Ryokuchi Park	花博記念公園鶴見緑地	w126080	-	w126080 Tsurumi Ryokuchi Park Wide	Linked to draft	w126080	-
+os	108	S	Sakuya Konohana Kan	咲くやこの花館	w126106	-	w126106 Sakuya Konohana Kan Wide	Linked to draft	w126106	Revise
+os	109	S	Hirakata Park	ひらかたパーク	-	Hirakata	-	No candidate link	-	-
+os	110	S	Expo 70 and Tower of the Sun	万博記念公園|太陽の塔	-	Suita	-	No candidate link	-	-
+os	111	S	National Museum of Ethnology	国立民族学博物館	-	Suita	-	No candidate link	-	-
+os	112	S	Minoh Waterfall	箕面大滝	t33216390	Minoh	t33216390 Minoh Falls -	Candidate without band	-	-
+os	113	S	Katsuoji	勝尾寺	t34099468	Minoh	t34099468 Katsuoji Temple -	Candidate without band	-	-
+os	114	S	Cup Noodles Museum Ikeda	カップヌードルミュージアム大阪池田	-	Ikeda	-	No candidate link	-	-
+os	115	S	Osamu Tezuka Manga Museum	手塚治虫記念館	-	Takarazuka	-	No candidate link	-	-
+os	116	S	Mozu Tombs	百舌鳥古墳群|大仙古墳	-	Sakai	-	No candidate link	-	-
+os	117	F	Mizuno okonomiyaki	美津の	w369326 t1664126	Same address	w369326 Okonomiyaki Mizuno - | t1664126 Mizuno -	Candidate without band	-	Merge
+os	118	F	Kiji Shin Umeda	きじ本店	w55654	-	w55654 Okonomiyaki Kiji -	Candidate without band	-	-
+os	119	F	Kiji Umeda Sky	きじスカイビル店	w424164	-	w424164 Okonomiyaki Kiji -	Candidate without band	-	-
+os	120	F	Fukutaro	福太郎	w83867	Main shop only	w83867 Fukutaro Honten -	Candidate without band	-	-
+os	121	F	Ajinoya Honten	味乃家本店	w379800	-	w379800 Namba Okonomiyaki Ajinoya Honten -	Candidate without band	-	-
+os	122	F	Chibo Dotonbori	千房道頓堀	w442259	-	w442259 CHIBO Dotonbori -	Candidate without band	-	-
+os	123	F	Hozenji Sanpei	法善寺三平	w462629	-	w462629 Okonomiyaki Houzenji Sanpei Standard	Candidate with band	-	-
+os	124	F	Hozenji Yaki Zen	法善寺横丁やき然	t6518753	-	t6518753 Hozenji Yokocho Yakizen -	Candidate without band	-	-
+os	125	F	Yukari	ゆかり	w119400	-	w119400 Okonomiyaki Yukari Sonezaki Honten -	Candidate without band	-	-
+os	126	F	Omoni	オモニ	w5351720 w3553433	Original versus Grand Front	w5351720 Omoni - | w3553433 Omoni -	Candidate without band	-	-
+os	127	F	Okonomiyaki Bonkuraya	ぼんくら家	w526392	-	w526392 Okonomiyaki &Teppanyaki Bonkuraya Dotombori -	Candidate without band	-	-
+os	128	F	Negiyaki Yamamoto Juso	ねぎ焼やまもと十三本店	w3050049	-	w3050049 Negiyaki Yamamoto -	Candidate without band	-	-
+os	129	F	Takoyaki Wanaka Sennichimae	わなか千日前	d5888445	-	d5888445 Takoyaki Wanaka Sennichimae Wide	Linked to draft	d5888445	-
+os	130	F	Aizuya Honten	会津屋本店	-	Tempozan branch only	-	No candidate link	-	-
+os	131	F	Kogaryu	甲賀流本店	t1669758	-	t1669758 Kogaryu Takoyaki Main Store -	Candidate without band	-	-
+os	132	F	Creo-Ru	くれおーる	t6051407	-	t6051407 Creoru Dotonbori -	Candidate without band	-	-
+os	133	F	Dotonbori kukuru	くくる道頓堀本店	w396039	-	w396039 Dotonbori Kukuru -	Candidate without band	-	-
+os	134	F	Takoyaki Yamachan	やまちゃん本店	w980376	-	w980376 Takoyaki Yamachan honten -	Candidate without band	-	-
+os	135	F	Takoyaki Umaiya	うまい屋	w387988	-	w387988 Takoyaki Umaiya -	Candidate without band	-	-
+os	136	F	Takoyaki Juhachiban	十八番	w536392	-	w536392 Takoyaki Juhachiban Dotonbori -	Candidate without band	-	-
+os	137	F	Takohachi	たこ八	-	No unambiguous record found	-	No candidate link	-	-
+os	138	F	Hanadako	はなだこ	w883315	-	w883315 Hanadako -	Candidate without band	-	-
+os	139	F	Kushikatsu Daruma Shinsekai	元祖串かつだるま新世界総本店	w536036	-	w536036 Kushikatsu Daruma -	Candidate without band	-	-
+os	140	F	Yaekatsu	八重勝	w905554	-	w905554 Yaekatsu -	Candidate without band	-	-
+os	141	F	Tengu	てんぐ	w2447784	-	w2447784 Tengu -	Candidate without band	-	-
+os	142	F	Kushinobo Hozenji	串の坊法善寺本店	w3076090	-	w3076090 Kushinobo Osaka Hozenji -	Candidate without band	-	-
+os	143	F	Kushikatsu Bon	串かつ凡	w1074135	-	w1074135 Kitashinchi Kushikatsu Bon -	Candidate without band	-	-
+os	144	F	Kushikatsu Matsuba	松葉総本店	w3487953	-	w3487953 Matsuba Sohonten -	Candidate without band	-	-
+os	145	F	Doteyaki Nishiki	どて焼き|錦	-	No unambiguous record found	-	No candidate link	-	-
+os	146	F	Kani Doraku main	かに道楽道頓堀本店	w119392	-	w119392 Kani Doraku Dotonbori Main Branch -	Candidate without band	-	-
+os	147	F	Zuboraya	づぼらや	-	Historic closure	-	No candidate link	-	-
+os	148	F	Genpin Fugu	玄品ふぐ	t3819468	-	t3819468 Genpin Houzenji Sohonten -	Candidate without band	-	-
+os	149	F	Harijyu Dotonbori	はり重道頓堀本店	t5877721	-	t5877721 Harijyu Dotombori Honten Japanese Cuisine -	Candidate without band	-	-
+os	150	F	Yakiniku M Hozenji	松阪牛焼肉M法善寺横丁	w126079	Yokocho branch	w126079 Matsusakagyu Yakiniku M Yokocho Branch Standard	Linked to draft	w126079	-
+os	151	F	Matsusakagyu Yakiniku Dotonbori	松阪牛焼肉M道頓堀	d13563530	Dotombori Sennichimae	d13563530 Matsusaka M Sennichimae Branch Standard	Candidate with band	-	-
+os	152	F	Kitashinchi Harami	北新地はらみ	w5866367	-	w5866367 Kitashinchi-harami honten -	Candidate without band	-	-
+os	153	F	Yakiniku Rikimaru	力丸	t24004872	-	t24004872 Yakiniku Rikimaru Dotombori -	Candidate without band	-	-
+os	154	F	Yakiniku Itamae Ichito	板前焼肉一斗	w4821894	-	w4821894 Itamae Yakiniku Itto Standard	Candidate with band	-	-
+os	155	F	Kitamura Sukiyaki	北むら|すき焼き北むら	w459522	-	w459522 Meat sukiyaki restaurant Kitamura -	Candidate without band	-	-
+os	156	F	Hajime	ハジメ	w119385	-	w119385 Hajime -	Candidate without band	-	-
+os	157	F	Kashiwaya Senriyama	柏屋千里山	-	Senriyama outside city	-	No candidate link	-	-
+os	158	F	Taian	太庵	w1252534	-	w1252534 Taian -	Candidate without band	-	-
+os	159	F	Koryu	弧柳	-	No unambiguous record found	-	No candidate link	-	-
+os	160	F	Fujiya 1935	フジヤ1935	w119386	-	w119386 Fujiya 1935 -	Candidate without band	-	-
+os	161	F	La Cime	ラシーム	w55829	-	w55829 La Cime -	Candidate without band	-	-
+os	162	F	Ajikitcho Bunbu-an	味吉兆	w1073739	-	w1073739 Ajikitcho Bunbuan -	Candidate without band	-	-
+os	163	F	Honkogetsu	本湖月	w1073744	-	w1073744 Honkogetsu -	Candidate without band	-	-
+os	164	F	Harukoma Sushi	春駒	w57239	Tenjinbashi	w57239 Harukoma (Main Store) -	Candidate without band	-	-
+os	165	F	Endo Sushi Central Market	ゑんどう寿司中央市場	w56892	-	w56892 Endō Sushi Central Market Branch -	Candidate without band	-	-
+os	166	F	Yoshino Sushi pressed sushi	吉野寿司|吉野鮓	-	No unambiguous record found	-	No candidate link	-	-
+os	167	F	Sushi Jinsei	鮨尽誠	w1073792	-	w1073792 Jinsei -	Candidate without band	-	-
+os	168	F	Kurosugi	黒杉	w459534	-	w459534 Sushidokoro Kurosugi -	Candidate without band	-	-
+os	169	F	Daiki Suisan	大起水産	w369335	Dotonbori conveyor branch	w369335 Daiki-suisan kaitenzushi Dotombori -	Candidate without band	-	-
+os	170	F	Kame Sushi	亀すし総本店	-	No unambiguous record found	-	No candidate link	-	-
+os	171	F	Maguroya Kurogin	まぐろや黒銀	t9781741	-	t9781741 Maguroya Kurogin -	Candidate without band	-	-
+os	172	F	Kuromon Sanpei	黒門三平	w394257 t7906326	Verify address digits before merge	w394257 Kuromon Sanpei - | t7906326 Kuromon Sampei Kuromon Ichiba -	Candidate without band	-	-
+os	173	F	Izakaya Toyo	居酒屋とよ	w368257	-	w368257 Toyo Wide	Linked to draft	w368257	-
+os	174	F	Ura Namba Niku no Ogawaya	肉のオガワヤ	-	No unambiguous record found	-	No candidate link	-	-
+os	175	F	Kizu market Daiki	木津魚市食堂	-	No unambiguous record found	-	No candidate link	-	-
+os	176	F	Tsurutontan Soemoncho	つるとんたん宗右衛門町	t2049278	-	t2049278 Tsurutontan Soemoncho -	Candidate without band	-	-
+os	177	F	Dotonbori Imai main	道頓堀今井本店	w409198	-	w409198 Dotonbori Imai - Main Shop Wide	Linked to draft	w409198	-
+os	178	F	Usamitei Matsubaya	うさみ亭マツバヤ	-	No unambiguous record found	-	No candidate link	-	-
+os	179	F	Udonbo	うどん棒	w3632332	-	w3632332 Udon-bo Osaka -	Candidate without band	-	-
+os	180	F	Udon Kyutaro	うどんきゅうたろう	-	No unambiguous record found	-	No candidate link	-	-
+os	181	F	Udon Sanku	うどん讃く	-	No unambiguous record found	-	No candidate link	-	-
+os	182	F	Udon Udonya Kisuke	うどん屋きすけ	-	No unambiguous record found	-	No candidate link	-	-
+os	183	F	Tsurumen	鶴麺	-	No unambiguous record found	-	No candidate link	-	-
+os	184	F	Kadoya Shokudo	カドヤ食堂	w406411	-	w406411 Chuka Soba Kadoya Shokudo Sohonten -	Candidate without band	-	-
+os	185	F	Human Beings Everybody Noodles	人類みな麺類	w3564356	-	w3564356 Human Beings Everybody Noodles -	Candidate without band	-	-
+os	186	F	Ramen Yashichi	らーめん弥七	w15777451	-	w15777451 Ramen Yashichi -	Candidate without band	-	-
+os	187	F	Menya Jikon	麺や而今	-	No unambiguous record found	-	No candidate link	-	-
+os	188	F	Ramen Saisai	麺屋彩々	w3613251	-	w3613251 Menya Saisai -	Candidate without band	-	-
+os	189	F	Mugito Mensuke	麦と麺助	d14717981	-	d14717981 Mugito Mensuke -	Candidate without band	-	-
+os	190	F	Moeyo Mensuke	燃えよ麺助	w1073504	-	w1073504 Moeyo Mensuke -	Candidate without band	-	-
+os	191	F	Ramen Zagin	座銀	w1302579 t6715613	Same Edobori shop	w1302579 Tori Soba ZAGIN Main Shop Standard | t6715613 Torisoba Zagin Honten -	Linked to draft	w1302579	Merge
+os	192	F	Soba Dokoro Toki	そば処とき	-	No unambiguous record found	-	No candidate link	-	-
+os	193	F	Kamukura Dotonbori	どうとんぼり神座	w459523	-	w459523 Dotombori Kamukura - Dotombori -	Candidate without band	-	-
+os	194	F	Kinryu Ramen	金龍ラーメン	w424159 w3031441	Dotonbori versus Midosuji	w424159 Kinryu Ramen Dotonbori - | w3031441 Kinryu Ramen Midosuji -	Candidate without band	-	-
+os	195	F	Jiyuken Namba	自由軒難波本店	w544183	-	w544183 Jiyuken Namba Honten -	Candidate without band	-	-
+os	196	F	Hokkyokusei Shinsaibashi	北極星心斎橋本店	t1702017	-	t1702017 Hokkyokusei Shinsaibashi Honten -	Candidate without band	-	-
+os	197	F	Indian Curry	インデアンカレー	d7367039	-	d7367039 Indian Curry Sambangai -	Candidate without band	-	-
+os	198	F	Columbia 8	コロンビアエイト	-	No unambiguous record found	-	No candidate link	-	-
+os	199	F	Kyu Yamutei	旧ヤム邸	-	No unambiguous record found	-	No candidate link	-	-
+os	200	F	Ginza Naniwaya taiyaki	大阪浪花家	-	No unambiguous record found	-	No candidate link	-	-
+os	201	F	Rikuro Ojisan Namba	りくろーおじさんの店なんば本店	w470073	-	w470073 Rikuro’s Namba Japanese Cheese Cake -	Candidate without band	-	-
+os	202	F	551 Horai Honten	551蓬莱本店	w474157	-	w474157 551 Horai Honten -	Candidate without band	-	-
+os	203	F	Horai Honten	蓬莱本館	-	Separate from 551	-	No candidate link	-	-
+os	204	F	Meoto Zenzai	夫婦善哉	w467150	-	w467150 Meoto Zenzai -	Candidate without band	-	-
+os	205	F	Mon Cher Dojima	パティスリーモンシェール	w2611659	-	w2611659 Pâtisserie Mon cher -	Candidate without band	-	-
+os	206	F	Mitarashi dango Kiyasu	喜八洲総本舗	w4794717	-	w4794717 Kiyasu Sohonpo -	Candidate without band	-	-
+os	207	F	Koriya Shinsekai Sennariya	千成屋珈琲	-	No unambiguous record found	-	No candidate link	-	-
+os	208	F	Naruto taiyaki	鳴門鯛焼本舗	w3539170	-	w3539170 Naruto Taiyaki Honpo -	Candidate without band	-	-
+os	209	F	Kitahama Retro	北浜レトロ	w126163 t1407212	Teahouse versus historic building	w126163 Kitahama Retro - | t1407212 Kitahama Retro Building -	Candidate without band	-	-
+os	210	F	Salon de the Alcyon	サロン・ド・テ アルション	-	Creperie distinct	-	No candidate link	-	-
+os	211	F	LiLo Coffee Roasters	リロコーヒーロースターズ	w26968	-	w26968 LiLo Coffee Roasters Standard	Linked to draft	w26968	-
+os	212	F	Mel Coffee Roasters	メルコーヒーロースターズ	w1010482	-	w1010482 Mel Coffee Roasters Standard	Linked to draft	w1010482	Drop
+os	213	F	Brooklyn Roasting Company Kitahama	ブルックリンロースティングカンパニー北浜	w1073592	-	w1073592 Brooklyn Roasting Company Kitahama -	Candidate without band	-	-
+os	214	F	Marufuku Coffee Sennichimae	丸福珈琲店千日前本店	w1054649	-	w1054649 Marufuku Coffee Sennichimae honten -	Candidate without band	-	-
+os	215	F	Cafe Americaine	純喫茶アメリカン	w895477	-	w895477 American -	Candidate without band	-	-
+os	216	F	Le Sucre Coeur	ルシュクレクール	-	No unambiguous record found	-	No candidate link	-	-
+os	217	F	Boulangerie Takeuchi	ブランジュリタケウチ	-	No unambiguous record found	-	No candidate link	-	-
+os	218	F	Takoyaki Bar	たこ焼きバー	-	No unambiguous record found	-	No candidate link	-	-
+os	219	F	Bar Nayuta	バー ナユタ	w388131	-	w388131 Bar Nayuta Standard	Linked to draft	w388131	-
+os	220	F	Bible Club	バイブルクラブ大阪	w472254	-	w472254 Bible Club Osaka Standard	Linked to draft	w472254	Investigate
+os	221	F	Bar Shiki	バー識	w5805023	-	w5805023 Bar Shiki Exceptional	Candidate with band	-	-
+os	222	F	Bar K	バーケイ	w1073685	-	w1073685 Bar K -	Candidate without band	-	-
+os	223	R	Takashimaya Osaka	大阪高島屋	w126081	-	w126081 Osaka Takashimaya -	Candidate without band	-	-
+os	224	R	Hankyu Umeda	阪急うめだ本店	w126075	-	w126075 Hankyu Umeda Main Store Wide	Linked to draft	w126075	-
+os	225	R	Hanshin Umeda food hall	阪神梅田本店	w126090	-	w126090 Hanshin Department Store Umeda Main Store -	Candidate without band	-	-
+os	226	R	Daimaru Shinsaibashi	大丸心斎橋店	w126088	-	w126088 Daimaru Shinsaibashi -	Candidate without band	-	-
+os	227	R	Kintetsu Abeno Harukas	あべのハルカス近鉄本店	w551031	-	w551031 Kintetsu Department Store Abeno Harukas Main Store -	Candidate without band	-	-
+os	228	R	Shinsaibashi Parco	心斎橋パルコ	w1340588	-	w1340588 Shinsaibashi PARCO Standard	Linked to draft	w1340588	-
+os	229	R	Namba Parks	なんばパークス	w57129	-	w57129 Namba Parks -	Candidate without band	-	-
+os	230	R	Grand Front Osaka	グランフロント大阪	w55661	-	w55661 Grand Front Osaka -	Candidate without band	-	-
+os	231	R	HEP Five	ヘップファイブ	w83868	-	w83868 HEP FIVE -	Candidate without band	-	-
+os	232	R	Yodobashi Umeda	ヨドバシカメラマルチメディア梅田	w36575	-	w36575 Yodobashi Camera Multimedia Umeda -	Candidate without band	-	-
+os	233	R	LUCUA and Umeda Tsutaya	ルクア大阪|梅田蔦屋書店	w55820	Complex only	w55820 LUCUA Osaka -	Candidate without band	-	-
+os	234	R	Nintendo Osaka	ニンテンドーオオサカ	t27133918	Verify Daimaru Umeda location	t27133918 Osaka Nintendo -	Candidate without band	-	Revise
+os	235	R	Pokemon Center Osaka	ポケモンセンターオーサカ	w117070	-	w117070 Pokémon Center Osaka Standard	Linked to draft	w117070	Revise
+os	236	R	Pokemon Center DX	ポケモンセンターオーサカDX	t19435350	-	t19435350 Pokemon Center Osaka Dx -	Candidate without band	-	-
+os	237	R	Jump Shop	ジャンプショップ	-	No unambiguous record found	-	No candidate link	-	-
+os	238	R	Mandarake Grandchaos	まんだらけグランドカオス	-	No unambiguous record found	-	No candidate link	-	-
+os	239	R	Animate Osaka Nipponbashi	アニメイト大阪日本橋	-	No unambiguous record found	-	No candidate link	-	-
+os	240	R	Super Potato Osaka	スーパーポテト	-	No unambiguous record found	-	No candidate link	-	-
+os	241	R	Joshin Super Kids Land	スーパーキッズランド	-	No unambiguous record found	-	No candidate link	-	-
+os	242	R	Taito and GiGO	タイトーステーション	-	No unambiguous record found	-	No candidate link	-	-
+os	243	R	Kuromon Sennichimae kitchenware	千日前道具屋	-	Wider street at 9	-	No candidate link	-	-
+os	244	R	Tower Knives Osaka	タワーナイブズ	t6433646	-	t6433646 Tower Knives Osaka Exceptional	Linked to draft	t6433646	-
+os	245	R	Ichimonji Chuki	堺一文字光秀|一文字厨器	t12347415	-	t12347415 Sakai Ichimonji Mitsuhide -	Candidate without band	-	-
+os	246	R	Sennichimae Yamashita	山下金物	-	No unambiguous record found	-	No candidate link	-	-
+os	247	R	Ganso Sample-ya	食品サンプル|デザインポケット	-	No unambiguous record found	-	No candidate link	-	-
+os	248	R	Dotonbori Don Quijote	ドン・キホーテ道頓堀店	t23222152	-	t23222152 唐吉诃德（道顿堀店） -	Candidate without band	-	-
+os	249	R	Dotonbori Nakaza	中座くいだおれビル	-	No unambiguous record found	-	No candidate link	-	-
+os	250	R	Mizuno Osaka flagship	ミズノオオサカ	-	Dotombori Mizuno is food	-	No candidate link	-	-
+os	251	R	Asoko Shinsaibashi	アソコ	-	No unambiguous record found	-	No candidate link	-	-
+os	252	R	Orange Street furniture	堀江家具	-	Street only at 13	-	No candidate link	-	-
+os	253	R	Tachibana street Biotop	ビオトープ大阪	-	No unambiguous record found	-	No candidate link	-	-
+os	254	R	Tachibana Standard Bookstore	スタンダードブックストア	-	No unambiguous record found	-	No candidate link	-	-
+os	255	R	Nakagawa Masashichi Shoten	中川政七商店	-	No unambiguous record found	-	No candidate link	-	-
+os	256	R	Umeda Loft	梅田ロフト	t17427987	-	t17427987 Umeda Loft -	Candidate without band	-	-
+os	257	R	Maruzen Junkudo Umeda	丸善ジュンク堂書店梅田店	t9805990	-	t9805990 Maruzen & Junkudo Bookstore -	Candidate without band	-	-
+os	258	R	Tsutaya Bookstore Hirakata	枚方蔦屋書店	-	Outside city	-	No candidate link	-	-
+os	259	E	Universal Studios Japan	ユニバーサル・スタジオ・ジャパン	w859	-	w859 Universal Studios Japan Standard	Linked to draft	w859	-
+os	260	E	Super Nintendo World	スーパー・ニンテンドー・ワールド	w493526	-	w493526 Super Nintendo World Standard	Candidate with band	-	-
+os	261	E	USJ Mario Kart	マリオカート	-	Land and park distinct	-	No candidate link	-	-
+os	262	E	Universal CityWalk	ユニバーサルシティウォーク大阪	w55917	-	w55917 Universal Citywalk Osaka Wide	Candidate with band	-	-
+os	263	E	Osaka Takoyaki Museum	タコパ|大阪たこ焼きミュージアム	w126092	-	w126092 TAKOPA -	Candidate without band	-	-
+os	264	E	Legoland Discovery Center	レゴランドディスカバリーセンター大阪	w55417	-	w55417 LEGOLAND Discovery Center Osaka -	Candidate without band	-	-
+os	265	E	Santa Maria Cruise	帆船型観光船サンタマリア	j102195911	-	j102195911 大阪港帆船型観光船 サンタマリア -	Candidate without band	-	-
+os	266	E	Tempozan giant Ferris wheel	天保山大観覧車	w864	-	w864 Tempozan Ferris Wheel Standard	Linked to draft	w864	-
+os	267	E	HEP Five wheel	HEP FIVE観覧車	w56880	-	w56880 Hep Five Ferris wheel Standard	Candidate with band	-	-
+os	268	E	Ebisu Tower wheel	えびすタワー	w551036	-	w551036 Giant Ferris Wheel Ebisu Tower -	Candidate without band	-	-
+os	269	E	Tsutenkaku Tower Slider	タワースライダー	-	Tower only	-	No candidate link	-	-
+os	270	E	Tombori River Cruise	とんぼりリバークルーズ	w461162	-	w461162 Tombori River Cruise (Tazaemon Bridge Pier) -	Candidate without band	-	-
+os	271	E	Osaka Castle Gozabune	大阪城御座船	-	No unambiguous record found	-	No candidate link	-	-
+os	272	E	Aqua Liner	大阪水上バスアクアライナー	c23868234	-	c23868234 大阪水上バス「アクアライナー」 -	Candidate without band	-	-
+os	273	E	Nakanoshima river cruise	中之島リバークルーズ	-	No unambiguous record found	-	No candidate link	-	-
+os	274	E	Wonder Cruise	ワンダークルーズ	-	No unambiguous record found	-	No candidate link	-	-
+os	275	E	TeamLab Botanical Garden	チームラボボタニカルガーデン大阪	w4250568	-	w4250568 teamLab Botanical Garden Osaka -	Candidate without band	-	-
+os	276	E	Spa World	スパワールド世界の大温泉	c10758523	-	c10758523 SPAWORLD HOTEL & RESORT -	Candidate without band	-	-
+os	277	E	Solaniwa Onsen	空庭温泉	w471666	-	w471666 Solaniwa Onsen -	Candidate without band	-	-
+os	278	E	Naniwa no Yu	天然温泉なにわの湯	c22950725	-	c22950725 Natural Hot Spring Naniwanoyu -	Candidate without band	-	-
+os	279	E	Taihei no Yu	太平のゆ	-	No unambiguous record found	-	No candidate link	-	-
+os	280	E	National Bunraku Theatre	国立文楽劇場	w853	-	w853 National Bunraku Theatre -	Candidate without band	-	-
+os	281	E	Osaka Shochikuza	大阪松竹座	-	Investigate closure if matched	-	No candidate link	-	-
+os	282	E	Namba Grand Kagetsu	なんばグランド花月	w861	-	w861 Namba Grand Kagetsu Wide	Linked to draft	w861	-
+os	283	E	Yoshimoto Manzai Theater	よしもと漫才劇場	t7644788	-	t7644788 Yoshimoto Manzai Theater -	Candidate without band	-	-
+os	284	E	Tenma Tenjin Hanjotei	天満天神繁昌亭	t1407251	-	t1407251 Hanjotei -	Candidate without band	-	-
+os	285	E	Osaka Shiki Theatre	大阪四季劇場	t1407255	-	t1407255 大阪四季劇場 -	Candidate without band	-	-
+os	286	E	Osaka Festival Hall	フェスティバルホール	w126085	-	w126085 Festival Hall Standard	Candidate with band	-	-
+os	287	E	Billboard Live Osaka	ビルボードライブ大阪	w126130	-	w126130 Billboard Live Osaka Standard	Linked to draft	w126130	Revise
+os	288	E	Kyocera Dome	京セラドーム大阪	t3443544	-	t3443544 京セラドーム大阪 -	Candidate without band	-	-
+os	289	E	Hanshin Koshien Stadium	阪神甲子園球場	-	Nishinomiya	-	No candidate link	-	-
+os	290	E	EDION Arena sumo	大阪府立体育会館	t8309244	Venue only	t8309244 EDION Arena Osaka -	Candidate without band	-	-
+os	291	E	Sumo Hall Hirakuza Osaka	相撲ホール日楽座	t32851247	-	t32851247 THE SUMO HALL HIRAKUZA OSAKA Standard	Linked to draft	t32851247	-
+os	292	E	Osaka Ninja experience	忍者堂	t13943292	-	t13943292 Ninja-Do Exceptional	Candidate with band	-	-
+os	293	E	Osaka Samurai experience Last Samurai	ラストサムライ	-	No unambiguous record found	-	No candidate link	-	-
+os	294	E	Osaka pottery Maishima	舞洲陶芸館	-	No unambiguous record found	-	No candidate link	-	-
+os	295	E	Dotonbori Konamon Museum	道頓堀コナモンミュージアム	t7330779 w126164	Museum versus vendor	t7330779 Konamon Museum - | w126164 Takoyaki Dotonbori Kukuru Konamon Museum -	Candidate without band	-	-
+os	296	E	Ramen Cup Noodles Factory	マイカップヌードルファクトリー	-	Ikeda	-	No candidate link	-	-
+os	297	E	Round One Spo Cha	ラウンドワンスタジアム千日前	w462512	-	w462512 Round1 Stadium Sennichimae -	Candidate without band	-	-
+os	298	E	Space Station bar games	スペースステーション	w37116	-	w37116 PC and Retro Bar Space Station Standard	Linked to draft	w37116	-
+os	299	E	Retro Game Arcade Zarigani	レトロゲーセンザリガニ	-	No unambiguous record found	-	No candidate link	-	-
+ty	1	A	Asakusa	浅草	t321129	-	t321129 Asakusa Standard	Linked to draft	t321129	-
+ty	2	A	Asakusa Nakamise	浅草仲見世商店街|仲見世通り	w36751	-	w36751 Nakamise Shopping Street Standard	Linked to draft	w36751	-
+ty	3	A	Asakusa Shin Nakamise	浅草新仲見世商店街	w79975	-	w79975 Asakusa Shin-Nakamise Shopping Street -	Candidate without band	-	-
+ty	4	A	Asakusa Denboin Dori	伝法院通り	t1406489	-	t1406489 Asakusa Demboin-dori -	Candidate without band	-	-
+ty	5	A	Asakusa Hoppy Dori	ホッピー通り|煮込み通り	-	No unambiguous record found	-	No candidate link	-	-
+ty	6	A	Asakusa Rokku	浅草六区	-	No unambiguous record found	-	No candidate link	-	-
+ty	7	A	Kappabashi street	かっぱ橋道具街|合羽橋	w79976 w1083514	Compare intersecting roads	w79976 Kappabashi Kitchen Supply Town Standard | w1083514 Kappabashi Hondōri Shopping Street -	Linked to draft	w79976	-
+ty	8	A	Sumida River Walk	すみだリバーウォーク|隅田公園|隅田川テラス	w3791868 w425446 t555385	Bridge versus wider river	w3791868 Sumida River Walk Standard | w425446 Sumida River Exceptional | t555385 Sumida River -	Linked to draft	w3791868	-
+ty	9	A	Tokyo Mizumachi	東京ミズマチ	w1596702	-	w1596702 Tokyo Mizumachi -	Candidate without band	-	-
+ty	10	A	Kuramae	蔵前	-	No unambiguous record found	-	No candidate link	-	-
+ty	11	A	Ueno Ameyoko	アメ横商店街|アメヤ横丁	w1062801	-	w1062801 Ameyoko market Standard	Linked to draft	w1062801	-
+ty	12	A	Okachimachi 2k540	アキオカアルチザン	w126902	-	w126902 2k540 Aki-Oka Artisan -	Candidate without band	-	-
+ty	13	A	Yanaka Ginza	谷中銀座商店街	w115525 c144251047 w127088	Compare shopping street and steps	w115525 Yanaka Ginza Wide | c144251047 谷中银座 - | w127088 Yanaka Ginza Yūyake Dandan -	Linked to draft	w115525	-
+ty	14	A	Yanaka temple district	谷中霊園|夕やけだんだん|谷中	t1022216	-	t1022216 Yanaka District Standard	Linked to draft	t1022216	-
+ty	15	A	Nezu and Sendagi	谷根千|根津|千駄木	-	No unambiguous record found	-	No candidate link	-	-
+ty	16	A	Nippori Textile Town	日暮里繊維街	w126861	-	w126861 NIPPORI FABRIC TOWN Standard	Linked to draft	w126861	-
+ty	17	A	Sugamo Jizo-dori	巣鴨地蔵通り商店街	w117132	-	w117132 Sugamo Jizodori Shopping Street -	Candidate without band	-	-
+ty	18	A	Kita Senju	北千住飲み屋横丁|宿場町通り	-	No unambiguous record found	-	No candidate link	-	-
+ty	19	A	Minowa Joyful	ジョイフル三の輪	w127058	-	w127058 Joyful Minowa Shopping Street -	Candidate without band	-	-
+ty	20	A	Minami Senju Yoshiwara	吉原|見返り柳	-	No unambiguous record found	-	No candidate link	-	-
+ty	21	A	Kameido Tenjin and market	亀戸中央通り商店街|亀戸横丁	w8664919	Shopping street	w8664919 Kameido Chuo-dori Shopping Street -	Candidate without band	-	-
+ty	22	A	Tateishi retro bars	立石仲見世商店街|呑んべ横丁	w4861330 t12048519	Check aliases	w4861330 Tateishi Nakamise Shopping Street - | t12048519 Tateishi Nakamise Shotengai -	Candidate without band	-	-
+ty	23	A	Shibamata Taishakuten approach	柴又帝釈天参道|柴又	w551290 t555340	Approach versus wider town	w551290 Taishakuten Sandō Standard | t555340 Shibamata -	Linked to draft	w551290	-
+ty	24	A	Ryogoku	両国|両国江戸NOREN	t320044	-	t320044 Ryogoku -	Candidate without band	-	-
+ty	25	A	Kiyosumi Shirakawa coffee and warehouses	清澄白河	-	Station only	-	No candidate link	-	-
+ty	26	A	Monzen Nakacho	門前仲町|辰巳新道	-	No unambiguous record found	-	No candidate link	-	-
+ty	27	A	Sunamachi Ginza	砂町銀座商店街	w516609	-	w516609 Sunamachi Ginza Shopping District -	Candidate without band	-	-
+ty	28	A	Tsukishima Monja Street	月島もんじゃストリート|西仲通り商店街	w126916	-	w126916 Tsukishima Monja Street Standard	Linked to draft	w126916	-
+ty	29	A	Toyosu Market	豊洲市場|豊洲市場見学者通路	w375716	-	w375716 Toyosu Market -	Candidate without band	-	-
+ty	30	A	Toyosu Senkyaku Banrai	豊洲千客万来	w8741681	-	w8741681 Toyosu Senkyaku Banrai -	Candidate without band	-	-
+ty	31	A	Tsukiji Outer Market	築地場外市場	w480326 t11867754 w9336094	Check former inner and outer markets separately	w480326 Fish Market Tsukiji Outer Market Standard | t11867754 Tsukiji Fish Market Standard | w9336094 Tsukiji Market -	Linked to draft	w480326	-
+ty	32	A	Tsukiji Uogashi	築地魚河岸	-	No unambiguous record found	-	No candidate link	-	-
+ty	33	A	Odaiba waterfront	お台場海浜公園|お台場	w394752 t320525	Park versus district	w394752 Odaiba Marine Park Standard | t320525 Odaiba District Standard	Linked to draft	t320525	-
+ty	34	A	Shimbashi bars	新橋|烏森通り|ガード下	-	No unambiguous record found	-	No candidate link	-	-
+ty	35	A	Yurakucho Gado-shita	有楽町ガード下|有楽町産直飲食街	t1899798	Wider district	t1899798 Yurakucho District -	Candidate without band	-	-
+ty	36	A	Ginza Chuo Dori	銀座中央通り|銀座四丁目交差点	t320511 w475809	Compare district and street	t320511 Ginza Standard | w475809 Chuo-dori Ave. -	Linked to draft	t320511	-
+ty	37	A	Ginza Namiki Dori	銀座並木通り	t1373681	-	t1373681 Ginza Namiki-dori -	Candidate without band	-	-
+ty	38	A	Ginza corridor	銀座コリドー街	-	No unambiguous record found	-	No candidate link	-	-
+ty	39	A	Marunouchi Naka Dori	丸の内仲通り	t9565563	-	t9565563 Marunouchi Naka Street -	Candidate without band	-	-
+ty	40	A	Tokyo Station Yaesu underground	八重洲地下街	w116949	-	w116949 Yaechika (Yaesu Shopping Mall) -	Candidate without band	-	-
+ty	41	A	Tokyo Ramen Street	東京ラーメンストリート	w381128	-	w381128 Tokyo Ramen Street -	Candidate without band	-	-
+ty	42	A	Tokyo Character Street	東京キャラクターストリート	w115154	-	w115154 Tokyo Character Street Wide	Linked to draft	w115154	-
+ty	43	A	Nihonbashi	日本橋|日本橋室町	t1373671	Bridge only	t1373671 日本橋 -	Candidate without band	-	-
+ty	44	A	Ningyocho Amazake Yokocho	人形町甘酒横丁	-	No unambiguous record found	-	No candidate link	-	-
+ty	45	A	Kodemmacho and Bakurocho	小伝馬町|馬喰町	-	No unambiguous record found	-	No candidate link	-	-
+ty	46	A	Akihabara Electric Town	秋葉原電気街|秋葉原	c10572510	-	c10572510 Akihabara Electric Town Standard	Linked to draft	c10572510	-
+ty	47	A	Kanda and Akihabara railway arches	マーチエキュート神田万世橋	w34258	-	w34258 mAAch ecute Kanda Manseibashi -	Candidate without band	-	-
+ty	48	A	Ochanomizu guitar street	御茶ノ水楽器街	-	No unambiguous record found	-	No candidate link	-	-
+ty	49	A	Jimbocho book town	神田古書店街|神保町古書店街	t605048	-	t605048 Kanda Jimbocho Bookstore Area -	Candidate without band	-	-
+ty	50	A	Kagurazaka	神楽坂|兵庫横丁|かくれんぼ横丁	t1058190	-	t1058190 Kagurazaka Standard	Linked to draft	t1058190	-
+ty	51	A	Suidobashi and Tokyo Dome City	東京ドームシティ	w4618596	-	w4618596 Tokyo Dome City Wide	Candidate with band	-	-
+ty	52	A	Chidorigafuchi Greenway	千鳥ヶ淵緑道|千鳥ヶ淵	w13558044 w1318131	Greenway versus whole moat	w13558044 Chidorigafuchi Green Way Standard | w1318131 Chidorigafuchi Standard	Linked to draft	w13558044	-
+ty	53	A	Imperial Palace moat walk	皇居外苑|皇居ランニング	w126870	Outer garden	w126870 Kokyo Gaien National Garden Standard	Linked to draft	w126870	-
+ty	54	A	Akasaka Hitotsugi Dori	赤坂一ツ木通り	-	No unambiguous record found	-	No candidate link	-	-
+ty	55	A	Aoyama Jingu Gaien Ginkgo Avenue	明治神宮外苑いちょう並木	w77239	-	w77239 Meiji Jingu Gaien Ginkgo Avenue Standard	Linked to draft	w77239	-
+ty	56	A	Azabujuban	麻布十番商店街	-	No unambiguous record found	-	No candidate link	-	-
+ty	57	A	Azabudai Hills	麻布台ヒルズ	w8118052	-	w8118052 Azabudai Hills Standard	Linked to draft	w8118052	-
+ty	58	A	Roppongi Hills	六本木ヒルズ	w31946	-	w31946 Roppongi Hills Standard	Linked to draft	w31946	-
+ty	59	A	Roppongi Keyakizaka	けやき坂|六本木けやき坂通り	t15357964	-	t15357964 Roppongi Keyakizaka Dori -	Candidate without band	-	-
+ty	60	A	Tokyo Midtown	東京ミッドタウン	w126881	-	w126881 Tokyo Midtown Wide	Linked to draft	w126881	-
+ty	61	A	Toranomon Hills	虎ノ門ヒルズ	t6739389	-	t6739389 Toranomon Hills -	Candidate without band	-	-
+ty	62	A	Omotesando architecture walk	表参道	t610350	-	t610350 表参道 Wide	Linked to draft	t610350	-
+ty	63	A	Harajuku Takeshita Street	竹下通り	t1373790	-	t1373790 Takeshita Street -	Candidate without band	-	-
+ty	64	A	Cat Street	キャットストリート|旧渋谷川遊歩道	t610349	-	t610349 Shibuya Cat Street Agreement	Linked to draft	t610349	-
+ty	65	A	Ura Harajuku	裏原宿	-	No unambiguous record found	-	No candidate link	-	-
+ty	66	A	Aoyama Miyuki Dori	みゆき通り	-	No unambiguous record found	-	No candidate link	-	-
+ty	67	A	Shibuya Scramble	渋谷スクランブル交差点	w5907072	-	w5907072 Shibuya Scramble Crossing Standard	Linked to draft	w5907072	-
+ty	68	A	Shibuya Center Gai	渋谷センター街	w36863	-	w36863 Shibuya Center-Gai Street Standard	Candidate with band	-	-
+ty	69	A	Shibuya Nonbei Yokocho	のんべい横丁	w127099 t1867860	Check aliases	w127099 Shibuya Nonbei Yokocho eatery yokochi - | t1867860 Nonbee Yokocho -	Candidate without band	-	-
+ty	70	A	Miyashita Park	宮下公園|ミヤシタパーク	w522745	-	w522745 Miyashita Park Wide	Candidate with band	-	-
+ty	71	A	Shibuya Yokocho	渋谷横丁	w1875220	-	w1875220 Shibuya Yokocho -	Candidate without band	-	-
+ty	72	A	Oku Shibuya	奥渋谷|神山町	-	No unambiguous record found	-	No candidate link	-	-
+ty	73	A	Daikanyama	代官山|代官山Tサイト	w27208	Retail campus only	w27208 DAIKANYAMA T-SITE Standard	Candidate with band	-	-
+ty	74	A	Nakameguro and Meguro River	中目黒|目黒川	w126968 c10523210 w126857	River versus district and promenade	w126968 Meguro River Agreement | c10523210 中目黑 - | w126857 Meguro River Cherry Blossoms Promenade Standard	Linked to draft	w126857	-
+ty	75	A	Ebisu Yokocho	恵比寿横丁	w27206	-	w27206 Ebisu Yokocho -	Candidate without band	-	-
+ty	76	A	Yebisu Garden Place	恵比寿ガーデンプレイス	w2269302	-	w2269302 Yebisu Garden Place Wide	Linked to draft	w2269302	-
+ty	77	A	Hiroo shopping street	広尾散歩通り	-	No unambiguous record found	-	No candidate link	-	-
+ty	78	A	Shinagawa-juku old Tokaido	旧東海道品川宿	-	No unambiguous record found	-	No candidate link	-	-
+ty	79	A	Tennozu Isle canals	天王洲アイル	w13632527	-	w13632527 Tennozu Isle -	Candidate without band	-	-
+ty	80	A	Togoshi Ginza	戸越銀座商店街	w741703	-	w741703 Togoshi Ginza Shopping Street -	Candidate without band	-	-
+ty	81	A	Musashi Koyama Palm	武蔵小山商店街パルム	w551300	-	w551300 Musashi-Koyama Shopping Street “Palm” Standard	Candidate with band	-	-
+ty	82	A	Jiyugaoka	自由が丘|九品仏川緑道	-	No unambiguous record found	-	No candidate link	-	-
+ty	83	A	Todoroki Gorge	等々力渓谷	t1373670 w117119	Check gorge and park access	t1373670 Todoroki Valley - | w117119 Todoroki Ravine Park Wide	Linked to draft	w117119	-
+ty	84	A	Sangenjaya Sankaku Chitai	三軒茶屋三角地帯	w4242821	-	w4242821 Sangenjaya Sankaku Chitai -	Candidate without band	-	-
+ty	85	A	Shimokitazawa	下北沢|下北線路街	t1200230	-	t1200230 Shimokitazawa Standard	Linked to draft	t1200230	-
+ty	86	A	Shin-Okubo Koreatown	新大久保コリアンタウン|イケメン通り	t1497818	-	t1497818 新大久保コリアタウン -	Candidate without band	-	-
+ty	87	A	Kabukicho	歌舞伎町|ゴジラロード	t2013389	-	t2013389 Kabukicho District -	Candidate without band	-	-
+ty	88	A	Shinjuku Golden Gai	新宿ゴールデン街|ゴールデン街	w31865	-	w31865 Shinjuku Golden-Gai Standard	Linked to draft	w31865	-
+ty	89	A	Shinjuku Omoide Yokocho	思い出横丁	w36506	-	w36506 Omoide Yokocho Memory Lane Standard	Linked to draft	w36506	-
+ty	90	A	Shinjuku Ni-chome	新宿二丁目	-	No unambiguous record found	-	No candidate link	-	-
+ty	91	A	Yotsuya Arakicho	四谷荒木町	-	No unambiguous record found	-	No candidate link	-	-
+ty	92	A	Otsuka Norengai	東京大塚のれん街	-	No unambiguous record found	-	No candidate link	-	-
+ty	93	A	Ikebukuro Otome Road	乙女ロード	t8682501	-	t8682501 Otome Road -	Candidate without band	-	-
+ty	94	A	Ikebukuro Sunshine 60 street	サンシャイン60通り	-	No unambiguous record found	-	No candidate link	-	-
+ty	95	A	Nakano Sun Mall	中野サンモール商店街	w117969	-	w117969 Nakano Sun Mall -	Candidate without band	-	-
+ty	96	A	Nakano Broadway	中野ブロードウェイ	w115117	-	w115117 Nakano Broadway Wide	Linked to draft	w115117	-
+ty	97	A	Nakano north bars	中野飲み屋街|中野レンガ坂	-	Showa Shindo nearby	-	No candidate link	-	-
+ty	98	A	Koenji Pal and Look	高円寺パル商店街|高円寺ルック商店街	w741720	-	w741720 Koenji Pal Shopping Street -	Candidate without band	-	-
+ty	99	A	Koenji pure shopping street	高円寺純情商店街	w4155791	-	w4155791 Junjō Shōtengai -Pure Heart Shopping Street- -	Candidate without band	-	-
+ty	100	A	Asagaya Pearl Center	阿佐谷パールセンター	w117174	-	w117174 Asagaya Pearl Center Shopping Street -	Candidate without band	-	-
+ty	101	A	Kichijoji Harmonica Yokocho	ハーモニカ横丁	w5027441	-	w5027441 Kichijoji Harmonica Yokocho -	Candidate without band	-	-
+ty	102	A	Kichijoji Sunroad	吉祥寺サンロード商店街	w762368	-	w762368 Kichijoji SUNROAD shopping district -	Candidate without band	-	-
+ty	103	A	Kichijoji Nakamichi Dori	中道通り商店街	-	No unambiguous record found	-	No candidate link	-	-
+ty	104	A	Jindaiji temple town	深大寺参道	-	Temple only	-	No candidate link	-	-
+ty	105	A	Fuchu zelkova avenue	馬場大門のケヤキ並木	w6136875	-	w6136875 Babadaimon Zelkova Trees -	Candidate without band	-	-
+ty	106	A	Jindaiji and Chofu Tenjin Dori	天神通り商店街	-	No unambiguous record found	-	No candidate link	-	-
+ty	107	A	Mt Takao hike	高尾山	w79432	-	w79432 Mount Takao Standard	Linked to draft	w79432	-
+ty	108	A	Mt Mitake pilgrims route	御岳山	w186465	-	w186465 Mount Mitake Standard	Linked to draft	w186465	-
+ty	109	A	Ome Showa street	青梅街道|昭和レトロ商品博物館	-	No unambiguous record found	-	No candidate link	-	-
+ty	110	S	Sensoji	浅草寺|雷門|宝蔵門	w970	-	w970 Sensō-ji Standard	Linked to draft	w970	-
+ty	111	S	Asakusa Shrine	浅草神社	w19910	-	w19910 Asakusa Shrine Standard	Candidate with band	-	Add
+ty	112	S	Asakusa Culture Tourist Information Center	浅草文化観光センター	w116962	-	w116962 Asakusa Culture Tourist Information Center Standard	Linked to draft	w116962	-
+ty	113	S	Imado Shrine	今戸神社	w126973	-	w126973 Imado Shrine -	Candidate without band	-	-
+ty	114	S	Matsuchiyama Shoden	待乳山聖天	d6907539	-	d6907539 Matsuchiyama Shoden Standard	Linked to draft	d6907539	-
+ty	115	S	Tokyo Skytree	東京スカイツリー	w19905 w2050905	Tower and deck	w19905 Tokyo Skytree Standard | w2050905 Tokyo Skytree Observation Deck Standard	Linked to draft	w19905	-
+ty	116	S	Sumida Aquarium	すみだ水族館	w117239	-	w117239 Sumida Aquarium -	Candidate without band	-	-
+ty	117	S	Sumida Hokusai Museum	すみだ北斎美術館	w117235	-	w117235 The Sumida Hokusai Museum -	Candidate without band	-	-
+ty	118	S	Edo Tokyo Museum	江戸東京博物館	w958	-	w958 Edo-Tokyo Museum Standard	Linked to draft	w958	Revise
+ty	119	S	Kanto Earthquake Memorial	東京都慰霊堂|横網町公園	w117243 w117250	Museum and park	w117243 Great Kanto Earthquake Memorial Museum - | w117250 Yokoamicho Park -	Candidate without band	-	-
+ty	120	S	Former Yasuda Garden	旧安田庭園	w117247	-	w117247 Former Yasuda Garden -	Candidate without band	-	-
+ty	121	S	Japanese Sword Museum	刀剣博物館	w241849	-	w241849 The Japanese Sword Museum -	Candidate without band	-	-
+ty	122	S	Kameido Tenjin	亀戸天神社	w117105	-	w117105 Kameido Tenjin Shrine Wide	Linked to draft	w117105	-
+ty	123	S	Katori Shrine	亀戸香取神社	w127100	-	w127100 Kameido Katori Shrine -	Candidate without band	-	-
+ty	124	S	Shibamata Taishakuten	柴又帝釈天	w80001	-	w80001 Shibamata Taishakuten Wide	Linked to draft	w80001	-
+ty	125	S	Katsushika Shibamata Tora-san Museum	葛飾柴又寅さん記念館	w80003	-	w80003 Tora-san Museum Wide	Linked to draft	w80003	-
+ty	126	S	Mizumoto Park	水元公園	w126859	-	w126859 Mizumoto Park Standard	Linked to draft	w126859	-
+ty	127	S	Ueno Park	上野恩賜公園	w36514	-	w36514 Ueno Park Standard	Linked to draft	w36514	-
+ty	128	S	Shinobazu Pond	不忍池	w126955	-	w126955 Shinobazuno Pond -	Candidate without band	-	-
+ty	129	S	Ueno Toshogu	上野東照宮	w126868	-	w126868 Ueno Toshogu Shrine Wide	Linked to draft	w126868	-
+ty	130	S	Ueno Zoo	上野動物園	w19913	-	w19913 Ueno Zoo -	Candidate without band	-	-
+ty	131	S	Tokyo National Museum	東京国立博物館	w19912	-	w19912 Tokyo National Museum Standard	Linked to draft	w19912	-
+ty	132	S	National Museum of Western Art	国立西洋美術館	w79471	-	w79471 The National Museum of Western Art Standard	Linked to draft	w79471	-
+ty	133	S	National Museum of Nature and Science	国立科学博物館	w79470	-	w79470 National Museum of Nature and Science Standard	Linked to draft	w79470	-
+ty	134	S	Tokyo Metropolitan Art Museum	東京都美術館	w79469	-	w79469 Tokyo Metropolitan Art Museum Wide	Linked to draft	w79469	-
+ty	135	S	Ueno Royal Museum	上野の森美術館	w79472	-	w79472 The Ueno Royal Museum -	Candidate without band	-	-
+ty	136	S	Kaneiji	寛永寺	w79475	-	w79475 Kan'ei-ji -	Candidate without band	-	-
+ty	137	S	Kyu Iwasaki Garden	旧岩崎邸庭園	w116961	-	w116961 Kyū-Iwasaki-tei Gardens Wide	Linked to draft	w116961	-
+ty	138	S	Shitamachi Museum	下町風俗資料館|したまちミュージアム	w17519896	-	w17519896 Shitamachi Museum -	Candidate without band	-	-
+ty	139	S	Nezu Shrine	根津神社|乙女稲荷神社	w115158	-	w115158 Nezu Shrine Standard	Linked to draft	w115158	-
+ty	140	S	Yanaka Cemetery	谷中霊園	w126893	-	w126893 Yanaka Cemetery -	Candidate without band	-	-
+ty	141	S	Asakura Museum of Sculpture	朝倉彫塑館	w31962	-	w31962 Asakura Museum of Sculpture Standard	Linked to draft	w31962	-
+ty	142	S	Yushima Tenjin	湯島天満宮	t1373753	-	t1373753 Yushima Temmangu Shrine (Yushima Tenjin) Wide	Linked to draft	t1373753	-
+ty	143	S	Yushima Seido	湯島聖堂	w126969	-	w126969 Yushima Seido -	Candidate without band	-	-
+ty	144	S	Kanda Myojin	神田明神	w119623	-	w119623 Kanda Shrine (Kanda Myojin) Standard	Linked to draft	w119623	-
+ty	145	S	Holy Resurrection Cathedral	ニコライ堂	w126894	-	w126894 Holy Resurrection Cathedral - St. Nikolai -	Candidate without band	-	-
+ty	146	S	Koishikawa Korakuen	小石川後楽園	w972	-	w972 Koishikawa Korakuen Gardens Standard	Linked to draft	w972	-
+ty	147	S	Rikugien	六義園	w31855	-	w31855 Rikugien Gardens Standard	Linked to draft	w31855	-
+ty	148	S	Kyu Furukawa Gardens	旧古河庭園	w126872	-	w126872 Kyu-Furukawa Gardens Wide	Linked to draft	w126872	-
+ty	149	S	Koishikawa Botanical Garden	小石川植物園	t1566507 w79533	Check aliases	w79533 Koishikawa Botanical Garden Wide	Linked to draft	w79533	Merge
+ty	150	S	Hakusan Shrine	白山神社	w127048	-	w127048 Hakusan Shrine -	Candidate without band	-	-
+ty	151	S	Higo Hosokawa Garden	肥後細川庭園	w126956	-	w126956 Higo-Hosokawa Garden Standard	Linked to draft	w126956	-
+ty	152	S	Tokyo Camellia Garden Hotel Chinzanso	ホテル椿山荘東京庭園	w476742	-	w476742 Hotel Chinzan-sō Tokyo Garden Standard	Candidate with band	-	-
+ty	153	S	St Mary's Cathedral	東京カテドラル聖マリア大聖堂	w126875	-	w126875 St. Mary's Cathedral, Tokyo Standard	Linked to draft	w126875	-
+ty	154	S	Bunkyo Civic Center	文京シビックセンター展望ラウンジ	w5972571	-	w5972571 Bunkyo Civic Centre -	Candidate without band	-	-
+ty	155	S	University of Tokyo Hongo	東京大学本郷キャンパス|三四郎池	w126866	-	w126866 The University of Tokyo Standard	Linked to draft	w126866	-
+ty	156	S	Kiyosumi Gardens	清澄庭園	w117093	-	w117093 Kiyosumi Gardens Standard	Linked to draft	w117093	-
+ty	157	S	Fukagawa Edo Museum	深川江戸資料館	w19915	-	w19915 Fukagawa Edo Museum Standard	Linked to draft	w19915	-
+ty	158	S	Museum of Contemporary Art Tokyo	東京都現代美術館	w1128113	-	w1128113 Museum of Contemporary Art Tokyo (MOT) Standard	Linked to draft	w1128113	-
+ty	159	S	Fukagawa Fudodo	深川不動堂	w117097	-	w117097 Fukagawa Fudou-dō (Naritasan Tokyo branch temple) Wide	Linked to draft	w117097	-
+ty	160	S	Tomioka Hachimangu	富岡八幡宮	w5257	-	w5257 Tomioka Hachiman Shrine -	Candidate without band	-	-
+ty	161	S	Kasai Rinkai Park	葛西臨海公園	w118212	-	w118212 Kasai Rinkai Park Wide	Linked to draft	w118212	-
+ty	162	S	Tokyo Sea Life Park	葛西臨海水族園	w19916	-	w19916 Tokyo Sea Life Park Standard	Linked to draft	w19916	-
+ty	163	S	Yumenoshima Tropical Greenhouse	夢の島熱帯植物館	w127025	-	w127025 Yumenoshima Tropical Greenhouse Dome -	Candidate without band	-	-
+ty	164	S	Miraikan	日本科学未来館	w19914	-	w19914 National Museum of Emerging Science and Innovation Miraikan -	Candidate without band	-	-
+ty	165	S	Unicorn Gundam	実物大ユニコーンガンダム立像	-	Suginami statue differs	-	No candidate link	-	-
+ty	166	S	Rainbow Bridge promenade	レインボープロムナード	w79431	Bridge	w79431 Rainbow Bridge Standard	Candidate with band	-	-
+ty	167	S	Hamarikyu Gardens	浜離宮恩賜庭園	w19908	-	w19908 Hamarikyu Gardens Standard	Linked to draft	w19908	-
+ty	168	S	Kyu Shiba Rikyu Garden	旧芝離宮恩賜庭園	w126862	-	w126862 Kyū Shiba-rikyū Gardens Wide	Candidate with band	-	Merge
+ty	169	S	Tsukiji Hongwanji	築地本願寺	d5373550	-	d5373550 Tsukiji Hongwan-ji Temple Wide	Linked to draft	d5373550	-
+ty	170	S	Hibiya Park	日比谷公園	w551277	-	w551277 Hibiya Park Wide	Candidate with band	-	-
+ty	171	S	Imperial Palace East Gardens	皇居東御苑	w28276	-	w28276 Imperial Palace East National Gardens Standard	Linked to draft	w28276	Revise
+ty	172	S	Imperial Palace guided tour	皇居参観|二重橋	w19906	Palace	w19906 Imperial Palace Standard	Linked to draft	w19906	Revise
+ty	173	S	National Museum of Modern Art	東京国立近代美術館	w19909	-	w19909 The National Museum of Modern Art, Tokyo Wide	Linked to draft	w19909	-
+ty	174	S	Mitsubishi Ichigokan Museum	三菱一号館美術館	w126860	-	w126860 Mitsubishi Ichigokan Museum Standard	Linked to draft	w126860	-
+ty	175	S	Tokyo Station Marunouchi building	東京駅丸の内駅舎	w36783	Station	w36783 Tokyo Station Wide	Linked to draft	w36783	-
+ty	176	S	Tokyo Station Gallery	東京ステーションギャラリー	w126951	-	w126951 Tokyo Station Gallery Wide	Candidate with band	-	-
+ty	177	S	KITTE rooftop	KITTEガーデン	w4218213	-	w4218213 KITTE Garden Standard	Candidate with band	-	-
+ty	178	S	Tokyo International Forum	東京国際フォーラム	w126898	-	w126898 Tokyo International Forum -	Candidate without band	-	-
+ty	179	S	Idemitsu museum	出光美術館	-	Former Marunouchi site	-	No candidate link	-	-
+ty	180	S	Artizon museum	アーティゾン美術館	w749959	-	w749959 Artizon Museum Standard	Linked to draft	w749959	-
+ty	181	S	Mitsui Memorial Museum	三井記念美術館	w116951	-	w116951 Mitsui Memorial Museum -	Candidate without band	-	-
+ty	182	S	Bank of Japan Currency Museum	日本銀行金融研究所貨幣博物館	t561631	-	t561631 Bank of Japan Currency Museum -	Candidate without band	-	-
+ty	183	S	Fukutoku Shrine	福徳神社	w126998	-	w126998 Fukutoku Shrine Wide	Candidate with band	-	-
+ty	184	S	Suitengu	水天宮	w117560	-	w117560 Suitengu Shrine -	Candidate without band	-	-
+ty	185	S	Yasukuni	靖国神社	w19907	-	w19907 Yasukuni Shrine Standard	Linked to draft	w19907	-
+ty	186	S	Yushukan	遊就館	w551310	-	w551310 Yushukan Museum Standard	Candidate with band	-	-
+ty	187	S	Chidorigafuchi National Cemetery	千鳥ヶ淵戦没者墓苑	t2235492	-	t2235492 Chidorigafuchi National Cemetery -	Candidate without band	-	-
+ty	188	S	Kitanomaru Park	北の丸公園	w115393	-	w115393 Kita-no-maru Park Wide	Candidate with band	-	-
+ty	189	S	Science Museum	科学技術館	w79977	-	w79977 Science and Technology Museum -	Candidate without band	-	-
+ty	190	S	National Diet Building	国会議事堂	t1373708	-	t1373708 国会議事堂 -	Candidate without band	-	-
+ty	191	S	Hie Shrine	日枝神社	w115159	-	w115159 Hie Shrine Standard	Linked to draft	w115159	-
+ty	192	S	Toyokawa Inari Tokyo Betsuin	豊川稲荷東京別院	d6575730	-	d6575730 Toyokawa Inari Betsuin Standard	Linked to draft	d6575730	-
+ty	193	S	Akasaka Hikawa Shrine	赤坂氷川神社	t561722	-	t561722 Akasaka Hikawa Shrine Standard	Candidate with band	-	-
+ty	194	S	State Guest House Akasaka	迎賓館赤坂離宮	w969	-	w969 State Guest House Akasaka Palace Standard	Linked to draft	w969	-
+ty	195	S	Tokyo Tower	東京タワー	w19903	-	w19903 Tokyo Tower Standard	Linked to draft	w19903	-
+ty	196	S	Zojoji	増上寺	w19902	-	w19902 Zojo-ji Standard	Linked to draft	w19902	-
+ty	197	S	Shiba Park	芝公園	w126890	-	w126890 Shiba Park Wide	Candidate with band	-	-
+ty	198	S	Atago Shrine	愛宕神社	t561640	-	t561640 Atago Shrine -	Candidate without band	-	-
+ty	199	S	Sengakuji	泉岳寺	w28277	-	w28277 Sengaku-ji Wide	Linked to draft	w28277	-
+ty	200	S	Happoen garden	八芳園	w967	-	w967 Happo-en Standard	Candidate with band	-	-
+ty	201	S	Tokyo Metropolitan Teien Art Museum	東京都庭園美術館	w80010	-	w80010 Tokyo Metropolitan Teien Art Museum Standard	Linked to draft	w80010	-
+ty	202	S	Institute for Nature Study	国立科学博物館附属自然教育園	w126984 t1879871	Verify aliases	w126984 Institute for Nature Study, National Museum of Nature and Science -	Candidate without band	-	-
+ty	203	S	Meguro Parasitological Museum	目黒寄生虫館	w117791	-	w117791 Meguro Parasitological Museum Standard	Linked to draft	w117791	-
+ty	204	S	Meguro Fudoson	目黒不動尊	w117790	-	w117790 Ryusen-ji Temple (Meguro Fudoson) Wide	Candidate with band	-	-
+ty	205	S	Tokyo Photographic Art Museum	東京都写真美術館	w83815	-	w83815 Tokyo Photographic Art Museum -	Candidate without band	-	-
+ty	206	S	Yebisu Brewery Tokyo	ヱビスブルワリートウキョウ	d3036209	-	d3036209 Yebisu Brewery Tokyo Standard	Linked to draft	d3036209	-
+ty	207	S	National Art Center	国立新美術館	w27200	-	w27200 The National Art Center, Tokyo Standard	Linked to draft	w27200	-
+ty	208	S	Tokyo City View	東京シティビュー|スカイデッキ	w963	-	w963 Roppongi Hills - Tokyo City View Standard	Linked to draft	w963	-
+ty	209	S	Mori Art Museum	森美術館	w79972	-	w79972 Mori Art Museum Wide	Linked to draft	w79972	Revise
+ty	210	S	Mori Arts Center Gallery	森アーツセンターギャラリー	w5836805	-	w5836805 Mori Arts Center Gallery -	Candidate without band	-	-
+ty	211	S	21 21 Design Sight	21_21 DESIGN SIGHT	w116939	-	w116939 21_21 Design Sight Standard	Linked to draft	w116939	-
+ty	212	S	Suntory Museum of Art	サントリー美術館	w126874	-	w126874 Suntory Museum of Art Wide	Linked to draft	w126874	-
+ty	213	S	Nezu Museum	根津美術館	w957	-	w957 Nezu Museum Standard	Linked to draft	w957	-
+ty	214	S	Okamoto Taro Memorial Museum	岡本太郎記念館	w126905	-	w126905 Taro Okamoto Memorial Museum Standard	Linked to draft	w126905	-
+ty	215	S	Ota Memorial Museum of Art	太田記念美術館	w31896	-	w31896 Ōta Memorial Museum of Art Agreement	Linked to draft	w31896	-
+ty	216	S	Togo Shrine	東郷神社	w117026	-	w117026 Togo Shrine Wide	Candidate with band	-	-
+ty	217	S	Meiji Jingu	明治神宮	w965	-	w965 Meiji Jingu Standard	Linked to draft	w965	-
+ty	218	S	Meiji Jingu Inner Garden	明治神宮御苑	w389110	-	w389110 Meiji Jingu Gyoen Standard	Candidate with band	-	-
+ty	219	S	Yoyogi Park	代々木公園	w31891	-	w31891 Yoyogi Park Standard	Linked to draft	w31891	Revise
+ty	220	S	Hachiko	忠犬ハチ公像	w36740	-	w36740 Hachiko Statue Wide	Candidate with band	-	-
+ty	221	S	Shibuya Sky	渋谷スカイ	w420891	-	w420891 Shibuya Sky Standard	Linked to draft	w420891	-
+ty	222	S	Watari Museum	ワタリウム美術館	w127244	-	w127244 Watarium Art Museum -	Candidate without band	-	-
+ty	223	S	Japan Olympic Museum	日本オリンピックミュージアム	w1128018	-	w1128018 Japan Olympic Museum -	Candidate without band	-	-
+ty	224	S	Shinjuku Gyoen	新宿御苑	w956	-	w956 Shinjuku Gyoen National Garden Standard	Linked to draft	w956	-
+ty	225	S	Shinjuku Central Park	新宿中央公園	w116976	-	w116976 Shinjuku Chūō Park -	Candidate without band	-	-
+ty	226	S	Tokyo Metropolitan Government observatories	東京都庁展望室|都庁南展望室|都庁北展望室	t12879871 w118621 w971	Both decks versus North versus public building	t12879871 Tokyo Metropolitan Government Building Observation Decks Standard | w118621 North Observation Deck, Tokyo Metropolitan Government Building No. 1 Standard | w971 Tokyo Metropolitan Government Building Standard	Linked to draft	t12879871	-
+ty	227	S	Godzilla Head	ゴジラヘッド	w2327496	-	w2327496 Godzilla Head Wide	Candidate with band	-	-
+ty	228	S	Hanazono Shrine	花園神社	w80033	-	w80033 Hanazono Shrine Wide	Candidate with band	-	-
+ty	229	S	SOMPO Museum of Art	SOMPO美術館	w116974	-	w116974 SOMPO Museum of Art Wide	Linked to draft	w116974	-
+ty	230	S	Samurai Museum	サムライミュージアム	-	Former Shinjuku operation	-	No candidate link	-	-
+ty	231	S	Fire Museum	消防博物館	w115395	-	w115395 Fire Museum Standard	Linked to draft	w115395	-
+ty	232	S	Tokyo Toy Museum	東京おもちゃ美術館	w115394	-	w115394 Tokyo Toy Museum -	Candidate without band	-	-
+ty	233	S	Yayoi Kusama Museum	草間彌生美術館	w7981064	-	w7981064 YAYOI KUSAMA Museum -	Candidate without band	-	-
+ty	234	S	Soseki Sanbo Memorial Museum	漱石山房記念館	w127252	-	w127252 Natsume Soseki Memorial Museum -	Candidate without band	-	-
+ty	235	S	Sunshine Aquarium	サンシャイン水族館	w117134	-	w117134 Sunshine Aquarium Wide	Candidate with band	-	-
+ty	236	S	Sunshine 60 Tenbou Park	サンシャイン60展望台てんぼうパーク	w117141	-	w117141 SUNSHINE 60 OBSERVATORY TENBOU-PARK Wide	Candidate with band	-	-
+ty	237	S	Ancient Orient Museum	古代オリエント博物館	w127488	-	w127488 Ancient Orient Museum -	Candidate without band	-	-
+ty	238	S	Tokiwaso Manga Museum	トキワ荘マンガミュージアム	w1790023	-	w1790023 Tokiwaso Manga Museum Standard	Linked to draft	w1790023	-
+ty	239	S	Gotokuji	豪徳寺	w115157	-	w115157 Gōtoku-ji Temple Standard	Linked to draft	w115157	-
+ty	240	S	Setagaya Art Museum	世田谷美術館	w117142	-	w117142 Setagaya Art Museum -	Candidate without band	-	-
+ty	241	S	Kinuta Park	砧公園	w117113	-	w117113 Kinuta Park Wide	Candidate with band	-	-
+ty	242	S	Hanegi Park	羽根木公園	w117129	-	w117129 Hanegi Park Wide	Candidate with band	-	-
+ty	243	S	Setagaya Hachimangu	世田谷八幡宮	w117146	-	w117146 Setagaya Hachiman-gu -	Candidate without band	-	-
+ty	244	S	Shoin Shrine	松陰神社	w117131 j1789964541	Check aliases	w117131 Shōin Shrine Wide | j1789964541 松陰神社 -	Candidate with band	-	Investigate
+ty	245	S	Tokyo Camii Mosque	東京ジャーミイ	w966	-	w966 Tokyo Camii & Diyanet Turkish Culture Center Standard	Linked to draft	w966	-
+ty	246	S	Japan Folk Crafts Museum	日本民藝館	w117780	-	w117780 Japan Folk Crafts Museum -	Candidate without band	-	-
+ty	247	S	Old Asakura House	旧朝倉家住宅	t6696761	-	t6696761 Old Asakura family House -	Candidate without band	-	-
+ty	248	S	Tokyo Garden Terrace Kioicho	東京ガーデンテラス紀尾井町	t10791486	-	t10791486 Tokyo Garden Terrace Kioicho Wide	Candidate with band	-	-
+ty	249	S	Togoshi Park	戸越公園	w117318	-	w117318 Togoshi Park -	Candidate without band	-	-
+ty	250	S	Shinagawa Aquarium	しながわ水族館	w117302	-	w117302 Shinagawa Aquarium Wide	Candidate with band	-	-
+ty	251	S	Maxell Aqua Park	マクセルアクアパーク品川	w387418	-	w387418 Maxell Aqua Park Shinagawa Wide	Candidate with band	-	-
+ty	252	S	Hara Museum	原美術館	-	Former Shinagawa operation	-	No candidate link	-	-
+ty	253	S	Ikegami Honmonji	池上本門寺	w798212	-	w798212 Ikegami Honmon-ji Temple Wide	Linked to draft	w798212	-
+ty	254	S	Haneda rooftop	羽田空港展望デッキ	t3747565 w551269 t3154165 w2186964	Distinguish three decks and T1 aliases	w551269 Haneda Airport Terminal 1 Observation Deck Wide | t3154165 Tokyo International Airport (Haneda) Terminal No2 Observation Deck - | w2186964 Haneda Airport Terminal 3 Observation Deck Agreement	Candidate with band	-	-
+ty	255	S	Haneda Edo Koji	江戸小路	w4717468	-	w4717468 Edo Kōji -	Candidate without band	-	-
+ty	256	S	Anamori Inari	穴守稲荷神社	w117260	-	w117260 Anamori Inari Shrine Wide	Candidate with band	-	-
+ty	257	S	Inokashira Park	井の頭恩賜公園	w31940	-	w31940 Inokashira Park Standard	Linked to draft	w31940	-
+ty	258	S	Inokashira Zoo	井の頭自然文化園	w186504	-	w186504 Inokashira Park Zoo -	Candidate without band	-	-
+ty	259	S	Ghibli Museum	三鷹の森ジブリ美術館	w31866	-	w31866 Ghibli Museum Standard	Linked to draft	w31866	-
+ty	260	S	Jindaiji Temple	深大寺	w6804	-	w6804 Jindaiji Temple Wide	Linked to draft	w6804	-
+ty	261	S	Jindai Botanical Garden	神代植物公園	w186478	-	w186478 Jindai Botanical Gardens Wide	Linked to draft	w186478	-
+ty	262	S	Edo Tokyo Open Air Architectural Museum	江戸東京たてもの園	w79531	-	w79531 Edo-Tokyo Open Air Architectural Museum Standard	Linked to draft	w79531	-
+ty	263	S	Koganei Park	小金井公園	w186488	-	w186488 Koganei Park Wide	Candidate with band	-	-
+ty	264	S	Showa Kinen Park	昭和記念公園	w186462	-	w186462 Showa Kinen Park Standard	Linked to draft	w186462	-
+ty	265	S	Okunitama Shrine	大國魂神社	j1771342925	-	j1771342925 大國魂神社 -	Candidate without band	-	-
+ty	266	S	Gundam Inagi	いなぎ発信基地ペアテラス	-	No unambiguous record found	-	No candidate link	-	-
+ty	267	S	Tama Zoological Park	多摩動物公園	w5247	-	w5247 Tama Zoological Park Standard	Linked to draft	w5247	-
+ty	268	S	Takahata Fudoson	高幡不動尊	w5248	-	w5248 Takahata Fudoson Wide	Linked to draft	w5248	-
+ty	269	S	Taro Okamoto Museum	川崎市岡本太郎美術館	-	Kawasaki	-	No candidate link	-	-
+ty	270	S	Doraemon Museum	藤子・F・不二雄ミュージアム	-	Kawasaki	-	No candidate link	-	-
+ty	271	S	Takao Yakuoin	高尾山薬王院	w118725	-	w118725 Takaosan Yakuōin Yūkiji Temple Standard	Linked to draft	w118725	-
+ty	272	S	Musashi Mitake Shrine	武蔵御嶽神社	w186583	-	w186583 Musashi Mitake Shrine Standard	Candidate with band	-	-
+ty	273	S	Nippara Limestone Cave	日原鍾乳洞	w186674	-	w186674 Nippara Limestone Caves Wide	Linked to draft	w186674	-
+ty	274	S	Lake Okutama	奥多摩湖	w186523	-	w186523 Lake Okutama -	Candidate without band	-	-
+ty	275	S	Hossawa Falls	払沢の滝	-	No unambiguous record found	-	No candidate link	-	-
+ty	276	F	Sukiyabashi Jiro Honten	すきやばし次郎本店	w83802	-	w83802 Sukiyabashi Jiro -	Candidate without band	-	-
+ty	277	F	Sukiyabashi Jiro Roppongi	すきやばし次郎六本木	w115328	-	w115328 Sukiyabashi Jiro Roppongi Hills Restaurant -	Candidate without band	-	-
+ty	278	F	Ginza Kyubey	銀座久兵衛	w161333	-	w161333 Ginza Kyūbey Ginza Honten Agreement	Linked to draft	w161333	-
+ty	279	F	Sushi Saito	鮨さいとう	w370813	-	w370813 Saito -	Candidate without band	-	-
+ty	280	F	Sushi Yoshitake	鮨よしたけ	w447403	-	w447403 Sushi Yoshitake -	Candidate without band	-	-
+ty	281	F	Sushi Sugita	日本橋蛎殻町すぎた	w381080	-	w381080 Nihonbashi Kakigaracho Sugita -	Candidate without band	-	-
+ty	282	F	Sushi Arai	鮨あらい	w381095	-	w381095 Sushi Arai -	Candidate without band	-	-
+ty	283	F	Sushi Dai Toyosu	寿司大	w36795	-	w36795 Sushi Dai Standard	Linked to draft	w36795	-
+ty	284	F	Daiwa Sushi Toyosu	大和寿司	w36794	-	w36794 Daiwa Sushi Wide	Candidate with band	-	-
+ty	285	F	Tsukiji Sushidai Honkan	築地すし大本館	w1071505	-	w1071505 Tsukiji Sushi Dai Honkan -	Candidate without band	-	-
+ty	286	F	Tsukiji Sushi Zanmai Honten	すしざんまい本店	w389231	-	w389231 Sushizanmai Main Store -	Candidate without band	-	-
+ty	287	F	Sushi no Midori Umegaoka	梅丘寿司の美登利総本店	w813499	-	w813499 Sushi no Midori Umegaoka -	Candidate without band	-	-
+ty	288	F	Mawashizushi Katsu	回し寿司活	w387529	Meguro	w387529 Mawashi Sushi Katsu Meguro -	Candidate without band	-	-
+ty	289	F	Nemuro Hanamaru KITTE	根室花まるKITTE	w376418	-	w376418 Kaitenzushi Nemuro Hanamaru KITTE Marunouchi -	Candidate without band	-	-
+ty	290	F	Uobei Shibuya	魚べい渋谷道玄坂	w115526	-	w115526 Uobei Shibuya Dogenzaka Store Wide	Linked to draft	w115526	-
+ty	291	F	Maguro Donburi Tsukiji Itadori	築地虎杖	t3872281	Annex only	t3872281 Tsukiji Itadori Bekkan -	Candidate without band	-	-
+ty	292	F	Tsukiji Kitsuneya	きつねや	-	No unambiguous record found	-	No candidate link	-	-
+ty	293	F	Tsukiji Yamacho	築地山長	-	No unambiguous record found	-	No candidate link	-	-
+ty	294	F	Tsukiji Saito Suisan	斉藤水産	-	No unambiguous record found	-	No candidate link	-	-
+ty	295	F	Tsukiji Marutake	築地丸武	w442700	-	w442700 Marutake -	Candidate without band	-	-
+ty	296	F	Sashimi Taishu Sakaba Uokin	魚金	w3050250	-	w3050250 uokin -	Candidate without band	-	-
+ty	297	F	Kanda Yabu Soba	かんだやぶそば	w840641	-	w840641 Kanda Yabu Soba -	Candidate without band	-	-
+ty	298	F	Kanda Matsuya	神田まつや	w401555	-	w401555 Kanda Matsuya Wide	Linked to draft	w401555	-
+ty	299	F	Azabu Nagasaka Sarashina Honten	永坂更科布屋太兵衛	w4861776	-	w4861776 Nagasaka Sarashina Nunoya Tahei Azabu -	Candidate without band	-	-
+ty	300	F	Sarashina Horii	総本家更科堀井	w115277	-	w115277 Sarashina Horii -	Candidate without band	-	-
+ty	301	F	Namiki Yabusoba	並木藪蕎麦	w381114	-	w381114 Namiki Yabusoba -	Candidate without band	-	-
+ty	302	F	Narutomi	銀座成富	w1251749	-	w1251749 Teuchi Soba Narutomi Ginzaten -	Candidate without band	-	-
+ty	303	F	Tsuta	蔦	w428689	-	w428689 Japanese Soba Noodles Tsuta -	Candidate without band	-	-
+ty	304	F	Nakiryu	創作麺工房鳴龍	w367687	-	w367687 Sosakumen Kobo Nakiryu Agreement	Linked to draft	w367687	-
+ty	305	F	Konjiki Hototogisu	金色不如帰	w370262	-	w370262 Soba House Konjiki Hototogisu Honten -	Candidate without band	-	-
+ty	306	F	Ginza Hachigo	銀座八五	w476748	-	w476748 Ginza Hachigou -	Candidate without band	-	-
+ty	307	F	Ginza Kagari	銀座篝	w121050	-	w121050 Ginza Kagari - Soba -	Candidate without band	-	-
+ty	308	F	Fuunji	風雲児	w115529	-	w115529 Fuunji Shinjuku Wide	Linked to draft	w115529	-
+ty	309	F	Afuri Ebisu	阿夫利恵比寿	w115575	-	w115575 AFURI Ebisu Wide	Linked to draft	w115575	-
+ty	310	F	Rokurinsha Tokyo Station	六厘舎東京駅	w115967	-	w115967 Rokurinsha Tokyo Ramen Street -	Candidate without band	-	-
+ty	311	F	Tsukemen Enji	つけ麺えん寺	w2669294	Nakano	w2669294 Enji -	Candidate without band	-	-
+ty	312	F	Taishoken Higashi Ikebukuro	東池袋大勝軒	w367807	-	w367807 Higashi-Ikebukuro Taishoken - Main Shop -	Candidate without band	-	-
+ty	313	F	Menya Musashi Shinjuku	麺屋武蔵新宿	w83893	-	w83893 Soushi Menya Musashi -	Candidate without band	-	-
+ty	314	F	Kikanbo Kanda	鬼金棒神田	w381111	-	w381111 Karashibi Miso Ramen Kikanbo Kanda Honten Wide	Linked to draft	w381111	-
+ty	315	F	Menya Itto	麺屋一燈	w379474	-	w379474 Menya Itto -	Candidate without band	-	-
+ty	316	F	Ramen Jiro Mita Honten	ラーメン二郎三田本店	w381012	-	w381012 Ramen Jiro Mita Honten -	Candidate without band	-	-
+ty	317	F	Ichiran Shibuya	一蘭渋谷	w83891	-	w83891 ICHIRAN Shibuya Wide	Candidate with band	-	-
+ty	318	F	Nagi Golden Gai	すごい煮干ラーメン凪	w120053	-	w120053 Sugoi Niboshi Ramen Nagi Shinjuku Goldengai Honkan Wide	Linked to draft	w120053	-
+ty	319	F	Soranoiro	ソラノイロ	w445112	-	w445112 Soranoiro - Nippon -	Candidate without band	-	-
+ty	320	F	Mutekiya	無敵家	w450562	-	w450562 Mutekiya -	Candidate without band	-	-
+ty	321	F	Ramen Hayashida	らぁ麺はやし田	w118971	-	w118971 Ramen Hayashida Shinjuku Shop Wide	Candidate with band	-	-
+ty	322	F	Mensho Tokyo	麺庄	-	Shibuya branch differs	-	No candidate link	-	-
+ty	323	F	TsuruTonTan Roppongi	つるとんたん六本木	t1688541	-	t1688541 Tsurutontan Roppongi -	Candidate without band	-	-
+ty	324	F	Udon Shin	うどん慎	w115976	-	w115976 Udon Shin -	Candidate without band	-	-
+ty	325	F	Udon Maruka	うどん丸香	w381037	-	w381037 Udon Maruka Wide	Linked to draft	w381037	-
+ty	326	F	Godaime Hanayama Udon	五代目花山うどん	w450470	-	w450470 Godaime Hanayama Udon Ginza -	Candidate without band	-	-
+ty	327	F	Tonkatsu Maisen Aoyama	とんかつまい泉青山本店	w1667987	-	w1667987 Tonkatsu Maisen Aoyama Wide	Linked to draft	w1667987	-
+ty	328	F	Tonkatsu Tonki	とんき目黒	w387417 t1677865	Same address	w387417 Tonki - | t1677865 Tonki Meguro Honten -	Candidate without band	-	-
+ty	329	F	Narikura	成蔵	w1072757	-	w1072757 Tonkatsu Narikura -	Candidate without band	-	-
+ty	330	F	Marugo	丸五	w401521	-	w401521 Tonkatsu Marugo Standard	Linked to draft	w401521	Drop
+ty	331	F	Ponta Honke	ぽん多本家	w476759	-	w476759 Ponta Honke -	Candidate without band	-	-
+ty	332	F	Tonkatsu Aoki Kamata	とんかつ檍蒲田	-	Other branches only	-	No candidate link	-	-
+ty	333	F	Tonkatsu Tonkatsuya Yutaka	とんかつゆたか	-	No unambiguous record found	-	No candidate link	-	-
+ty	334	F	Tonkatsu Hasegawa Ryogoku	とんかつはせ川	w399963	-	w399963 Tonkatsu Hasegawa Standard	Candidate with band	-	-
+ty	335	F	Gyukatsu Motomura Shibuya	牛かつもと村渋谷	w115966	-	w115966 Gyukatsu Motomura Shibuya Branch Standard	Linked to draft	w115966	-
+ty	336	F	Asakusa Gyukatsu	浅草牛かつ	d13836045	-	d13836045 Asakusa Gyukatsu Standard	Candidate with band	-	-
+ty	337	F	Tendon Kaneko Hannosuke	金子半之助日本橋	w425048	-	w425048 Tendon Kaneko Hannosuke Nihonbashi -	Candidate without band	-	-
+ty	338	F	Tempura Kondo	てんぷら近藤	w368565	-	w368565 Tempura Kondo Agreement	Linked to draft	w368565	-
+ty	339	F	Tempura Fukamachi	てんぷら深町	w120393	-	w120393 Tempura Fukamachi -	Candidate without band	-	-
+ty	340	F	Tempura Mikawa Zezankyo	みかわ是山居	w399445	-	w399445 Mikawa Zezankyo -	Candidate without band	-	-
+ty	341	F	Tsunahachi Shinjuku	天ぷら新宿つな八	w3543626	Tsunohazuan distinct	w3543626 Tempura Shinjuku Tsunahachi Tsunohazuan -	Candidate without band	-	-
+ty	342	F	Daikokuya Tempura	大黒家天麩羅	w401164	-	w401164 Daikokuya Tempura -	Candidate without band	-	-
+ty	343	F	Tempura Akimitsu Asakusa	天麩羅秋光	-	No unambiguous record found	-	No candidate link	-	-
+ty	344	F	Dozeu Iidaya	どぜう飯田屋	w545144	-	w545144 Iidaya -	Candidate without band	-	-
+ty	345	F	Komagata Dozeu	駒形どぜう	w1183472	-	w1183472 Komakata Dojo Wide	Linked to draft	w1183472	-
+ty	346	F	Nodaiwa Azabu	野田岩麻布飯倉	t1662837	-	t1662837 Nodaiwa Azabu Iikura Honten -	Candidate without band	-	-
+ty	347	F	Obana unagi	うなぎ尾花	w367688	-	w367688 Unagi Obana -	Candidate without band	-	-
+ty	348	F	Unagi Irokawa	うなぎ色川	w4941408	-	w4941408 Irokawa Unagi Kaminari-mon -	Candidate without band	-	-
+ty	349	F	Kawachiya Shibamata	川千家	w2466273	-	w2466273 Kawachiya -	Candidate without band	-	-
+ty	350	F	Izuei	伊豆榮	w911840 t1678608	Same address	w911840 Izuei Main Branch - | t1678608 Izuei Honten -	Candidate without band	-	-
+ty	351	F	Ningyocho Imahan	人形町今半本店	w119193	-	w119193 Ningyocho Imahan Standard	Candidate with band	-	-
+ty	352	F	Asakusa Imahan	浅草今半	w401038	-	w401038 Asakusa Imahan Standard	Linked to draft	w401038	-
+ty	353	F	Imahan Honten	今半本店	-	Separate Asakusa chain	-	No candidate link	-	-
+ty	354	F	Sukiyaki Chinya	ちんや	-	No unambiguous record found	-	No candidate link	-	-
+ty	355	F	Yoshihashi Akasaka	よしはし	-	No unambiguous record found	-	No candidate link	-	-
+ty	356	F	Seryna Roppongi	瀬里奈本店	t6513261	-	t6513261 Seryna -	Candidate without band	-	-
+ty	357	F	Ginza Ukai Tei	銀座うかい亭	w376422	-	w376422 Ginza Ukai-Tei Standard	Candidate with band	-	-
+ty	358	F	Tokyo Shiba Tofuya Ukai	東京芝とうふ屋うかい	t1676624	-	t1676624 Tokyo Shiba Tofuya Ukai -	Candidate without band	-	-
+ty	359	F	Yoroniku	よろにく	w367677	-	w367677 Yoroniku -	Candidate without band	-	-
+ty	360	F	Yakiniku Jumbo Hanare	焼肉ジャンボはなれ	w469428	-	w469428 Jambo Hanare -	Candidate without band	-	-
+ty	361	F	Sumibi Yakiniku Nakahara	炭火焼肉なかはら	w370264	-	w370264 Sumibi Yakiniku Nakahara -	Candidate without band	-	-
+ty	362	F	Yakiniku Jumbo Shirokane	焼肉ジャンボ白金	w381283	-	w381283 Yakiniku Jumbo Shirokane -	Candidate without band	-	-
+ty	363	F	Ushigoro S	うしごろS	w861120	Ginza	w861120 USHIGORO S. GINZA -	Candidate without band	-	-
+ty	364	F	Jojoen Yugentei	叙々苑游玄亭	-	No unambiguous record found	-	No candidate link	-	-
+ty	365	F	Narisawa	ナリサワ	w79673	-	w79673 Narisawa Agreement	Linked to draft	w79673	-
+ty	366	F	Den	傳	w115970	-	w115970 Den -	Candidate without band	-	-
+ty	367	F	Ryugin	日本料理龍吟	w79680	-	w79680 Nihonryori RyuGin -	Candidate without band	-	-
+ty	368	F	Kagurazaka Ishikawa	神楽坂石かわ	w378493	-	w378493 Kagurazaka Ishikawa -	Candidate without band	-	-
+ty	369	F	Kohaku	虎白	w419671	-	w419671 Kohaku -	Candidate without band	-	-
+ty	370	F	Kanda	かんだ	-	No unambiguous record found	-	No candidate link	-	-
+ty	371	F	L'Effervescence	レフェルヴェソンス	w381099	-	w381099 L’Effervescence Standard	Linked to draft	w381099	-
+ty	372	F	Quintessence	カンテサンス	w381096	-	w381096 Quintessence Standard	Linked to draft	w381096	-
+ty	373	F	Joel Robuchon Ebisu	ガストロノミージョエル・ロブション	w389147	-	w389147 Gastronomy “Joël Robuchon” Standard	Linked to draft	w389147	-
+ty	374	F	Sezanne	セザン	w1911786	-	w1911786 SÉZANNE -	Candidate without band	-	-
+ty	375	F	Florilege	フロリレージュ	w399412	-	w399412 Florilège -	Candidate without band	-	-
+ty	376	F	Pizza Studio Tamaki	ピッツァスタジオタマキ	w430192 w470679	Higashi Azabu versus Roppongi	w430192 PST Higashi Azabu - | w470679 PST roppongi -	Candidate without band	-	-
+ty	377	F	Savoy Azabu	サヴォイ麻布十番	w367722	-	w367722 SAVOY Azabujuban -	Candidate without band	-	-
+ty	378	F	Seirinkan	聖林館	w115443	-	w115443 Seirinkan -	Candidate without band	-	-
+ty	379	F	Taimeiken Nihonbashi	たいめいけん	w1097728 t1224086	Check move	w1097728 Taimeiken - | t1224086 Taimeiken -	Candidate without band	-	-
+ty	380	F	Rengatei	煉瓦亭	w456512	Ginza	w456512 Renga-Tei -	Candidate without band	-	-
+ty	381	F	Shiseido Parlour Ginza	資生堂パーラー銀座	w433196	-	w433196 Shiseido Parlour -	Candidate without band	-	-
+ty	382	F	Ginza Lion Beer Hall	ビヤホールライオン銀座七丁目	w2033381	-	w2033381 Ginza Lion Beer Hall (Ginza 7-chome) Standard	Linked to draft	w2033381	-
+ty	383	F	Kamiya Bar	神谷バー	w1072151	-	w1072151 Kamiya Bar -	Candidate without band	-	-
+ty	384	F	Asahi Sky Room	アサヒスカイルーム	w422166	-	w422166 Asahi Sky Room Standard	Candidate with band	-	-
+ty	385	F	Yebisu Beer Museum	ヱビスビール記念館	d3036209	Compare former museum and present brewery	d3036209 Yebisu Brewery Tokyo Standard	Linked to draft	d3036209	-
+ty	386	F	Gonpachi Nishi Azabu	権八西麻布	w115408	-	w115408 Gonpachi Nishi-Azabu -	Candidate without band	-	-
+ty	387	F	Torishiki	鳥しき	w381053	-	w381053 Torishiki -	Candidate without band	-	-
+ty	388	F	Bird Land Ginza	バードランド銀座	w115278	-	w115278 Yakitori BIRD LAND Ginza -	Candidate without band	-	-
+ty	389	F	Toriki	とり喜	w387414	-	w387414 Toriki -	Candidate without band	-	-
+ty	390	F	Isehiro Kyobashi	伊勢廣京橋	w380186	-	w380186 Isehiro -	Candidate without band	-	-
+ty	391	F	Toriyoshi Nakameguro	鳥よし中目黒	-	No unambiguous record found	-	No candidate link	-	-
+ty	392	F	Shinjuku Tori-en	鳥園	-	No unambiguous record found	-	No candidate link	-	-
+ty	393	F	Omoide Yokocho Kappa	かっぱ	-	No unambiguous record found	-	No candidate link	-	-
+ty	394	F	Kishidaya Tsukishima	岸田屋	w381046	-	w381046 Kishidaya -	Candidate without band	-	-
+ty	395	F	Daikaya Shimokitazawa	大吉	-	No unambiguous record found	-	No candidate link	-	-
+ty	396	F	Shibuya Isari or Uoshin	魚真	w3455382	-	w3455382 Uoshin Shibuya -	Candidate without band	-	-
+ty	397	F	Ushitaro	牛太郎	-	No unambiguous record found	-	No candidate link	-	-
+ty	398	F	Niku no Oyama Ueno	肉の大山	w470477	-	w470477 Niku no Ohyama -	Candidate without band	-	-
+ty	399	F	Horumon Aoki Kameido	ホルモン青木亀戸	-	No unambiguous record found	-	No candidate link	-	-
+ty	400	F	Kameido Gyoza	亀戸餃子	w474994 t1688775	Verify differing street number	w474994 Kameido Gyoza Main Store - | t1688775 Kameido Gyoza Honten -	Candidate without band	-	-
+ty	401	F	Harajuku Gyozaro	原宿餃子樓	w36499	-	w36499 Harajuku Gyozarou -	Candidate without band	-	-
+ty	402	F	Minmin Akasaka	赤坂珉珉	w370231	-	w370231 Min Min -	Candidate without band	-	-
+ty	403	F	Tsukishima Monja Kura	もんじゃ蔵	-	No unambiguous record found	-	No candidate link	-	-
+ty	404	F	Tsukishima Iroha	もんじゃいろは	-	No unambiguous record found	-	No candidate link	-	-
+ty	405	F	Monja Moheji	もへじ	w4999875 d21691224	Distinguish main and flagship	w4999875 Tsukishima Monja Moheji Honten Standard | d21691224 Tsukishima Monja Moheji Flagship Standard	Linked to draft	w4999875	-
+ty	406	F	Tsukishima Kondo	近どう	-	No unambiguous record found	-	No candidate link	-	-
+ty	407	F	Sometaro okonomiyaki	染太郎	w115982	-	w115982 Sometarō Agreement	Linked to draft	w115982	-
+ty	408	F	Chanko Tomoegata	ちゃんこ巴潟	t1678317	-	t1678317 Chanko Tomoegata -	Candidate without band	-	-
+ty	409	F	Chanko Kirishima	ちゃんこ霧島	w1072592	-	w1072592 Chanko Kirishima -	Candidate without band	-	-
+ty	410	F	Chanko Kawasaki	ちゃんこ川崎	-	No unambiguous record found	-	No candidate link	-	-
+ty	411	F	Fukagawa Meshi Fukagawajuku	深川宿	-	No unambiguous record found	-	No candidate link	-	-
+ty	412	F	Fukagawa Kamasho	深川釜匠	w3052281	-	w3052281 Fukagawa Kamasho -	Candidate without band	-	-
+ty	413	F	Jinbocho Bondy	欧風カレーボンディ	d3317200	-	d3317200 Curry Bondy Wide	Linked to draft	d3317200	-
+ty	414	F	Kyoeido	共栄堂	-	No unambiguous record found	-	No candidate link	-	-
+ty	415	F	Sapporo Soup Curry Samurai	路地裏カリィ侍	w83256	-	w83256 Rojiura Curry SAMURAI. Shimokitazawa -	Candidate without band	-	-
+ty	416	F	Rojiura Curry Shimo	マジックスパイス	w120276	Magic Spice	w120276 Magic Spice -	Candidate without band	-	-
+ty	417	F	Onigiri Bongo	おにぎりぼんご	w381048	-	w381048 Onigiri Bongo -	Candidate without band	-	-
+ty	418	F	Asakusa Onigiri Yadoroku	おにぎり浅草宿六	w487135	-	w487135 Yadoroku Onigiri Asakusa -	Candidate without band	-	-
+ty	419	F	Kichijoji Satou Menchi Katsu	吉祥寺さとう	w476173	-	w476173 Satou Kichijoji -	Candidate without band	-	-
+ty	420	F	Yamamotoyama Fujie Sabo	山本山ふじヱ茶房	w1322925	-	w1322925 Yamamotoyama Fujie Sabō -	Candidate without band	-	-
+ty	421	F	Sakurai tea experience	櫻井焙茶研究所	w381635	-	w381635 Sakurai Japanese Tea Experience -	Candidate without band	-	-
+ty	422	F	Higashiya Ginza	ヒガシヤギンザ	w369992	-	w369992 HIGASHIYA GINZA -	Candidate without band	-	-
+ty	423	F	Kosoan	古桑庵	w1914800	-	w1914800 Kosoan -	Candidate without band	-	-
+ty	424	F	Toraya Akasaka	とらや赤坂	w573670	-	w573670 TORAYA Akasaka Main Store Standard	Linked to draft	w573670	-
+ty	425	F	Kanda Takemura	竹むら	d15747771	-	d15747771 Takemura Standard	Linked to draft	d15747771	Revise
+ty	426	F	Usagiya Ueno	うさぎや上野	w839450	-	w839450 Usagiya Wide	Linked to draft	w839450	-
+ty	427	F	Asakusa Kameju	亀十	-	No unambiguous record found	-	No candidate link	-	-
+ty	428	F	Asakusa Umemura	梅むら	-	No unambiguous record found	-	No candidate link	-	-
+ty	429	F	Asakusa Naniwaya	浅草浪花家	w369187	-	w369187 Asakusa Naniwaya -	Candidate without band	-	-
+ty	430	F	Azabujuban Naniwaya	浪花家総本店	w381073	-	w381073 Naniwaya Sōhonten Azabu Juban -	Candidate without band	-	-
+ty	431	F	Taiyaki Wakaba	たいやきわかば	w379801	-	w379801 Taiyaki Wakaba Wide	Linked to draft	w379801	-
+ty	432	F	Ningyocho Yanagiya	柳屋	-	No unambiguous record found	-	No candidate link	-	-
+ty	433	F	Asakusa Suzukien	壽々喜園	w381236	-	w381236 Suzukien Asakusa matcha gelato Wide	Linked to draft	w381236	-
+ty	434	F	Asakusa Kagetsudo	浅草花月堂	w381254	-	w381254 Kagetsudō Melon Bread Wide	Linked to draft	w381254	-
+ty	435	F	Ginza Akebono	銀座あけぼの	w450598	-	w450598 Ginza Akebono -	Candidate without band	-	-
+ty	436	F	Ginza Kimuraya	銀座木村家	w1071529	-	w1071529 Kimura-ya Main Store, Ginza -	Candidate without band	-	-
+ty	437	F	Ginza Wako Tea Salon	和光ティーサロン	w2635061	-	w2635061 WAKO Ginza Annex Tea Salon -	Candidate without band	-	-
+ty	438	F	Ginza West	銀座ウエスト	w3050279 t1669465	Same address	w3050279 Confectionery Ginza West - | t1669465 Ginza West Ginza Honten -	Candidate without band	-	-
+ty	439	F	Ginza Sembikiya	銀座千疋屋	-	No unambiguous record found	-	No candidate link	-	-
+ty	440	F	Sembikiya Nihonbashi	千疋屋総本店	w381060	-	w381060 Sembikiya Fruit Parlor -	Candidate without band	-	-
+ty	441	F	Takano Fruit Parlour	タカノフルーツパーラー	w419734	-	w419734 Shinjuku Takano Fruits Parlor -	Candidate without band	-	-
+ty	442	F	Shirohige cream puff	白髭のシュークリーム工房	w115146	-	w115146 Shiro-Hige’s Cream Puff Factory Agreement	Linked to draft	w115146	-
+ty	443	F	Hidemi Sugino	イデミスギノ	-	Former operation	-	No candidate link	-	-
+ty	444	F	Minimal chocolate	ミニマル	w387486	-	w387486 Minimal Tomigaya -	Candidate without band	-	-
+ty	445	F	Ameshin Asakusa	浅草飴細工アメシン	w420018	Hanakawado	w420018 Amezaiku Ameshin (Hanakawado Studio) -	Candidate without band	-	-
+ty	446	F	Himitsudo	ひみつ堂	w587583	-	w587583 Himitsudō -	Candidate without band	-	-
+ty	447	F	Shimokita Chaen Oyama	しもきた茶苑大山	w4152147	-	w4152147 Shimokita Chaen Ōyama -	Candidate without band	-	-
+ty	448	F	Chatei Hatou	茶亭羽當	w419060	-	w419060 Chatei Hatou -	Candidate without band	-	-
+ty	449	F	Cafe de l'Ambre	カフェ・ド・ランブル	w34267	-	w34267 Café de L'ambre -	Candidate without band	-	-
+ty	450	F	Cafe Bach	カフェ・バッハ	w1323647	-	w1323647 Cafe Bach -	Candidate without band	-	-
+ty	451	F	Kanda Sabouru	さぼうる	-	No unambiguous record found	-	No candidate link	-	-
+ty	452	F	Meikyoku Kissa Lion	名曲喫茶ライオン	-	No unambiguous record found	-	No candidate link	-	-
+ty	453	F	Glitch Coffee Jimbocho	グリッチコーヒー	w387523	-	w387523 GLITCH COFFEE & ROASTERS -	Candidate without band	-	-
+ty	454	F	Fuglen Tokyo	フグレントウキョウ	w376399	-	w376399 Fuglen Tokyo Wide	Linked to draft	w376399	-
+ty	455	F	Koffee Mameya	コーヒーマメヤ	w119661	-	w119661 KOFFEE MAMEYA Standard	Linked to draft	w119661	-
+ty	456	F	Koffee Mameya Kakeru	コーヒーマメヤカケル	w1072266	-	w1072266 KOFFEE MAMEYA Kakeru -	Candidate without band	-	-
+ty	457	F	Onibus Nakameguro	オニバスコーヒー	w27207	-	w27207 Onibus Coffee -	Candidate without band	-	-
+ty	458	F	Starbucks Reserve Roastery	スターバックスリザーブロースタリー東京	w469847	-	w469847 Starbucks Reserve® Roastery Tokyo Standard	Linked to draft	w469847	-
+ty	459	F	Blue Bottle Kiyosumi	ブルーボトルコーヒー清澄白河	w841707	-	w841707 Blue Bottle Coffee - Kiyosumi-Shirakawa Flagship Cafe -	Candidate without band	-	-
+ty	460	F	Cafe Reissue	リシュー	w395661	-	w395661 CAFE REISSUE Standard	Linked to draft	w395661	-
+ty	461	F	Bar Benfiddich	バーベンフィディック	w119638	-	w119638 Bar Benfiddich Agreement	Linked to draft	w119638	-
+ty	462	F	The SG Club	エスジークラブ	w433098	-	w433098 The SG Club Standard	Linked to draft	w433098	-
+ty	463	F	Bar High Five	バーハイファイブ	w115280	-	w115280 High Five -	Candidate without band	-	-
+ty	464	F	Bar Trench	バートレンチ	w367744	-	w367744 Trench Standard	Linked to draft	w367744	-
+ty	465	F	Star Bar Ginza	スタアバーギンザ	w468015	-	w468015 Star Bar Ginza -	Candidate without band	-	-
+ty	466	F	Gen Yamamoto	ゲンヤマモト	w27199	-	w27199 Gen Yamamoto -	Candidate without band	-	-
+ty	467	F	Mixology Salon	ミクソロジーサロン	w381087	-	w381087 MIXOLOGY SALON -	Candidate without band	-	-
+ty	468	F	Bar Lupin	銀座ルパン	w1002669	-	w1002669 Bar Lupin -	Candidate without band	-	-
+ty	469	F	New York Bar Park Hyatt	ニューヨークバー	w381639	-	w381639 New York Bar -	Candidate without band	-	-
+ty	470	F	Zoetrope whisky bar	ゾートロープ	w387220	-	w387220 shot bar ZOETROPE -	Candidate without band	-	-
+ty	471	F	Golden Gai Albatross	アルバトロス	w745095	-	w745095 Albatross G -	Candidate without band	-	-
+ty	472	F	Shinjuku Eagle Tokyo	イーグル東京	w433743	-	w433743 EAGLE Tokyo -	Candidate without band	-	-
+ty	473	F	Pokemon Cafe	ポケモンカフェ	w379583	-	w379583 Pokémon Cafe TOKYO -	Candidate without band	-	-
+ty	474	F	Kirby Cafe	カービィカフェ	w381298	-	w381298 Kirby Café -	Candidate without band	-	-
+ty	475	F	Dawn Avatar Robot Cafe	分身ロボットカフェ	d13681775	-	d13681775 DAWN | Avatar Robot Cafe ver.β Standard	Linked to draft	d13681775	-
+ty	476	R	Itoya Ginza	銀座伊東屋	w36511	-	w36511 Ginza Itoya Standard	Linked to draft	w36511	-
+ty	477	R	Kakimori	カキモリ	w393953	-	w393953 kakimori Standard	Linked to draft	w393953	-
+ty	478	R	Traveler's Factory Nakameguro	トラベラーズファクトリー中目黒	w1072070	-	w1072070 Traveler's Factory Nakameguro Standard	Linked to draft	w1072070	-
+ty	479	R	Gekkoso	月光荘	-	No unambiguous record found	-	No candidate link	-	-
+ty	480	R	Haibara Nihonbashi	榛原	w2431885	-	w2431885 Haibara -	Candidate without band	-	-
+ty	481	R	Ozu Washi	小津和紙	-	No unambiguous record found	-	No candidate link	-	-
+ty	482	R	Kyukyodo Ginza	銀座鳩居堂	-	No unambiguous record found	-	No candidate link	-	-
+ty	483	R	Sekaido Shinjuku Honten	世界堂新宿本店	w459307	-	w459307 Sekaido Shinjuku Standard	Linked to draft	w459307	-
+ty	484	R	Bingoya	備後屋	-	No unambiguous record found	-	No candidate link	-	-
+ty	485	R	Tokyo Hands Shinjuku	ハンズ新宿	w370272	-	w370272 HANDS Shinjuku Store Wide	Linked to draft	w370272	Revise
+ty	486	R	Hands Shibuya	ハンズ渋谷	-	No unambiguous record found	-	No candidate link	-	-
+ty	487	R	Loft Shibuya	渋谷ロフト	w370278	-	w370278 Loft Standard	Candidate with band	-	-
+ty	488	R	Loft Ginza	銀座ロフト	w370276	-	w370276 Ginza Loft -	Candidate without band	-	-
+ty	489	R	Muji Ginza	無印良品銀座	w380650	-	w380650 MUJI Ginza Standard	Linked to draft	w380650	-
+ty	490	R	Uniqlo Ginza	ユニクロ銀座店	w370237	-	w370237 Uniqlo Ginza Flagship Store Wide	Linked to draft	w370237	-
+ty	491	R	Uniqlo Tokyo	ユニクロトーキョー	w544462	-	w544462 Uniqlo Tokyo Wide	Candidate with band	-	-
+ty	492	R	GU Ginza	ジーユー銀座	-	No unambiguous record found	-	No candidate link	-	-
+ty	493	R	Isetan Shinjuku	伊勢丹新宿店	w79525	-	w79525 Isetan Shinjuku Wide	Linked to draft	w79525	-
+ty	494	R	Takashimaya Nihonbashi	日本橋高島屋	w79428	-	w79428 Nihombashi Takashimaya Shopping Center -	Candidate without band	-	-
+ty	495	R	Mitsukoshi Nihonbashi	日本橋三越本店	w4043928	-	w4043928 Tonkatsu Aoki Ginza 8-chome branch -	Candidate without band	-	-
+ty	496	R	Mitsukoshi Ginza	銀座三越	w79994	-	w79994 Mitsukoshi Ginza -	Candidate without band	-	Merge
+ty	497	R	Ginza Wako	銀座和光	w79988 t1987344	Check aliases	w79988 Ginza Wako Standard	Candidate with band	-	Merge
+ty	498	R	Ginza Six	ギンザシックス	w79992	-	w79992 GINZA SIX -	Candidate without band	-	-
+ty	499	R	Ginza Tsutaya	銀座蔦屋書店	-	No unambiguous record found	-	No candidate link	-	-
+ty	500	R	Tokyu Plaza Omotesando Harajuku	東急プラザ表参道原宿|オモカド	w115164	-	w115164 Tokyu Plaza Omotesando"OMOKADO" -	Candidate without band	-	-
+ty	501	R	Omotesando Hills	表参道ヒルズ	w126929	-	w126929 Omotesando Hills -	Candidate without band	-	-
+ty	502	R	Laforet Harajuku	ラフォーレ原宿	w79656	-	w79656 Laforet Harajuku -	Candidate without band	-	-
+ty	503	R	Tokyu Plaza Ginza	東急プラザ銀座	-	No unambiguous record found	-	No candidate link	-	-
+ty	504	R	Shibuya 109	渋谷109	w79517	-	w79517 Shibuya 109 -	Candidate without band	-	-
+ty	505	R	Shibuya Parco	渋谷パルコ	w127074	-	w127074 Shibuya Parco Standard	Linked to draft	w127074	-
+ty	506	R	Shibuya Hikarie	渋谷ヒカリエ	w79671	-	w79671 Shibuya Hikarie -	Candidate without band	-	-
+ty	507	R	Shibuya Scramble Square	渋谷スクランブルスクエア	w462823	-	w462823 Shibuya Scramble Square Wide	Candidate with band	-	-
+ty	508	R	Shibuya Fukuras	渋谷フクラス	w854573	-	w854573 Shibuya FUKURAS -	Candidate without band	-	-
+ty	509	R	Daikanyama T-Site	代官山蔦屋書店	w27208 w79464	Campus versus bookstore	w27208 DAIKANYAMA T-SITE Standard | w79464 Tsutaya Books Daikanyama Standard	Linked to draft	w79464	-
+ty	510	R	Books Kinokuniya Tokyo	紀伊國屋書店新宿本店	w861124 w841179	Main store versus separate foreign language store	w861124 Books Kinokuniya Shinjuku Main Store Wide | w841179 Books Kinokuniya Tokyo Standard	Linked to draft	w861124	-
+ty	511	R	Maruzen Marunouchi	丸善丸の内本店	d4435295	-	d4435295 MARUZEN Marunouchi Standard	Candidate with band	-	-
+ty	512	R	Junkudo Ikebukuro	ジュンク堂書店池袋本店	-	No unambiguous record found	-	No candidate link	-	-
+ty	513	R	Tsutaya Shibuya	渋谷ツタヤ	w83894	-	w83894 SHIBUYA TSUTAYA -	Candidate without band	-	-
+ty	514	R	Tsutaya Books Roppongi	六本木蔦屋書店	w2222634	-	w2222634 Roppongi Tsutaya Books -	Candidate without band	-	-
+ty	515	R	Kitte Marunouchi	キッテ丸の内	w126887	-	w126887 KITTE Marunouchi -	Candidate without band	-	-
+ty	516	R	Nihonbashi Coredo Muromachi	コレド室町	w126928 w551330 w127127 w4574716	Four buildings	w126928 COREDO Muromachi 1 - | w551330 COREDO Muromachi 2 - | w127127 COREDO Muromachi 3 - | w4574716 COREDO Muromachi Terrace -	Candidate without band	-	-
+ty	517	R	Asakusa Ekimise	浅草エキミセ	w127024	-	w127024 EKIMISE Asakusa -	Candidate without band	-	-
+ty	518	R	Tokyo Solamachi	東京ソラマチ	w79466	-	w79466 Tokyo Solamachi Wide	Candidate with band	-	-
+ty	519	R	DiverCity Tokyo	ダイバーシティ東京プラザ	w80022	-	w80022 DiverCity Tokyo Plaza Wide	Candidate with band	-	-
+ty	520	R	Aqua City Odaiba	アクアシティお台場	w4970241	-	w4970241 AQUA CiTY Odaiba -	Candidate without band	-	-
+ty	521	R	Venus Fort	ヴィーナスフォート	-	Closed location	-	No candidate link	-	-
+ty	522	R	Odaiba Daiba Itchome	台場一丁目商店街	w28275	Complex only	w28275 DECKS Tokyo Beach -	Candidate without band	-	-
+ty	523	R	Sunshine City	サンシャインシティ	t9856636	-	t9856636 サンシャインシティ -	Candidate without band	-	-
+ty	524	R	Nakano Mandarake	まんだらけ中野店	d9952221 w8559723 w7472238 w777002	Verify individual galleries	d9952221 Mandarake Nakano Standard | w8559723 Mandarake - | w7472238 Mandarake LIVE Kan - | w777002 Mandarake Cos-Play-kan -	Linked to draft	d9952221	-
+ty	525	R	Mandarake Complex Akihabara	まんだらけコンプレックス	w79669	-	w79669 Mandarake Complex Wide	Candidate with band	-	-
+ty	526	R	Mandarake Shibuya	まんだらけ渋谷店	w480070	-	w480070 Mandarake Shibuya Standard	Candidate with band	-	-
+ty	527	R	Animate Ikebukuro	アニメイト池袋本店	w409778	-	w409778 animate Ikebukuro Flagship Store Wide	Linked to draft	w409778	-
+ty	528	R	Animate Akihabara	アニメイト秋葉原	w428635	-	w428635 Animate Akihabara Wide	Candidate with band	-	-
+ty	529	R	Akihabara Radio Kaikan	秋葉原ラジオ会館	w115247	-	w115247 Akihabara Radio Kaikan Standard	Linked to draft	w115247	-
+ty	530	R	Super Potato Akihabara	スーパーポテト秋葉原	d5738280	-	d5738280 Super Potato Standard	Linked to draft	d5738280	-
+ty	531	R	Retro Game Camp	レトロげーむキャンプ	-	No unambiguous record found	-	No candidate link	-	-
+ty	532	R	Surugaya Akihabara	駿河屋秋葉原	-	No unambiguous record found	-	No candidate link	-	-
+ty	533	R	Akihabara Kotobukiya	コトブキヤ秋葉原	d9675779	-	d9675779 Kotobukiya Standard	Candidate with band	-	-
+ty	534	R	AmiAmi Akihabara	あみあみ秋葉原	d5723970	Figure Tower	d5723970 amiami Akihabara Figure Tower Standard	Candidate with band	-	-
+ty	535	R	Gachapon Kaikan	秋葉原ガチャポン会館	-	No unambiguous record found	-	No candidate link	-	-
+ty	536	R	Gashapon Department Store Ikebukuro	ガシャポンのデパート池袋総本店	-	No unambiguous record found	-	No candidate link	-	-
+ty	537	R	Gashapon Bandai Official Shop	ガシャポンバンダイオフィシャルショップ	-	No unambiguous record found	-	No candidate link	-	-
+ty	538	R	Tamiya Plamodel Factory	タミヤプラモデルファクトリー新橋	-	No unambiguous record found	-	No candidate link	-	-
+ty	539	R	Gundam Base Tokyo	ガンダムベース東京	w432812	-	w432812 The Gundam Base Tokyo Standard	Linked to draft	w432812	-
+ty	540	R	Yamashiroya Ueno	ヤマシロヤ	w115151	-	w115151 Yamashiroya Ueno Standard	Candidate with band	-	-
+ty	541	R	Hakuhinkan Toy Park	博品館トイパーク	w4864834	-	w4864834 HAKUHINKAN TOY PARK Wide	Linked to draft	w4864834	-
+ty	542	R	Kiddy Land Harajuku	キデイランド原宿	w83787	-	w83787 Kiddy Land Standard	Linked to draft	w83787	-
+ty	543	R	Pokemon Center Mega Tokyo	ポケモンセンターメガトウキョー	w115899	-	w115899 Pokémon Center Mega Tokyo & Pikachu Sweets Standard	Linked to draft	w115899	-
+ty	544	R	Pokemon Center Tokyo DX	ポケモンセンタートウキョーDX	t14933011	-	t14933011 Pokémon Center DX Standard	Candidate with band	-	-
+ty	545	R	Pokemon Center Skytree Town	ポケモンセンタースカイツリータウン	d5738218	-	d5738218 Pokémon Center Skytree Standard	Candidate with band	-	-
+ty	546	R	Pokemon Center Shibuya	ポケモンセンターシブヤ	w495179	-	w495179 Pokemon Center Shibuya Standard	Candidate with band	-	-
+ty	547	R	Nintendo Tokyo	ニンテンドートウキョウ	w459124	-	w459124 Nintendo Tokyo Shibuya Japan Standard	Linked to draft	w459124	-
+ty	548	R	Jump Shop Tokyo Dome	ジャンプショップ東京ドームシティ	-	Ikebukuro only	-	No candidate link	-	-
+ty	549	R	Donguri Republic Tokyo Station	どんぐり共和国東京駅	-	No unambiguous record found	-	No candidate link	-	-
+ty	550	R	Donguri Republic Skytree	どんぐり共和国東京スカイツリータウン	-	No unambiguous record found	-	No candidate link	-	-
+ty	551	R	Ghibli Donguri Closet	どんぐりクローゼット	-	No unambiguous record found	-	No candidate link	-	-
+ty	552	R	Sanrio World Ginza	サンリオワールドギンザ	-	No unambiguous record found	-	No candidate link	-	-
+ty	553	R	One Piece Mugiwara Store	麦わらストア渋谷本店	-	No unambiguous record found	-	No candidate link	-	-
+ty	554	R	Godzilla Store Tokyo	ゴジラストア東京	-	No unambiguous record found	-	No candidate link	-	-
+ty	555	R	Bic Camera Yurakucho	ビックカメラ有楽町	-	No unambiguous record found	-	No candidate link	-	-
+ty	556	R	Yodobashi Akiba	ヨドバシカメラマルチメディアAKIBA	d3316062	-	d3316062 Yodobashi Akiba camera Wide	Linked to draft	d3316062	-
+ty	557	R	Yodobashi Shinjuku West	ヨドバシカメラ新宿西口	w751605	-	w751605 Yodobashi Camera Shinjuku West Main Store -	Candidate without band	-	-
+ty	558	R	Map Camera	マップカメラ	w115227	-	w115227 Map Camera -	Candidate without band	-	-
+ty	559	R	Fujiya Camera	フジヤカメラ	w4916065	-	w4916065 Fujiya Camera Standard	Linked to draft	w4916065	-
+ty	560	R	Kitamura Camera Shinjuku	カメラのキタムラ新宿北村写真機店	-	No unambiguous record found	-	No candidate link	-	-
+ty	561	R	Tower Records Shibuya	タワーレコード渋谷店	w36503	-	w36503 Tower Records Shibuya Standard	Linked to draft	w36503	-
+ty	562	R	Disk Union Shinjuku	ディスクユニオン新宿	w487702	Secondhand records	w487702 Disk Union Shinjuku Second Hand Record Store -	Candidate without band	-	-
+ty	563	R	Fender Flagship Tokyo	フェンダーフラッグシップ東京	w6687434	-	w6687434 FENDER FLAGSHIP TOKYO Standard	Linked to draft	w6687434	Revise
+ty	564	R	Yamaha Ginza	ヤマハ銀座	-	Yamaha Hall differs	-	No candidate link	-	-
+ty	565	R	Ishibashi Music Ochanomizu	イシバシ楽器御茶ノ水	-	Unagi restaurant differs	-	No candidate link	-	-
+ty	566	R	Don Quijote Shibuya Mega	メガドンキ渋谷	w55957	-	w55957 MEGA Don Quijote Wide	Candidate with band	-	-
+ty	567	R	Don Quijote Akihabara	ドン・キホーテ秋葉原	w80000	-	w80000 Don Quijote Akihabara -	Candidate without band	-	-
+ty	568	R	Don Quijote Asakusa	ドン・キホーテ浅草	w459308	-	w459308 Don Quijote Asakusa -	Candidate without band	-	-
+ty	569	R	Matsumoto Kiyoshi Ginza	マツモトキヨシ銀座	-	No unambiguous record found	-	No candidate link	-	-
+ty	570	R	Cosme Tokyo	アットコスメトーキョー	-	No unambiguous record found	-	No candidate link	-	-
+ty	571	R	Shiseido Global Flagship	資生堂グローバルフラッグシップ	-	No unambiguous record found	-	No candidate link	-	-
+ty	572	R	Aoyama Sou Sou	ソウソウ青山店	-	No unambiguous record found	-	No candidate link	-	-
+ty	573	R	Comme des Garcons Aoyama	コムデギャルソン青山店	-	No unambiguous record found	-	No candidate link	-	-
+ty	574	R	Dover Street Market Ginza	ドーバーストリートマーケットギンザ	w833721	-	w833721 Dover Street Market Ginza -	Candidate without band	-	-
+ty	575	R	Onitsuka Tiger Omotesando	オニツカタイガー表参道	-	No unambiguous record found	-	No candidate link	-	-
+ty	576	R	Issey Miyake Aoyama	イッセイミヤケ青山	-	No unambiguous record found	-	No candidate link	-	-
+ty	577	R	Prada Aoyama	プラダ青山	w385782	-	w385782 Prada Tokyo Aoyama -	Candidate without band	-	-
+ty	578	R	Bape Harajuku	ベイプストア原宿	-	No unambiguous record found	-	No candidate link	-	-
+ty	579	R	Chicago Harajuku	原宿シカゴ	w387281	-	w387281 Chicago Harajuku -	Candidate without band	-	-
+ty	580	R	Ragtag Harajuku	ラグタグ原宿	w387676	-	w387676 RAGTAG -	Candidate without band	-	-
+ty	581	R	New York Joe Exchange Shimokitazawa	ニューヨークジョーエクスチェンジ	w387283	-	w387283 New York Joe Shimokitazawa -	Candidate without band	-	-
+ty	582	R	Village Vanguard Shimokita	ヴィレッジヴァンガード下北沢	w474155	-	w474155 Village Vanguard -	Candidate without band	-	-
+ty	583	R	Tokyo Banana	東京ばな奈	-	No unambiguous record found	-	No candidate link	-	-
+ty	584	R	Nihonbashi Ninben	にんべん日本橋本店	-	No unambiguous record found	-	No candidate link	-	-
+ty	585	R	Nihonbashi Kiya	日本橋木屋	-	No unambiguous record found	-	No candidate link	-	-
+ty	586	R	Kamata Hakensha	かまた刃研社	-	No unambiguous record found	-	No candidate link	-	-
+ty	587	R	Kama-Asa Shoten	釜浅商店	w451642	-	w451642 Kama-Asa Standard	Linked to draft	w451642	-
+ty	588	R	Tsubaya knife shop	つば屋	-	No unambiguous record found	-	No candidate link	-	-
+ty	589	R	Seisuke Knife	清助刃物	-	No unambiguous record found	-	No candidate link	-	-
+ty	590	R	Ganso Food Sample Kappabashi	元祖食品サンプル屋	-	No unambiguous record found	-	No candidate link	-	-
+ty	591	R	Tsukiji Masamoto	築地正本	-	No unambiguous record found	-	No candidate link	-	-
+ty	592	E	TeamLab Borderless	チームラボボーダレス	w960	-	w960 teamLab Borderless: MORI Building DIGITAL ART MUSEUM Standard	Linked to draft	w960	-
+ty	593	E	TeamLab Planets	チームラボプラネッツ	w115199	-	w115199 teamLab Planets TOKYO DMM Standard	Linked to draft	w115199	-
+ty	594	E	Art Aquarium Ginza	アートアクアリウム美術館	w741059	-	w741059 ART AQUARIUM MUSEUM -	Candidate without band	-	-
+ty	595	E	Small Worlds	スモールワールズ	w409750	-	w409750 small worlds Standard	Linked to draft	w409750	-
+ty	596	E	Tokyo Joypolis	東京ジョイポリス	w115113	-	w115113 Tokyo Joypolis -	Candidate without band	-	-
+ty	597	E	Immersive Fort Tokyo	イマーシブフォート東京	-	Check closure	-	No candidate link	-	-
+ty	598	E	Tokyo Dome baseball	東京ドーム	w27209	-	w27209 Tokyo Dome Wide	Linked to draft	w27209	-
+ty	599	E	Tokyo Dome City Attractions	東京ドームシティアトラクションズ	w126962	-	w126962 Tokyo Dome City Attractions -	Candidate without band	-	-
+ty	600	E	Meiji Jingu Stadium	明治神宮野球場	w8088644	-	w8088644 Meiji Jingu Baseball Stadium Wide	Linked to draft	w8088644	-
+ty	601	E	Ryogoku Kokugikan	両国国技館	w961	-	w961 Ryogoku Kokugikan Sumo Arena Wide	Linked to draft	w961	-
+ty	602	E	Sumo stable practice Arashio	荒汐部屋	w79974	-	w79974 Arashio-beya Sumo Stable -	Candidate without band	-	-
+ty	603	E	Asakusa Sumo Club	浅草相撲部屋	d13455378	-	d13455378 ASAKUSA SUMO CLUB Standard	Candidate with band	-	-
+ty	604	E	Muscle Girls bar	筋肉女子	t23794835	-	t23794835 Muscle Girls Standard	Candidate with band	-	-
+ty	605	E	Kabukiza	歌舞伎座	w83807	-	w83807 Kabuki-za Wide	Linked to draft	w83807	-
+ty	606	E	Shinbashi Enbujo	新橋演舞場	w127038	-	w127038 Shinbashi Enbujo Theatre -	Candidate without band	-	-
+ty	607	E	National Noh Theatre	国立能楽堂	w80002	-	w80002 National Noh Theater -	Candidate without band	-	-
+ty	608	E	National Theater	国立劇場	-	National Noh separate	-	No candidate link	-	-
+ty	609	E	Asakusa Engei Hall	浅草演芸ホール	w126910	-	w126910 Asakusa Engei Hall Wide	Linked to draft	w126910	-
+ty	610	E	Shinjuku Suehirotei	新宿末廣亭	w126935	-	w126935 Suehirotei -	Candidate without band	-	-
+ty	611	E	Nippon Budokan	日本武道館	w126897	-	w126897 Nippon Budokan Wide	Linked to draft	w126897	-
+ty	612	E	Tokyo Takarazuka Theatre	東京宝塚劇場	t2015799	-	t2015799 Tokyo Takarazuka Theater Wide	Linked to draft	t2015799	-
+ty	613	E	Shiki Theatre	四季劇場	-	No unambiguous record found	-	No candidate link	-	-
+ty	614	E	Suntory Hall	サントリーホール	d13412115	-	d13412115 Suntory Hall Standard	Linked to draft	d13412115	-
+ty	615	E	Tokyo Opera City	東京オペラシティコンサートホール	t1497811	-	t1497811 Tokyo Opera City Concert Hall / Recital Hall -	Candidate without band	-	-
+ty	616	E	New National Theatre	新国立劇場	t3837381	-	t3837381 New National Theatre, Tokyo Wide	Linked to draft	t3837381	-
+ty	617	E	Tokyo Bunka Kaikan	東京文化会館	t3800693	-	t3800693 Tokyo Bunka Kaikan -	Candidate without band	-	-
+ty	618	E	Blue Note Tokyo	ブルーノート東京	d3037896	-	d3037896 Blue Note Tokyo Standard	Linked to draft	d3037896	-
+ty	619	E	Billboard Live Tokyo	ビルボードライブ東京	-	No unambiguous record found	-	No candidate link	-	-
+ty	620	E	Cotton Club	コットンクラブ	d3037909	-	d3037909 Cotton Club -	Candidate without band	-	-
+ty	621	E	Shinjuku Pit Inn	新宿ピットイン	w120392	-	w120392 Shinjuku Pit Inn Standard	Linked to draft	w120392	-
+ty	622	E	Jazz Spot Intro	ジャズスポットイントロ	d3315383	-	d3315383 Jazz SPOT Intro Standard	Linked to draft	d3315383	-
+ty	623	E	Robot Restaurant	ロボットレストラン	-	Closed operation	-	No candidate link	-	-
+ty	624	E	Samurai Restaurant	サムライレストラン	w8162193 t27827586	Check aliases	w8162193 Samurai Restaurant Time Standard | t27827586 SAMURAI RESTAURANT -	Candidate with band	-	-
+ty	625	E	Tokyo Comedy Bar	東京コメディバー	d15715427	-	d15715427 Tokyo Comedy Bar (TCB) Standard	Linked to draft	d15715427	-
+ty	626	E	Shinjuku Kadoza	新宿角座	-	No unambiguous record found	-	No candidate link	-	-
+ty	627	E	Theater Mixa	シアターミクサ	-	No unambiguous record found	-	No candidate link	-	-
+ty	628	E	Asakusa Kaguwa	浅草香和	t27178740	-	t27178740 Asakusa Kaguwa -	Candidate without band	-	-
+ty	629	E	Kawaii Monster Cafe	カワイイモンスターカフェ	w16839482	-	w16839482 Kawaii Monster Cafe -	Candidate without band	-	-
+ty	630	E	Maidreamin Akihabara	めいどりーみん秋葉原	w387191	-	w387191 Maidreamin Akihabara Head Store Standard	Candidate with band	-	-
+ty	631	E	At Home Cafe Akihabara	あっとほぉーむカフェ	w468103	-	w468103 (Maid Cafe) at-home cafe Akihabara Main -	Candidate without band	-	-
+ty	632	E	Akihabara Hirose Entertainment Yard	秋葉原Hey	-	No unambiguous record found	-	No candidate link	-	-
+ty	633	E	Takadanobaba Mikado	高田馬場ゲーセンミカド	-	No unambiguous record found	-	No candidate link	-	-
+ty	634	E	GiGO Akihabara	ギーゴ秋葉原	-	No unambiguous record found	-	No candidate link	-	-
+ty	635	E	Namja Town	ナンジャタウン	w127307	-	w127307 NAMJATOWN -	Candidate without band	-	-
+ty	636	E	Asakusa Hanayashiki	浅草花やしき	w115225	-	w115225 Asakusa Hanayashiki -	Candidate without band	-	-
+ty	637	E	Warner Bros Studio Tour Tokyo	ワーナーブラザーススタジオツアー東京	w6408299	-	w6408299 The Making of Harry Potter - Warner Bros. Studio Tour Tokyo Standard	Linked to draft	w6408299	-
+ty	638	E	Sanrio Puroland	サンリオピューロランド	w186545	-	w186545 Sanrio Puroland -	Candidate without band	-	-
+ty	639	E	Yomiuriland	よみうりランド	w186480	-	w186480 Yomiuri Land Wide	Linked to draft	w186480	Revise
+ty	640	E	PokePark Kanto	ポケパークカントー	-	No unambiguous record found	-	No candidate link	-	-
+ty	641	E	Tokyo Disneyland	東京ディズニーランド	-	Urayasu	-	No candidate link	-	-
+ty	642	E	Tokyo DisneySea	東京ディズニーシー	-	Urayasu	-	No candidate link	-	-
+ty	643	E	Tokyo Summerland	東京サマーランド	w186727	-	w186727 Tokyo Summerland -	Candidate without band	-	-
+ty	644	E	Legoland Odaiba	レゴランドディスカバリーセンター東京	w79509	-	w79509 LEGOLAND DISCOVERY CENTER Tokyo -	Candidate without band	-	-
+ty	645	E	Tokyo Sea Bus Asakusa	東京都観光汽船浅草乗船場|水上バス浅草	j1066223338	-	j1066223338 東京都観光汽船 -	Candidate without band	-	-
+ty	646	E	Yakatabune Harumiya	屋形船晴海屋	-	No unambiguous record found	-	No candidate link	-	-
+ty	647	E	Tokyo Bay Symphony Cruise	シンフォニークルーズ	j2686920263	-	j2686920263 東京湾シンフォニークルーズ -	Candidate without band	-	-
+ty	648	E	Sumida River Cruise Himiko	ヒミコ	-	Boat service at 645	-	No candidate link	-	-
+ty	649	E	Chidorigafuchi boat hire	千鳥ヶ淵ボート場	-	Moat only	-	No candidate link	-	-
+ty	650	E	Inokashira paddle boats	井の頭公園ボート場	-	Park only	-	No candidate link	-	-
+ty	651	E	Hato Bus	はとバス	t3576076	-	t3576076 Hato Bus Standard	Candidate with band	-	-
+ty	652	E	Tokyo Karts	ストリートカート	t12596283 t12615643 t12550724 t8642806	Distinguish operator bases	t12596283 STREET KART Tokyo Standard | t12615643 Street Kart Shibuya Standard | t12550724 Street Kart Akihabara #1 Standard | t8642806 STREET KART Shinagawa Standard	Candidate with band	-	-
+ty	653	E	Kanda Myojin EDOCCO	江戸文化複合施設	t15631972	-	t15631972 Edocco -	Candidate without band	-	-
+ty	654	E	Asakusa Samurai Ninja Museum	サムライ忍者ミュージアム	c149684410	-	c149684410 武士忍者博物馆东京 -	Candidate without band	-	-
+ty	655	E	Asakusa Tea Ceremony Maikoya	舞妓屋浅草	w476310	-	w476310 Kimono Tea Ceremony MAIKOYA Asakusa Standard	Linked to draft	w476310	-
+ty	656	E	Shinjuku Ninja Trick House	忍者からくり屋敷	w399697	-	w399697 Ninja Trick House In Tokyo -	Candidate without band	-	-
+ty	657	E	Tokyo Samurai Kembu	剣舞	-	No unambiguous record found	-	No candidate link	-	-
+ty	658	E	Tokyo Cooking Class Tsukiji	築地クッキング	w6236953	-	w6236953 Tsukiji Cooking -	Candidate without band	-	-
+ty	659	E	Asakusa Sushi Making	寿司づくり浅草	w6773559	-	w6773559 Sushi Making Tokyo Cooking Class in Japan Standard	Linked to draft	w6773559	-
+ty	660	E	Kappabashi sample workshop	食品サンプル体験	-	No unambiguous record found	-	No candidate link	-	-
+ty	661	E	Kagurazaka Geisha entertainment	神楽坂芸者	-	No unambiguous record found	-	No candidate link	-	-
+ty	662	E	Tokyo Daijingu	東京大神宮	w126877	Shrine belongs under sights	w126877 Tokyo Daijingu Standard	Candidate with band	-	Add
+ty	663	E	Koenji Awa Odori	高円寺阿波おどり	t10019769	-	t10019769 Tokyo Koenji Awa Odori -	Candidate without band	-	-
+ty	664	E	Oedo Onsen Monogatari Odaiba	大江戸温泉物語	-	Former Odaiba baths	-	No candidate link	-	-
+ty	665	E	Toyosu Manyo Club	東京豊洲万葉倶楽部	w7563604	-	w7563604 Manyo Club (Toyosu) -	Candidate without band	-	-
+ty	666	E	Spa LaQua	スパラクーア	w126889	-	w126889 Spa LaQua -	Candidate without band	-	-
+ty	667	E	Thermae Yu Shinjuku	テルマー湯	w427864	-	w427864 Thermae-Yu -	Candidate without band	-	-
+ty	668	E	Saya no Yudokoro	さやの湯処|前野原温泉	t3387591	-	t3387591 Maenohara Onsen Sayano Yudokoro -	Candidate without band	-	-
+ty	669	E	Musashi Koyama Onsen Shimizuyu	武蔵小山温泉清水湯	w473914	-	w473914 Musashi Koyama Onsen Shimizu Yu -	Candidate without band	-	-
+ty	670	E	Daikokuyu Oshiage	大黒湯	-	No unambiguous record found	-	No candidate link	-	-
+ty	671	E	Koganeyu	黄金湯	-	No unambiguous record found	-	No candidate link	-	-
+ty	672	E	Jakotsuyu	蛇骨湯	-	Historic closure	-	No candidate link	-	-
+ty	673	E	Niwa no Yu	庭の湯	w370493	-	w370493 Toshimaen Niwa-no-yu -	Candidate without band	-	-
+ty	674	E	Takao San Onsen	京王高尾山温泉極楽湯	w115425	-	w115425 Keio Takaosan Onsen Gokurakuyu -	Candidate without band	-	-

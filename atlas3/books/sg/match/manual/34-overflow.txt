@@ -1,0 +1,15 @@
+A76 ~w68152 Different named approach on the same market circuit. The guide gives Pagoda Street and this listing gives Smith Street.
+S118,150,172,356,435,476 1
+S262 ~w74869 A walking route up the hill is broader than the summit venue.
+S425 ~w98716 The guide names the specific exhibition, whose reopening should be checked.
+S473 !w75240 Older advice for the viewing deck predates the dining lounge.
+F204,218,268,313,324,326,330,365,383,449,453,459,600,646,648,696,738,754,783,789,830 1
+F94,167,314,317,321,337,584,650,651,720,766,774,958 ?1 No exact branch identified for this recommendation.
+F861 ~1 Different address.
+F913 ~1 The café is in the complex. The wider venue can offer a different visit.
+R102,155,234-237,264,291,293,294 1
+R30 ~1 Different branch.
+R109,150,325 ?1 Multiple outlets are mentioned.
+E22,92,98,141,175,235 1
+E35 =w212925 The Sands Theatre name and complex match. Confirm the ticket entrance as Bayfront addresses differ.
+E66 ~w1699171 The activity is an art session at the café. Venue reviews alone cannot demonstrate session quality.

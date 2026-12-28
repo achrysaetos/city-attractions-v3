@@ -1,0 +1,70 @@
+bjE01	related	c31677717	The rated resort includes the ticketed theme park. The ticket is narrower than the resort, whose entry explains how to reach the rides.
+bjE02	direct	c136653497	-
+bjE03	direct	c118678622	The same name and 50 Qianmen Street identify a restaurant with a court banquet. Only 34 ratings accompany it.
+bjE04	related	c15155561	The culinary museum is the host. Its reviews cannot establish the quality of the costumed dinner show.
+bjE05	gap	-	No reliable operator and stand match. A walking route in a hutong is a different visit.
+bjE06	direct	c86171	-
+bjE07	direct	c133940867	-
+bjE08	gap	-	A Donghua Gate address alone does not establish which rental studio this is.
+bjE09	direct	c56381203	-
+bjE10	gap	-	-
+hkE01	direct	w65	-
+hkE02	direct	w19173	-
+hkE03	direct	w19169	-
+hkE04	direct	w121633	-
+hkE05	gap	-	-
+hkE06	direct	c83753	The named boat and harbour ride match. A particular time slot does not earn its own rating.
+hkE07	related	c13467069	The tram ride and the hosted food experience have different scopes.
+hkE08	related	w30900	A street market is separate from a bus ride past it.
+hkE09	related	t10519576	An operator listing includes multiple different routes. The Kowloon housing walk needs its own reviews.
+hkE10	related	t2228870	The ordinary classic crossing is separate from a ticketed fireworks or harbour loop.
+kyE01	direct	d16530439	-
+kyE02	outside	w114902	The city has the arrival landing. Boats depart from Kameoka outside Kyoto City.
+kyE03	gap	-	-
+kyE04	gap	-	Teramachi is insufficient to identify a specific kimono and tea provider.
+kyE05	related	t34045482	The advertised show uses the third floor. Kyoto Sumo Club gives a fifth-floor address and a longer banquet program.
+kyE06	direct	w780	-
+kyE07	possible	p33986333	The Gion class and engraving option match, but the description does not identify ZEN by name. The atlas uses the separate address-specific workshop record.
+kyE08	gap	-	-
+kyE09	outside	-	The live sumo show is in Osaka.
+kyE10	gap	-	-
+osE01	direct	w859	-
+osE02	direct	c18315111	The Naniwa departure is at 2-6-6 Nishishinsaibashi. A different dock on the canal has separate evidence.
+osE03	direct	d18921845	-
+osE04	outside	-	The museum is in Ikeda, outside Osaka City.
+osE05	possible	t32851247	Hirakuza has a comparable stage and audience segment, but the program page did not establish that venue.
+osE06	direct	w4250568	-
+osE07	direct	t11726958	-
+osE08	gap	-	JAPANKART is a different operator from Street Kart and Akiba Kart.
+osE09	direct	w471666	-
+osE10	gap	-	The Namba engraving workshop differs from a combined ramen and chopstick lesson in Higashitenma.
+shE01	direct	w489768	Disneyland Park. The resort has its own aggregate and Disneytown is outside the gates.
+shE02	direct	c145736045	-
+shE03	possible	c148930981	The spa chain is clear. The heading does not specify Hongqiao.
+shE04	direct	c10559194	-
+shE05	related	c98472	A night tour with hotel collection cannot be equated with a cruise departing from Shiliupu Pier.
+shE06	direct	c140950753	-
+shE07	related	c140068129	The show at Songcheng is part of a package, so the whole tour and the venue have different scope.
+shE08	direct	c149628236	The Jinshan resort is distinct from the indoor discovery center in Putuo.
+shE09	direct	c80258	-
+shE10	direct	c94637110	-
+szE01	gap	-	A station name cannot stand in for the spa.
+szE02	related	c151735171	Super Party is at K11 in Prince Bay, Shekou. The rated Fun Street is a different branch in Futian.
+szE03	gap	-	The visitors take a multi-stop tour. Individual museum or company ratings do not score the service.
+szE04	direct	c151345745	-
+szE05	direct	c151735171	-
+szE06	direct	c149821409	A staged banquet with an audience. The matching listing is the first Shenzhen Xuyan.
+szE07	direct	c150278243	The flagship is 112 m from Shawei station in a straight line. The program also names the flagship.
+szE08	direct	c156468407	The operator and Poly Theatre at Houhai agree.
+szE09	direct	c151695241	The two sources specify building 26 and unit 26201 in the same industrial complex.
+szE10	direct	c75869	-
+twE01	direct	w5045711	-
+twE02	gap	-	A resort spa needs reviews specifically for day use or the public baths.
+twE03	outside	-	Shifen is in Pingxi District of New Taipei City, outside Taipei City.
+twE04	direct	w126752	The museum’s Shilin branch runs the pastry workshops in Taipei.
+twE05	gap	-	-
+twE06	gap	-	-
+twE07	gap	-	The class lists 5 Lane 290, Guangfu South Road. Other cooking schools have separate evidence.
+twE08	gap	-	-
+twE09	gap	-	The program describes slab building but does not identify a rating for that studio.
+twE10	direct	w1145153	-

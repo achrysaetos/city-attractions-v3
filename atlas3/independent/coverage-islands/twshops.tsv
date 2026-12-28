@@ -1,0 +1,93 @@
+n2061784662	{'addr:housenumber': '9', 'addr:street': '北宜路一段', 'name': '老劉胡椒餅', 'shop': 'deli'}
+n2094919984	{'name': '天仁茗茶', 'shop': 'tea'}
+n2094925734	{'addr:housenumber': '13', 'addr:street': '重慶南路一段', 'name': '福州世祖胡椒餅', 'phone': '+886-2-2311-5908;+886-939-155100'}
+n2096004816	{'addr:floor': '1', 'addr:housenumber': '55', 'addr:street': '長春路', 'name': '雞家莊', 'opening_hours': '11:00-21:30', 'phone': '+886 2 2581 5954'}
+n2302529896	{'name': '黑豬肉胡椒餅'}
+n2313983329	{'name': '新東陽', 'shop': 'butcher'}
+n2402006229	{'name': '赤肉胡椒餅'}
+n2607298695	{'addr:housenumber': '3', 'addr:street': '武昌街一段', 'name': '天仁茗茶', 'phone': '+886 2 2389 6266', 'shop': 'tea', 'website': 'https://www.tenren.com.tw/'}
+n2632691824	{'addr:housenumber': '303', 'addr:street': '忠孝東路四段', 'name': '新東陽', 'shop': 'supermarket'}
+n2755629539	{'addr:housenumber': '3-1', 'addr:street': '鎮江街', 'name': '左轉有書', 'phone': '+886 2 3322 1096', 'shop': 'books'}
+n2822549360	{'name': '內湖老張胡椒餅'}
+n2861307508	{'addr:housenumber': '108', 'addr:street': '忠孝東路一段', 'check_date': '2026-03-23', 'name': '阜杭豆漿', 'opening_hours': 'Mo-Su 05:30-12:00', 'phone': '+886 2-23922175'}
+n2961158874	{'addr:housenumber': '93', 'addr:street': '北新路三段', 'name': '天仁茗茶', 'phone': '+886-2-2912-7328', 'shop': 'tea'}
+n3031439333	{'addr:housenumber': '138', 'addr:street': '中正路', 'name': '黑橋牌', 'shop': 'deli'}
+n3133658335	{'addr:housenumber': '300', 'addr:street': '中正路', 'name': '天仁茗茶', 'shop': 'tea'}
+n3136799585	{'addr:housenumber': '330', 'addr:street': '中正路', 'name': '黑橋牌', 'phone': '+886 2 2831 5563', 'shop': 'butcher', 'website': 'https://www.blackbridge.com.tw/'}
+n3292775581	{'addr:housenumber': '303', 'addr:street': '文化路一段', 'name': '黑橋牌食品 板橋店', 'phone': '+886-2-22588752', 'shop': 'butcher', 'website': 'https://www.blackbridge.com.tw/'}
+n3304641847	{'name': '天仁茗茶', 'opening_hours': 'Mo-Su 09:30-21:00'}
+n3449668204	{'name': '新東陽販賣部', 'shop': 'convenience'}
+n3634067593	{'addr:housenumber': '36', 'addr:street': '羅斯福路四段', 'name': '天仁茗茶'}
+n3656220731	{'addr:housenumber': '17', 'addr:street': '金山南路二段31巷', 'name': '永康牛肉麵', 'website': 'https://beefnoodle-master.com/'}
+n3704437887	{'addr:housenumber': '58', 'addr:street': '重慶北路一段', 'name': '赤肉胡椒餅', 'opening_hours': 'Mo-Su 11:00-20:00', 'phone': '+886 2 2552 5667'}
+n3777737232	{'name': '大學口胡椒餅'}
+n3826877628	{'name': '新東陽', 'shop': 'butcher'}
+n3835273557	{'name': '豐味果品', 'shop': 'beverages'}
+n3873152067	{'addr:housenumber': '9', 'addr:street': '羅斯福路三段333巷', 'name': '唐山書店', 'shop': 'books'}
+n3939158016	{'name': '大學口胡椒餅'}
+n4149564871	{'addr:housenumber': '181', 'addr:street': '汀州路三段', 'name': '胡椒餅', 'shop': 'deli'}
+n4154656591	{'addr:street': '重慶北路二段', 'name': '林華泰茶行', 'opening_hours': 'Mo-Su 08:30-21:00', 'shop': 'tea'}
+n4154665489	{'addr:housenumber': '103', 'addr:street': '華陰街', 'name': '福元胡椒餅', 'opening_hours': 'Mo-Su 12:00-22:00'}
+n4267255689	{'addr:housenumber': '195-3', 'addr:street': '重慶北路二段', 'name': '林茂森茶行', 'shop': 'tea', 'website': 'http://www.linmaosen.com/'}
+n4312392757	{'name': '陳記腸蚵麵線', 'phone': '+886 2 2794 6056'}
+n4325693457	{'addr:housenumber': '32', 'addr:street': '莊敬路325巷', 'name': '合記書局', 'shop': 'books'}
+n4325693471	{'name': '天仁茗茶'}
+n4483300691	{'name': '丞祖胡椒餅', 'shop': 'deli'}
+n4483316792	{'addr:housenumber': '66', 'addr:street': '文林路', 'name': '新東陽', 'shop': 'butcher'}
+n4512469698	{'name': '大頭胡椒餅', 'shop': 'deli'}
+n4524863570	{'addr:housenumber': '13', 'addr:street': '和平東路一段', 'name': '天仁茗茶'}
+n4678624022	{'addr:floor': '2', 'addr:housenumber': '67', 'addr:street': '迪化街一段', 'name': '南街得意', 'phone': '+886 2 25521367', 'shop': 'tea', 'website': 'https://www.facebook.com/TeaDelight'}
+n4737516424	{'addr:housenumber': '259', 'addr:street': '中正路', 'name': '黑橋牌食品', 'shop': 'food'}
+n4742365024	{'name': '胡椒餅', 'shop': 'bakery'}
+n4820442545	{'name': '許記胡椒餅'}
+n4887921029	{'addr:housenumber': '89', 'addr:street': '和平西路三段', 'name': '福洲元祖 胡椒餅', 'opening_hours': 'Mo-Su 09:30-19:00'}
+n5052921365	{'addr:housenumber': '26-2', 'addr:street': '民生東路一段', 'name': '天仁茗茶', 'shop': 'tea'}
+n5250526523	{'addr:housenumber': '45', 'addr:street': '大南路', 'name': '胡椒餅'}
+n5274513724	{'addr:housenumber': '21', 'addr:street': '迪化街一段', 'name': '林合發油飯', 'opening_hours': 'Tu-Su 07:30-13:00', 'phone': '+886 2 2559 2888'}
+n5458657193	{'name': '天仁茗茶', 'shop': 'tea'}
+n5593479024	{'addr:housenumber': '570', 'addr:street': '中正路', 'name': '天仁茗茶', 'shop': 'beverages'}
+n5817773311	{'name': '天仁茗茶', 'shop': 'tea'}
+n5818152363	{'addr:housenumber': '138', 'addr:street': '艋舺大道', 'name': '萬華林建發仙草冰燒仙草', 'opening_hours': 'Mo-Su 10:00-19:00'}
+n5833653439	{'name': '新東陽', 'shop': 'butcher'}
+n6029957596	{'addr:housenumber': '181', 'addr:street': '基河路', 'name': '南港老張胡椒餅'}
+n6134452978	{'addr:floor': '1', 'addr:housenumber': '38', 'addr:street': '忠孝西路一段', 'name': '天仁茗茶', 'shop': 'tea'}
+n6499715195	{'addr:housenumber': '31', 'addr:street': '通化街', 'name': '新東陽', 'shop': 'butcher'}
+n7175334768	{'name': '武大郎胡椒餅'}
+n7175344552	{'name': '太陽胡椒餅'}
+n7175344617	{'name': '福州世祖胡椒餅'}
+n7194706893	{'name': '大龍胡椒餅蔥燒餅'}
+n7211425523	{'name': '萬華陳記腸蚵麵線'}
+n7211425564	{'name': '陳記腸蚵麵線'}
+n7365923861	{'name': '新東陽', 'shop': 'general'}
+n7365923862	{'name': '天仁茗茶', 'shop': 'tea'}
+n7695710512	{'name': '北投市場阿將扁食'}
+n7765187865	{'name': '福記胡椒餅'}
+n7780482086	{'name': '福州胡椒餅攤'}
+n7798097841	{'name': '老劉胡椒餅'}
+n7800467599	{'name': '赤肉胡椒餅'}
+n7815510893	{'name': '天仁茗茶', 'shop': 'tea'}
+n8343838269	{'name': '新東陽', 'shop': 'butcher'}
+n8422697970	{'addr:housenumber': '25', 'addr:street': '羅斯福路一段', 'name': '臻味胡椒餅碳烤地瓜', 'opening_hours': 'Mo-Su 11:00-20:00', 'phone': '+886 2 2391 7713;+886 2 2321 8282', 'shop': 'deli'}
+n8467318003	{'name': '天仁茗茶', 'shop': 'tea'}
+n8792544311	{'addr:housenumber': '11', 'addr:street': '中山北路一段105巷', 'name': '天仁茗茶', 'opening_hours': 'Mo-Su 10:00-20:00', 'phone': '+886 2 2541 5660', 'shop': 'tea', 'website': 'https://www.chafortea.com.tw/'}
+n9064494063	{'addr:floor': '3', 'addr:housenumber': '369', 'addr:street': '忠孝東路七段', 'name': '天仁茗茶', 'opening_hours': 'Su-Th 11:00-21:30; Fr-Sa 11:00-22:00', 'phone': '+886 2 2652 9036', 'shop': 'tea'}
+n9407957749	{'name': '王德傳茶莊', 'shop': 'tea'}
+n9427849332	{'name': '天仁茗茶', 'shop': 'tea'}
+n9509611652	{'name': '新東陽', 'shop': 'convenience'}
+n11873796963	{'name': '胡椒餅', 'shop': 'deli'}
+n12110041251	{'name': '小日子商号 華山概念店', 'opening_hours': '11:00-21:00', 'shop': 'gift'}
+n12429486550	{'addr:housenumber': '86', 'addr:street': '長安東路二段', 'name': '黑橋牌', 'shop': 'butcher'}
+n12769558470	{'addr:housenumber': '340-9', 'addr:street': '敦化北路', 'name': '王德傳茶莊', 'shop': 'tea'}
+n12997270856	{'name': '天仁茗茶', 'opening_hours': '11:30-21:30', 'phone': '+886 2 2785 2988'}
+n13257014501	{'addr:housenumber': '96', 'addr:street': '延平北路六段', 'name': '大黃記胡椒餅', 'shop': 'confectionery'}
+n13426139895	{'addr:floor': '1樓', 'addr:housenumber': '234', 'addr:street': '勵行街', 'name': '天仁茗茶', 'opening_hours': '10:00-21:30', 'phone': '+886 2 29210193'}
+n13426535862	{'addr:housenumber': '212', 'addr:street': '永和路二段', 'name': '新東陽', 'shop': 'food'}
+n13607291823	{'name': '北投市場(民族街口)', 'opening_hours': '24/7', 'source:date': '2026-02-26T08:53:01+08:00'}
+n13607291972	{'name': '牯嶺街95巷', 'opening_hours': '24/7', 'source:date': '2026-02-26T08:53:01+08:00'}
+w314806410	{'addr:housenumber': '2', 'addr:street': '牯嶺街5巷', 'name': '牯嶺街小劇場', 'opening_hours': 'Tu-Su 10:00-22:00', 'phone': '+886 2 2391 9393', 'website': 'https://www.glt.org.tw/'}
+w330187862	{'addr:housenumber': '50', 'addr:street': '松勤街', 'name': '四四南村'}
+w364856385	{'addr:housenumber': '2', 'addr:street': '新忠路', 'name': '黑橋牌香腸博物館'}
+w375486271	{'name': '青草巷'}
+w464303500	{'addr:housenumber': '20', 'addr:street': '民族東路410巷2弄', 'name': '臺北魚市', 'opening_hours': 'Mo-Su 07:00-20:00'}
+w533965968	{'name': '天仁茗茶'}
+w1243377233	{'addr:housenumber': '49', 'addr:street': '西寧北路', 'name': '承攜行旅台北大稻埕', 'phone': '+886 2 2555 2268', 'website': 'https://guidehotel.com.tw/'}

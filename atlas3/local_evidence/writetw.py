@@ -1,0 +1,43 @@
+from register import Register
+r=Register('tw')
+r.make('kk11829 kl57963','Kuo Yuan Ye Museum of Cake and Pastry, Shilin',
+ 'Kuo Yuan Ye pineapple cake class | 郭元益糕餅博物館士林館鳳梨酥手作體驗 | 郭元益糕饼博物馆士林馆 | Kuo Yuan Ye Shilin | 郭元益懷舊糕餅鳳梨酥 DIY',
+ 'program','22','Same address as w126752. Keep one visit and treat this baking program separately from museum admission or shop reviews.',
+ 'Shilin','臺北市士林區文林路546號4樓','n5201675922','Kuo Yuan Ye main store building, workshop on level 4','n3273605596',
+ {'kk11829':'Two-hour Shilin pastry workshop. The class page includes individual and parent-child options.','kl57963':'Two-hour instructor-led Shilin pineapple cake workshop including the museum visit.'},
+ 'Press pineapple-filled dough into square molds, add your own design and tour the displays about wedding customs and first birthdays while the batch bakes. Pack the pastries to take home.',
+ 'Reserve the two-hour class and check in on level 4. Allow 20 minutes before the start. Shilin MRT exit 1 is the indicated approach. Choose the individual or parent-child option to match the age of the participants.',
+ 'Making a familiar Taiwanese gift by hand, then seeing how cakes mark family events, gives this stop a purpose beyond shopping. The two providers identify the same address and main exercise.',
+ 'KKday asks for arrival 20 minutes early and Klook says 10. KKday lists 12+ for the individual option. Klook’s older URL contains mango, but the live title and teaching description specify pineapple. Each rating covers the published Shilin class options only.',
+ notes={'kk11829':'The public directory card shows 4.8 and 2,158. The exact class schema gives 4.85 and 2,158.'})
+r.make('kk12030','HUBOX',
+ 'HUBOX industrial lamp workshop | HUBOX 手作復古工業風燈具 | 誠品生活松菸店 HUBOX | Songyan Eslite lamp workshop',
+ 'program','21','Inside w454355, near w19890. Only the taught workshop has this score. Treat the surrounding store and park separately.',
+ 'Xinyi','臺北市信義區菸廠路88號，誠品生活松菸店2樓 HUBOX','n3502704225','Eslite Spectrum Songyan building, studio on level 2','',
+ 'Two-hour, Chinese-language lamp-making class at HUBOX in Eslite Songyan. Basic materials and instruction are included.',
+ 'Choose a wood base and assemble galvanized pipe fittings into a desk lamp. Work with the instructor on the design and ask about laser engraving for the base.',
+ 'Book a two-hour slot and report to HUBOX on level 2 before the start. The lesson is in Chinese. Minimum age six, with an adult required at ages six to ten. Arriving ten minutes late can forfeit the booking.',
+ 'A sustained assembly and design project in the Songyan workshop area. It has a stronger specialist case for a hands-on visitor than a quick photo stop or generic craft souvenir.',
+ 'The basic bulb is included. Shaped bulbs, special switches and finish upgrades can cost extra. Check electrical compatibility and luggage space before booking. The operator identifies Sun Yat-Sen Memorial Hall exit 5, which I could not cross-check against the supplied OSM exits.',
+ notes={'kk12030':'Directory card 4.9 and 459. Full product schema 4.92 and 459.'})
+r.make('gy331206','Taipei Bike Works',
+ 'Taipei Bike Works morning ride with breakfast | 臺北四小時早餐單車行程 | Taipei Bike Tours | Taipei Bike Works',
+ 'corroboration','12','Same four-hour ride as v194587P2. t12434663 describes the operator. Preserve one program and one starting place.',
+ 'Datong','臺北市大同區重慶北路二段70巷9號','v194587P2','existing activity start validated by matching shop address','',
+ 'Guided four-hour morning bicycle ride with Taiwanese breakfast. Public detail page names Taipei Bike Works.',
+ 'Eat a Taiwanese breakfast before riding through back lanes, the morning market and the neighborhood around Longshan Temple.',
+ 'Meet at No. 9 on Lane 70 off Chongqing North Road. Reserve the morning ride and arrive dressed for cycling. The operator lists a regular bicycle, helmet, rain poncho and water.',
+ 'The fixed shop and morning market sequence confirm the existing entry. The two provider labels point to the same commercial morning route.',
+ 'The prior program says Taipei Bike Tours while GetYourGuide uses Taipei Bike Works. The street address, duration, breakfast and prior operator URL match. Use this as independent feedback on the same ride.',
+ 'https://taipeibikeworks.com/tours/morning-tour',notes={'gy331206':'Directory card 362. Dedicated page 361.'})
+r.make('kk25560 kl48602','Beitou Hot Spring Resort',
+ 'Beitou Hot Spring Resort public baths | 南豐天玥泉溫泉會館大眾風呂 | 北投天玥泉會館 | Beitou Hot Springs Resort',
+ 'diagnostic','','Hotel w79381 is the same building. Admission vouchers cannot corroborate its overall rating, and the hotel rating cannot validate this day bath.',
+ 'Beitou','臺北市北投區中山路3號','w79381','existing hotel pin confirmed by both public day-use products','n6618003408',
+ 'Day-entry voucher for communal baths, diagnostic only. No isolated rating of a taught bathing program or of the pools independently of voucher sales.',
+ 'The day ticket gives access to a white sulfur bath, a cold pool, a sauna and a steam room opposite Beitou Park.',
+ 'Check the latest bathing policy with the venue before travelling. The product details specify on-site queuing, with maintenance normally on the first Monday of each month.',
+ 'An example of a documented single-site day bath where even large product counts cannot verify the visit independently of voucher redemption.',
+ 'The KKday service terms describe a communal nude bath. Its FAQ instead mentions swimwear and inconsistent hours. Do not promise either set of hours or bathing attire. Both platforms are admission diagnostics.',
+ notes={'kk25560':'Directory card 4.5 from 2,937. Dedicated product schema 4.55 from 2,942.'})
+r.write()

@@ -1,0 +1,48 @@
+{
+  "city": "Taipei",
+  "firstRequest": "2026-12-27T06:17:46+00:00",
+  "started": "2026-12-27T06:23:13+00:00",
+  "sealed": "2026-12-27T08:15:44+00:00",
+  "baseline": "5fe981e97925173d618e78b94d6471a627493968e39de45d81355e68981e7220",
+  "policy": "a036f4c7627e2bf7d6801e652525a30f92f26ee11b4fe5bc77214d3ada0dfd90",
+  "attempts": 567,
+  "reused": 99,
+  "usablePublicPages": 512,
+  "articles": 203,
+  "mentions": 2460,
+  "publisherLabels": 34,
+  "families": 31,
+  "roles": {
+    "Local reporting": 103,
+    "Travel editorial": 51,
+    "Government or institution": 22,
+    "Specialist": 16,
+    "Marketplace": 11
+  },
+  "language": {
+    "en": 123,
+    "zh-Hant": 80
+  },
+  "topic": {
+    "F": 1202,
+    "S": 532,
+    "E": 288,
+    "R": 222,
+    "A": 216
+  },
+  "vintage": {
+    "2024–26": 157,
+    "2020–23": 29,
+    "Before 2020": 13,
+    "Undated": 4
+  },
+  "ageEvidence": {
+    "First publication": 194,
+    "Update only": 5,
+    "Undated": 4
+  },
+  "otherSources": 9,
+  "otherMentions": 21,
+  "flags": 104,
+  "pagesUsed": 214
+}

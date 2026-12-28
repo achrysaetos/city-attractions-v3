@@ -1,0 +1,403 @@
+sh	SS	100	c76790	Shanghai Natural History Museum	c92123	Jing’an Sculpture Park
+sh	SS	133	c75615	Yu Garden	c10548698	City God Temple
+sh	SS	5	c30745956	Top of Shanghai Observatory	c25276237	Shanghai Guanfu Museum
+sh	SF	39	c30745956	Top of Shanghai Observatory	c55447181	Maison Lameloise Shanghai
+sh	SE	3	c30745956	Top of Shanghai Observatory	gy1085657	China Glopen’s Shanghai Tech Discovery
+sh	FF	73	c10562919	Dragon Phoenix, Peace Hotel	c484369	Mr & Mrs Bund by Paul Pairet
+sh	FS	8	c10562919	Dragon Phoenix, Peace Hotel	t2178971	Peace Museum
+sh	FF	8	c10562919	Dragon Phoenix, Peace Hotel	t4596850	Jasmine Lounge, Peace Hotel
+sh	FF	71	c484369	Mr & Mrs Bund by Paul Pairet	t4596850	Jasmine Lounge, Peace Hotel
+sh	FF	16	c11190234	Fu He Hui	c11144643	Fu 1039
+sh	FF	64	c11145209	Da Hu Chun, Middle Sichuan Road	w66667	The Captain
+sh	FF	109	c11145209	Da Hu Chun, Middle Sichuan Road	w1254691	Cejerdary, Guangdong Road
+sh	FF	172	t3803001	Long Bar, Waldorf Astoria Shanghai on the Bund	t2293276	Lost Heaven on the Bund
+sh	FF	121	t3803001	Long Bar, Waldorf Astoria Shanghai on the Bund	w1254691	Cejerdary, Guangdong Road
+sh	FF	153	c20817937	Lan Xin, Jinxian Road	c15157584	Yong Fu, Huangpu
+sh	FF	63	c20817937	Lan Xin, Jinxian Road	w1254696	Di Shui Dong, South Maoming Road
+sh	SF	0	t2178971	Peace Museum	t4596850	Jasmine Lounge, Peace Hotel
+sh	FF	102	c15157584	Yong Fu, Huangpu	w1254696	Di Shui Dong, South Maoming Road
+sh	SF	34	c25276237	Shanghai Guanfu Museum	c55447181	Maison Lameloise Shanghai
+sh	SE	9	c25276237	Shanghai Guanfu Museum	gy1085657	China Glopen’s Shanghai Tech Discovery
+sh	FE	42	c55447181	Maison Lameloise Shanghai	gy1085657	China Glopen’s Shanghai Tech Discovery
+sh	FR	60	c67818768	Da Vittorio Shanghai	t14159368	Bund Finance Centre
+sh	FF	162	w66667	The Captain	w1254691	Cejerdary, Guangdong Road
+bj	FA	33	c13591885	King’s Joy	c10533253	Wudaoying Hutong
+bj	AR	49	c10524170	Dashilar	c10568581	Ruifuxiang Silk Store, Dashilar
+bj	FF	126	c11085893	Jubaoyuan, Niujie	c15161662	Turpan Restaurant, Niujie
+bj	FF	15	c11085893	Jubaoyuan, Niujie	c11087051	Baiji Rice Cakes, Niujie
+bj	FF	89	c11084505	Kaorou Ji	c30464987	Ya’er Liji, Houhai
+bj	FF	51	c11097909	Bianyifang, Xianyukou	c11084710	Tianxingju, Xianyukou
+bj	FF	7	c11085238	Huda, Guijie main restaurant	c11084496	Huajia Yiyuan, Guijie
+bj	FA	52	c11089911	Beijing Daoxiangcun, Dengshikou No. 2	t4467219	Shijia Hutong
+bj	SS	152	c10521079	Palace Museum Treasure Gallery	c15160790	Palace Museum Gallery of Clocks
+bj	FF	138	c10562151	Quanjude, Qianmen	c11084710	Tianxingju, Xianyukou
+bj	FF	112	c15161662	Turpan Restaurant, Niujie	c11087051	Baiji Rice Cakes, Niujie
+sz	AA	121	c18119222	Shenzhen Bay Park promenade	c10762987	OCT Harbour
+sz	FF	126	c31201032	Rose Palace, Kerry Plaza	c81712654	Ensue
+ty	SS	157	w420891	Shibuya Sky	w5907072	Shibuya Scramble Crossing
+ty	SS	147	w420891	Shibuya Sky	w120279	Myth of Tomorrow
+ty	SS	83	w970	Sensoji	w19910	Asakusa Shrine
+ty	SS	124	w79470	National Museum of Nature and Science	w79471	National Museum of Western Art
+ty	SA	47	w5907072	Shibuya Scramble Crossing	c10558901	Shibuya
+ty	SS	91	w5907072	Shibuya Scramble Crossing	w120279	Myth of Tomorrow
+ty	AS	31	w31946	Roppongi Hills	w79972	Mori Art Museum
+ty	RR	167	w36511	Ginza Itoya	w380650	Muji Ginza
+ty	AF	27	w480326	Tsukiji Outer Market	w2335290	Seagen
+ty	AF	19	w480326	Tsukiji Outer Market	w546153	Tsukiji Sushisei Honten
+ty	SS	172	w957	Nezu Museum	w126905	Taro Okamoto Memorial Museum
+ty	AR	68	c10572510	Akihabara Electric Town	w115247	Akihabara Radio Kaikan
+ty	AE	31	t321129	Asakusa	w476310	Maikoya Asakusa
+ty	AR	32	t321129	Asakusa	d15268930	Halal-ya Asakusa
+ty	AE	11	t321129	Asakusa	v463495P1	Asakusa Kaguwa
+ty	AF	51	w31865	Shinjuku Golden Gai	w120053	Ramen Nagi Golden Gai
+ty	AF	27	w31865	Shinjuku Golden Gai	w451172	Deathmatch in Hell
+ty	RR	170	w79525	Isetan Shinjuku	w861124	Kinokuniya Shinjuku Main Store
+ty	RR	143	w79525	Isetan Shinjuku	w840564	Beams Japan Shinjuku
+ty	SS	43	w79972	Mori Art Museum	w963	Tokyo City View
+ty	AS	49	c10558901	Shibuya	w120279	Myth of Tomorrow
+ty	AF	63	w1062801	Ameyoko	w394721	Mihashi Ueno
+ty	RR	31	w115117	Nakano Broadway	d9952221	Mandarake Nakano
+ty	FF	131	w161333	Ginza Kyubey Honten	w1072338	L’Osier
+ty	FF	57	w161333	Ginza Kyubey Honten	w433196	Shiseido Parlour Ginza Restaurant
+ty	FF	45	w120053	Ramen Nagi Golden Gai	w451172	Deathmatch in Hell
+ty	FF	66	w401555	Kanda Matsuya	d15747771	Takemura
+ty	FF	96	w368565	Tempura Kondo	w472861	Shabusen Ginza
+ty	FF	160	w119638	Bar Benfiddich	w370249	Rokkasen Honten
+ty	RR	143	w451642	Kama-Asa	d21490705	Musashi Japan Kita Kappabashi
+ty	FF	126	w476981	Gyopao Roppongi	w4986259	Teppanyaki Sumiyaki Saito
+ty	ER	47	w79529	Maidreamin Heaven’s Gate	w115247	Akihabara Radio Kaikan
+ty	EE	130	w6773559	Sushi Making Tokyo, Asakusa	t7372434	Ebisuya Asakusa Rickshaw
+ty	ES	46	t7372434	Ebisuya Asakusa Rickshaw	w116962	Asakusa Culture Tourist Information Center
+ty	EE	156	t7372434	Ebisuya Asakusa Rickshaw	v467216P1	Watashino Asakusa
+ty	EE	108	t7372434	Ebisuya Asakusa Rickshaw	kl47399	Sokichi Edo kiriko workshop
+ty	EE	112	d21490695	Zen Chopsticks Studio Asakusa	w476310	Maikoya Asakusa
+ty	EE	98	d21490695	Zen Chopsticks Studio Asakusa	v463495P1	Asakusa Kaguwa
+ty	EE	133	d21490695	Zen Chopsticks Studio Asakusa	w126910	Asakusa Engei Hall
+ty	ER	46	w476310	Maikoya Asakusa	d15268930	Halal-ya Asakusa
+ty	EE	22	w476310	Maikoya Asakusa	v463495P1	Asakusa Kaguwa
+ty	EE	107	t32854602	BAC Asakusa	w126910	Asakusa Engei Hall
+ty	FF	111	w4986259	Teppanyaki Sumiyaki Saito	w115579	Warayakiya Roppongi
+ty	FF	123	d11813143	Shinjuku Whisky Salon	w436417	Ain Soph Journey Shinjuku
+ty	RE	40	d15268930	Halal-ya Asakusa	v463495P1	Asakusa Kaguwa
+ty	SS	91	w19907	Yasukuni Shrine	w551310	Yushukan Museum
+ty	ES	49	d3037896	Blue Note Tokyo	w126905	Taro Okamoto Memorial Museum
+ty	FF	159	w5114398	Kan Agari Shinjuku	d18277484	Sushi Bar Nigirite
+ty	FS	58	d14781852	Tempura Asakusa Sakura	w116962	Asakusa Culture Tourist Information Center
+ty	SF	41	w36783	Tokyo Station Marunouchi Building	d9224361	Kindai Fisheries Hanare, Gransta Tokyo
+ty	AS	65	w126881	Tokyo Midtown, Roppongi	w126874	Suntory Museum of Art
+ty	FF	106	d21254204	Shogun Pizza Shibuya	w1578774	Masaka
+ty	FE	35	w4205619	Vegan Bistro Jangara	v465886P48	Daruma Jeans Harajuku
+ty	EE	137	c33520802	Asakusa futuristic water bus	kl47399	Sokichi Edo kiriko workshop
+ty	FF	93	w369798	T’s Tantan Gransta Tokyo	d9224361	Kindai Fisheries Hanare, Gransta Tokyo
+ty	FF	143	w401521	Tonkatsu Marugo	w79668	Cure Maid Café
+ty	FF	150	w2454349	Asakusa Tsurujiro Honten	t1678525	Yoroiya
+ty	RR	14	w459124	Nintendo Tokyo	w127074	Shibuya Parco
+ty	RF	14	w459124	Nintendo Tokyo	w1578774	Masaka
+ty	FS	55	w451172	Deathmatch in Hell	w80033	Hanazono Shrine
+ty	RA	57	w83787	Kiddy Land Harajuku	t610349	Cat Street
+ty	SA	69	d3036209	Yebisu Brewery Tokyo	w2269302	Yebisu Garden Place
+ty	EF	59	v467216P1	Watashino Asakusa	t1678525	Yoroiya
+ty	SS	120	w116939	21_21 Design Sight	w126874	Suntory Museum of Art
+ty	RF	27	w127074	Shibuya Parco	w1578774	Masaka
+ty	FF	73	w2335290	Seagen	w799589	Kakigoya Tsukiji Shokudo
+ty	FF	12	w2335290	Seagen	w546153	Tsukiji Sushisei Honten
+ty	RF	69	w370237	Uniqlo Ginza	w472861	Shabusen Ginza
+ty	FF	137	w2033381	Ginza Lion Beer Hall, Ginza 7-chome	w433196	Shiseido Parlour Ginza Restaurant
+ty	FF	82	w799589	Kakigoya Tsukiji Shokudo	w546153	Tsukiji Sushisei Honten
+ty	FF	134	w1072338	L’Osier	w433196	Shiseido Parlour Ginza Restaurant
+ty	FF	142	w3745219	The Innocent Carvery Nishi-Azabu	w400307	Nishi-Azabu Taku
+ty	FF	40	w379633	Butagumi Nishi-Azabu	w400307	Nishi-Azabu Taku
+ty	EF	64	w120392	Shinjuku Pit Inn	w436417	Ain Soph Journey Shinjuku
+ky	AF	57	c10559113	Gion and Hanamikoji	w367742	Saryo Tsujiri Gion
+ky	AF	30	c10559113	Gion and Hanamikoji	w116737	Kagizen Yoshifusa Shijo
+ky	AF	66	c10559113	Gion and Hanamikoji	d18169064	Ten no Meshi Gion
+ky	SS	126	w31912	Okochi Sanso Garden	w6120054	Arashiyama Bamboo Grove
+ky	FA	24	w470842	Demachi Futaba	d5645679	Demachi Masugata
+ky	SF	52	w125668	Kawai Kanjiro Memorial House	w440334	Ichikawaya Coffee
+ky	FF	6	w114943	Yamamoto Menzo	w114942	Okakita
+ky	EE	80	w125652	Minamiza Theatre	v63670P22	MagicalTrip Nishiki Market walk
+ky	AF	64	w4823861	Pontocho	w401460	Kikunoi Roan
+ky	ES	20	j3030237582	Zuikougama Kiyomizu	w115685	Yasaka Pagoda at Hokanji
+ky	EF	67	j3030237582	Zuikougama Kiyomizu	w1666494	Salon de Kanbayashi
+ky	EE	129	j3030237582	Zuikougama Kiyomizu	t6433641	Camellia Flower Teahouse
+ky	FF	43	w367742	Saryo Tsujiri Gion	w116737	Kagizen Yoshifusa Shijo
+ky	FF	62	w367742	Saryo Tsujiri Gion	d18169064	Ten no Meshi Gion
+ky	FF	137	w367742	Saryo Tsujiri Gion	w468471	Gion Tokuya
+ky	FF	36	w116737	Kagizen Yoshifusa Shijo	d18169064	Ten no Meshi Gion
+ky	FF	165	w116737	Kagizen Yoshifusa Shijo	w468471	Gion Tokuya
+ky	FF	128	w905255	Inoda Coffee Main Shop	w43313	Ramen Muraji
+ky	EF	33	w780	Samurai Ninja Museum Kyoto	w43313	Ramen Muraji
+ky	FF	153	d13528446	Kyoto Panga Sukiyaki	w377002	Smart Coffee
+ky	EE	157	w469644	World Kyoto	v63670P22	MagicalTrip Nishiki Market walk
+ky	EE	144	t8380300	Ninja Dojo and Store	kl190642	Kintsugi workshop at Takatsuji
+ky	FR	21	d5399188	Ouchigohan Nakashimaya	w2431296	Ochikochiya
+ky	FF	169	w5355344	Kamiyacho Betayaki	w401460	Kikunoi Roan
+ky	SF	54	w115685	Yasaka Pagoda at Hokanji	w1666494	Salon de Kanbayashi
+ky	AF	63	w4809115	Gion Shirakawa	w3975074	Bar Ixey
+ky	SS	152	w115750	Tenjuan	w125618	Konchi-in
+ky	SS	144	w115740	Myoshinji	w125644	Taizoin
+ky	SS	159	w125611	Keage Incline	w125618	Konchi-in
+ky	SS	169	w125593	Enkoji	w125610	Shisendo
+ky	FF	136	w398976	Hirokawa Arashiyama	d2390164	Taisho Hanana
+ky	RF	58	t8261568	Kyukyodo Kyoto	w377002	Smart Coffee
+ky	AA	147	w40208	Teramachi Kyogoku	w487752	Shinkyogoku
+ky	FF	65	w468471	Gion Tokuya	w477660	Wabiya Korekido Gion
+os	AA	159	w852	Dotonbori	w376080	Hozenji Yokocho
+os	AA	75	w852	Dotonbori	w525401	Ebisubashisuji
+os	SA	52	w115127	Umeda Sky Building observatory	w126078	Shin Umeda City gardens
+os	EF	37	w861	Namba Grand Kagetsu	d5888445	Takoyaki Wanaka Sennichimae
+os	EE	66	w861	Namba Grand Kagetsu	d18921845	Miracle World Osaka
+os	AR	27	w37111	Sennichimae Doguyasuji	w4728734	U-Arts Namba
+os	AF	59	w37111	Sennichimae Doguyasuji	w436588	Shabuchin Namba Sennichimae
+os	EF	59	t6884802	The Silver Ball Planet	w388131	Bar Nayuta
+os	FF	53	w409198	Dotonbori Imai	w126079	Matsusakagyu Yakiniku M Hozenji Yokocho
+os	FF	154	w409198	Dotonbori Imai	w472246	Bar Freedom
+os	FF	24	w409198	Dotonbori Imai	d7367790	Kushikatsu Shirotaya
+os	FF	44	w409198	Dotonbori Imai	w462629	Hozenji Sanpei
+os	FF	86	w409198	Dotonbori Imai	w36574	Hanamaruken Hozenji
+os	FF	127	w409198	Dotonbori Imai	d5888948	Eorzea Cafe Osaka
+os	FF	121	w409198	Dotonbori Imai	d1577664	Bar Masuda
+os	FA	57	w409198	Dotonbori Imai	w376080	Hozenji Yokocho
+os	FE	36	d5888445	Takoyaki Wanaka Sennichimae	d18921845	Miracle World Osaka
+os	FF	102	d5888445	Takoyaki Wanaka Sennichimae	w436588	Shabuchin Namba Sennichimae
+os	FF	110	w2611680	Kindai Fisheries Lab at Grand Front Osaka	d10308124	Whisky Dining WWW.W
+os	EF	56	w13061508	Sushi Making Osaka	w5896732	Osaka Cocktail Library Akashic Records
+os	FF	86	d18176709	Osaka Panga	d1577664	Bar Masuda
+os	EA	67	v425662P3	Hungry Osaka, Shinsekai food walk	w55975	Shinsekai Market
+os	AR	56	w870	Shinsaibashisuji	w1340588	Shinsaibashi Parco
+os	FF	163	w126079	Matsusakagyu Yakiniku M Hozenji Yokocho	w472246	Bar Freedom
+os	FF	32	w126079	Matsusakagyu Yakiniku M Hozenji Yokocho	d7367790	Kushikatsu Shirotaya
+os	FF	13	w126079	Matsusakagyu Yakiniku M Hozenji Yokocho	w462629	Hozenji Sanpei
+os	FF	54	w126079	Matsusakagyu Yakiniku M Hozenji Yokocho	w36574	Hanamaruken Hozenji
+os	FF	145	w126079	Matsusakagyu Yakiniku M Hozenji Yokocho	d5888948	Eorzea Cafe Osaka
+os	FF	161	w126079	Matsusakagyu Yakiniku M Hozenji Yokocho	d1577664	Bar Masuda
+os	FA	7	w126079	Matsusakagyu Yakiniku M Hozenji Yokocho	w376080	Hozenji Yokocho
+os	FF	132	d1436968	Halal Ramen Naniwaya	d15595612	Takoyaki Lab
+os	FF	106	d1436968	Halal Ramen Naniwaya	w1304134	OKO Fun Okonomiyaki Bar
+os	FF	132	d1436968	Halal Ramen Naniwaya	w2284468	Unotake Kasu Udon
+os	FF	46	d1436968	Halal Ramen Naniwaya	w37116	Space Station
+os	FF	46	d15595612	Takoyaki Lab	w2284468	Unotake Kasu Udon
+os	FF	137	d15595612	Takoyaki Lab	w37116	Space Station
+os	FF	151	w1304134	OKO Fun Okonomiyaki Bar	w37116	Space Station
+os	SS	136	w2305260	Nakanoshima Museum of Art	w19847	Osaka Science Museum
+os	FF	166	w472246	Bar Freedom	d7367790	Kushikatsu Shirotaya
+os	FF	150	w472246	Bar Freedom	w462629	Hozenji Sanpei
+os	FF	123	w472246	Bar Freedom	w36574	Hanamaruken Hozenji
+os	FF	36	w472246	Bar Freedom	d5888948	Eorzea Cafe Osaka
+os	FF	105	w472246	Bar Freedom	t7729326	Rock Cafe Bar Usagi
+os	FF	120	w2284468	Unotake Kasu Udon	w37116	Space Station
+os	SS	69	w865	Nakanoshima Park	w853742	Nakanoshima Children’s Book Forest
+os	FF	29	d7367790	Kushikatsu Shirotaya	w462629	Hozenji Sanpei
+os	FF	78	d7367790	Kushikatsu Shirotaya	w36574	Hanamaruken Hozenji
+os	FF	142	d7367790	Kushikatsu Shirotaya	d5888948	Eorzea Cafe Osaka
+os	FF	130	d7367790	Kushikatsu Shirotaya	d1577664	Bar Masuda
+os	FA	38	d7367790	Kushikatsu Shirotaya	w376080	Hozenji Yokocho
+os	FF	49	w462629	Hozenji Sanpei	w36574	Hanamaruken Hozenji
+os	FF	132	w462629	Hozenji Sanpei	d5888948	Eorzea Cafe Osaka
+os	FF	159	w462629	Hozenji Sanpei	d1577664	Bar Masuda
+os	FA	14	w462629	Hozenji Sanpei	w376080	Hozenji Yokocho
+os	FF	116	w36574	Hanamaruken Hozenji	d5888948	Eorzea Cafe Osaka
+os	FA	47	w36574	Hanamaruken Hozenji	w376080	Hozenji Yokocho
+os	RF	45	w4728734	U-Arts Namba	w436588	Shabuchin Namba Sennichimae
+os	FF	109	d5888948	Eorzea Cafe Osaka	t7729326	Rock Cafe Bar Usagi
+os	AA	136	w376080	Hozenji Yokocho	w525401	Ebisubashisuji
+sg	RE	69	w387748	Jewel Changi Airport	w2423439	Changi Experience Studio
+sg	RE	22	w387748	Jewel Changi Airport	w505002	Canopy Park at Jewel Changi
+sg	SS	167	w67869	Cloud Forest	w67868	Flower Dome
+sg	SS	90	w30593	Singapore Zoo	w28071	River Wonders
+sg	SF	57	w19196	National Gallery Singapore	w393499	Odette
+sg	SF	61	w19196	National Gallery Singapore	w427951	National Kitchen by Violet Oon
+sg	SR	52	w19201	Sultan Mosque	w4003365	Curbside Crafters
+sg	SF	39	w19201	Sultan Mosque	w4080099	Al-Tasneem
+sg	ES	41	t3573947	Food Playground	w19195	Buddha Tooth Relic Temple and Museum
+sg	EE	96	w78808	Wings of Time Fireworks Symphony	c30437900	AltitudeX Sentosa
+sg	SS	164	w19195	Buddha Tooth Relic Temple and Museum	w212760	Sri Mariamman Temple
+sg	AE	39	w393402	Marina Bay Waterfront Promenade	w763665	Spectra at Marina Bay Sands
+sg	EF	23	w773344	Singapore Cable Car	d17494375	The Mirabilis Bar at Mount Faber Peak
+sg	SS	140	w19205	Chinatown Heritage Centre	w212760	Sri Mariamman Temple
+sg	AS	62	c80615	Chinatown	w212760	Sri Mariamman Temple
+sg	AF	36	c80615	Chinatown	d13504179	CHOCOELF in Chinatown
+sg	SS	171	w19199	Night Safari	w28071	River Wonders
+sg	FE	42	w1869689	Mama Diam	d21364739	The Mind Cafe Mega Store
+sg	EE	43	d6306918	Garden Rhapsody	c140771862	Christmas Wonderland at Gardens by the Bay
+sg	FF	112	w393499	Odette	w427951	National Kitchen by Violet Oon
+sg	FS	57	w758735	MTR Singapore	d6306339	Sri Srinivasa Perumal Temple
+sg	SF	38	w212760	Sri Mariamman Temple	d13504179	CHOCOELF in Chinatown
+sg	AF	13	w212790	Geylang Serai Market	w1015659	Haig Road Putu Piring at Geylang Serai
+sg	SS	144	w19204	Peranakan Museum	w571753	Children’s Museum Singapore
+sg	FF	141	w376546	ATLAS at Parkview Square	w1948279	Kulon Bakmi on Bali Lane
+sg	FF	144	w376546	ATLAS at Parkview Square	w2515093	WakuWaku Yakiniku
+sg	FF	163	w751662	PUTIEN on Kitchener Road	w75232	Swee Choon on Jalan Besar
+sg	FF	174	w835154	Hjh Maimunah on Jalan Pisang	w1253595	The Ramen Stall at North Bridge Road
+sg	FF	91	w835154	Hjh Maimunah on Jalan Pisang	w4080099	Al-Tasneem
+sg	EE	159	w79491	Singapore River Cruise	d19096507	HOME Dusk Live House at Clarke Quay
+sg	AA	39	t3512383	Haji Lane	w67899	Arab Street
+sg	AF	33	t3512383	Haji Lane	d9049019	Restaurant Aisyah on Arab Street
+sg	FF	8	w7582283	Great Nanyang Heritage Cafe on Craig Road	w10527418	Fortuna Trattoria on Craig Road
+sg	FF	136	w7582283	Great Nanyang Heritage Cafe on Craig Road	t2234445	Yixing Xuan Teahouse
+sg	FF	69	w7582283	Great Nanyang Heritage Cafe on Craig Road	w1253501	Firangi Superstar
+sg	RF	67	d8914725	Bras Basah Complex	w14494468	The Black Pearl at Odeon 333
+sg	FF	88	w417126	Hong Lim Market & Food Centre	w548916	Lime at PARKROYAL COLLECTION Pickering
+sg	FF	109	w398872	Keng Eng Kee Seafood at Alexandra Village	d3649324	Alexandra Village Food Centre
+sg	EE	66	t23613758	Scentopia	w402468	Skypark Sentosa by AJ Hackett
+sg	EE	27	w19197	Singapore Flyer	w1857197	Flight Experience at Singapore Flyer
+sg	EE	42	w410532	Royal Albatross	w78807	Adventure Cove Waterpark
+sg	EE	143	w67907	Mega Adventure Singapore	w402468	Skypark Sentosa by AJ Hackett
+sg	RR	142	w546222	ION Orchard	d3648203	TANGS at Tang Plaza
+sg	FF	19	w478583	The Dim Sum Place on North Bridge Road	w1253595	The Ramen Stall at North Bridge Road
+sg	FF	133	w478583	The Dim Sum Place on North Bridge Road	w1434387	The White Label at The Sultan
+sg	FF	139	w1253595	The Ramen Stall at North Bridge Road	w1434387	The White Label at The Sultan
+sg	FF	141	w10527418	Fortuna Trattoria on Craig Road	t2234445	Yixing Xuan Teahouse
+sg	FF	61	w10527418	Fortuna Trattoria on Craig Road	w1253501	Firangi Superstar
+sg	FF	115	w13161679	MODU at Mandarin Gallery	w475479	Shisen Hanten by Chen Kentaro
+sg	FF	32	w410649	NOX Dine in the Dark	w1869678	Picanhas’ on Club Street
+sg	FF	119	w410649	NOX Dine in the Dark	d13504179	CHOCOELF in Chinatown
+sg	FF	120	w1869678	Picanhas’ on Club Street	d13504179	CHOCOELF in Chinatown
+sg	EF	57	d15951084	Motion Art Space	w2741192	Alaturka on Bussorah Street
+sg	EE	38	d15951084	Motion Art Space	p13181842	Withlocals – Ten Tastings of Three Cultures
+sg	EA	45	d15951084	Motion Art Space	w67899	Arab Street
+sg	EF	36	d15951084	Motion Art Space	d9049019	Restaurant Aisyah on Arab Street
+sg	SF	38	w19212	CHIJMES	w1076612	Whitegrass at CHIJMES
+sg	FF	92	w12823349	Yu Cun Claypot Curry Fish Head at Sultan Gate	w2741192	Alaturka on Bussorah Street
+sg	FF	140	w12823349	Yu Cun Claypot Curry Fish Head at Sultan Gate	w410245	Tipo Pasta Bar at Aliwal Arts Centre
+sg	FF	162	w12823349	Yu Cun Claypot Curry Fish Head at Sultan Gate	d9049019	Restaurant Aisyah on Arab Street
+sg	FF	174	w548916	Lime at PARKROYAL COLLECTION Pickering	w3996447	Offtrack
+sg	SS	164	t27497331	Sentosa Sensoryscape	w74614	Madame Tussauds Singapore
+sg	FF	54	w1076579	Bar-Roque Grill	w444783	Jigger & Pony
+sg	FF	101	w1076579	Bar-Roque Grill	w2339495	Alice Boulangerie at Icon Village
+sg	EE	46	w2423439	Changi Experience Studio	w505002	Canopy Park at Jewel Changi
+sg	FF	109	w4783500	Chow Zan Dessert in Bugis	d3650499	Sawadee Thai Cuisine
+sg	FF	58	w6253668	La Bottega Enoteca	w1020301	Kings Cart Coffee Factory on Joo Chiat Road
+sg	FF	25	t796940	Summer Pavilion at the Ritz-Carlton	w1076210	Republic at The Ritz-Carlton
+sg	FF	83	d16828062	Aleeya at Wanderlust	d17257266	The Malayan Council, Dunlop Street
+sg	FF	134	t2234445	Yixing Xuan Teahouse	w4350219	SG Taps on Duxton Hill
+sg	FF	168	t2234445	Yixing Xuan Teahouse	w1253501	Firangi Superstar
+sg	FF	83	t2234445	Yixing Xuan Teahouse	w2224743	The Gogijip on Tras Street
+sg	FF	115	w4350219	SG Taps on Duxton Hill	w979207	Kafe Utu
+sg	FF	155	w4350219	SG Taps on Duxton Hill	w1253501	Firangi Superstar
+sg	FF	107	w4350219	SG Taps on Duxton Hill	w1075640	Esquina
+sg	FF	91	d17257242	Veera Flavours in Little India	w1076418	Mustard
+sg	FF	70	d17257242	Veera Flavours in Little India	w1253841	Mr Biryani on Chander Road
+sg	FF	168	d17257242	Veera Flavours in Little India	w783753	Lagnaa Barefoot Dining
+sg	RE	15	w536218	Funan	w3837689	Wild Rice at Funan
+sg	FF	169	w74866	RedDot BrewHouse in Dempsey	w1076108	PS.Cafe at Harding Road
+sg	FF	174	w2741192	Alaturka on Bussorah Street	w1948279	Kulon Bakmi on Bali Lane
+sg	FE	53	w2741192	Alaturka on Bussorah Street	p13181842	Withlocals – Ten Tastings of Three Cultures
+sg	FF	162	w2741192	Alaturka on Bussorah Street	w2515093	WakuWaku Yakiniku
+sg	FF	94	w2741192	Alaturka on Bussorah Street	d9049019	Restaurant Aisyah on Arab Street
+sg	FF	26	w376544	Manhattan at Conrad Singapore Orchard	w402940	Basilico at Conrad Singapore Orchard
+sg	FF	24	w6770728	Ume San 100	w1076823	Herbivore in Fortune Centre
+sg	FF	161	w8566041	HighHouse	w2612249	Kaarla Wood-Fire Grill & Bar
+sg	RF	65	w4003365	Curbside Crafters	w4080099	Al-Tasneem
+sg	SS	156	w212837	The Gem Museum	w30651	Indian Heritage Centre
+sg	SS	73	w212837	The Gem Museum	w212788	Abdul Gafoor Mosque
+sg	FF	130	w1948279	Kulon Bakmi on Bali Lane	w4080099	Al-Tasneem
+sg	FF	12	w1948279	Kulon Bakmi on Bali Lane	w2515093	WakuWaku Yakiniku
+sg	FF	34	w1076418	Mustard	w1253841	Mr Biryani on Chander Road
+sg	FF	133	w4080099	Al-Tasneem	w2515093	WakuWaku Yakiniku
+sg	FF	100	w835294	Signs A Taste of Vietnam Pho	d1914879	Alleybar, Emerald Hill
+sg	FS	16	w1076198	Restaurant JAG at STPI	w212912	STPI Creative Workshop and Gallery
+sg	FF	36	w1076198	Restaurant JAG at STPI	w1253667	Shabestan at Robertson Quay
+sg	FF	104	w444783	Jigger & Pony	w2339495	Alice Boulangerie at Icon Village
+sg	FF	90	d9048831	49 Seats at The Centrepoint	d1914879	Alleybar, Emerald Hill
+sg	FF	19	w979207	Kafe Utu	w1075640	Esquina
+sg	EF	65	p13181842	Withlocals – Ten Tastings of Three Cultures	d9049019	Restaurant Aisyah on Arab Street
+sg	AF	22	w67899	Arab Street	d9049019	Restaurant Aisyah on Arab Street
+sg	FS	51	d17257266	The Malayan Council, Dunlop Street	w212788	Abdul Gafoor Mosque
+sg	FF	66	w410245	Tipo Pasta Bar at Aliwal Arts Centre	w1434387	The White Label at The Sultan
+sg	FF	163	w2515093	WakuWaku Yakiniku	d9049019	Restaurant Aisyah on Arab Street
+sg	SF	41	w212912	STPI Creative Workshop and Gallery	w1253667	Shabestan at Robertson Quay
+tw	SS	156	w953	National Palace Museum	w126737	Zhishan Garden
+tw	SF	48	w116931	Taipei 101 Observatory	d19124539	A Joy at Taipei 101
+tw	AS	29	w79089	Raohe Street Night Market	w949	Songshan Ciyou Temple
+tw	AA	24	w79405	Dihua Street	w470214	Yongle Fabric Market
+tw	SS	135	w126725	National Taiwan Museum	w19888	228 Peace Memorial Park
+tw	SS	121	w126725	National Taiwan Museum	w32913	National Taiwan Museum, Natural History Branch
+tw	SS	156	w942	Dalongdong Baoan Temple	d18132933	Period Museum
+tw	SS	72	w942	Dalongdong Baoan Temple	w19884	Taipei Confucius Temple
+tw	RR	76	w79400	Guang Hua Digital Plaza	w126735	Syntrend
+tw	RE	25	w454355	Eslite Spectrum Songyan	kk12030	HUBOX lamp workshop
+tw	SS	102	w19898	The Red House	w79101	Taipei Tianhou Temple
+tw	AE	18	w1145204	Yongkang Street	p13285644	Withlocals, The 10 Tastings of Taipei
+tw	AF	66	w1145204	Yongkang Street	d20053357	Sugar Bistro, Yongkang
+tw	RE	53	d2723510	Wang Tea, Dadaocheng	v194587P2	Taipei Bike Works morning ride
+tw	SS	89	w126732	National 228 Memorial Museum	w551244	Postal Museum, Taipei
+tw	FF	121	w1461747	Hanko 60	w1461749	Geography Bar
+tw	FF	105	w1461747	Hanko 60	w1497305	Taihu Driftwood, Ximen
+tw	RE	19	w126735	Syntrend	t11879872	VIVELAND Taipei
+tw	AA	174	w837242	Jianguo Holiday Flower Market	d19124611	Taiwan Contemporary Culture Lab
+tw	AA	26	w837242	Jianguo Holiday Flower Market	w59588	Jianguo Holiday Jade Market
+tw	SS	20	w79238	Beitou Public Library	w79342	Beitou Park
+tw	EE	173	t11879872	VIVELAND Taipei	w3996530	Legacy Taipei
+tw	FF	136	w467493	A Cheng Goose, Jilin Road Takeaway	w3605344	Hao Ji Danzai Noodles
+tw	FF	133	w3632287	Qin Wei Guan	w419955	Draft Land, Zhongxiao
+tw	FF	86	d13362734	Qingcheng Hainanese Chicken Rice	w4814169	Serenity Vegetarian, Qingcheng
+tw	FF	7	w1552152	Paris 1930 de Hideki Takayama	w3066525	Tien Hsiang Lo
+tw	AA	156	d19124611	Taiwan Contemporary Culture Lab	w59588	Jianguo Holiday Jade Market
+hk	SF	51	w64	Victoria Peak	w1081148	Rajasthan Rifles
+hk	AF	69	c10524147	Central	w37464	Mott 32, Central
+hk	SA	67	w60	Victoria Harbour	w37451	Avenue of Stars
+hk	SS	63	w60	Victoria Harbour	w28065	Hong Kong Museum of Art
+hk	SS	134	w60	Victoria Harbour	w429317	Hong Kong Space Museum
+hk	AS	13	w37451	Avenue of Stars	w28065	Hong Kong Museum of Art
+hk	AA	150	w30904	Tai Kwun	w36854	Lan Kwai Fong
+hk	AF	18	w30904	Tai Kwun	w446195	Dragonfly
+hk	SS	112	w417277	Nan Lian Garden	w1706233	Chi Lin Nunnery
+hk	SS	105	w74	Hong Kong Museum of History	w549952	Hong Kong Science Museum
+hk	SS	78	w28065	Hong Kong Museum of Art	w429317	Hong Kong Space Museum
+hk	AA	58	w385470	Central–Mid-Levels Escalator and Walkway	w2437598	Central Market
+hk	AF	60	w385470	Central–Mid-Levels Escalator and Walkway	d14654750	Chart Coffee, Central Market
+hk	FF	79	w8441866	Kinsman	w397346	Quinary
+hk	FF	135	w8441866	Kinsman	w4940063	Cheung Hing Kee, Central
+hk	FF	162	w8441866	Kinsman	w171456	Chilli Fagara
+hk	FF	75	w8441866	Kinsman	w445415	The Old Man
+hk	FF	78	w8441866	Kinsman	w416514	Ho Lee Fook
+hk	FF	66	w397346	Quinary	w4940063	Cheung Hing Kee, Central
+hk	FF	125	w397346	Quinary	w171456	Chilli Fagara
+hk	FF	167	w397346	Quinary	w171460	Little Bao, Central
+hk	FF	128	w397346	Quinary	w445415	The Old Man
+hk	FF	57	w397346	Quinary	w416514	Ho Lee Fook
+hk	FF	64	d19117186	Bakehouse, Wan Chai	d14654947	Wakaran
+hk	RF	68	w449305	PMQ	w445415	The Old Man
+hk	AA	159	t593158	Mong Kok	c10524152	Fa Yuen Street
+hk	FF	5	w171457	Lung King Heen	w1081127	Caprice
+hk	FF	162	d1722441	New Punjab Club	w446195	Dragonfly
+hk	FF	54	d1722441	New Punjab Club	w451359	Ho Lan Jeng
+hk	FR	34	d15868770	Pakeeza Food Restaurant	t3357351	Bobby’s Fashions
+hk	FF	55	d15868770	Pakeeza Food Restaurant	w4066504	Ziafat, Harilela Mansion
+hk	AR	68	c10524148	Tsim Sha Tsui	t2482891	Sam’s Tailor
+hk	EE	157	d14655329	Shrimp Fishing, Lai Chi Kok	t1741383	Dialogue in the Dark Hong Kong
+hk	FF	101	d13435759	My Kitchen, Jordan	w1081825	Manakamana Nepali Restaurant
+hk	FF	8	w480611	Tin Lung Heen	w37337	Ozone
+hk	FF	50	w15857275	O’rm	w171460	Little Bao, Central
+hk	FF	167	w15857275	O’rm	w416514	Ho Lee Fook
+hk	FF	102	w15857275	O’rm	w7003486	Ăn Chơi
+hk	FF	84	w15857275	O’rm	w440208	The Chairman
+hk	FF	0	w1081188	Lai Ching Heen	t25222671	The Steak House, Regent Hong Kong
+hk	EE	84	d1262209	Hong Kong Cultural Centre	c83753	Aqua Luna
+hk	FF	171	w386157	Man Wah	w382502	Amber
+hk	FF	151	w386157	Man Wah	w37464	Mott 32, Central
+hk	FF	23	w386157	Man Wah	t23164340	The Aubrey
+hk	FF	72	w386157	Man Wah	w382495	8½ Otto e Mezzo Bombana
+hk	AA	160	w19178	Mong Kok Flower Market	w36972	Tung Choi Street
+hk	FF	77	w4940063	Cheung Hing Kee, Central	w171456	Chilli Fagara
+hk	FF	167	w4940063	Cheung Hing Kee, Central	w446195	Dragonfly
+hk	FF	121	w4940063	Cheung Hing Kee, Central	w416514	Ho Lee Fook
+hk	SS	153	w1404653	Kowloon Park	w369041	Hong Kong Heritage Discovery Centre
+hk	FF	145	w382502	Amber	w37464	Mott 32, Central
+hk	FF	102	w382502	Amber	w382495	8½ Otto e Mezzo Bombana
+hk	AF	15	w2437598	Central Market	d14654750	Chart Coffee, Central Market
+hk	FF	144	w6165272	Hashtag B, Causeway Bay	w1081521	Teppanyaki Mihara Goten
+hk	FF	95	w171456	Chilli Fagara	w446195	Dragonfly
+hk	FF	167	w446195	Dragonfly	w451359	Ho Lan Jeng
+hk	FF	149	w171460	Little Bao, Central	w445415	The Old Man
+hk	FF	117	w171460	Little Bao, Central	w416514	Ho Lee Fook
+hk	FF	148	w171460	Little Bao, Central	w7003486	Ăn Chơi
+hk	FF	115	w171460	Little Bao, Central	w440208	The Chairman
+hk	FF	87	w445415	The Old Man	w416514	Ho Lee Fook
+hk	FF	144	w37464	Mott 32, Central	t23164340	The Aubrey
+hk	FF	103	w37464	Mott 32, Central	w382495	8½ Otto e Mezzo Bombana
+hk	FF	83	t23164340	The Aubrey	w382495	8½ Otto e Mezzo Bombana
+hk	FF	135	w4788368	Shek Kee Wonton Noodles	w4066504	Ziafat, Harilela Mansion
+hk	FF	133	w7003486	Ăn Chơi	w440208	The Chairman
+hk	FF	41	w420719	Chachawan	w420720	Man Mo Dim Sum

@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1011-spa/",
+  "title": "深圳Spa:2026深圳Spa推介",
+  "sha256": "1bb5d1e5265acb1908512ee325cbdd19c217ccc230298cd7b73ec3acaac2692f",
+  "links": {
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/": "深圳",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1-things-to-do/": "深圳人氣玩樂",
+    "https://www.klook.com/zh-HK/activity/134172-tenz-spa-center-futian-port-store/": "湯崎 · 按摩SPA、︁桑拿湯泉、︁水果暢吃 | 福田口岸店",
+    "https://www.klook.com/zh-HK/activity/145935-donggang-city-gourmet-spa/": "東港城美食水療會 | 羅湖口岸",
+    "https://www.klook.com/zh-HK/activity/113587-shenzhen-aimu-spring-spa-jinzhonghuan-international-business-build/": "深圳艾沐春天Spa | 金中環國際商務大廈",
+    "https://www.klook.com/zh-HK/activity/219665-mumu-hot-spring/": "沐沐湯泉 · 按摩SPA | 羅湖口岸店",
+    "https://www.klook.com/zh-HK/activity/140562-water-cube-futian-xinzhou-store/": "水立方 | 福田新洲店",
+    "https://www.klook.com/zh-HK/activity/232304-boyu-spa-luohu-international-trade-center/": "泊嶼湯泉 · 按摩SPA、水果暢吃、百種菜品 | 羅湖國貿店",
+    "https://www.klook.com/zh-HK/activity/123540-aqila-tangquan-life/": "阿奇拉湯泉生活 | 潛水, 遊戲玩樂, 水果任食 | 近深圳灣口岸",
+    "https://www.klook.com/zh-HK/activity/220358-shuiguo-shenzhen/": "深圳水裹+ | 沙尾地鐵站",
+    "https://www.klook.com/zh-HK/activity/191206-tai-er-spa-foot-care-massage-ear-clean-huanggang-port/": "泰二 | 泰式按摩·精油SPA·足道 | 福田口岸旗艦店",
+    "https://www.klook.com/zh-HK/activity/190734-yi-tou-xiong-massage-spa-futian-branch/": "壹頭熊 · 洗頭頭療 · 按摩SPA館 | 福田店",
+    "https://www.klook.com/zh-HK/activity/190752-yi-tou-xiong-massage-spa-ski-resort-branch/": "壹頭熊 · 洗頭頭療 · 按摩SPA館 | 深圳華髮雪場店",
+    "https://www.klook.com/zh-HK/activity/190855-tai-er-spa-cinema-foot-therapy-thai-food-shenzhen-general-store/": "泰二SPA·影院足道·泰餐(深圳總店)",
+    "https://www.klook.com/zh-HK/activity/213103-jiazhouyongtai-california-yongtai-food-and-spa-club/": "加洲永泰 · 美食水療會 | 福田口岸店",
+    "https://www.klook.com/zh-HK/activity/135936-tai-sui-spa-futian-exhibition-center-store/": "泰適SPA館 | 精油按摩・足道・泡浴 | 皇庭廣場店",
+    "https://www.klook.com/zh-HK/activity/194560-schneier-shampoo-hair-treatment-massage-spa-gangxia-branch/": "施奈兒·洗頭頭療·按摩SPA | 崗廈店",
+    "https://www.klook.com/zh-HK/activity/93913-slow-living-museum-shen-zhen/": "慢慢生活館 · 中泰式按摩·精油SPA | 福田購物公園店",
+    "https://www.klook.com/zh-HK/activity/136557-manman-life-center-chinese-and-thai-massage-essential-oil-spa/": "慢慢生活館 · 中泰式按摩·精油SPA | 南山西麗鼎新大廈店",
+    "https://www.klook.com/zh-HK/activity/110847-shenzhen-four-seasons-hotel-spa-package/": "深圳四季酒店SPA套餐",
+    "https://www.klook.com/zh-HK/activity/228506-thai-ii-spa-essential-oil-hair-wash-massage-century-link-stor/": "泰二SPA·精油·洗頭·按摩 | 華強北世紀匯店",
+    "https://www.klook.com/zh-HK/activity/166034-xiheli-spa-futian-branch/": "西禾裏SPA館 | 福田店",
+    "https://www.klook.com/zh-HK/activity/209424-stern-garden-international-food-spa/": "東方園國際美食水療會 | 近皇崗口岸",
+    "https://www.klook.com/zh-HK/activity/171780-shenzhen-huafa-snow-bonski/": "深圳華發前海冰雪世界",
+    "https://www.klook.com/zh-HK/activity/242831-shenzhen-natural-history-museum/": "深圳自然博物館",
+    "https://www.klook.com/zh-HK/activity/51915-shen-zhen-safari-park/": "深圳野生動物園",
+    "https://www.klook.com/zh-HK/activity/195648-shenzhen-science-and-technology-museum-new-site-admission-ticket/": "深圳科學技術館新館門票",
+    "https://www.klook.com/zh-HK/activity/220549-kp-fun-super-party/": "KP-FUN超級派對",
+    "https://www.klook.com/zh-HK/activity/161623-kp-fun-shen-zhen/": "KP-FUN潮玩遊樂街區 | 深圳首店",
+    "https://www.klook.com/zh-HK/activity/213695-2026-kouweiwang-storm-electronic-music-festival-shenzhen/": "風暴電音節-深圳站",
+    "https://www.klook.com/zh-HK/activity/103756-hop-dx-sports-shen-zhen/": "DX-PARK 2.0·地心公園",
+    "https://www.klook.com/zh-HK/activity/238162-midou-big-player-futian-in-city-plaza-store/": "米兜大玩家（福田 iN 城市廣場店）",
+    "https://www.klook.com/zh-HK/activity/176902-shenzhen-sea-world-ming-hua-ferry/": "深圳海上世界明華輪 | 沉浸式形體劇《交易人生》",
+    "https://www.klook.com/zh-HK/activity/188767-shenzhen-future-tech-tour-robots-3d-printing-drone-delivery/": "深圳未來科技與機器人半日互動之旅",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1002-day-trips/": "深圳一日遊",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1001-tours/": "深圳遊覽",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1033-skiing-snowboarding/": "深圳滑雪",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1024-outdoor-and-sports-activities/": "深圳戶外活動",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1007-multi-day-tours/": "深圳多日遊",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1041-workshops/": "深圳工作坊",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1005-food-tours/": "深圳美食觀光",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1027-rock-climbing/": "深圳攀岩",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1031-go-karting/": "深圳高卡車",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1010-cruises/": "深圳郵輪",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/3-hotel/": "深圳酒店",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/4-transport/": "深圳交通選擇",
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/1011-spa/": "香港繁體"
+  },
+  "visible_characters": 6626,
+  "cards": {
+    "https://www.klook.com/zh-HK/activity/134172-tenz-spa-center-futian-port-store/": "湯崎 · 按摩SPA、︁桑拿湯泉、︁水果暢吃 | 福田口岸店",
+    "https://www.klook.com/zh-HK/activity/145935-donggang-city-gourmet-spa/": "東港城美食水療會 | 羅湖口岸",
+    "https://www.klook.com/zh-HK/activity/113587-shenzhen-aimu-spring-spa-jinzhonghuan-international-business-build/": "深圳艾沐春天Spa | 金中環國際商務大廈",
+    "https://www.klook.com/zh-HK/activity/219665-mumu-hot-spring/": "沐沐湯泉 · 按摩SPA | 羅湖口岸店",
+    "https://www.klook.com/zh-HK/activity/140562-water-cube-futian-xinzhou-store/": "水立方 | 福田新洲店",
+    "https://www.klook.com/zh-HK/activity/232304-boyu-spa-luohu-international-trade-center/": "泊嶼湯泉 · 按摩SPA、水果暢吃、百種菜品 | 羅湖國貿店",
+    "https://www.klook.com/zh-HK/activity/123540-aqila-tangquan-life/": "阿奇拉湯泉生活 | 潛水, 遊戲玩樂, 水果任食 | 近深圳灣口岸",
+    "https://www.klook.com/zh-HK/activity/220358-shuiguo-shenzhen/": "深圳水裹+ | 沙尾地鐵站",
+    "https://www.klook.com/zh-HK/activity/191206-tai-er-spa-foot-care-massage-ear-clean-huanggang-port/": "泰二 | 泰式按摩·精油SPA·足道 | 福田口岸旗艦店",
+    "https://www.klook.com/zh-HK/activity/160694-health-100-resort-hot-spring-silver-lake-branch/": "健康100度假湯泉 | 銀湖店",
+    "https://www.klook.com/zh-HK/activity/190734-yi-tou-xiong-massage-spa-futian-branch/": "壹頭熊 · 洗頭頭療 · 按摩SPA館 | 福田店",
+    "https://www.klook.com/zh-HK/activity/148324-xi-tang/": "熹湯湯泉 | 龍華壹方天地店",
+    "https://www.klook.com/zh-HK/activity/123970-liangyi-massage-and-health-tuina-conditioning-exhibition-center-huan/": "良亦·按摩養生·推拿調理（會展中心皇庭店）",
+    "https://www.klook.com/zh-HK/activity/190752-yi-tou-xiong-massage-spa-ski-resort-branch/": "壹頭熊 · 洗頭頭療 · 按摩SPA館 | 深圳華髮雪場店",
+    "https://www.klook.com/zh-HK/activity/190855-tai-er-spa-cinema-foot-therapy-thai-food-shenzhen-general-store/": "泰二SPA·影院足道·泰餐(深圳總店)",
+    "https://www.klook.com/zh-HK/activity/213103-jiazhouyongtai-california-yongtai-food-and-spa-club/": "加洲永泰 · 美食水療會 | 福田口岸店",
+    "https://www.klook.com/zh-HK/activity/135936-tai-sui-spa-futian-exhibition-center-store/": "泰適SPA館 | 精油按摩・足道・泡浴 | 皇庭廣場店",
+    "https://www.klook.com/zh-HK/activity/194560-schneier-shampoo-hair-treatment-massage-spa-gangxia-branch/": "施奈兒·洗頭頭療·按摩SPA | 崗廈店",
+    "https://www.klook.com/zh-HK/activity/93913-slow-living-museum-shen-zhen/": "慢慢生活館 · 中泰式按摩·精油SPA | 福田購物公園店",
+    "https://www.klook.com/zh-HK/activity/136557-manman-life-center-chinese-and-thai-massage-essential-oil-spa/": "慢慢生活館 · 中泰式按摩·精油SPA | 南山西麗鼎新大廈店",
+    "https://www.klook.com/zh-HK/activity/228506-thai-ii-spa-essential-oil-hair-wash-massage-century-link-stor/": "泰二SPA·精油·洗頭·按摩 | 華強北世紀匯店",
+    "https://www.klook.com/zh-HK/activity/166034-xiheli-spa-futian-branch/": "西禾裏SPA館 | 福田店",
+    "https://www.klook.com/zh-HK/activity/209424-stern-garden-international-food-spa/": "東方園國際美食水療會 | 近皇崗口岸",
+    "https://www.klook.com/zh-HK/activity/171780-shenzhen-huafa-snow-bonski/": "深圳華發前海冰雪世界",
+    "https://www.klook.com/zh-HK/activity/242831-shenzhen-natural-history-museum/": "深圳自然博物館",
+    "https://www.klook.com/zh-HK/activity/51915-shen-zhen-safari-park/": "深圳野生動物園",
+    "https://www.klook.com/zh-HK/activity/195648-shenzhen-science-and-technology-museum-new-site-admission-ticket/": "深圳科學技術館新館門票",
+    "https://www.klook.com/zh-HK/activity/220549-kp-fun-super-party/": "KP-FUN超級派對",
+    "https://www.klook.com/zh-HK/activity/161623-kp-fun-shen-zhen/": "KP-FUN潮玩遊樂街區 | 深圳首店",
+    "https://www.klook.com/zh-HK/activity/213695-2026-kouweiwang-storm-electronic-music-festival-shenzhen/": "風暴電音節-深圳站",
+    "https://www.klook.com/zh-HK/activity/103756-hop-dx-sports-shen-zhen/": "DX-PARK 2.0·地心公園",
+    "https://www.klook.com/zh-HK/activity/224541-huafa-qianhai-ice-and-snow-world-private-ski-lessons/": "華發前海冰雪世界 | 滑雪私教課程",
+    "https://www.klook.com/zh-HK/activity/238162-midou-big-player-futian-in-city-plaza-store/": "米兜大玩家（福田 iN 城市廣場店）",
+    "https://www.klook.com/zh-HK/activity/176902-shenzhen-sea-world-ming-hua-ferry/": "深圳海上世界明華輪 | 沉浸式形體劇《交易人生》",
+    "https://www.klook.com/zh-HK/activity/188767-shenzhen-future-tech-tour-robots-3d-printing-drone-delivery/": "深圳未來科技與機器人半日互動之旅"
+  },
+  "single_card_notes": {
+    "https://www.klook.com/zh-HK/activity/134172-tenz-spa-center-futian-port-store/": "按摩 • 深圳 湯崎 · 按摩SPA、︁桑拿湯泉、︁水果暢吃 | 福田口岸店 免費取消 即時確認 4.5 / 5 (770) • 30K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/145935-donggang-city-gourmet-spa/": "按摩 • 深圳 東港城美食水療會 | 羅湖口岸 App預約 免費取消 即時確認 4.6 / 5 (382) • 7K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/113587-shenzhen-aimu-spring-spa-jinzhonghuan-international-business-build/": "按摩 • 深圳 深圳艾沐春天Spa | 金中環國際商務大廈 免費取消 即時確認 4.7 / 5 (253) • 4K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/219665-mumu-hot-spring/": "按摩 • 深圳 沐沐湯泉 · 按摩SPA | 羅湖口岸店 現在預訂，明日使用 免費取消 即時確認 4.3 / 5 (33) • 300+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/140562-water-cube-futian-xinzhou-store/": "按摩 • 深圳 水立方 | 福田新洲店 免費取消 即時確認 4.2 / 5 (118) • 2K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/232304-boyu-spa-luohu-international-trade-center/": "按摩 • 深圳 泊嶼湯泉 · 按摩SPA、水果暢吃、百種菜品 | 羅湖國貿店 免費取消 即時確認 4.8 / 5 (23) • 300+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/123540-aqila-tangquan-life/": "按摩 • 深圳 阿奇拉湯泉生活 | 潛水, 遊戲玩樂, 水果任食 | 近深圳灣口岸 免費取消 即時確認 4.5 / 5 (262) • 9K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/220358-shuiguo-shenzhen/": "按摩 • 深圳 深圳水裹+ | 沙尾地鐵站 免費取消 即時確認 4.6 / 5 (25) • 3K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/191206-tai-er-spa-foot-care-massage-ear-clean-huanggang-port/": "按摩 • 深圳 泰二 | 泰式按摩·精油SPA·足道 | 福田口岸旗艦店 現在預訂，明日使用 免費取消 即時確認 4.8 / 5 (13) • 200+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/160694-health-100-resort-hot-spring-silver-lake-branch/": "按摩 • 深圳 健康100度假湯泉 | 銀湖店 App預約 免費取消 即時確認 4.4 / 5 (75) • 1K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/190734-yi-tou-xiong-massage-spa-futian-branch/": "按摩 • 深圳 壹頭熊 · 洗頭頭療 · 按摩SPA館 | 福田店 App預約 免費取消 即時確認 4.4 / 5 (18) • 300+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/148324-xi-tang/": "按摩 • 深圳 熹湯湯泉 | 龍華壹方天地店 免費取消 即時確認 4.4 / 5 (20) • 500+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/123970-liangyi-massage-and-health-tuina-conditioning-exhibition-center-huan/": "按摩 • 深圳 良亦·按摩養生·推拿調理（會展中心皇庭店） 免費取消 即時確認 4.6 / 5 (9) • 100+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/190855-tai-er-spa-cinema-foot-therapy-thai-food-shenzhen-general-store/": "按摩 • 深圳 泰二SPA·影院足道·泰餐(深圳總店) 現在預訂，明日使用 免費取消 即時確認 5.0 / 5 (2) • 10+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/213103-jiazhouyongtai-california-yongtai-food-and-spa-club/": "按摩 • 深圳 加洲永泰 · 美食水療會 | 福田口岸店 免費取消 即時確認 4.4 / 5 (7) • 50+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/135936-tai-sui-spa-futian-exhibition-center-store/": "按摩 • 深圳 泰適SPA館 | 精油按摩・足道・泡浴 | 皇庭廣場店 App預約 免費取消 即時確認 4.8 / 5 (12) • 400+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/194560-schneier-shampoo-hair-treatment-massage-spa-gangxia-branch/": "按摩 • 深圳 施奈兒·洗頭頭療·按摩SPA | 崗廈店 App預約 免費取消 即時確認 4.4 / 5 (22) • 400+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/93913-slow-living-museum-shen-zhen/": "按摩 • 深圳 慢慢生活館 · 中泰式按摩·精油SPA | 福田購物公園店 App預約 免費取消 即時確認 4.4 / 5 (69) • 1K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/110847-shenzhen-four-seasons-hotel-spa-package/": "按摩 • 深圳 深圳四季酒店SPA套餐 現在預訂，明日使用 即時確認 4.7 / 5 (6) • 50+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/228506-thai-ii-spa-essential-oil-hair-wash-massage-century-link-stor/": "按摩 • 深圳 泰二SPA·精油·洗頭·按摩 | 華強北世紀匯店 現在預訂，明日使用 免費取消 即時確認 5.0 / 5 (4) • 10+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/166034-xiheli-spa-futian-branch/": "按摩 • 深圳 西禾裏SPA館 | 福田店 App預約 免費取消 即時確認 4.5 / 5 (34) • 300+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/209424-stern-garden-international-food-spa/": "按摩 • 深圳 東方園國際美食水療會 | 近皇崗口岸 免費取消 即時確認 3.2 / 5 (5) • 100+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/171780-shenzhen-huafa-snow-bonski/": "主題樂園 • 深圳 深圳華發前海冰雪世界 即時確認 4.6 / 5 (823) • 50K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/242831-shenzhen-natural-history-museum/": "博物館 • 深圳 深圳自然博物館 現在預訂，即日使用 即時確認 4.7 / 5 (54) • 2K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/51915-shen-zhen-safari-park/": "動物園 & 水族館 • 深圳 深圳野生動物園 現在預訂，即日使用 即時確認 4.7 / 5 (3.7K) • 100K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/195648-shenzhen-science-and-technology-museum-new-site-admission-ticket/": "博物館 • 深圳 深圳科學技術館新館門票 即時確認 3.7 / 5 (25) • 1K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/220549-kp-fun-super-party/": "室內遊戲 • 深圳 KP-FUN超級派對 免費取消 即時確認 4.5 / 5 (77) • 3K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/161623-kp-fun-shen-zhen/": "室內遊戲 • 深圳 KP-FUN潮玩遊樂街區 | 深圳首店 免費取消 即時確認 4.6 / 5 (223) • 7K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/103756-hop-dx-sports-shen-zhen/": "室內遊戲 • 深圳 DX-PARK 2.0·地心公園 即時確認 4.6 / 5 (329) • 9K+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/224541-huafa-qianhai-ice-and-snow-world-private-ski-lessons/": "景點通行證 • 深圳 華發前海冰雪世界 | 滑雪私教課程 現在預訂，即日使用 即時確認 4.8 / 5 (31) • 100+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/238162-midou-big-player-futian-in-city-plaza-store/": "遊樂場 • 深圳 米兜大玩家（福田 iN 城市廣場店） 現在預訂，即日使用 即時確認 4.7 / 5 (6) • 50+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/176902-shenzhen-sea-world-ming-hua-ferry/": "展覽＆表演 • 深圳 深圳海上世界明華輪 | 沉浸式形體劇《交易人生》 現在預訂，即日使用 即時確認 4.6 / 5 (20) • 400+ 人參加過",
+    "https://www.klook.com/zh-HK/activity/188767-shenzhen-future-tech-tour-robots-3d-printing-drone-delivery/": "遊覽 • 深圳 深圳未來科技與機器人半日互動之旅 現在預訂，明日使用 私人遊 免費取消 4.7 / 5 (90) • 1K+ 人參加過"
+  },
+  "displayed_scores": [
+    {
+      "label": "review-card-rating-value",
+      "text": "5.0"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.6 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.6"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.7 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.7"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.4 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.4"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.5 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.5"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.8 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.8"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "5.0 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "5.0"
+    },
+    {
+      "label": "review-count",
+      "text": "(6) • 50+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(770) • 30K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(382) • 7K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(253) • 4K+ 人參加過"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.3 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.3"
+    },
+    {
+      "label": "review-count",
+      "text": "(33) • 300+ 人參加過"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.2 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.2"
+    },
+    {
+      "label": "review-count",
+      "text": "(118) • 2K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(23) • 300+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(262) • 9K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(25) • 3K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(13) • 200+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(75) • 1K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(18) • 300+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(20) • 500+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(9) • 100+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "10+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(2) • 10+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(7) • 50+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(12) • 400+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(22) • 400+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(69) • 1K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "7 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(4) • 10+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(34) • 300+ 人參加過"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "3.2 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "3.2"
+    },
+    {
+      "label": "review-count",
+      "text": "(5) • 100+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(823) • 50K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(54) • 2K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(3.7K) • 100K+ 人參加過"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "3.7 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "3.7"
+    },
+    {
+      "label": "review-count",
+      "text": "(25) • 1K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(77) • 3K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(223) • 7K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "50+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(329) • 9K+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(31) • 100+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(20) • 400+ 人參加過"
+    },
+    {
+      "label": "review-count",
+      "text": "(90) • 1K+ 人參加過"
+    }
+  ]
+}

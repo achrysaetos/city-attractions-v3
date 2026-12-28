@@ -1,0 +1,206 @@
+[
+ {
+  "key": "t12218682",
+  "joint": "w1482746",
+  "name": "The Peat Cocktail and Whisky",
+  "addr": "",
+  "r": 4.3,
+  "v": 3,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d12218682-Reviews-The_Peat_Cocktail_and_Whisky-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c58-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Cocktail bar"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t12669876",
+  "joint": "w10115471",
+  "name": "B10",
+  "addr": "",
+  "r": 5.0,
+  "v": 1,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d12669876-Reviews-B10-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c58-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Live music"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t10483080",
+  "joint": "c10558635",
+  "name": "Shekou Sea World",
+  "addr": "",
+  "r": 4.2,
+  "v": 10,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d10483080-Reviews-Shekou_Sea_World-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c56-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Waterfront"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t16894652",
+  "joint": "c131504736",
+  "name": "Upperhills Commercial Complex",
+  "addr": "",
+  "r": 4.4,
+  "v": 17,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d16894652-Reviews-Upperhills_Commercial_Complex-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c56-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Shopping centre"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t34361318",
+  "joint": "t34361318",
+  "name": "China Yuele Travel中國悦叻行家",
+  "addr": "",
+  "r": 5.0,
+  "v": 1,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d34361318-Reviews-China_Yuele_Travel-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c56-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Fun and games"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t34336273",
+  "joint": "t34336273",
+  "name": "My Day Trip To China",
+  "addr": "",
+  "r": 5.0,
+  "v": 1,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d34336273-Reviews-My_Day_Trip_To_China-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c56-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Fun and games"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t26247580",
+  "joint": "c80146",
+  "name": "Nantou Ancient Town",
+  "addr": "",
+  "r": 4.0,
+  "v": 5,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d26247580-Reviews-Nantou_Ancient_Town-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c47-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Historic site"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t10228668",
+  "joint": "t10228668",
+  "name": "Youyoutang Spa",
+  "addr": "",
+  "r": 5.0,
+  "v": 2,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d10228668-Reviews-Youyoutang_Spa-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c40-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Spas and wellness"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t12976777",
+  "joint": "t12976777",
+  "name": "Quan Spa (JW Marriott Hotel Shenzhen)",
+  "addr": "",
+  "r": 5.0,
+  "v": 1,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d12976777-Reviews-Quan_Spa_JW_Marriott_Hotel_Shenzhen-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c40-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Spas and wellness"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t33267742",
+  "joint": "t33267742",
+  "name": "les bobos Aromatherapy Spa - Sea World Shuangxi",
+  "addr": "",
+  "r": 5.0,
+  "v": 1,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d33267742-Reviews-Les_bobos_Aromatherapy_Spa_Sea_World_Shuangxi-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c40-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Spas and wellness"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t10538609",
+  "joint": "t10538609",
+  "name": "MH Maker",
+  "addr": "",
+  "r": 4.9,
+  "v": 7,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d10538609-Reviews-MH_Maker-Shenzhen_Guangdong.html",
+  "date": "2026-12-27",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c47-t34-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Specialist sights"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "t30137269",
+  "joint": "t30137269",
+  "name": "Bailu Teahouse",
+  "addr": "",
+  "r": 5.0,
+  "v": 1,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g297415-d30137269-Reviews-Bailu_Teahouse-Shenzhen_Guangdong.html",
+  "date": "2026-12-26",
+  "listpage": "https://www.tripadvisor.com/Attractions-g297415-Activities-c41-Shenzhen_Guangdong.html",
+  "kind": "s",
+  "cat": [
+   "Classes and workshops"
+  ],
+  "lat": null,
+  "lon": null
+ }
+]

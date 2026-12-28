@@ -1,0 +1,56 @@
+1	1	S	c46835160	Free Sky at Ping An Finance Center	4.9	23423	4.87	92.784	22	Futian	c46835160,t15239653	-
+2	1	E	c75867	Splendid China Folk Village	4.7	22381	4.59	79.371	22	Nanshan	c75867,t491514,w983576	-
+3	2	E	c75869	Window of the World	4.6	47253	4.49	67.81	22	Nanshan	c75869,t502989,d20436988	apart different
+4	1	F	c11318990	Sun Fat Roast Restaurant, Fenghuang Road	4.8	669	4.8	59.033	22	Luohu	c11318990	-
+5	2	F	c30972321	Baheli, Haide Road	4.8	603	4.76	54.777	22	Nanshan	c30972321,t10586418	-
+6	1	A	c18119222	Shenzhen Bay Park promenade	4.6	538	4.54	52.705	22	Nanshan	c18119222,t2630813,w147895	apart
+7	2	S	w6903	Lianhuashan Park	4.4	1150	4.4	50.341	22	Futian	w6903,t2051282	-
+8	3	S	c75873	Fairy Lake Botanical Garden	4.6	760	4.47	49.502	22	Luohu	c75873,w1748477,t1843199	apart
+9	4	S	c150197767	Shenzhen Science and Technology Museum	4.4	1286	4.4	46.616	22	Guangming	c150197767	-
+10	3	F	c11327383	Runyuan Siji, OCT Loft	4.8	285	4.8	45.226	22	Nanshan	c11327383	-
+11	2	A	c83239	Dafen Oil Painting Village	4.2	573	4.35	44.535	22	Longgang	t2051368,c83239,w6908	-
+12	3	A	c18097342	OCT Loft	4.6	230	4.46	38.558	22	Nanshan	c18097342,t7371131	-
+13	4	A	c83236	Dapeng Fortress	4.5	435	4.38	37.711	22	Longgang	c83236,t1795898	apart
+14	5	A	c80146	Nantou Ancient City	4.4	323	4.25	34.085	22	Nanshan	c80146,w5902748,t1843280	different
+15	4	F	c258040	Phoenix House, Huaqiangbei	4.6	316	4.55	32.904	22	Futian	c258040,w1146050,t4692121	apart
+16	6	A	w6588524	Huaqiangbei	4.1	268	4.27	32.711	22	Futian	t1797534,w6588524	-
+17	3	E	c79101	Shenzhen Happy Valley	4.8	33850	4.7	81.911	12	Nanshan	c79101,t639992,w1718081	different
+18	4	E	c112647075	Bay Glory Ferris Wheel	4.7	1546	4.7	64.792	12	Bao’an	c112647075	-
+19	5	S	c83246	Mangrove Coastal Ecological Park	4.7	1123	4.7	62.1	21	Futian	c83246	-
+20	5	E	c151345745	Huafa Qianhai Snow World	4.6	1903	4.6	60.976	21	Bao’an	c151345745	-
+21	7	A	c94560231	OH Bay waterfront	4.6	1003	4.6	57.958	12	Bao’an	c94560231	-
+22	8	A	c10762987	OCT Harbour	4.4	1079	4.42	54.821	12	Nanshan	c10762987,t8113653,d10861726	-
+23	6	S	c76815	Dameisha Beach Park	4.6	2247	4.34	54.342	12	Yantian	c76815,t1795837,w147900	different
+24	9	A	c10558635	Sea World, Shekou	4.2	890	4.42	52.813	12	Nanshan	t1563792,c10558635,w983585	-
+25	7	S	c10558975	Wutong Mountain National Forest Park	4.7	533	4.58	50.941	21	Luohu	c10558975,t1843641,w147894	apart
+26	8	S	c92626	Lychee Park	4.2	1289	4.37	49.937	12	Futian	w6909,c92626,t758266	-
+27	10	A	c22663446	Gankeng Hakka Town	4.5	923	4.34	49.556	12	Longgang	c22663446,w6246528,t12685067	-
+28	11	A	c10558976	Dongmen Old Street	4.6	1096	4.32	45.509	12	Luohu	c10558976,t2587536	different
+29	12	A	w147897	SEG Electronics Market	4.5	472	4.5	44.148	21	Futian	w147897	-
+30	6	E	p33373811	Gen-Z’s Shenzhen Tech Tour	5	153	5.0	43.94	21	Nanshan	p33373811	no source point
+31	9	S	c10558972	Yangtai Mountain Forest Park	4.7	427	4.57	42.407	21	Longhua	c10558972,t1842682,w147922	apart
+32	5	F	c258103	Tang Palace, Dongmen	4.6	800	4.49	41.874	12	Luohu	c258103,w2665671,t3481432	apart
+33	1	R	w7009247	Huaqiang Electronic World, Building 2	4.5	469	4.5	40.815	21	Futian	w7009247	-
+34	10	S	c83264	Xichong Beach	4.4	1063	4.3	38.841	21	Longgang	c83264,t1843176	apart
+35	11	S	c55921189	Shenzhen Talent Park	4.7	202	4.7	37.721	12	Nanshan	c55921189,d10861638,t19924314	-
+36	6	F	c10561566	Chaotai, Chegongmiao	4.5	517	4.5	36.853	12	Futian	c10561566,t4692189	-
+37	12	S	c140784214	Shenzhen Natural History Museum	4.6	274	4.57	36.175	21	Pingshan	c140784214,t34693520	-
+38	13	A	c83270	Yangmeikeng coast	4.3	472	4.3	35.2	21	Longgang	c83270	-
+39	13	S	c83275	Shenzhen International Garden and Flower Expo Park	4.6	317	4.39	34.538	21	Futian	c83275,w21885,t1842916	apart
+40	14	S	c83429	He Xiangning Art Museum	4.6	265	4.43	34.182	21	Nanshan	c83429,w147935,t1797535	different
+41	7	E	c111985046	Greater Bay Area No. 1 bridge cruise	4.5	325	4.5	32.649	21	Nanshan	c111985046	-
+42	7	F	c260961	Ba Shu Feng, Zhenxing Road	4.8	193	4.68	32.156	12	Futian	c260961,t4564862	-
+43	2	R	c13684585	Shenzhen Central Book City	4.7	214	4.53	32.064	21	Futian	c13684585,t12347652	-
+44	8	F	c11318970	Jindaoyuan, Luohu main shop	4.6	253	4.59	31.982	21	Luohu	c11318970,t3481839	-
+45	9	F	t4861892	Elba at the St. Regis	4.7	198	4.66	31.628	21	Luohu	t4861892,c11324887	-
+46	10	F	c15536665	Donghai Restaurant, Tianbei	4.7	175	4.7	31.442	21	Luohu	c15536665	-
+47	3	R	d10861617	MixC World	4.4	252	4.47	31.38	12	Nanshan	d10861617,c80054031	-
+48	15	S	c18129236	Dongshan Temple, Dapeng	4.7	112	4.75	30.133	21	Longgang	c18129236,t4787516	-
+49	11	F	c31201032	Rose Palace, Kerry Plaza	4.6	214	4.6	29.807	21	Futian	c31201032	-
+50	12	F	c81712654	Ensue	4.8	131	4.77	29.474	21	Futian	c81712654,w7407944	-
+51	13	F	c11336439	Zhuo Yue Xuan	4.7	137	4.72	28.193	12	Futian	c11336439,t9594331,w10463294	apart type
+52	16	S	c83255	Honghu Park	4.6	350	4.33	27.868	21	Luohu	c83255,w147914,t1797605	different
+53	14	A	c18126836	Guanlan Printmaking Village	4.5	147	4.44	27.617	21	Longhua	c18126836,w9909032	-
+54	17	S	c83271	Fenghuang Mountain	4.4	363	4.32	27.596	21	Bao’an	c83271,t1842679	apart alias
+55	18	S	c83251	Donghu Park	4.7	284	4.36	26.869	21	Luohu	c83251,d9633956,t1843203	apart different
+56	19	S	c76829	Cuizhu Park	4.6	192	4.3	19.783	21	Luohu	c76829,d10861636,t1795833	-

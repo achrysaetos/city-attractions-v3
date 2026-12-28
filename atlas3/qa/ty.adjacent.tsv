@@ -1,0 +1,600 @@
+0	18	w433196	w1072419	F	F	Shiseido Parlour Ginza Restaurant	Faro	322	4.5	Below
+0	26	w4205619	w4813005	F	F	Vegan Bistro Jangara	Yomenya Goemon	291	3.7	Below
+0	36	w370237	w832596	R	R	Uniqlo Ginza	Louis Vuitton - Dover Street Market Ginza	100	4.3	Below
+0	59	t12879871	w118621	S	S	Tokyo Metropolitan Government Observation Decks	North Observation Deck, Tokyo Metropolitan Government Building No. 1	9777	4.5	Review
+0	95	w31946	t307881	A	F	Roppongi Hills	Roppongi Hills Shops & Restaurants	1896	4.0	Below
+0	95	w380650	w1864318	R	S	Muji Ginza	ATELIER MUJI GINZA	84	4.3	Below
+2	24	d14781852	d18603247	F	F	Tempura Asakusa Sakura	Tokyo sushi bowl	2000	4.9	Review
+2	28	w115146	w395673	F	F	Shiro-Hige’s Cream Puff Factory Daita	TOLO COFFEE AND BAKERY	363	4.3	Below
+2	37	w119638	w472259	F	F	Bar Benfiddich	SPIRITS BAR Sunface SHINJUKU	402	4.7	Review
+2	39	w376426	w470175	F	F	Hakushu Teppanyaki	Chuka Soba SAKURAZAKA	687	3.9	Below
+2	95	w31946	w470851	A	S	Roppongi Hills	Roppongi Hills Mori Tower	4537	4.3	Review
+4	54	w19905	d13837652	S	S	Tokyo Skytree	SKYTREE GALLERY	595	4.6	Review
+4	95	v463495P1	t27178740	E	E	Asakusa Kaguwa	Asakusa Kaguwa	184	4.9	Below
+5	32	w115247	w4416097	R	R	Akihabara Radio Kaikan	Hobby Base Yellow Submarine	692	3.8	Below
+5	68	w389147	w1072345	F	F	Gastronomie Joël Robuchon	LA TABLE de Joël Robuchon Tokyo	769	4.5	Below
+5	95	w19903	w4934213	S	S	Tokyo Tower	Tokyo Tower Top Deck	67	4.4	Below
+5	95	w19905	d9224148	S	S	Tokyo Skytree	Tokyo Sky Tree Tembo Galleria	712	4.4	Review
+6	13	d9952221	w4884881	R	R	Mandarake Nakano	ベティーロード(BETTYROAD)	247	4.5	Below
+6	26	d9952221	d14637966	R	R	Mandarake Nakano	れんず RENZU	635	4.8	Review
+6	26	d9952221	w474242	R	R	Mandarake Nakano	Jack Road	1752	4.2	Below
+6	32	d9952221	d21609501	R	R	Mandarake Nakano	Time Walker	487	5.0	Review
+6	35	d9952221	w5026553	R	R	Mandarake Nakano	Lashinbang Nakano Figure Specialty Store	125	4.6	Below
+6	47	d9952221	d21609500	R	R	Mandarake Nakano	WATCHNIAN Nakano 2nd Store	364	5.0	Review
+6	49	d9952221	d21609496	R	R	Mandarake Nakano	TIME ZONE Nakano Broadway	341	4.9	Review
+6	50	w389147	w2611300	F	F	Gastronomie Joël Robuchon	La Boutique de Joël Robuchon Yebisu Garden Place	221	4.1	Below
+7	24	d21254204	w1323851	F	F	Shogun Pizza Shibuya	Ningen-kankei cafe de copain	1221	3.7	Below
+8	29	d9952221	w4884996	R	R	Mandarake Nakano	Kamekichi (Kame-kichi) Nakano, Tokyo Flagship Store & Annex	490	3.8	Below
+8	36	w5892212	w6374410	E	E	ZEROTOKYO	Tokyu Kabukicho Tower	3404	4.0	Below
+8	39	d9224361	w1251856	F	F	Kindai Fisheries Hanare, Gransta Tokyo	Curly's Croissant TOKYO BAKE STAND	196	3.7	Below
+8	39	w4999875	w381046	F	F	Tsukishima Monja Moheji Honten	Kishidaya	633	4.4	Below
+8	95	w126916	w3426456	A	F	Tsukishima Monja Street	Tokyo Melon Pan Tsukishima Monja Street Shop	177	3.3	Below
+9	29	w119638	w370227	F	F	Bar Benfiddich	Tokyo Aburagumi Sohonten Nishi-Shinjuku	1405	4.3	Below
+9	30	d8777800	w4574716	R	R	Eslite Spectrum Nihonbashi	COREDO Muromachi Terrace	1190	4.1	Below
+9	53	w472861	w3371821	F	F	Shabusen Ginza	BUNMEIDO CAFE GINZA	504	3.9	Below
+10	22	w367690	w4110761	F	F	Kyushu Jangara Akihabara	Soup Curry Cocoro	231	3.8	Below
+10	32	w376426	w2382133	F	F	Hakushu Teppanyaki	Rock Music Bar star star	183	4.8	Below
+10	35	w368565	t4096775	F	F	Tempura Kondo	Ginza Seamon	179	4.6	Below
+10	36	t1678525	w861132	F	F	Yoroiya	Oimoyasan Koshin	266	4.3	Below
+10	50	d14781852	d15268937	F	F	Tempura Asakusa Sakura	Asakusa Gyukatsu Sub-branch	8200	4.9	Review
+11	36	w4205619	w860847	F	F	Vegan Bistro Jangara	Kyushu Jangara Ramen Harajuku	2511	4.6	Review
+11	38	w376426	t26907156	F	F	Hakushu Teppanyaki	Shibuya Pichiten	457	5.0	Review
+12	55	d15715241	d15715267	F	F	Gyumon Wagyu Ramen Shibuya	Gyukatsu Motomura Shibuya Sub-branch	5200	4.7	Review
+12	62	w546153	w461094	F	F	Tsukiji Sushisei Honten	Tsukiji Kagura Sushi	698	4.3	Below
+12	65	w909881	w3577572	F	F	Pizza Strada Azabu-Juban	Dalian Azabu Juban	428	3.9	Below
+12	95	w8118052	w8850216	A	A	Azabudai Hills	Azabudai Hills Market	237	4.4	Below
+13	20	w376426	w3606261	F	F	Hakushu Teppanyaki	Renge no Gotoku	764	3.9	Below
+13	27	d18277484	w401591	F	F	Sushi Bar Nigirite	Tōkyō Mentsūdan	1466	3.8	Below
+13	32	w4205619	w3254144	F	F	Vegan Bistro Jangara	DOUTOR Coffee Harajuku	1051	3.7	Below
+13	33	w4205619	t12122986	F	F	Vegan Bistro Jangara	Hedgehog Cafe HARRY, Harajuku	260	3.9	Below
+14	48	d16278638	w2486244	F	F	Yakinikumafia Ikebukuro	Cheese Table Ikebukuro	1058	4.4	Below
+15	51	d9224361	w4575090	F	F	Kindai Fisheries Hanare, Gransta Tokyo	Edokiri Sukeroku Soba Nurukan Sato	902	3.7	Below
+15	54	d11813143	t3827362	F	F	Shinjuku Whisky Salon	Shinjuku Teppanyaki ORCA	96	4.9	Below
+15	55	w80003	w263652	S	S	Tora-san Museum	Yamada Yōji Museum	163	4.0	Below
+15	95	t321129	t27178740	A	E	Asakusa	Asakusa Kaguwa	184	4.9	Below
+17	95	c10572510	d9224159	A	E	Akihabara Electric Town	Maidreamin Akihabara Electric Town-exit Store	11800	4.9	Review
+18	51	d9952221	w6442644	R	R	Mandarake Nakano	WATCHNIAN Nakano Store	1539	4.9	Review
+18	95	w19905	w2050905	S	S	Tokyo Skytree	Tokyo Skytree Observation Deck	1257	4.4	Review
+19	67	w434952	w401522	F	F	Kamo to Negi Ueno Okachimachi	Tonkatsu Yamabe Okachimachi	3852	4.3	Review
+20	52	w476310	t27178740	E	E	Maikoya Asakusa	Asakusa Kaguwa	184	4.9	Below
+20	58	d21490695	w4726823	E	E	Zen Chopsticks Studio Asakusa	TAITO STATION Asakusa	508	3.5	Below
+20	95	w127074	w1072686	R	F	Shibuya Parco	FALAFEL BROTHERS Shibuya PARCO 7F	668	4.0	Below
+23	57	w434952	w15581094	F	F	Kamo to Negi Ueno Okachimachi	Seafood Izakaya Senjaku Ueno Okachimachi Branch	118	4.7	Below
+23	59	w115529	w4805394	F	F	Fuunji Shinjuku	Chinkashisai Shinjuku	1501	4.2	Below
+23	62	w861124	w487702	R	R	Kinokuniya Shinjuku Main Store	Disk Union Shinjuku Second Hand Record Store	448	4.2	Below
+23	95	w115525	w127088	A	S	Yanaka Ginza	Yanaka Ginza Yūyake Dandan	1069	4.0	Below
+23	95	w36751	w481878	A	F	Nakamise	Funawa Nakamise Shop 1	138	4.0	Below
+24	52	d14853109	w5378034	R	R	Knot Kichijoji Main Store	Kuusoogai Stationery Store	106	4.7	Below
+24	59	d21254204	d21254167	F	F	Shogun Pizza Shibuya	WAGYU YAKINIKU - SHOGUN - Shibuya	3000	4.8	Review
+24	70	w79464	w27208	R	R	Daikanyama Tsutaya Books	DAIKANYAMA T-SITE	7697	4.3	Review
+25	54	w367690	w4694004	F	F	Kyushu Jangara Akihabara	Nōkō Torisoba Menya Takeichi Akihabara	1141	4.1	Below
+25	68	t7372434	d13837647	E	E	Ebisuya Asakusa Rickshaw	Tokyo Asakusa Rickshaw Tours	10000	5.0	Review
+26	53	w115966	w428773	F	F	Gyukatsu Motomura Shibuya	Tsukemen Yasubee Shibuya	1905	4.0	Below
+27	61	w476981	t1659036	F	F	Gyopao Roppongi	Ippudo Roppongi store	580	4.5	Below
+28	49	w115526	w4904555	F	F	Uobei Shibuya Dogenzaka	Kabe no Ana Shibuya Shop	739	4.0	Below
+28	78	t12879871	w971	S	S	Tokyo Metropolitan Government Observation Decks	Tokyo Metropolitan Government Building	9609	4.5	Review
+29	50	w381037	w1506778	F	F	Udon Maruka	Adirondack Cafe	115	4.5	Below
+29	52	w115579	t877385	F	F	Warayakiya Roppongi	Jomon Roppongi	1400	4.2	Below
+30	95	t321129	w2611310	A	F	Asakusa	HUB Asakusa	611	4.4	Below
+30	95	t610350	w467128	A	F	Omotesando	bills Omotesando	3618	4.0	Below
+30	95	t610350	w79660	A	F	Omotesando	Starbucks Coffee - Tokyu Plaza Omotesando Harajuku	1317	4.3	Below
+31	53	w79972	w5836805	S	S	Mori Art Museum	Mori Arts Center Gallery	555	4.2	Below
+31	64	w4999875	w3754634	F	F	Tsukishima Monja Moheji Honten	Tsukishima Komachi	424	4.1	Below
+31	95	w1062801	w120284	A	R	Ameyoko	AMEYOKO PLAZA	203	3.9	Below
+33	64	w394721	w3253649	F	F	Mihashi Ueno	Matsuya Ueno	1493	3.7	Below
+33	95	t320511	w127009	A	F	Ginza	Ginza Lion Beer Hall (Ginza 5-chome)	1535	4.1	Below
+33	95	w126960	w3382645	S	F	Snoopy Museum Tokyo	PEANUTS Cafe SNOOPY MUSEUM TOKYO	372	3.9	Below
+35	54	d21254204	w8085314	F	F	Shogun Pizza Shibuya	wagyu Niku Yokocho Shibuya	1599	4.2	Below
+35	78	w380650	w120285	R	F	Muji Ginza	Muji Hotel Ginza	1267	4.3	Below
+36	56	t32854602	d13455378	E	E	BAC Asakusa	ASAKUSA SUMO CLUB	1500	4.8	Review
+36	56	w2454349	d13836951	F	F	Asakusa Tsurujiro Honten	Asakusa Monja Zenya	14800	4.8	Review
+36	95	t320511	w5031600	A	S	Ginza	Seiko House Ginza Hall	282	4.6	Review
+37	55	w115117	w474242	R	R	Nakano Broadway	Jack Road	1752	4.2	Below
+37	95	w1062801	w749186	A	R	Ameyoko	Ameyoko Center Building	3831	3.8	Below
+37	95	w115117	d21609496	R	R	Nakano Broadway	TIME ZONE Nakano Broadway	341	4.9	Review
+38	71	w1251745	w838979	R	R	Tap & Growler Shimokitazawa	JET SET Shimokitazawa	109	4.2	Below
+39	53	w401038	w1553443	F	F	Asakusa Imahan Kokusai-dori Honten	Asakusa Sushi Ken	1507	4.4	Below
+39	61	w434952	d15269016	F	F	Kamo to Negi Ueno Okachimachi	Hakata Tonkotsu Ramen Ichiban	4900	4.6	Review
+39	95	t320511	d13447500	A	S	Ginza	Seiko House Ginza Clock Tower	668	4.6	Review
+39	95	w27209	w4618596	E	E	Tokyo Dome	Tokyo Dome City	11620	4.3	Review
+40	95	t321129	w795965	A	F	Asakusa	Tendon Tenya	2000	4.1	Below
+41	95	w19905	w1698723	S	F	Tokyo Skytree	Taiwan Ten Cafe (Tokyo Skytree Town Solamachi)	178	3.8	Below
+41	95	w8118052	d15988916	A	S	Azabudai Hills	Azabudai Hills Mori JP Tower	2000	4.3	Below
+42	55	w79529	w7619561	E	E	Maidreamin Heaven’s Gate	Maid Cafe MAID MADE Akihabara Electric Town-exit Store	3255	4.9	Review
+43	49	w115199	w1953153	E	E	teamLab Planets Tokyo	Vegan Ramen UZU Tokyo (inside teamLab Planets)	1188	4.2	Below
+43	53	w186465	w186583	S	S	Mount Mitake	Musashi Mitake Shrine	2835	4.4	Review
+43	59	w367744	w381088	F	F	Bar Trench	Bar TRIAD	263	4.5	Below
+44	49	w115529	w1071846	F	F	Fuunji Shinjuku	Brussels Beer Project Shinjuku	1001	4.4	Below
+45	52	d16278638	w793542	F	F	Yakinikumafia Ikebukuro	Sushi Zanmai Ikebukuro Higashiguchi	1387	3.9	Below
+45	84	w115526	w385116	F	R	Uobei Shibuya Dogenzaka	UNIQLO Shibuya Dōgenzaka	2653	4.0	Below
+46	59	d5738280	w4711180	R	R	Super Potato Akihabara	Dragon Star Akihabara store	164	3.3	Below
+46	95	t320511	w127238	A	R	Ginza	GINZA PLACE	2961	4.2	Review
+46	95	t321129	w3589313	A	F	Asakusa	Asakusa Izumi	459	4.3	Below
+49	51	w5114398	w753425	F	F	Kan Agari Shinjuku	Misoya Hachiro Shoten Shinjuku	1461	4.2	Below
+50	55	w115529	w115976	F	F	Fuunji Shinjuku	Udon Shin	5395	3.9	Below
+50	95	w2269302	w117024	A	S	Yebisu Garden Place	Yebisu Garden Place Tower	9738	4.1	Below
+51	57	w115247	w115248	R	R	Akihabara Radio Kaikan	Akihabara Gamers	2530	4.2	Review
+51	95	t610350	w115164	A	R	Omotesando	Tokyu Plaza Omotesando"OMOKADO"	3753	4.1	Below
+52	53	d21254204	d15715257	F	F	Shogun Pizza Shibuya	TAMAGO-KEN SHIBUYA	4500	4.8	Review
+52	60	w5114398	w445861	F	F	Kan Agari Shinjuku	Mouko Tanmen Nakamoto Shinjuku	2809	4	Below
+54	49	d14781852	w1251878	F	F	Tempura Asakusa Sakura	Funawa Cafe Asakusa Shop	921	4.0	Below
+55	50	d16278638	w2657767	F	F	Yakinikumafia Ikebukuro	YAKITORI Torikizoku Ikebukuro Green Odori Store	300	3.8	Below
+55	59	d15715241	d21254243	F	F	Gyumon Wagyu Ramen Shibuya	Wagyu Ramen Goku	1900	4.8	Review
+55	63	w161333	w3543751	F	F	Ginza Kyubey Honten	Ginza Ishingo Honten	388	3.9	Below
+56	71	w117134	w387328	S	S	Sunshine Aquarium	Sunshine 60	35723	4.1	Below
+56	79	w3893570	w117784	S	S	Former Marquis Maeda Residence	Former Marquis Maeda Teahouse	266	4.4	Below
+56	95	c10572510	t7208041	A	F	Akihabara Electric Town	Bar Rhythm Akihabara Electric Town	286	4.8	Below
+56	95	t320511	w1071529	A	F	Ginza	Kimura-ya Main Store, Ginza	2831	4.2	Below
+57	52	w546153	w3451203	F	F	Tsukiji Sushisei Honten	Tsukiji Yaki Uo Ishikawa	702	4.4	Below
+57	56	w840564	w487701	R	R	Beams Japan Shinjuku	HMV record shop Shinjuku	327	4.1	Below
+57	95	t320511	w79988	A	R	Ginza	Ginza Wako	1736	4.3	Review
+59	50	w1136447	w3435886	F	F	We Are the Farm Shibuya	TOMBOY Cafe Shibuya	3504	4.6	Review
+59	52	w83787	w4807086	R	R	Kiddy Land Harajuku	kindal harajuku second hand store	2001	4.9	Review
+59	95	t320511	t3801579	A	F	Ginza	Chikuyotei Ginza	115	4.1	Below
+60	72	w115526	w389520	F	F	Uobei Shibuya Dogenzaka	Uogashi Nihon-Ichi Shibuya Dogenzaka	1174	4.5	Review
+61	50	w36514	t8358748	S	S	Ueno Park	Ueno Daibutsu	160	3.5	Below
+62	50	w370272	w376251	R	R	Hands Shinjuku	Shinjuku Takashimaya	18635	4.0	Below
+62	50	w476981	w3729868	F	F	Gyopao Roppongi	Benjamin Steak House Roppongi	1202	4.4	Below
+62	52	w436417	w1085249	F	F	Ain Soph Journey Shinjuku	Osaka Ohsho Shinjuku Branch	821	3.4	Below
+62	74	w480326	t11867754	A	A	Tsukiji Outer Market	Tsukiji Fish Market	867	4.2	Review
+62	80	w115526	w9339866	F	F	Uobei Shibuya Dogenzaka	Bura Bura Shibuya Dogenzaka	889	4.7	Review
+62	95	t1200230	w4979099	A	F	Shimokitazawa	Nodaiwa Shimokitazawa	137	4.0	Below
+62	95	t321129	w2296090	A	F	Asakusa	McDonald's Asakusa ROX	1416	3.6	Below
+63	77	w115526	w115576	F	F	Uobei Shibuya Dogenzaka	Tenkazushi Shibuya Dogenzaka	1773	4.4	Below
+64	56	w5114398	d18277481	F	F	Kan Agari Shinjuku	Sushi Mon Shinjuku	2100	4.7	Review
+64	59	d14781852	w3253677	F	F	Tempura Asakusa Sakura	Matsuya Asakusa Azumabashi	506	3.6	Below
+64	95	t320511	w2665458	A	F	Ginza	NOA CAFE Ginza - Sweets & Breakfast Café	2743	4.3	Below
+64	95	t320511	w382003	A	F	Ginza	Ladurée Tokyo Ginza	720	4.1	Below
+64	95	t320511	w79994	A	R	Ginza	Mitsukoshi Ginza	21617	4.1	Below
+66	95	t320511	t1663287	A	F	Ginza	Shabusen Ginza Core B2F	134	4.4	Below
+67	95	w116956	t1637785	S	S	Bank of Japan Currency Museum	Bank of Japan	175	3.9	Below
+68	95	c10558901	w409788	A	F	Shibuya	Mag's Park Rooftop Shibuya Crossing	957	4.2	Below
+68	95	w19905	w1507165	S	F	Tokyo Skytree	Quil Fait Bon Tokyo Skytree Town, Solamachi Branch	1101	4.1	Below
+69	95	t320511	w381831	A	F	Ginza	A Happy Pancake Ginza	3108	3.9	Below
+69	95	t321129	d15269022	A	F	Asakusa	HALAL WAGYU RAMEN SHINJUKU-TEI Asakusa Tokyo	3700	4.8	Review
+69	95	t610349	w418972	A	F	Cat Street	CHOP COFFEE CAT STREET	503	4.3	Below
+69	95	w472861	t1663287	F	F	Shabusen Ginza	Shabusen Ginza Core B2F	134	4.4	Below
+70	95	t320511	t1676496	A	F	Ginza	Noa Cafe Ginza	103	4.1	Below
+70	95	t320511	w1760478	A	R	Ginza	Yamano Music Ginza	2436	4.1	Below
+70	95	t321129	t34106897	A	F	Asakusa	Zen Asakusa	70	5.0	Below
+71	95	t320511	w2635061	A	F	Ginza	WAKO Ginza Annex Tea Salon	579	4.3	Below
+72	95	c10558901	w1455121	A	F	Shibuya	Shibuya Wagyu Yakiniku USHIHACHI Goku	1443	4.5	Review
+72	95	c10558901	w3371083	A	F	Shibuya	L'OCCITANE Café SHIBUYA TOKYO	1046	3.8	Below
+72	95	t610350	t8820321	A	S	Omotesando	Omotesando Illumination	56	4.1	Below
+73	95	t321129	w523869	A	F	Asakusa	Ocomo Asakusa - Okonomiyaki & Monjayaki	355	4.1	Below
+75	82	w2269302	t1678207	A	F	Yebisu Garden Place	Jojoen Ebisu Garden Place	96	4.3	Below
+75	95	t610349	j3506185859	A	E	Cat Street	nane tokyo キャットストリート店	1360	4.9	Review
+76	95	t320511	w450598	A	F	Ginza	Ginza Akebono	633	4.4	Below
+81	95	w31946	t8283420	A	F	Roppongi Hills	Barbacoa Roppongi Hills	130	4.2	Below
+82	95	t1200230	w1640191	A	F	Shimokitazawa	MUJI Shimokitazawa	305	3.8	Below
+83	95	t320511	w462586	A	F	Ginza	Ginza Steak	2297	4.6	Review
+84	95	t1200230	w8030036	A	F	Shimokitazawa	Naruto Taiyaki Honpo Shimokitazawa	51	3.7	Below
+84	95	t321129	d15268942	A	F	Asakusa	Washoku Gyuuna yadoki Asakusa	3100	4.7	Review
+84	95	t321129	w3605740	A	F	Asakusa	Fukushin Asakusa ROX	976	3.8	Below
+84	95	w117105	d13533780	S	S	Kameido Tenjin	Kameido Tenjin Wisteria Frames	783	4.3	Below
+85	95	t320511	w79528	A	R	Ginza	Gucci Ginza Flagship	561	4.3	Below
+86	95	c10558901	w120265	A	R	Shibuya	MAGNET by SHIBUYA109	2362	3.9	Below
+86	95	c10558901	w31868	A	F	Shibuya	Starbucks Coffee - Shibuya Tsutaya	2783	4.1	Below
+88	95	w19905	w8105163	S	R	Tokyo Skytree	Tokyo Skytree Town	16526	4.6	Review
+89	95	w2269302	w2611300	A	F	Yebisu Garden Place	La Boutique de Joël Robuchon Yebisu Garden Place	221	4.1	Below
+91	95	t321129	w115972	A	F	Asakusa	Karaage Yukari Asakusa Flagship Branch	393	4.1	Below
+92	95	c10558901	w83894	A	R	Shibuya	SHIBUYA TSUTAYA	5008	4.1	Below
+93	95	w31946	d6145286	A	F	Roppongi Hills	Afuri Roppongi Hills	4200	4.7	Review
+93	95	w970	w80023	S	S	Sensoji	Senso-ji Hozomon Gate	3245	4.6	Review
+94	95	t1200230	w418463	A	F	Shimokitazawa	Shirube Shimokitazawa	770	4.2	Below
+95	95	w31946	w3530368	A	F	Roppongi Hills	La Maison du Chocolat - Roppongi Hills	157	4.2	Below
+96	95	c10558901	d15715247	A	F	Shibuya	Tsukishima Monja Kuuya Shibuya	19700	4.8	Review
+96	95	t320511	w4838073	A	S	Ginza	Mitsukoshi Ginza Terrace	601	4.3	Below
+101	95	t321129	w5363775	A	F	Asakusa	Asakusa Monjya Korokke (croquette)	239	3.9	Below
+102	95	t320511	w462422	A	F	Ginza	Mariage Frères Ginza Store	1293	4.2	Below
+104	80	c10558901	d13525688	A	F	Shibuya	Shibu DRA	2000	4.7	Review
+104	95	c10558901	w115586	A	F	Shibuya	DJ BAR Bridge SHIBUYA	308	4.3	Below
+104	95	t320511	w3371821	A	F	Ginza	BUNMEIDO CAFE GINZA	504	3.9	Below
+105	79	w4999875	d21691224	F	F	Tsukishima Monja Moheji Honten	Tsukishima Monja Moheji Flagship	13500	4.8	Review
+105	95	w19905	w427482	S	F	Tokyo Skytree	Oyster Market Kaki Ichiba Tokyo Skytree	385	3.9	Below
+106	95	t1058190	w8822163	A	F	Kagurazaka	I am Seoul Kagurazaka	483	4.5	Below
+106	95	w551290	t555340	A	A	Shibamata Taishakuten Sando	Shibamata	129	4.1	Below
+107	95	c10572510	w7619561	A	E	Akihabara Electric Town	Maid Cafe MAID MADE Akihabara Electric Town-exit Store	3255	4.9	Review
+109	95	c10558901	w799709	A	F	Shibuya	HUB Shibuya Center Gai	1261	4.0	Below
+111	95	t320511	t1662600	A	F	Ginza	Zakuro, Ginza	142	4.3	Below
+111	95	t321129	w868626	A	R	Asakusa	GU Asakusa ROX 3G Store	233	3.8	Below
+113	95	t1200230	w119762	A	F	Shimokitazawa	Mister Donut Shimokitazawa	476	3.5	Below
+113	95	t320511	d3316589	A	R	Ginza	BEAMS GINZA	1804	4.5	Review
+113	95	w19905	w127314	S	E	Tokyo Skytree	Konica Minolta Planetarium “TENKU” in Tokyo Skytree Town®	639	3.8	Below
+114	95	t320511	w5055822	A	F	Ginza	Shiroya Ginzatei	689	4.7	Review
+115	95	t320511	d15861934	A	F	Ginza	GINZA syabuki	2900	4.6	Review
+115	95	w19905	w3375591	S	F	Tokyo Skytree	Starbucks Coffee - Tokyo Skytree Town · Solamachi East 6F	739	4.1	Below
+117	95	t320511	w381311	A	F	Ginza	Nenrinya Ginza Main Store	375	4.4	Below
+119	95	c10558901	w3604805	A	F	Shibuya	Nan Xiang Steamed Bun Seibu Shibuya Branch	317	3.8	Below
+119	95	t1200230	d14853125	A	R	Shimokitazawa	unu glänta shimokitazawa	550	4.9	Review
+121	95	t321129	w4726823	A	E	Asakusa	TAITO STATION Asakusa	508	3.5	Below
+122	78	w115526	d15715498	F	F	Uobei Shibuya Dogenzaka	TAMAGO-KEN SHIBUYA DOGENZAKA	2200	4.7	Review
+122	95	t1200230	w1072470	A	F	Shimokitazawa	CoCo Bubble Tea Shimokitazawa Store	115	3.7	Below
+123	76	t32854602	d15269010	E	F	BAC Asakusa	Age.3 ASAKUSA	4400	4.8	Review
+123	95	t1200230	w387285	A	R	Shimokitazawa	KINJI Shimokitazawaten	77	3.8	Below
+124	95	t320511	w440346	A	F	Ginza	Torigin Honten	2080	4.2	Below
+125	95	t610350	w1072807	A	F	Omotesando	GARRETT POPCORN OMOTESANDO Flagship Shop	370	4.1	Below
+127	95	w19905	t26831956	S	R	Tokyo Skytree	Air BicCamera Tokyo Skytree Town Soramachi	286	5.0	Review
+128	95	c10558901	w127099	A	F	Shibuya	Shibuya Nonbei Yokocho eatery yokochi	1207	4.1	Below
+129	76	w434952	d13912465	F	R	Kamo to Negi Ueno Okachimachi	OKURA Ueno Okachimachi	829	5.0	Review
+129	95	t1200230	d18526449	A	F	Shimokitazawa	Tsukishima Monja Tamatoya Shimokitazawa	7700	4.9	Review
+129	95	w19905	w1380394	S	F	Tokyo Skytree	Starbucks Coffee - Tokyo Skytree Town · Solamachi West 1F	547	3.9	Below
+130	95	c10558901	w6204040	A	F	Shibuya	Spaghetti no Pancho Shibuya branch	1843	4.1	Below
+134	79	j482552579	w8822163	E	F	Sokun Kagurazaka	I am Seoul Kagurazaka	483	4.5	Below
+134	95	c10558901	w36863	A	A	Shibuya	Shibuya Center-Gai Street	3172	4.2	Review
+134	95	t321129	w127318	A	R	Asakusa	Asakusa ROX	7385	3.8	Below
+134	95	w19905	w3432025	S	F	Tokyo Skytree	World Beer Museum - Tokyo Skytree Town · Solamachi	2089	3.9	Below
+135	95	t321129	w79975	A	A	Asakusa	Asakusa Shin-Nakamise Shopping Street	499	4.1	Below
+137	95	t1200230	w1072061	A	F	Shimokitazawa	Sarutahiko Coffee Shimokitazawa	251	4.2	Below
+137	95	t320511	w115978	A	F	Ginza	Tempura Shinjuku Tsunahachi Ginza	444	4.1	Below
+137	95	w1062801	w1760122	A	R	Ameyoko	Nakata Shōten Ameyoko Shop	1251	4.2	Below
+138	95	c10558901	w2635273	A	F	Shibuya	JEAN FRANÇOIS Shibuya Mark City Shop	470	4	Below
+139	76	j482552579	w2635180	E	F	Sokun Kagurazaka	ＰＡＵＬ Kagurazaka	800	4.1	Below
+139	95	t320511	w470891	A	F	Ginza	Ginza Katsukami	672	4.3	Below
+139	95	t321129	w4073928	A	F	Asakusa	Saray Kebab NishiAsakusa	850	4.1	Below
+139	95	t610350	w1698732	A	F	Omotesando	Chun Shui Tang Omotesando	586	3.7	Below
+139	95	w13558044	w1318131	A	S	Chidorigafuchi Green Way	Chidorigafuchi	1222	4.5	Review
+140	95	t320511	w3605713	A	F	Ginza	GINZA Shinfuen	182	4.4	Below
+140	95	t321129	t25220625	A	F	Asakusa	Love Tacos Asakusa moved to new Project.	79	4.6	Below
+141	95	c10558901	w3685686	A	F	Shibuya	Samurai Shibuya Honten	1384	3.9	Below
+141	95	w115526	t1373792	F	S	Uobei Shibuya Dogenzaka	Dogenzaka	149	3.4	Below
+142	95	t321129	w16310185	A	F	Asakusa	WAGYU EN ASAKUSA - Premium Wagyu Yakiniku All You Can Eat	240	4.7	Below
+142	95	t321129	w861130	A	E	Asakusa	Asakusa ROX Matsuri-yu Spa	1603	3.8	Below
+143	95	t321129	d13837004	A	F	Asakusa	Ninja Yakiniku Halal Wagyu Restaurant Asakusa	4800	4.9	Review
+143	95	t321129	t27118042	A	F	Asakusa	Luxe Burgers & Sunny's Table Asakusa	169	4.8	Below
+143	95	t321129	t34056502	A	F	Asakusa	Wagyu Katana Asakusa 2nd Shop	118	4.9	Below
+143	95	w31940	w186504	S	E	Inokashira Park	Inokashira Park Zoo	7855	4.2	Below
+145	95	t321129	d13836692	A	F	Asakusa	INE COFFEE GALLERY asakusa	461	5.0	Review
+146	76	w115526	w203691	F	F	Uobei Shibuya Dogenzaka	Sagatani Shibuya Dogenzaka	1409	4.1	Below
+147	95	t321129	w9526863	A	F	Asakusa	Legendary Hong Kong Asakusa	133	4.1	Below
+148	95	t321129	d15269012	A	F	Asakusa	Tsukishima Monja Koboreya Asakusa	2500	4.8	Review
+149	95	t320511	w907554	A	F	Ginza	Yomoda Soba Ginza Branch	2250	3.9	Below
+149	95	w27209	w3374731	E	F	Tokyo Dome	Starbucks Coffee - Tokyo Dome City LaQua	421	3.7	Below
+150	95	t320511	t1373681	A	S	Ginza	Ginza Namiki-dori	208	4.1	Below
+151	95	t1200230	w387519	A	F	Shimokitazawa	Spajiro Shimokitazawa	400	3.5	Below
+152	95	c10558901	d15715249	A	F	Shibuya	Matsue Shibuya Scramble Square Store	6600	4.9	Review
+152	95	t320511	w2665512	A	F	Ginza	Starbucks Coffee - Ginza Matsuya-dori Street	1569	4.0	Below
+153	95	t320511	w427494	A	F	Ginza	Ginza 300 Bar	889	4.3	Below
+154	95	c10558901	w115165	A	E	Shibuya	TAITO Station Shibuya	1836	3.7	Below
+154	95	t320511	t13448219	A	F	Ginza	Ramen Takahashi Ginza	54	4.4	Below
+154	95	t320511	w3605693	A	F	Ginza	Ginza Aster Ginza Minami Branch	272	4.1	Below
+155	95	c10558901	w1527986	A	F	Shibuya	Paradise Lounge Shibuya	117	3.7	Below
+155	95	c10558901	w543982	A	F	Shibuya	TsuruTonTan UDON NOODLE Brasserie SHIBUYA	1612	4.1	Below
+155	95	w19905	d16326902	S	F	Tokyo Skytree	Tokyo Skytree Town Glamping & BBQ	2700	4.4	Below
+155	95	w961	t320044	E	A	Ryogoku Kokugikan	Ryogoku	208	4.0	Below
+157	95	w27209	w1256859	E	F	Tokyo Dome	TGI FRIDAYS Tokyo Dome City	1941	4.3	Below
+158	95	t320511	w381641	A	F	Ginza	Nakamura Tokichi Ginza Store	1739	4.4	Below
+159	95	c10558901	d15715291	A	F	Shibuya	Kyoto Hyoto Shabu Shabu Shibuya	2200	4.7	Review
+159	95	t1200230	d19112422	A	F	Shimokitazawa	felice domani Shimokitazawa	1300	4.7	Review
+162	95	c10558901	w462823	A	R	Shibuya	Shibuya Scramble Square	9503	4.2	Review
+163	95	t1058190	w5290720	A	F	Kagurazaka	Kagurazaka Kuzuryu Soba	922	4.0	Below
+163	95	t321129	d15269014	A	F	Asakusa	Monrō Asakusa Monjayaki	4200	4.8	Review
+164	95	t320511	w1256692	A	F	Ginza	BLT STEAK GINZA	604	4.3	Below
+164	95	t320511	w3253627	A	S	Ginza	Tea room Renoir Ginza Matsuya street shop	318	3.7	Below
+165	95	c10558901	w1072614	A	F	Shibuya	Niigata Katsudon Tarekatsu - Shibuya Store	1910	4.6	Review
+165	95	c10558901	w2058286	A	F	Shibuya	BOUL’ANGE Shibuya Tokyu Food Show	187	4.2	Below
+167	95	c10558901	d18561263	A	F	Shibuya	Moheji Shibuya Scramble Square	18000	4.8	Review
+167	95	c10558901	w5167490	A	F	Shibuya	Din Tai Fung Shibuya	735	3.7	Below
+167	95	t321129	d16326913	A	F	Asakusa	Beef Professional Asakusa	1100	4.9	Review
+168	95	c10558901	w418227	A	F	Shibuya	Sushi no Midori Shibuya	4448	4.3	Review
+169	81	w546153	w1071505	F	F	Tsukiji Sushisei Honten	Tsukiji Sushi Dai Honkan	2572	4.4	Below
+169	95	c10558901	w468425	A	R	Shibuya	Tokyu Plaza Shibuya	1383	3.9	Below
+169	95	c10558901	w854573	A	R	Shibuya	Shibuya FUKURAS	1248	3.9	Below
+169	95	t321129	d13837533	A	R	Asakusa	Sanrio Gift Gate Asakusa	596	4.4	Below
+169	95	w36514	w386314	S	F	Ueno Park	Starbucks Coffee - Ueno Park	4640	4.2	Below
+170	78	t32854602	w3432096	E	F	BAC Asakusa	Barley Asakusa	122	4.5	Below
+171	95	t320511	w4817421	A	F	Ginza	Kimuraya Sohonten GINZA MATSUYA	154	4.1	Below
+171	95	w115579	t1373795	F	A	Warayakiya Roppongi	六本木	1263	4.1	Below
+172	95	t320511	w223726	A	S	Ginza	Maison Hermès Le Forum	484	4.5	Below
+172	95	t610350	w380649	A	R	Omotesando	MoMA Design Store Omotesando	576	4.2	Below
+174	95	t610350	w416798	A	F	Omotesando	Omotesando Ukai Tei	1019	4.6	Review
+175	95	c10558901	d7779587	A	E	Shibuya	Dining Darts Bar Bee SHIBUYA	1300	4.8	Review
+175	95	t320511	w116955	A	S	Ginza	Matsuya Ginza	12416	4.0	Below
+175	95	t321129	w2657014	A	F	Asakusa	ORANGE-ROOM ASAKUSA	344	4.6	Below
+176	95	c10558901	w868623	A	R	Shibuya	IKEA Shibuya	1624	3.8	Below
+176	95	t1200230	t32843803	A	F	Shimokitazawa	Dog Cafe Rio Shimokitazawa	191	4.9	Below
+176	95	t1200230	w3018022	A	R	Shimokitazawa	BIG TIME Shimokitazawa	110	4.2	Below
+177	95	t320511	t4096775	A	F	Ginza	Ginza Seamon	179	4.6	Below
+177	95	t320511	w3604792	A	F	Ginza	Ginza Aster Matsuya Ginza Branch	202	4.1	Below
+178	95	t1200230	w115977	A	F	Shimokitazawa	Flipper's Shimokitazawa	1669	4.4	Below
+178	95	t320511	w5405348	A	F	Ginza	Caffe Veloce Ginza Miyuki-Dori	1089	3.9	Below
+178	95	t320511	w832596	A	R	Ginza	Louis Vuitton - Dover Street Market Ginza	100	4.3	Below
+179	95	t320511	w79992	A	R	Ginza	GINZA SIX	24193	4.0	Below
+179	95	t321129	w2212892	A	F	Asakusa	Starbucks Coffee - Asakusa Kaminarimon-dori Street	2024	4.1	Below
+179	95	w19905	w3884501	S	S	Tokyo Skytree	Chiba Institute of Technology - Tokyo Skytree Town® Campus	548	4.2	Below
+180	95	t320511	w1453697	A	F	Ginza	Kushiyaki Bistro Fukumimi Ginza	3355	4.6	Review
+180	95	w36751	w79975	A	A	Nakamise	Asakusa Shin-Nakamise Shopping Street	499	4.1	Below
+181	95	c10558901	w79517	A	R	Shibuya	Shibuya 109	10403	4.0	Below
+181	95	t320511	w2635097	A	F	Ginza	Bread Story Matsuya Ginza	70	4.2	Below
+182	95	t321129	d15268934	A	F	Asakusa	Maguro-to-Shari Asakusa	1000	4.8	Review
+184	95	c10558901	w4769500	A	R	Shibuya	UNITED ARROWS SHIBUYA SCRAMBLE SQUARE	55	3.3	Below
+185	95	c10558901	d15715403	A	E	Shibuya	Macho Macho Shibuya	2900	4.9	Review
+185	95	t320511	w1071504	A	F	Ginza	Ginza Kojyu	327	4.1	Below
+186	95	c10558901	w535693	A	F	Shibuya	Shibuya Morimoto	606	4.2	Below
+187	95	t321129	d15268941	A	F	Asakusa	Asakusa Monja Kanoya Hanare	8300	4.9	Review
+187	95	t321129	w2665468	A	F	Asakusa	Cafe Tomorrow Asakusa	1476	4.3	Below
+189	95	t320525	w5914184	A	F	Odaiba	Wan Izakaya DECKS Tokyo Beach (Odaiba)	271	4.0	Below
+190	95	c10558901	d15715237	A	F	Shibuya	Tsukishima Monja Okoge Shibuya	34900	4.9	Review
+192	95	t1022216	w126893	A	S	Yanaka	Yanaka Cemetery	1001	4.1	Below
+192	95	t320511	w2373135	A	F	Ginza	Rose Bakery Ginza	414	3.9	Below
+192	95	t320511	w833721	A	R	Ginza	Dover Street Market Ginza	1515	4.2	Below
+192	95	w19905	t6826307	S	F	Tokyo Skytree	Jojoen Tokyo Skytree Town Soramachi	55	4.2	Below
+193	95	t1200230	w10878077	A	R	Shimokitazawa	Tanpopo House Shimokitazawa	52	4.4	Below
+194	95	c10558901	t15573203	A	F	Shibuya	Irish Pub Celts Shibuya Center Gai	102	4.7	Below
+195	95	w19905	w5101608	S	S	Tokyo Skytree	Tokyo Sky Tree East Tower	587	4.1	Below
+196	95	c10558901	w539932	A	F	Shibuya	Strawberry Fetish SHIBUYA	581	4.7	Review
+196	95	d14781852	w5942934	F	F	Tempura Asakusa Sakura	Asakusa Sakura	199	3.9	Below
+196	95	t1200230	w4919517	A	F	Shimokitazawa	Brooklyn Roasting Company Shimo-Kitazawa	615	3.9	Below
+198	95	c10558901	d15715251	A	F	Shibuya	Tsukada Shibuya	1840	4.7	Review
+198	95	t1058190	w762449	A	F	Kagurazaka	Nihonbashi Kaisen Don Tsujihan - Kagurazaka Branch	1192	4.4	Below
+198	95	t320511	w223722	A	E	Ginza	Ginza Sony Park	2575	4.1	Below
+198	95	t321129	d13836951	A	F	Asakusa	Asakusa Monja Zenya	14800	4.8	Review
+199	95	c10558901	d21254153	A	R	Shibuya	NUIR VINTAGE SHIBUYA	3800	5.0	Review
+199	95	t1058190	w1072494	A	F	Kagurazaka	Kagurazaka Stagione	627	4.2	Below
+200	95	w27209	w126889	E	E	Tokyo Dome	Spa LaQua	9392	4.0	Below
+201	95	c10558901	w1875220	A	F	Shibuya	Shibuya Yokocho	3667	3.1	Below
+201	95	w27209	w762345	E	F	Tokyo Dome	Chun Sui Tang Tokyo Dome City LaQua	250	3.1	Below
+202	95	d9224361	w126903	F	R	Kindai Fisheries Hanare, Gransta Tokyo	GRANSTA TOKYO	12914	3.9	Below
+202	95	t320511	w115278	A	F	Ginza	Yakitori BIRD LAND Ginza	478	4.1	Below
+202	95	t320511	w367691	A	F	Ginza	Kyushu Jangara Ginza	2326	4.4	Below
+203	78	w115154	w381128	R	F	Tokyo Character Street	Tokyo Ramen Street	5230	4.0	Below
+203	95	t321129	d13836957	A	F	Asakusa	Mo-Mo-Paradise Asakusa Kaminarimon	6700	4.8	Review
+204	95	c10558901	w385116	A	R	Shibuya	UNIQLO Shibuya Dōgenzaka	2653	4.0	Below
+204	95	t1200230	t17779762	A	F	Shimokitazawa	Music Bar LIVEHOLIC Shimokitazawa	496	4.9	Review
+205	95	w3791868	t555385	A	S	Sumida River Walk	Sumida River	400	4.1	Below
+207	76	d21490705	d13837831	R	R	Musashi Japan Kita Kappabashi	MUSASHI JAPAN Minami Kappabashi Knife Shop	1300	4.9	Review
+207	81	w126866	w387330	S	S	University of Tokyo Hongo Campus	The University of Tokyo - Yayoi Campus	142	4.3	Below
+208	95	t610350	w4536862	A	R	Omotesando	DIOR Tokyo Omotesando	199	4.0	Below
+209	95	t321129	w127112	A	E	Asakusa	Asakusa Public Hall	2676	3.9	Below
+210	95	c10558901	w126993	A	R	Shibuya	Shibuya Mark City	8359	3.8	Below
+210	95	c10558901	w370675	A	F	Shibuya	Shibuya Tokyu Foodshow	1405	4.1	Below
+210	95	t320511	w1750811	A	S	Ginza	UCCJ Ginza Church	68	4.5	Below
+210	95	t320525	w476983	A	F	Odaiba	bills Odaiba	2055	4.0	Below
+213	95	t320511	d21105109	A	F	Ginza	Tsujita Ginza	7500	4.8	Review
+217	95	c10558901	w6763726	A	F	Shibuya	Lad's Dining Shibuya	490	4.7	Review
+220	95	t321129	w1097267	A	F	Asakusa	Asakusa Silk Pudding	926	4.3	Below
+220	95	w1062801	w4733783	A	R	Ameyoko	Niki Golf Ameyoko【TAX FREE】	175	3.9	Below
+222	95	c10558901	t6739529	A	F	Shibuya	Tachigui Sushi Uogashi Nihonichi Shibuya Center Gai	110	4.5	Below
+222	95	c10558901	w389520	A	F	Shibuya	Uogashi Nihon-Ichi Shibuya Dogenzaka	1174	4.5	Review
+223	95	t320511	w5717585	A	F	Ginza	鉄板焼 銀座 ほたる Ginza Hotaru	145	4.7	Below
+224	95	t320511	w120272	A	F	Ginza	Ippudo - Ginza	2908	4.4	Review
+224	95	t320511	w1864318	A	S	Ginza	ATELIER MUJI GINZA	84	4.3	Below
+227	95	w31946	w115328	A	F	Roppongi Hills	Sukiyabashi Jiro Roppongi Hills Restaurant	506	4.0	Below
+228	95	t1058190	w3372180	A	F	Kagurazaka	Kagurazaka Saryō Main Branch	1411	4.2	Below
+229	95	t320511	w831505	A	F	Ginza	Ginza Torishige	447	4.3	Below
+230	95	t320511	w3543353	A	F	Ginza	Yakiniku Ginza Cobau	685	4.5	Below
+230	95	t320511	w912784	A	F	Ginza	Ginza Tenichi Main Store	396	4.3	Below
+231	76	w115395	w115394	S	E	Tokyo Fire Museum	Tokyo Toy Museum	2333	4.3	Below
+231	95	t320511	w120285	A	F	Ginza	Muji Hotel Ginza	1267	4.3	Below
+231	95	t320511	w3050281	A	F	Ginza	Ginza Nair's Restaurant	2432	4.1	Below
+232	95	c10558901	w115576	A	F	Shibuya	Tenkazushi Shibuya Dogenzaka	1773	4.4	Below
+232	95	c10558901	w83891	A	F	Shibuya	ICHIRAN Shibuya	5367	4.4	Review
+232	95	t320511	w6545617	A	F	Ginza	Ginza Arata	65	4.8	Below
+232	95	t320525	w3334038	A	F	Odaiba	LOGIC Odaiba	761	4.0	Below
+233	95	c10558901	w1838423	A	S	Shibuya	GALLERY・CONCEAL・SHIBUYA	106	4.1	Below
+234	95	t1200230	w2963325	A	F	Shimokitazawa	Gyōza no Ohshō Shimokitazawa	1204	3.7	Below
+234	95	t321129	t7494098	A	F	Asakusa	Sushi Zanmai Asakusa Kaminarimon store	206	4.1	Below
+235	95	t320511	t4881391	A	F	Ginza	Ningyocho Imahan Ginza	63	4.4	Below
+235	95	t321129	d18301487	A	F	Asakusa	KOBE BEEF DAIA ASAKUSA DON・KIHOUTE STORE	4800	4.9	Review
+235	95	t321129	w459308	A	R	Asakusa	Don Quijote Asakusa	12046	4.0	Below
+236	95	t320511	w1806478	A	R	Ginza	Barneys New York Ginza Store	851	4.1	Below
+237	95	c10558901	d6574657	A	F	Shibuya	Barbacoa Shibuya Branch	2500	4.6	Review
+237	95	t320511	w551288	A	R	Ginza	DIOR Matsuya Ginza Store	59	3.3	Below
+238	95	c10558901	w3564971	A	F	Shibuya	Tsukiji Gindaco Highball-Sakaba - Shibuya East Entrance	525	3.6	Below
+239	95	t321129	w2059517	A	F	Asakusa	Yanagi Chaya Asakusa	577	3.8	Below
+241	95	t320511	w4979301	A	S	Ginza	Ginza Canon Gallery	438	4.1	Below
+241	95	t320511	w912771	A	F	Ginza	Ginza Sushi Aoki Honten	290	4.1	Below
+241	95	t320525	w419883	A	S	Odaiba	Odaiba Beach	1989	4.3	Below
+242	95	c10558901	w427862	A	F	Shibuya	Han no daidokoro bettei shibuya	1761	4.6	Review
+242	95	t1200230	d19115720	A	E	Shimokitazawa	Shelter Shimokitazawa	1000	4.4	Below
+242	95	t320511	w2611298	A	F	Ginza	THE CITY BAKERY GinzaNovo	1086	3.9	Below
+243	95	c10558901	d15715606	A	F	Shibuya	Hokkaido Soup Curry Suage SHIBUYA	3500	4.6	Review
+243	95	c10558901	w1409838	A	F	Shibuya	LE PAIN de Joël Robuchon Shibuya Hikarie Store	425	4.1	Below
+243	95	t320511	w432606	A	F	Ginza	Tsubaki Salon Ginza	804	4.1	Below
+245	95	t320511	t13947496	A	F	Ginza	Teppanyaki 10 Ginza	58	4.4	Below
+246	95	c10558901	w3698020	A	F	Shibuya	McDonald's Shibuya Center Street	1939	3.4	Below
+247	95	t321129	w1553443	A	F	Asakusa	Asakusa Sushi Ken	1507	4.4	Below
+249	95	t320511	w3684207	A	R	Ginza	Nishiginza Department Store	1391	3.7	Below
+250	95	t320511	t34063759	A	F	Ginza	Tachizushi GINZA TOSHI	59	4.9	Below
+252	95	t320511	t11919544	A	F	Ginza	Tsuru Ton Tan Udon Noodle Brasserie, Ginza	157	4.1	Below
+252	96	w2033381	w127009	F	F	Ginza Lion Beer Hall, Ginza 7-chome	Ginza Lion Beer Hall (Ginza 5-chome)	1535	4.1	Below
+253	95	t320511	w753947	A	F	Ginza	Gyū-an Ginza	1404	4.4	Review
+253	95	t321129	d13836962	A	F	Asakusa	Okonomiyaki/monja Shiraiwa Asakusa	3000	4.7	Review
+253	95	t321129	t28137341	A	E	Asakusa	nane asakusa (なね浅草店)	2600	5.0	Review
+254	77	d16278638	w6108841	F	F	Yakinikumafia Ikebukuro	Yakiniku Horumon TAKEDA Ikebukuro	1017	4.5	Review
+254	95	c10558901	w11223399	A	R	Shibuya	TSUTAYA BOOKSTORE Shibuya Sakura Stage	134	4.1	Below
+254	95	t320511	t13773470	A	F	Ginza	Mugi to Olive Ginza	3100	4.1	Below
+255	95	t1058190	t27936514	A	F	Kagurazaka	Gion Irori Yakiniku - Kagurazaka	92	5.0	Below
+255	95	t320511	t10426307	A	F	Ginza	Kaiten Sushi Nemuro Hanamaru Ginza	160	4.1	Below
+256	95	t1200230	w3028544	A	F	Shimokitazawa	Seafood Izakaya Uoshin Shimokitazawa	358	4.2	Below
+256	95	t320511	w1124249	A	F	Ginza	Starbucks Reserve® Store - Ginza Marronnier-dori Street	3013	4.0	Below
+256	95	w27209	w126962	E	E	Tokyo Dome	Tokyo Dome City Attractions	12975	4.1	Below
+257	95	t321129	d13836347	A	E	Asakusa	MAGIC BAR fortune ASAKUSA（マジックバーフォーチュン浅草）	357	5.0	Review
+259	95	t320511	d3316601	A	R	Ginza	Sanrio NISHIGINZA店	1000	4.3	Review
+261	95	w369798	w126903	F	R	T’s Tantan Gransta Tokyo	GRANSTA TOKYO	12914	3.9	Below
+262	95	t320511	t30038287	A	S	Ginza	Thai Massage Ruentip Ginza Premiere	178	5.0	Below
+263	95	t320511	w127343	A	R	Ginza	Lotte Duty Free Tokyo Ginza Store	515	4.0	Below
+263	95	t320511	w2026170	A	F	Ginza	Akasaka Rikyu Ginza Ten	370	4.2	Below
+263	95	t320511	w79990	A	R	Ginza	GinzaNovo	9554	3.9	Below
+263	95	t320511	w9609820	A	F	Ginza	Hyakusai Hyakumi Ginza	393	3.9	Below
+265	95	c10558901	d15715257	A	F	Shibuya	TAMAGO-KEN SHIBUYA	4500	4.8	Review
+265	95	c10558901	w7247267	A	F	Shibuya	Koya Shibuya Hikarie ShinQs	389	3.6	Below
+267	95	t321129	d15268948	A	F	Asakusa	SUSHI GARYU ASAKUSA	1100	4.9	Review
+268	95	c10558901	d21254200	A	F	Shibuya	Gyoza Bar Niku-Jiru Totsan Shibuya Main Branch	2557	4.7	Review
+268	95	t321129	d13455378	A	E	Asakusa	ASAKUSA SUMO CLUB	1500	4.8	Review
+269	76	w380650	d21105109	R	F	Muji Ginza	Tsujita Ginza	7500	4.8	Review
+269	95	t321129	t5010929	A	F	Asakusa	Hinatomaru, Asakusa	96	4.5	Below
+270	95	c10558901	w227632	A	R	Shibuya	Shibuya MODI	2907	3.9	Below
+270	95	t321129	d15269021	A	F	Asakusa	Halal Wagyu Ramen & Gyukatsu GYUMON Tokyo Asakusa Kaminarimon	4800	4.8	Review
+271	95	t320511	w381830	A	F	Ginza	bills Ginza	3350	4.1	Below
+271	95	t321129	d21490671	A	F	Asakusa	IZUMO Asakusa Yokocho	3800	4.8	Review
+273	95	t320525	d15579977	A	S	Odaiba	Odaiba Retro Museum	354	4.7	Review
+274	95	c10558901	w4904555	A	F	Shibuya	Kabe no Ana Shibuya Shop	739	4.0	Below
+275	95	c10558901	w9339866	A	F	Shibuya	Bura Bura Shibuya Dogenzaka	889	4.7	Review
+275	95	t320511	w2667867	A	F	Ginza	Tonkatsu Ginza Bairin Honten	1539	4.4	Below
+277	95	c10558901	d15715435	A	F	Shibuya	C.Stand Shibuya Center-gai	5800	4.8	Review
+277	95	t320511	w127294	A	R	Ginza	Marronnier Gate Ginza 2	3823	3.8	Below
+277	95	t320511	w3058990	A	F	Ginza	Setsugekka Ginza	103	4.4	Below
+277	95	t320511	w4832843	A	F	Ginza	Nikuya Tanaka Ginza	155	4.0	Below
+278	95	t320525	w28275	A	R	Odaiba	DECKS Tokyo Beach	10523	4.0	Below
+279	95	t320511	w3611199	A	F	Ginza	SEIKI GINZA Chinese restaurant	230	4.1	Below
+279	95	t321129	d15268935	A	F	Asakusa	WAGYU SUKIYAKI 極〜GOKU〜 浅草 Asakusa Sensoji temple	6100	5.0	Review
+280	95	c10558901	w79671	A	R	Shibuya	Shibuya Hikarie	14995	3.9	Below
+281	95	c10558901	w481905	A	R	Shibuya	HMV＆BOOKS SHIBUYA	1770	4.0	Below
+282	95	t320525	w394752	A	S	Odaiba	Odaiba Marine Park	16266	4.4	Review
+282	95	t321129	d13836045	A	F	Asakusa	Asakusa Gyukatsu	13900	4.8	Review
+282	95	w27209	w3553822	E	F	Tokyo Dome	Bikkuri Donkey Pocket Kitchen Tokyo Dome City shop	246	3.4	Below
+283	95	t610350	w2344046	A	F	Omotesando	Omotesandō Chachanoma	265	4.4	Below
+284	95	c10558901	w2435664	A	F	Shibuya	Shibuya Bar The Legless Arms	275	4.6	Below
+286	95	c10558901	w16207776	A	F	Shibuya	Gyukatsu Motomura Shibuya Center Street Branch	4702	4.9	Review
+286	95	t320511	w127370	A	S	Ginza	Ginza Graphic Gallery	526	4.4	Below
+286	95	t320511	w5777940	A	F	Ginza	Hidakaya Higashi-Ginza shop	1405	3.5	Below
+288	80	t32854602	w2611310	E	F	BAC Asakusa	HUB Asakusa	611	4.4	Below
+288	95	c10558901	w542724	A	E	Shibuya	Maidreamin Shibuya Store	10156	4.9	Review
+288	95	t320511	w3384233	A	F	Ginza	Ginza Yondaime Takahashiya	248	4.4	Below
+288	95	t320511	w5038905	A	F	Ginza	Yoshi Soba (Ginza)	762	3.6	Below
+289	95	t320511	w1015985	A	F	Ginza	Ain Soph. Ginza	592	4.1	Below
+290	95	c10558901	w8085314	A	F	Shibuya	wagyu Niku Yokocho Shibuya	1599	4.2	Below
+290	95	t320511	w381285	A	F	Ginza	Kobe beef Bifuteki Kawamura Ginza	471	4.4	Below
+290	95	t321129	w9129711	A	R	Asakusa	SEIKO Global Brand Core Shop by BROOCH ASAKUSA(BROOCH宝石・時計修理工房 浅草店)	3874	5.0	Review
+290	95	w476981	t1373795	F	A	Gyopao Roppongi	六本木	1263	4.1	Below
+291	95	c10558901	w1722705	A	F	Shibuya	THE MUSIC BAR -CAVE SHIBUYA-	573	4.5	Below
+291	95	t320511	w3605648	A	F	Ginza	Tsukushirou Ginza	810	4.2	Below
+291	95	w80001	t555340	S	A	Shibamata Taishakuten	Shibamata	129	4.1	Below
+291	95	w956	w1085258	S	S	Shinjuku Gyoen National Garden	Greenhouse, Shinjuku Gyoen National Garden	545	4.6	Review
+291	95	w965	w389110	S	S	Meiji Jingu	Meiji Jingu Gyoen	1237	4.5	Review
+294	81	w36783	w79984	S	R	Tokyo Station Marunouchi Building	Shin-Marunouchi Building	8835	4.0	Below
+294	95	c10558901	w55957	A	R	Shibuya	MEGA Don Quijote	23352	4.2	Review
+295	95	t320511	w1065308	A	R	Ginza	MIKIMOTO Ginza 2-chome Store	162	4.2	Below
+295	95	w115966	d15715267	F	F	Gyukatsu Motomura Shibuya	Gyukatsu Motomura Shibuya Sub-branch	5200	4.7	Review
+297	95	c10558901	w119651	A	F	Shibuya	Shibuya Gyoza	953	3.9	Below
+297	95	t610349	w414779	A	F	Cat Street	Luke’s Lobster Omotesando Cat Street	2985	4.1	Below
+298	95	c10558901	d21254167	A	F	Shibuya	WAGYU YAKINIKU - SHOGUN - Shibuya	3000	4.8	Review
+299	95	t320511	t15363629	A	F	Ginza	Kushikatsu Tanaka Higashi Ginza	80	4.9	Below
+300	95	t320511	w1540577	A	F	Ginza	Tendon Tenya Ginza Branch	1074	3.9	Below
+301	95	t1058190	w378493	A	F	Kagurazaka	Kagurazaka Ishikawa	320	4.6	Below
+302	95	c10558901	w227633	A	R	Shibuya	Shibuya Stream	3620	4.0	Below
+302	95	c10558901	w481907	A	E	Shibuya	Karaoke Kan Shibuya	263	4.0	Below
+305	95	t1200230	w487697	A	R	Shimokitazawa	Disk Union Shimokitazawa CD Record Store	454	4.3	Below
+305	95	t320511	t3857784	A	F	Ginza	Sushi Zanmai Takumi Ginza 6chome	147	4.1	Below
+306	95	c10558901	w487779	A	R	Shibuya	Disk Union Shibuya Club Music CD Record Shop	87	4.6	Below
+306	95	t320511	w775493	A	F	Ginza	Ichiniisan Ginza	1292	4.3	Below
+308	95	t1200230	w838979	A	R	Shimokitazawa	JET SET Shimokitazawa	109	4.2	Below
+308	95	t320511	t10606055	A	F	Ginza	Akita Beef Teppanyaki Ginza Gomei	191	5.0	Below
+308	95	t320511	w4861537	A	F	Ginza	Ginza Fukurokuju	475	4	Below
+310	95	c10558901	w5007467	A	S	Shibuya	Shibuyakuritsu Miyashita Park	451	4.3	Below
+310	95	t321129	w1421110	A	F	Asakusa	Asakusa Unagi Sansho	250	4.2	Below
+312	95	t321129	w380381	A	F	Asakusa	FUGLEN ASAKUSA	3009	4.1	Below
+313	95	t320511	w3530523	A	F	Ginza	Ginza Tsuboyaki-imo	695	4.3	Below
+313	95	t321129	t12153222	A	A	Asakusa	Asakusa Kaminarimondori Shopping Street	76	4.0	Below
+313	95	t610350	w490723	A	F	Omotesando	Omotesandō bamboo	741	3.8	Below
+314	86	w115526	d21254277	F	F	Uobei Shibuya Dogenzaka	Afuri Shibuya Dōgenzaka	4144	4.8	Review
+316	84	w840564	w2558242	R	R	Beams Japan Shinjuku	BEAMS Shinjuku	1156	4.2	Below
+316	95	c10558901	t26907156	A	F	Shibuya	Shibuya Pichiten	457	5.0	Review
+316	95	t320511	w1569645	A	F	Ginza	Ginza Satō Yōsuke	2568	4.2	Below
+316	95	t320511	w5091689	A	R	Ginza	Ginza INZ 1	321	3.7	Below
+316	95	t320511	w812508	A	F	Ginza	Tendon Itsuki Ginza	1663	4.3	Below
+316	95	t321129	w2142326	A	F	Asakusa	Katsuya Asakusa Store	741	3.2	Below
+317	95	c10558901	d21254272	A	E	Shibuya	Muscle Club Shibuya	1400	4.9	Review
+317	95	c10558901	w8087411	A	R	Shibuya	Shibuya Sakura Stage	510	3.8	Below
+317	95	t321129	d15268938	A	F	Asakusa	Sankyu Halal Ramen Japanese Food Asakusa	959	4.9	Review
+317	95	t610350	w126929	A	R	Omotesando	Omotesando Hills	8600	4.0	Below
+319	95	w381254	w4925761	F	F	Kagetsudo Asakusa	Kagetsudo	127	3.6	Below
+320	95	w6804	w2672836	S	F	Jindaiji	Jindaiji Handmade Soba Yūsui	2436	4.1	Below
+323	95	c10558901	d15715267	A	F	Shibuya	Gyukatsu Motomura Shibuya Sub-branch	5200	4.7	Review
+323	95	t320511	w381100	A	F	Ginza	Ginza Shinohara	372	4.6	Below
+324	79	w31940	w792380	S	S	Inokashira Park	Inokashira Pond	1609	4.3	Below
+324	95	t321129	t1373721	A	S	Asakusa	Asakusa Higashi Hongan-ji Temple	74	3.7	Below
+325	95	t320511	t1684732	A	F	Ginza	Tsukiji Sushiko, Ginza 7-Chome	73	4.5	Below
+326	95	c10558901	w985335	A	F	Shibuya	Sushi Tokyo Ten Shibuya	1112	4.2	Below
+326	95	t320511	w2665486	A	F	Ginza	Aux Bacchanales Ginza	1677	3.7	Below
+328	84	w480326	w9336094	A	F	Tsukiji Outer Market	Tsukiji Market	128	4.1	Below
+328	95	c10558901	d15715276	A	F	Shibuya	Wagyu beef Yakiniku Beef Kitchen Shibuya	1700	4.7	Review
+328	95	d18174120	t320044	E	A	Sumoland Tokyo Ryogoku	Ryogoku	208	4.0	Below
+328	95	w36514	w126954	S	S	Ueno Park	Saigō, Ueno Park	2643	4.2	Review
+331	95	c10558901	w10730816	A	F	Shibuya	Single O Shibuya	77	4.3	Below
+331	95	t1200230	w387283	A	R	Shimokitazawa	New York Joe Shimokitazawa	407	3.7	Below
+332	78	t561722	w1836819	S	S	Akasaka Hikawa Shrine	Akasaka Hikawa Park	343	3.8	Below
+332	95	t320511	w1698764	A	F	Ginza	TORAYA GINZA	446	4.3	Below
+332	95	w36783	t2152057	S	R	Tokyo Station Marunouchi Building	Marunouchi Building	310	4.0	Below
+333	95	t320511	w4102737	A	F	Ginza	Nirvanam Ginza	931	3.9	Below
+333	95	t320511	w419921	A	F	Ginza	Ginza Oborodzuki	1918	3.9	Below
+333	95	t320511	w7778734	A	F	Ginza	Ginza Habsburg Veilchen	183	4.3	Below
+335	95	t320511	w121050	A	F	Ginza	Ginza Kagari - Soba	4855	4.2	Below
+336	95	t320511	w4629700	A	F	Ginza	Ginmeisui Ginza	568	4.1	Below
+338	95	t321129	t1406489	A	S	Asakusa	Asakusa Demboin-dori	166	3.9	Below
+339	95	t320511	w1072516	A	F	Ginza	Makiyaki Ginza Onodera	199	4.6	Below
+339	95	t320511	w397200	A	F	Ginza	Sushi Ginza Onodera Souhonten	1111	4.4	Below
+339	95	t321129	w2144626	A	F	Asakusa	Asakusa Soratsuki	185	4	Below
+340	95	t320511	w370276	A	R	Ginza	Ginza Loft	5066	4.1	Below
+342	95	t321129	w369187	A	F	Asakusa	Asakusa Naniwaya	817	4.2	Below
+342	95	t321129	w376379	A	A	Asakusa	Asakusa Nishi-sandō Shopping Street	230	4.1	Below
+343	95	c10558901	w2492975	A	F	Shibuya	Craft Beer Tap - Shibuya Stream	742	3.8	Below
+345	95	c10558901	d21254252	A	F	Shibuya	Fujikishoten Shibuya	1500	4.7	Review
+346	95	t610350	w414779	A	F	Omotesando	Luke’s Lobster Omotesando Cat Street	2985	4.1	Below
+347	95	t320511	w4083919	A	F	Ginza	Ginza Tempura Masa	76	4.4	Below
+348	95	t321129	t34056506	A	F	Asakusa	Kobe Beef Wagyu Katana Asakusa Main Store	51	5.0	Below
+349	95	c10558901	w1072612	A	F	Shibuya	Yakiniku Like Shibuya Udagawacho Store	929	4.1	Below
+350	76	w459307	w83886	R	F	Sekaido Shinjuku	Kisoji Shinjuku	806	4.2	Below
+350	95	c10558901	w387056	A	R	Shibuya	GU Shibuya	1081	4.1	Below
+350	95	t321129	d18301486	A	F	Asakusa	Wagyu Sukiyaki Ichinoya Asakusa	1100	4.9	Review
+351	95	c10558901	w3606208	A	F	Shibuya	Crab Fried Rice Shibuya	921	4.1	Below
+351	95	t320511	w4568957	A	F	Ginza	神戸牛炉釜炭焼ステーキ IDEA銀座（IDEA GINZA）	174	4.5	Below
+351	95	t320511	w79991	A	R	Ginza	Marronnier Gate Ginza 1	2757	3.7	Below
+352	95	t320511	w907535	A	F	Ginza	Ginza Sushi Ko Honten	344	4.4	Below
+352	95	t321129	d13837647	A	E	Asakusa	Tokyo Asakusa Rickshaw Tours	10000	5.0	Review
+352	95	t321129	w1251877	A	F	Asakusa	Asakusa Chōchin Monaka	64	4.0	Below
+353	95	t1058190	w2635180	A	F	Kagurazaka	ＰＡＵＬ Kagurazaka	800	4.1	Below
+353	95	t320511	w861120	A	F	Ginza	USHIGORO S. GINZA	507	4.5	Below
+353	95	w6804	w584968	S	S	Jindaiji	Site of Jindaiji-Jō Castle	233	3.8	Below
+354	95	c10558901	w10699569	A	F	Shibuya	hale'aina HOA Shibuya	1108	4.4	Below
+354	95	c10558901	w1072686	A	F	Shibuya	FALAFEL BROTHERS Shibuya PARCO 7F	668	4.0	Below
+355	95	c10558901	w4680264	A	F	Shibuya	BOTEJYU Shibuya Store	1275	4.6	Review
+355	95	t320511	t1679719	A	F	Ginza	Umenohana Ginzanamikidori	86	4.3	Below
+355	95	t320511	t34352401	A	F	Ginza	LaVASARA CAFE&GRIL Ginza Honten	75	4.9	Below
+356	95	t320511	w794460	A	R	Ginza	Ginza Five	2236	3.6	Below
+357	95	c10558901	d15715498	A	F	Shibuya	TAMAGO-KEN SHIBUYA DOGENZAKA	2200	4.7	Review
+358	95	c10558901	w428773	A	F	Shibuya	Tsukemen Yasubee Shibuya	1905	4.0	Below
+359	95	t321129	w5942934	A	F	Asakusa	Asakusa Sakura	199	3.9	Below
+362	95	t320511	d21696316	A	F	Ginza	Ginza Sushi Sakura	987	5.0	Review
+363	77	v463495P1	w5942934	E	F	Asakusa Kaguwa	Asakusa Sakura	199	3.9	Below
+365	95	w19902	t11493882	S	S	Zojoji	Zojo-ji Temple Daimon	77	3.8	Below
+367	95	c10558901	w464105	A	F	Shibuya	Cat Cafe MOCHA Shibuya Center-gai Store	1208	4.0	Below
+367	95	t320511	w2262643	A	F	Ginza	JOE’S SHANGHAI NEWYORK GINZA	898	3.9	Below
+367	95	w970	d15268935	S	F	Sensoji	WAGYU SUKIYAKI 極〜GOKU〜 浅草 Asakusa Sensoji temple	6100	5.0	Review
+368	95	t1200230	w2456273	A	F	Shimokitazawa	Ogawa Coffee Laboratory Shimokitazawa	565	4.3	Below
+368	95	t320511	t26101019	A	F	Ginza	Beef Professional Ginza	114	4.9	Below
+368	95	w77239	w116973	A	S	Meiji Jingu Gaien Ginkgo Avenue	Meiji Jingu Gaien	15769	4.3	Review
+372	95	t321129	d15268937	A	F	Asakusa	Asakusa Gyukatsu Sub-branch	8200	4.9	Review
+373	95	c10558901	w381360	A	F	Shibuya	MO-MO-PARADISE Shibuya Center-gai	10684	4.9	Review
+374	95	c10558901	t33496496	A	F	Shibuya	MO-MO-PARADISE Shibuya Koendori	154	5.0	Below
+375	95	c10558901	w227666	A	R	Shibuya	cocoti SHIBUYA	1125	3.7	Below
+375	95	t320511	w443302	A	F	Ginza	Ginza Tenryu	3505	4.0	Below
+376	95	t320511	w119657	A	F	Ginza	GINZA MUSIC BAR	561	4.3	Below
+378	95	c10558901	w495179	A	R	Shibuya	Pokemon Center Shibuya	3168	4.3	Review
+378	95	t320511	t12074754	A	F	Ginza	Super Bacana Ginza	222	4.8	Below
+378	95	t321129	d15268936	A	F	Asakusa	Ichinoya Japanese Black Wagyu Asakusa	2800	4.9	Review
+379	95	c10558901	w480070	A	R	Shibuya	Mandarake Shibuya	2999	4.4	Review
+379	95	t320511	w8247618	A	F	Ginza	Ippudo Ginza inzu-ten	158	4	Below
+380	95	t321129	w1251878	A	F	Asakusa	Funawa Cafe Asakusa Shop	921	4.0	Below
+381	95	c10558901	w203691	A	F	Shibuya	Sagatani Shibuya Dogenzaka	1409	4.1	Below
+381	95	c10558901	w8263496	A	F	Shibuya	Onigiri Specialty Shop MUSUBITEI -Shibuya	83	3.9	Below
+381	95	t320511	w542542	A	F	Ginza	Kissa You Ginza	2057	4.0	Below
+382	95	t321129	w3253662	A	F	Asakusa	McDonald's Asakusa	2467	3.8	Below
+384	95	w31940	w1251996	S	F	Inokashira Park	subLime Kichijōji Inokashira Park	280	4.1	Below
+386	95	c10558901	d14637843	A	F	Shibuya	OAK BAR SHIBUYA	1000	4.9	Review
+386	95	c10558901	w115432	A	F	Shibuya	Zauo Shibuya	3596	4.7	Review
+386	95	t1022216	w127088	A	S	Yanaka	Yanaka Ginza Yūyake Dandan	1069	4.0	Below
+389	95	c10558901	w4875674	A	F	Shibuya	Shirubee Shibuya	838	3.8	Below
+390	95	t320511	w4819287	A	F	Ginza	Ginza Breakfast Lab	941	4.3	Below
+393	95	t320511	w3050279	A	F	Ginza	Confectionery Ginza West	1352	4.3	Below
+394	95	c10558901	w3455382	A	F	Shibuya	Uoshin Shibuya	662	4.1	Below
+394	95	t321129	d13836965	A	F	Asakusa	Asakusa Monja Mokichi	3900	4.7	Review
+394	95	t321129	w3432096	A	F	Asakusa	Barley Asakusa	122	4.5	Below
+395	81	w79525	d21360918	R	E	Isetan Shinjuku	Delta Shinjuku	1100	4.8	Review
+395	95	t1058190	w4812974	A	F	Kagurazaka	Kagurazaka Yamasemi	1329	4.3	Below
+396	95	t1200230	w83256	A	F	Shimokitazawa	Rojiura Curry SAMURAI. Shimokitazawa	1573	4.4	Below
+397	95	t320511	t1669465	A	F	Ginza	Ginza West Ginza Honten	67	4.3	Below
+399	95	t320511	w376422	A	F	Ginza	Ginza Ukai-Tei	1505	4.6	Review
+399	95	t320511	w450470	A	F	Ginza	Godaime Hanayama Udon Ginza	2605	4.2	Below
+399	95	t321129	d15269010	A	F	Asakusa	Age.3 ASAKUSA	4400	4.8	Review

@@ -1,0 +1,100 @@
+risk	c10524119	East Nanjing Road pedestrian street	apart different
+risk	w66191	Former French Concession	apart
+risk	t1927351	South Bund Fabric Market	alias
+risk	c10524092	Xintiandi	scope type different
+operation	c82775	Fengjing	Follow South Street towards the meeting of the three bridges and take the covered route along the water, checking gallery hours before the long trip.
+risk	c98507	Nanxiang	different
+risk	c10559160	Suzhou Creek waterfront	apart
+risk	w31678	M50 Creative Park	alias
+risk	c91002	People’s Square	different
+operation	c10524066	Middle Huaihai Road	Walk east from South Shaanxi Road past the Cathay Theatre and the pastry windows of Guang Ming Cun, then look for the contemporary displays at K11.
+risk	c10524066	Middle Huaihai Road	different
+operation	c30745956	Top of Shanghai Observatory	Check visibility before buying the ticket at 501 Middle Yincheng Road and leave time for the lift queue if aiming for sunset.
+operation	c75627	Oriental Pearl Tower	Choose a ticket that includes the glass walkway and look for the history displays beneath the tower before leaving.
+operation	c76144	Shanghai Museum, People’s Square	Check the special exhibition and ticket rules for 201 Renmin Avenue, as most permanent Chinese galleries are now at the East branch.
+operation	c76790	Shanghai Natural History Museum	Enter through Jing’an Sculpture Park, reserve ahead on weekends and follow the descending route towards the Chinese fossil displays.
+operation	c69572753	Shanghai Astronomy Museum	Reserve before making the long trip to Lingang and check for work in public areas and separate bookings for screenings.
+risk	c69572753	Shanghai Astronomy Museum	apart
+risk	t2178971	Peace Museum	perfect unconfirmed
+risk	c90596	Chenshan Botanical Garden	apart
+risk	c124908212	Museum of Art Pudong	apart
+operation	c90439	Shanghai Museum of Glass	Check which halls and demonstrations are running before travelling north, as the children’s museum and special activities can require separate tickets.
+risk	c10548698	City God Temple	alias different
+operation	c75617	Jade Buddha Temple	Approach from Anyuan Road and check access to the Jade Buddha Hall, leaving space for worship and observing photography restrictions.
+operation	c10772982	Power Station of Art	Check the exhibition schedule at 678 Miaojiang Road before travelling to the riverfront, especially between major shows.
+operation	c148886229	Shanghai Greenhouse Garden	Reserve a timed visit for the glasshouses inside Expo Culture Park, check the Monday closure and look for the entrance at 199 Jiming Road.
+risk	c75613	Gongqing Forest Park	apart
+risk	c90992	Gucun Park	apart
+risk	c75626	Guilin Park	apart
+operation	c75610	People’s Park	Start near the West Nanjing Road side, keep personal details and faces out of photographs and continue to the landscaped pond.
+risk	c75610	People’s Park	different
+operation	c76153	St Ignatius Cathedral	Approach through the square on Puxi Road to see the rose window and check church visiting hours before entering quietly between services.
+risk	c76153	St Ignatius Cathedral	different
+operation	c25276237	Shanghai Guanfu Museum	Ask for the museum lifts to the 37th floor and confirm the gallery ticket separately from admission to the observatory.
+risk	t1887174	Shanghai Propaganda Poster Art Centre	apart
+risk	c87854	Shanghai Postal Museum	different
+note length	t1979464	Former Headquarters of the Provisional Government of the Republic of Korea	143	144
+operation	c103374534	Yuanwang No. 1	Approach via Gate 3 of the Huangpu waterfront on East Longhua Road and check the boarding schedule before making the trip.
+operation	c10534110	Guangfulin Cultural Relics Park	Look across the lake from the shore after entering at Lane 3260 Guangfulin Road and check gallery closures and separate ticket requirements before visiting.
+risk	c80261	Shanghai Science and Technology Museum	different
+risk	c75612	Shanghai Botanical Garden	apart
+risk	c75624	Shanghai Wild Animal Park	apart different
+operation	c80473	Shanghai Ocean Aquarium	Look for 1388 Lujiazui Ring Road beside the Oriental Pearl and check the feeding schedule before descending to the tunnels.
+risk	c80473	Shanghai Ocean Aquarium	different
+risk	c76154	Century Park	apart different
+operation	w489768	Shanghai Disneyland	Book a dated park ticket, bring the identity document used for the booking and check ride closures before setting out from Disney Resort station.
+risk	w489768	Shanghai Disneyland	apart
+operation	c10559194	Happy Valley Shanghai	Allow a full day for the trip to 888 Linhu Road in Songjiang and check current ride maintenance and height restrictions before booking.
+risk	c10559194	Happy Valley Shanghai	apart
+operation	c98472	Huangpu River cruise from Shiliupu	For the standard sightseeing cruise use Shiliupu Area 2 at 551 East Zhongshan No. 2 Road and bring the ID used for booking.
+operation	c76783	Shanghai Film Park	Use the visitor entrance at 4915 Beisong Highway and check the tram schedule on arrival, as filming can suspend rides and close sections.
+risk	c76783	Shanghai Film Park	apart
+operation	c140950753	Shanghai L+Snow Indoor Skiing Theme Resort	Choose a ski pass for your ability, check slope closures and book early as sales for some runs end hours before closing.
+operation	c140068129	Shanghai Romance Park	Book a ticket that includes the Shanghai Romance show at 1750 Shibo Avenue and check the performance time before exploring the surrounding park.
+operation	c149628236	Legoland Shanghai Resort	Plan a full day for the park in Jinshan, check closure dates and ride heights and reserve park admission separately if your booking only covers the hotel.
+operation	c18087223	ERA at Shanghai Circus World	Book the ERA show at 2266 Gonghexin Road and compare the scheduled lengths, as both short and full versions are offered.
+risk	c18087223	ERA at Shanghai Circus World	alias
+operation	t1396508	Shanghai International Circuit	Choose a confirmed race weekend, secure an event ticket before travelling to Jiading and check spectator entrances from the Line 11 circuit station.
+risk	t1396508	Shanghai International Circuit	apart
+operation	c150005760	Taste of China	Reserve a seating in LG1 at 270 Middle Henan Road and request a language device in advance if you need the English narration.
+risk	c150005760	Taste of China	apart
+operation	c143174242	INS Land	Check the night’s line-up, age rules and which rooms your pass covers before going to 109 Yandang Road with photo ID.
+operation	p11479212	UnTour Shanghai Street Eats Breakfast	Reserve the morning walk and follow the confirmation email to the exact meeting spot near South Shaanxi Road station.
+risk	p11479212	UnTour Shanghai Street Eats Breakfast	no source point
+risk	p12720431	Late Night Food Tour in the French Concession	no source point
+risk	t33368286	1000 Trees	apart type
+risk	t14159368	Bund Finance Centre	type
+risk	c30244367	JIC Books, Pujiang	no source point
+risk	c10520462	Zhongshuge, Thames Town	no source point
+operation	c13460589	Shanghai K11 Art Mall	Enter at 300 Middle Huaihai Road and check what is showing on B3, including any separate exhibition ticket.
+risk	c13460589	Shanghai K11 Art Mall	type
+operation	c145736045	Xuyan, Wenshui Road	Reserve the programme at 40 Wenshui Road, check the title as the venue stages several shows and arrive early for optional costume fitting.
+risk	c28450634	LEGO Store, Disneytown	no source point
+risk	w126574	New World Daimaru	alias
+risk	c11147086	Jia Jia Tangbao, Liyuan Road	apart
+risk	c11145209	Da Hu Chun, Middle Sichuan Road	apart
+risk	c11144335	Park Hotel Bakery, Huanghe Road	hotel
+risk	c11146833	Shao Wan Sheng, East Nanjing Road	type
+operation	c10561290	Shanghai Classic House, Yu Garden	Reserve at 242 Fuyou Road and ask ahead about the stuffed duck, which works best for a group.
+risk	c352394	Hai Jin Zi, Jinxian Road	apart
+operation	c10562919	Dragon Phoenix, Peace Hotel	Book the eighth-floor dining room at 20 East Nanjing Road and request a river-facing table when reserving.
+risk	c10562919	Dragon Phoenix, Peace Hotel	apart
+operation	c28576182	Ren He Guan, Xuhui	Reserve the dining room at 407 Zhaojiabang Road and ask about performance times if you want a seat near the stage.
+risk	c28576182	Ren He Guan, Xuhui	apart
+risk	c340902	Chenglonghang Crab Palace, Jiujiang Road	different
+operation	c11144643	Fu 1039	Reserve a table at 1039 Yuyuan Road and bring friends to share several dishes, including the sweet lotus root.
+operation	c11190234	Fu He Hui	Reserve well ahead at 1037 Yuyuan Road and ask about the seasonal set menus, tea pairings and dietary restrictions when booking.
+operation	t6373304	Yong Yi Ting	Reserve at the Mandarin Oriental in Pudong and compare the lunch dim sum set with the seasonal menu before choosing.
+risk	c484369	Mr & Mrs Bund by Paul Pairet	apart
+operation	c452020	Flair Rooftop Restaurant and Bar	Reserve for an adults-only evening at the Ritz-Carlton in Pudong and confirm terrace access and minimum spend before going up.
+risk	c452020	Flair Rooftop Restaurant and Bar	apart type different
+operation	t4596850	Jasmine Lounge, Peace Hotel	Reserve the Sunday tea at 20 East Nanjing Road and confirm the band’s set times for the lounge when booking.
+risk	w1254696	Di Shui Dong, South Maoming Road	alias
+operation	t2293276	Lost Heaven on the Bund	Reserve the East Yan’an Road branch at 17A and ask whether the rooftop terrace is open for a drink after dinner.
+operation	c28409361	Royal Banquet Hall, Shanghai Disneyland	Arrange park admission and reserve the meal separately, checking character appearances and the current set menu before choosing a time.
+operation	c67818768	Da Vittorio Shanghai	Reserve on the third floor of Building N3 at Bund Finance Centre and ask which menu includes the paccheri alla Vittorio.
+operation	c10773080	8½ Otto e Mezzo Bombana, Rockbund	Reserve on the sixth floor at 169 Yuanmingyuan Road and check the current truffle selection and price per gram before ordering.
+operation	c55447181	Maison Lameloise Shanghai	Reserve directly for the 68th floor at Shanghai Tower and check the current tasting menu and price when booking.
+operation	c11154724	The House of Rong, Nanyang Road	Ask the restaurant at 170 Nanyang Road to quote the seasonal menu and any room minimum for your party before booking.
+risk	c11154724	The House of Rong, Nanyang Road	alias
+same pin	t2178971	t4596850	(31.24099, 121.48506)

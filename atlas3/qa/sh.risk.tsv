@@ -1,0 +1,127 @@
+alias	13	w1254696	F	Review	t816047 D.SH.D (MaoMing South Road) 4.3/459	w1254696 Di Shui Dong 4.4/205 Chinese restaurant Hunan restauran
+alias	17	c11154724	F	Review	c11154724 THE HOUSE OF RONG 4.8/470 江浙菜	w1078925 Xin Rong Ji 4.3/8 Chinese restaurant Restaurant
+alias	18	c31677117	E	Review	d7290662 Dongfangmingzhu Pleasure Cruise Boat Wharf 4.6/1300 Tourist attraction TouristAttracti	c31677117 Huangpu River Cruise (Oriental Pearl Pier) 4.3/890 夜游观景 乘船游览	t1793284 Pearl of the Orient Cruise Ship Terminal 4.2/180 Marinas Ships
+alias	20	c15774335	F	Review	c15774335 Da Dong (iAPM Mall) 4.7/497 北京烤鸭	t8701701 Dadong Restaurant (Huanmao APM) 4.3/96
+alias	31	t1927351	A	Review	t1927351 South Bund Soft Spinning Material Market 4.9/3161 Shopping Malls	w924 Fabric Market 4.9/1215 Market Shopping Shopping Malls
+alias	36	c18087223	E	Review	t2146669 ERA Acrobats 4.6/1066 Theater & Performances	c18087223 ERA-Spirit of Shanghai 4.7/522
+alias,different	4	c10548698	S	Review	c10548698 City God Temple of Shanghai 4.7/2079 赏花胜地 历史建筑	t555286 Shanghai Temple Of the Town God (Chenghung Miao) 4.0/837 Historic Sites
+apart	131	c16955669	F	Review	c16955669 Han She (889 Plaza) 4.5/492 上海菜	t2535575 Han She (889 Plaza) 4.0/21
+apart	139	c11154932	F	Review	c11154932 Lei Garden (Pudong) 4.7/400 粤菜	t2655658 Lei Garden 3.7/35
+apart	148	t3805307	F	Review	t3805307 Salon de Ville 4.9/277	w1078811 Salon de Ville 4.0/5 Tea house Beauty Restaurant
+apart	262	c76783	E	Review	c76783 Shanghai Film Park 4.3/10354 影视基地 夜游观景	w126589 Shanghai Film Park Tickets 4.1/195 Water & Amusement Parks Theme Park	t1979520 Shanghai Chedun Film Park 4.1/78 Amusement & Theme Parks
+apart	320	c10559194	E	Review	c10559194 Shanghai Happy Valley 4.7/30779 赏花胜地 夜游观景	t1889821 Shanghai Happy Valley 4.2/542 Amusement & Theme Parks	w126522 上海欢乐谷 4.2/165 Amusement park
+apart	338	c80479	E	Review	w66982 Shanghai New International Expo Center 4.4/3645 Conference & Convention Centers	c80479 Shanghai New International Expo Centre 4.6/404 文化体验	t1743462 Shanghai New International Expo Centre 4.2/129 Convention Centers
+apart	462	c28576182	F	Review	c28576182 REN HE GUAN·SHANGHAI CUISINE 4.6/358 上海菜	t10835963 Ren He Guan 4.2/34
+apart	480	c484369	F	Review	t1550812 Mr & Mrs Bund - Seafood & Steak House by Paul Pairet 4.4/2043 French International	c484369 Mr & Mrs Bund by Paul Pairet 4.8/495 法国菜	w2612810 Mr&Mrs Bund 4.5/192 Western restaurant
+apart	483	c11145209	F	Review	c11145209 Da Hu Chun (Middle Sichuan Road Branch) 4.7/884 生煎	t32811065 Dahuchun (sichuan Middle Road) 3.8/6
+apart	490	c18080529	E	Review	c18080529 Shanghai Hongkou Football Stadium 4.5/291 赏花胜地	w7410927 Hongkou Football Stadium 4.6/45 Stadium	t1979500 Shanghai Hongkou Football Stadium 4.3/23 Arenas & Stadiums
+apart	520	w126539	S	Review	w126539 Huangpu Park 4.6/194 Park Sights & Landmarks Monuments	t1793242 Huangpu Park 4.2/99 Parks Forests
+apart	526	c10562919	F	Review	t1052934 Dragon Phoenix 4.8/676 Chinese Asian	c10562919 Dragon Phoenix 4.8/578 上海菜	w2612818 Dragon Phoenix 4.5/37 Chinese restaurant Asian restauran
+apart	541	c69572753	S	Review	c69572753 Shanghai Astronomy Museum 4.8/9918	w4399731 Shanghai Astronomy Museum 4.6/166 Science museum
+apart	549	c10523819	S	Review	c10523819 Sinan Mansions 4.7/624 赏花胜地 历史建筑	t3618697 Sinan Mansions 4.1/73 Specialty Museums	w126552 Sinan Mansions 4.0/12 Museums Specialty Museums
+apart	557	c75626	S	Review	c75626 Guilin Park 4.5/683 园林花园 夜游观景 公园&植物园	t1793325 Guilin Park 4.4/43 Parks	w551185 Guilin Park 3.8/5 Park Nature & Parks
+apart	574	c75613	S	Review	c75613 Shanghai Gongqing Forest Park 4.8/2948 遛娃宝藏地 亲子同乐	w126548 Gongqing Forest Park 4.6/81 National park Nature & Parks Parks	t1793329 Gongqing Forest Park 4.2/66 Bodies of Water Parks
+apart	606	c75612	S	Review	c75612 Shanghai Botanical Garden 4.5/1643 赏花胜地 乘船游览	t1555465 Shanghai Botanical Garden 4.0/157 Gardens	w126544 Shanghai Botanical Garden 4.5/155 Botanical garden Nature & Parks Ga
+apart	678	c90596	S	Review	c90596 Shanghai Chenshan Botanical Garden 4.8/6211 遛娃宝藏地 亲子同乐	t2234026 Shanghai Chenshan Botanical Gardens 4.3/88 Points of Interest & Landmarks
+apart	774	t1396508	S	Review	c81680 Shanghai International Circuit 4.3/294	t1396508 Shanghai Circuit 4.4/165 Auto Racing Tracks
+apart	902	c10758344	S	Review	c10758344 Jinshan City Beach 4.3/2376 海滨玩水 遛娃宝藏地	t1793253 Jinshan City Beach 3.7/29 Beaches
+apart	911	t1887174	S	Review	t1887174 Shanghai Propaganda Poster Art Centre 4.5/917 Specialty Museums Art Galleries	w116895 上海宣传画艺术中心 4.6/175 Art center Shopping Art Galleries
+apart	1079	c98673	S	Review	c98673 Shanghai Flower Port 4.4/1101 赏花胜地 自然山水	t1979445 Shanghai Flower Port 4.6/28 Points of Interest & Landmarks
+apart	1322	c80872	S	Review	c80872 Oriental Land 4.6/6298 遛娃宝藏地 亲子同乐	w7388268 Oriental Land 4.0/50 National park
+apart	1960	c400406	F	Below	c400406 Tomatito 4.5/576 西班牙菜	t6876062 Tomatito 4.1/143
+apart	2628	c90992	S	Review	c90992 Gucun Park 4.5/7081 遛娃宝藏地 亲子同乐	w126554 Gucun Park 4.4/133 Nature & Parks Parks	t2234022 Gucun Garden 4.1/68 Parks
+apart	2800	w66191	A	Review	t1143615 Former French Concession 4.3/3992 Historic Walking Areas	w66191 French Concession 4.5/148
+apart	3026	c150005760	F	Review	c150005760 TASTE OF CHINA Immersive Chinese Restaurant 4.7/947 夜游观景	t33346211 Taste of China 4.9/156 Chinese Asian
+apart	3179	c11147086	F	Review	c11147086 佳家汤包(丽园路总店) 4.7/2290 包子	t3391016 Jia Jia Tangbao (Li Yuan Road) 4.3/28
+apart	3206	c10758356	E	Review	t459914 Shanghai Circus World 4.6/2056 Architectural Buildings Points of	c10758356 Shanghai Circus World 4.7/1719 地标观景	w126517 Shanghai Circus World 4.5/233 Circus
+apart	3315	c124908212	S	Review	c124908212 Museum of Art Pudong 4.7/3127 博物馆&展馆 夜游观景	w4588822 Pudong Art Museum 4.6/162 Art gallery	t28126444 Museum Of Art Pudong 5.0/3 Art Museums
+apart	10987	c24301253	S	Review	c24301253 Huangpu River 4.7/3218 自然山水 夜游观景	t1793303 Huangpu River 4.4/2135 Bodies of Water	w934 Huangpu River 4.6/230 River Nature & Parks Bodies of Wat
+apart,alias	495	w31678	S	Review	t1793297 M50 Creative Park 4.2/405 Civic Centres Art Museums	w31678 50 Moganshan Road 4.4/347 Entertainment
+apart,different	249	c75610	E	Review	c75610 People's Park 4.7/955 公园&植物园	w19875 People's Park 4.4/948 Park	t1400427 Shanghai Renmin Park 3.9/154 Amusement & Theme Parks Parks
+apart,different	457	c52075446	E	Below	c52075446 Shanghai Haichang Ocean Park 4.6/58497 亲近动物 遛娃宝藏地	d6090054 上海海昌海洋公园 3.3/179 Theme park	t15604969 Shanghai Haichang Ocean Park 3.9/17 Amusement & Theme Parks Aquariums
+apart,different	494	c94544	S	Review	w425956 Wukang Mansion 4.4/838 Office	c94544 Wukang Mansion 4.7/582 历史建筑	t23381123 Wukang Mansion 3.9/9 Architectural Buildings Points of
+apart,different	509	c76795	E	Review	c76795 Shanghai Library 4.8/631 文化体验	w126632 Shanghai Library 4.4/109 Art museum Libraries	t459931 Shanghai Library (Shanghai Tushuguan) 3.9/36 Libraries
+apart,different	798	c75624	S	Review	c75624 Shanghai Wild Animal Park 4.7/130447 亲近动物 遛娃宝藏地	w126528 Shanghai Wild Animal Park 4.5/812 Zoo Nature & Parks Nature & Wildli	t459922 Shanghai Wild Animal Park 4.0/453 Nature & Wildlife Areas
+apart,different	1407	c10524119	A	Review	c10524119 Nanjing Road Pedestrian Street 4.7/44286 赏花胜地 城市漫步	t321173 Nanjing Lu (Nanjing Road) 4.0/4752 Points of Interest & Landmarks	w407687 Nanjing Road Pedestrian Street 4.6/2434 Scenic spot
+apart,different	1583	c76154	S	Review	c76154 Century Park 4.8/11753 遛娃宝藏地 亲子同乐	w1722708 Century Park 4.4/1645 Park Nature & Parks	t549395 Century Park 4.2/474 Parks
+apart,hotel,different	446	c13412802	E	Review	c13412802 Shanghai Disney Resort 4.7/327712 遛娃宝藏地 亲子同乐	w489768 Shanghai Disneyland Park 4.5/3844 Theme park Water & Amusement Parks	t10383031 Shanghai Disneyland 4.0/2443 Amusement & Theme Parks Disney Par
+apart,type	14405	c28408248	A	Review	c28408248 Disney Town 4.8/26294 遛娃宝藏地 亲子同乐	w1456464 Shanghai Disneytown 4.2/18 Shopping mall
+apart,type,different	469	c452020	F	Review	t2257238 Flair Rooftop 4.8/2702 Bar	c452020 Flair Rooftop Restaurant & Bar 4.5/630 特色菜	w371422 Flair 4.0/234
+apart,type,perfect	428	c152870269	F	Review	c152870269 Shuyanfu (Shanghai Store) 5.0/1693 夜游观景	t34547234 Shu Yan Fu 5.0/33
+different	1	c340902	F	Review	c340902 Cheng long hang 4.7/2268 大闸蟹	w443348 Chenglonghang 4.4/359 Chinese restaurant	t1196240 Chenglonghang 4.1/234 Chinese Seafood
+different	17	c25659617	F	Review	c25659617 Jean Georges 4.8/643 法国菜	t941902 Jean-Georges 4.2/476
+different	18	c10561310	F	Below	c10561310 NANXIANG STEAMED BUN RESTAURANT (Yuyuan Branch) 4.6/2595 上海菜	t1024911 Nanxiang Mantou Dian (YuYuan) 3.6/823	w443414 南翔馒头店 3.8/746 Chinese restaurant
+different	24	c18176528	R	Review	c18176528 上海来福士广场 4.6/413 Shopping	w441051 Raffles City Shanghai 4.3/181 Shopping mall Shopping	t3362122 Raffles Square 3.9/62 Shopping Malls
+different	27	c10568712	R	Review	c10568712 美罗城 4.6/470 Shopping	w126576 Metro-City 4.3/140 Shopping mall Shopping	t3362186 Metro City Plaza 3.8/60 Shopping Malls
+different	34	c80473	S	Review	c80473 Shanghai Ocean Aquarium 4.7/51518 亲近动物 遛娃宝藏地	t459905 Shanghai Ocean Aquarium 3.9/981 Aquariums	w66842 Shanghai Ocean Aquarium 4.1/573 Aquarium Zoos & Aquariums
+different	37	c453399	F	Below	c453399 LU BO LANG 4.8/1084 上海菜 快餐	t1196210 Lu Bo Lang 3.7/203	w471785 Lu Bo Lang 4.0/160 Restaurant
+different	42	c11142907	F	Below	t1065414 Ye ShangHai ShangHai (Xintiandi) 4.0/385 Chinese Asian	c11142907 Ye ShangHai ShangHai (Xintiandi) 4.7/236 江浙菜
+different	53	c102595	R	Review	c102595 正大广场 4.5/1095 Shopping	w410976 Super Brand Mall 4.2/908 Shopping mall	t2370246 Super Brand Mall 3.8/200 Specialty & Gift Shops
+different	58	c10568583	R	Review	c10568583 第一百货商业中心 4.5/659 Shopping	w66460 Shanghai No.1 Department Store 4.4/147 Shopping mall Shopping	t3362150 The first department Store (Nanjing East Road) 3.5/36 Shopping Malls
+different	68	c82870	S	Review	c82870 Garden Bridge 4.7/2186 赏花胜地 历史建筑	w126532 Waibaidu Bridge 4.6/354	t1396504 Garden Bridge 3.9/155 Bridges
+different	85	c87854	S	Review	c87854 Shanghai Postal Museum 4.7/774 历史建筑 博物馆&展馆	w126590 Shanghai Postal Museum 4.5/132 Museum Specialty Museums	t1979519 Shanghai Post Museum 4.0/57 Specialty Museums
+different	86	c76153	S	Review	c76153 St. Ignatius Cathedral 4.6/1029 赏花胜地 历史建筑	w126541 St. Ignatius Cathedral 4.5/286 Church Sights & Landmarks Sacred &	t1967885 Xujiahui Catholic Church 4.0/144 Religious Sites
+different	110	w126524	R	Review	c10568711 上海ifc商场 4.7/2406 Shopping	w126524 IFC Mall 4.4/1267 Shopping mall Shopping	t3653729 Shanghai IFC Mall 4.1/235 Shopping Malls
+different	133	c80261	S	Review	c80261 Shanghai Science and Technology Museum 4.7/41313 遛娃宝藏地 亲子同乐	w66843 Shanghai Science and Technology Museum 4.2/1955 Science museum Museums Specialty M	t550362 Shanghai Science and Technology Museum 3.6/558 Specialty Museums
+different	207	c24652122	A	Review	w66846 Qibao Ancient Town 4.2/780 Sights & Landmarks Points of Inter	t1979462 Shanghai Qibao Town 3.9/397 Points of Interest & Landmarks	c24652122 Qibao Ancient Town 4.5/362 古镇古村 夜游观景
+different	263	c10568708	A	Below	t3655907 Yuyuan Old Street 4.0/2176 Points of Interest & Landmarks Fle	w19881 Yuyuan Old Street 4.6/1068	c10568708 豫园老街 4.6/240 Shopping
+different	277	c90993	A	Review	c90993 Thames Town 4.6/1253 赏花胜地 地标观景	t2221062 Thames Town 3.7/129 Amusement & Theme Parks
+different	283	c81728	S	Below	c81728 Shanghai Zoo 4.8/27967 亲近动物 遛娃宝藏地	t459923 Shanghai Zoo (Shanghai Dongwu Yuan) 3.4/659 Zoos	w16340092 Shanghai Zoo 4.2/84 Park
+different	408	c91002	S	Review	c91002 People's Square 4.7/10475 遛娃宝藏地 亲子同乐	d6575005 People's Square 4.4/1100 Park	t311591 People's Square (Renmin Guang Chang) 3.9/1033 Architectural Buildings
+different	626	c98507	A	Review	c98507 Nanxiang Ancient Town 4.4/1065 赏花胜地 古镇古村	t1850820 Nanxiang Old Street 4.0/100 Historic Sites	w126533 Nanxiang Old Street Tourist Center 3.7/14 Sights & Landmarks Historic Sites
+hotel	22	c11144335	F	Review	c11144335 PARK HOTEL DELI 4.6/313 面包烘焙	w6515605 Park Hotel Deli 4.3/124 Bakery	t3692437 GuoJi Restaurant XiBing Wu HuangHe Road 4.3/29
+hotel	64	t1197643	F	Review	c480911 Jade on 36 4.7/523 法国菜	t1197643 Jade on 36 - Pudong Shangri-La Hotel 4.4/254	w1078758 Jade on 36 4.4/47 French restaurant
+no source point	0	c10520462	R	Review	c10520462 钟书阁(松江泰晤士小镇店) 4.7/250 Shopping
+no source point	0	c10566003	R	Review	c10566003 证大大拇指广场(芳甸路店) 4.6/187 Shopping
+no source point	0	c10566008	R	Unlocated	c10566008 迪卡侬(共和新路店) 4.5/159 Shopping
+no source point	0	c10566017	R	Review	c10566017 上海恒隆广场 4.8/138 Shopping
+no source point	0	c10566026	R	Review	c10566026 金桥国际商业广场 4.6/574 Shopping
+no source point	0	c10566055	R	Review	c10566055 浦东嘉里城 4.6/171 Shopping
+no source point	0	c10566086	R	Review	c10566086 优衣库(上海南京西路全球旗舰店) 4.6/191 Shopping
+no source point	0	c10568607	R	Review	c10568607 百联又一城购物中心 4.3/341 Shopping
+no source point	0	c10568609	R	Review	c10568609 汇金百货（虹桥店） 4.5/215 Shopping
+no source point	0	c10568678	R	Review	c10568678 永安百货 4.8/180 Shopping
+no source point	0	c10568715	R	Review	c10568715 万达广场(上海五角场店) 4.3/484 Shopping
+no source point	0	c10568716	R	Review	c10568716 第一八佰伴 4.5/483 Shopping
+no source point	0	c10568717	R	Review	c10568717 东方商厦（旗舰店） 4.7/189 Shopping
+no source point	0	c10569207	R	Review	c10569207 日月光中心(打浦桥店) 4.6/796 Shopping
+no source point	0	c13529963	R	Review	c13529963 宜家家居(上海徐汇商场店) 4.5/399 Shopping
+no source point	0	c18163618	R	Review	c18163618 虹桥南丰城 4.5/296 Shopping
+no source point	0	c18176535	R	Review	c18176535 正大乐城(徐汇店) 4.3/157 Shopping
+no source point	0	c18176572	R	Review	c18176572 巴黎春天（浦建店） 4.3/215 Shopping
+no source point	0	c18176580	R	Review	c18176580 凯德虹口商业中心 4.3/356 Shopping
+no source point	0	c18176769	R	Review	c18176769 大宁国际商业广场 4.4/193 Shopping
+no source point	0	c18176854	R	Review	c18176854 百联西郊购物中心 4.5/255 Shopping
+no source point	0	c28450634	R	Review	c28450634 乐高(迪士尼小镇店) 4.7/14928 Shopping
+no source point	0	c28450729	R	Review	c28450729 迪士尼世界商店(上海迪士尼度假区店) 4.7/13899 Shopping
+no source point	0	c28537277	R	Review	c28537277 达布隆集市 4.7/11854 Shopping
+no source point	0	c30244367	R	Review	c30244367 建投书局(浦江店) 4.7/3752 Shopping
+no source point	0	c30272372	R	Review	c30272372 虹桥新天地 4.5/299 Shopping
+no source point	0	c30806417	R	Review	c30806417 上海七宝领展广场 4.6/193 Shopping
+no source point	0	c31169567	R	Unlocated	c31169567 来伊份(奉城镇店) 4.7/163 Shopping
+no source point	0	c31602537	R	Unlocated	c31602537 甜得来果园(西郊悦廷店) 5.0/289 Shopping
+no source point	0	c31738873	R	Review	c31738873 上海宝山万达广场 4.3/607 Shopping
+no source point	0	c32467405	R	Review	c32467405 长风大悦城(大渡河路店) 4.5/157 Shopping
+no source point	0	c32470273	R	Review	c32470273 绿地缤纷城(徐汇店) 4.3/220 Shopping
+no source point	0	c44567341	R	Review	c44567341 尚悦湾商场(GALA MALL店) 4.7/3443 Shopping
+no source point	0	c44802164	R	Unlocated	c44802164 上海爱琴海购物中心 4.4/256 Shopping
+no source point	0	c52256646	R	Review	c52256646 LCM置汇旭辉广场 4.6/191 Shopping
+no source point	0	c92094	R	Review	c92094 锦绣坊(锦延路店) 4.7/248 Shopping
+no source point	0	p11479212	E	Review	p11479212 Eat Like a Local: Street Breakfast Tour in Shanghai 5.0/256 Food Tours
+no source point	0	p12720431	E	Review	p12720431 Late Night Food Tour in the Shanghai's French Concessio 4.9/238 Food Tours
+no source point	0	p13075817	E	Review	p13075817 Shanghai Coffee & Breakfast Tour 5.0/182 Food Tours
+no source point	0	t11677915	S	Unlocated	t11677915 MIDI Car Rental Shanghai 5.0/136 Taxis & Shuttles
+no source point	0	t12510533	S	Unlocated	t12510533 ShanghaiDriver Car Service with Driver 5.0/159 Taxis & Shuttles
+no source point	0	t17528503	S	Unlocated	t17528503 Chinese Summer Camp by That’s Mandarin 5.0/164 Fun and games
+no source point	0	t8041445	S	Review	t8041445 The Ritz-Carlton Spa (Shanghai Pudong) 5.0/286 Health Clubs Spas
+perfect,unconfirmed	0	t2178971	S	Review	t2178971 Peace Museum @ Fairmont Peace Hotel 5.0/8527 Specialty Museums Architectural Bu
+perfect,unconfirmed	0	t2562015	S	Review	t2562015 Sunny Tours Shanghai 5.0/2766 City Tours Cultural Tours
+scope,type,different	364	c10524092	A	Review	c10524092 Xintiandi 4.7/2360 赏花胜地 历史建筑	t324169 Xintiandi 4.1/1728 Neighborhoods Points of Interest &	w4720054 Xintiandi 4.6/214 Parking lot
+type	0	c61584777	A	Review	c27242748 比斯特上海购物村 4.7/685 Shopping	t12284921 Bicester Village Shanghai 4.5/46 Shopping Malls
+type	23	t15056379	F	Review	t15056379 Yone Restaurant & Bar (the Shanghai Edition) 4.8/305	w14312372 YONE - The Shanghai EDITION 4.1/17 Food and drink
+type	26	c11146833	F	Review	t3618701 Shaowansheng Food Store, Nanjing East Road 5.0/344 Specialty & Gift Shops Points of I	c11146833 Shaowanshengshipin (nanjingdonglu) 4.9/210
+type	72	c13460589	R	Review	c13460589 上海K11购物艺术中心 4.7/608 Shopping	w126581 K11 4.4/52	t9601050 k11 Art 4.0/41 Shopping Malls
+unconfirmed	0	t2661749	F	Review	t2661749 Jin Xuan Chinese Restaurant 4.9/1344 Chinese Asian
+unconfirmed	0	t311583	S	Review	t311583 Fairmont Peace Hotel 4.9/2796 Historic Sites Architectural Build
+unconfirmed	0	t6725426	S	Review	t6725426 China Highlights Shanghai 4.9/2053 Sightseeing Tours
+unconfirmed	0	t7227449	F	Review	t7227449 Aura Lounge & Jazz Bar (The Ritz-Carlton Shanghai Pudon 4.9/1503 Bar European

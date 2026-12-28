@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/zh-HK/activity/141410-the-feast-ancient-chinese-immersive-palace-feast-shanghai-flagsh/",
+  "title": "敍宴 - 中國古代唐朝沉浸式宮宴 | 上海旗艦店 - Klook",
+  "sha256": "3702ce9fdff393f1d5d360adb8ea884030f70d17f74ab69ffda7903a8f051324",
+  "city": "sh",
+  "category": "detail",
+  "related": {
+    "https://www.klook.com/zh-HK/destination/c59-shanghai/": "上海"
+  },
+  "card_labels": {},
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "敍宴 - 中國古代唐朝沉浸式宮宴 | 上海旗艦店 - Klook",
+      "sku": "141410",
+      "url": "https://www.klook.com/zh-HK/activity/141410-the-feast-ancient-chinese-immersive-palace-feast-shanghai-flagsh/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "上海",
+        "addressCountry": "CN",
+        "streetAddress": "敍宴(上海首店)"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.294036,
+        "longitude": 121.458272
+      },
+      "rating": {
+        "ratingValue": 4.6,
+        "reviewCount": 640,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "brand": {
+        "name": "Klook"
+      },
+      "offer": {
+        "priceCurrency": "HKD",
+        "price": 465,
+        "availability": "http://schema.org/InStock"
+      }
+    }
+  ],
+  "scores": [
+    "4.6 / 5 640則評價 30K+ 人參加過 敍宴(上海首店) 加入我的最愛",
+    "4.6 / 5 640則評價 30K+ 人參加過 敍宴(上海首店)",
+    "4.6 / 5 640則評價 30K+ 人參加過",
+    "4.6 / 5 640則評價",
+    "4.6 / 5",
+    "640則評價"
+  ],
+  "listed_provider": [],
+  "visitor_facts": [
+    "4.6 / 5 640則評價 30K+ 人參加過 敍宴(上海首店) 加入我的最愛",
+    "本產品為預售券，由於門店預約火爆，請至少提前3天需聯繫商家預約餐位；一經預約，訂單狀態將變更為已使用，訂單不可退款",
+    "在\"敍宴\"，每一餐都是歷史與現代的交融，每一道菜都講述着古老故事 體驗視覺與味覺的雙重盛宴 查看更多",
+    "在\"敍宴\"，每一餐都是歷史與現代的交融，每一道菜都講述着古老故事 體驗視覺與味覺的雙重盛宴",
+    "體驗視覺與味覺的雙重盛宴",
+    "活動介紹",
+    "“敍宴”是一座文化的橋樑，連接現代與古代文化繁榮；這個名稱源自“敍述”與“敍舊”，寓意每一次聚會都是一次歷史的重新體驗與詮釋；在這裏，賓客不僅品嚐傳統美食，更與古代文化進行直接對話，體驗一場視覺與味覺並重的文化之旅 “敍宴”的設計靈感來源於古代的交流與團聚，帶有温馨的回憶和歷史的重述，每一道菜都是一段故事，賓客在這裏不僅是用餐，而是穿越時空回到古代盛世，體驗古代文化的博大精深和獨特魅力；每一次聚集都是一次穿越，一次深入歷史長河中的文化對話 在敍宴，每一次用餐都變成一次歷史文化的探索，每一位賓客都有機會重温歷史，共同敍述屬於自己的故事，這不僅僅是一次餐飲體驗，而是一次深刻的文化之旅"
+  ],
+  "summary": "敍宴 - 中國古代沉浸式宮廷盛宴 | 上海旗艦店"
+}

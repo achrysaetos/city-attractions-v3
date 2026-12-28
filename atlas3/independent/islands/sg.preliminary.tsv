@@ -1,0 +1,403 @@
+1	A	Marina Bay waterfront circuit	w74647 w393402	The bay and its waterfront promenade both clear. Use one walking route along the skyline and theatre shore.
+2	A	Esplanade Park and Jubilee Walk	w212780 d3648107	Jubilee Bridge and Esplanade Park are separate. Neither alone rates the wider Jubilee Walk.
+3	A	Civic District	w19216	The Padang playing field is a narrower sight. No wider Civic District inference.
+4	A	Boat Quay	d3650372 w67863	Boat Quay’s shophouse row has independent demand from river or cruise reviews.
+5	A	Clarke Quay	w67862 w776482	The Clarke Quay precinct and a separate same-name record need scope comparison. Use only the former for an evening walk.
+6	A	Robertson Quay	w67863	Singapore River is broader. Restaurant or hotel names alone do not rate Robertson Quay.
+7	A	Chinatown shophouse streets	c80615 w68152	Temple route and shophouses for the wider neighbourhood. Street market needs a different reason.
+8	A	Chinatown markets and Smith Street	w68152 w67910 w831572	Street Market, Chinatown Complex and former Chinatown Food Street are different. Check if the prior food street rating still represents an operating visit.
+9	A	Upper Cross Street traditional shops	w417126	Hong Lim at 531A Upper Cross Street only. No transfer to a traditional shopping walk.
+10	A	Telok Ayer	w67913	The street itself has little support. Check individual temple entries separately.
+11	A	Ann Siang Hill and Club Street	w212918	Ann Siang Hill Park only, not Club Street.
+12	A	Kreta Ayer and Keong Saik	-	-
+13	A	Duxton Hill and Tanjong Pagar Road	t3915753	Broad Tanjong Pagar, very small sample. The public observation bridge is separate.
+14	A	Tiong Bahru estate	t2371793	Modest estate rating. Market reviews are different in scope.
+15	A	Tiong Bahru wet market	w67928	Two-storey produce and hawker hall supports a market walk if both floors are accessible.
+16	A	Kampong Gelam	w67899	Use Arab Street’s own evidence for textiles and a route towards the mosque. No automatic wider district rating.
+17	A	Haji Lane	t3512383	Specific Haji Lane sample passes. Differentiate street art and independent shops from Arab Street.
+18	A	Little India	c80616 w67887	The district, arcades and Tekka are independent. Use district reviews for the temple and shopping walk only.
+19	A	Tekka Centre market	w7156270	A legitimate market walk across fabrics and wet stalls. Evidence is insufficient for a food-only visit.
+20	A	Bugis Street	w67905	Bugis Street has its own high count. Keep separate from neighbouring mall reviews.
+21	A	Waterloo Street historic worship places	-	-
+22	A	Chijmes	w19212	Convent courtyards and chapel exterior form a circuit among independently operated venues. No guarantee of indoor chapel access.
+23	A	Orchard Road	w67877	The shopping boulevard has independent audience support. Give two concrete stops.
+24	A	Emerald Hill	-	No. 5 Emerald Hill is a bar, not a street sample.
+25	A	Dempsey Hill	w393650	Former barracks and dining cluster could justify a district walk.
+26	A	Holland Village	t2062367 c10354680 w8484536	Conflicting district audiences. One Holland Village is a named mall and cannot rate the neighbourhood.
+27	A	Joo Chiat and Katong	w74691 t2344138 c13250582	Distinct road, wider Katong-Joo Chiat and Katong cultural district listings. Joo Chiat Road at 4.6/276 needs 297 for A Exceptional.
+28	A	Koon Seng Road	w30710	Use the independently rated houses as an exterior sight. No intrusion onto residential steps.
+29	A	Geylang and its food lanes	t22834159	General Geylang record has only five observations.
+30	A	Geylang Serai Market	w212790	Distinct Malay market and upstairs food hall at 1 Geylang Serai. Verify renovation or temporary relocation.
+31	A	Changi Village	w1948040 w388231	Market and food centre need address comparison. Neither automatically supports all of Changi Village.
+32	A	Bedok 85	-	-
+33	A	Lavender and Jalan Besar	-	-
+34	A	Balestier Road	-	-
+35	A	Toa Payoh town centre	-	-
+36	A	Queenstown heritage sites	-	-
+37	A	Rail Corridor	w5038252	A small full-route rating. Access signs cannot stand in for evidence on a specific section.
+38	A	Gillman Barracks	w212817	Consider a walk around the barracks if two public arts spaces are still active.
+39	A	Sentosa Boardwalk	w13626472 w19192	Boardwalk falls short independently of Sentosa island.
+40	A	Resorts World Sentosa	w21570	Extensive destination reviews can include rooms and casinos. Do not transfer to separate visitor experiences.
+41	A	Sentosa Sensoryscape	t27497331	A perfect single dominant review aggregate warrants independent confirmation of access and nighttime programme.
+42	A	Palawan and Siloso beaches	c81839 w401734 w67908	Compare rated Siloso and Palawan beaches independently with the general Sentosa beaches listing.
+43	A	Pulau Ubin village and island	w28070	The island is suitable for a bumboat landing, village and quarry circuit.
+44	A	Jurong Lake Gardens precinct	w979134	Public gardens form one landscape. Compare individual pagodas and lakes for possible duplication.
+45	A	Punggol Settlement	w212846	A waterfront dining cluster. Establish a second public stop independent of the food.
+46	A	Yishun and Chong Pang City	w2179161	The food centre alone is insufficient to establish the wider neighbourhood.
+47	A	Sembawang Hot Spring Park	w571787	Small observed source. Test for other names or omissions before concluding.
+48	A	Seletar Aerospace Park	-	The Seletar Mall and parks around Seletar Reservoir are different places.
+49	A	Pasir Ris Park and fish farms	w212765 w1833279 w10014544	The town park beside the MRT is distinct from the coastal park and its separately rated mangrove boardwalk.
+50	A	Kranji countryside	w212938	Kranji Marshes is a narrower low-volume reserve. No wider farm district inference.
+51	A	Jewel Changi Airport	w387748 w505002	The public airport complex has its own ample support. Canopy Park needs separate assessment and the similar Jewel Bridge is in Punggol.
+52	S	Gardens by the Bay	w19189	Favour the outdoor grounds if child attractions stand on their own independent ratings.
+53	S	Cloud Forest conservatory	w67869	Independent conservatory, different climate and visitor path from Flower Dome.
+54	S	Flower Dome	w67868	Independent horticultural dome. Consult maintenance notices.
+55	S	Supertree Grove	w67870 w8948482 t19905463	Grove, walkway and paid observatory are distinct. Do not transfer public grove ratings.
+56	S	Floral Fantasy	w8511755	Check current operation and whether a small additional floral display earns the ticket.
+57	S	Dragonfly and Kingfisher Lakes	w19189	Park only. Candidate route for a public lakes walk.
+58	S	Bay East Garden	-	-
+59	S	Marina Barrage	w212737	Rooftop lawn and flood-management infrastructure make a visit distinct from the waterfront.
+60	S	Marina Bay Sands SkyPark Observation Deck	w19198 w4249393	Public observation deck and hotel guest pool are different facilities.
+61	S	ArtScience Museum	w74610 d3647947	Museum as a whole vs the teamLab exhibit. Do not imply every programme is permanent.
+62	S	Helix Bridge	w19190	A bridge is a sight for its design and viewing pods. Avoid double counting a bay-circuit entry.
+63	S	Merlion Park	w119275	A single public park around the figure and bay view.
+64	S	Esplanade Theatres on the Bay	w26564	Choose between a free building visit and a live programme. One rank only.
+65	S	Raffles Hotel public arcades	w74624	Hotel listing does not establish independent demand for the public arcades.
+66	S	Singapore City Gallery	w78872	City model and planning exhibits at a physical site distinct from urban observation decks.
+67	S	CapitaSpring Sky Garden	d16235051	Below Standard at 714. Confirm access constraints if support improves.
+68	S	Pinnacle at Duxton Skybridge	w78875	Residential development listing needs evidence of public Skybridge access and check-in gate.
+69	S	National Gallery Singapore	w19196	A national collection within the former civic buildings.
+70	S	Asian Civilisations Museum	w19219	Independent material-culture collection beside the river.
+71	S	Peranakan Museum	w19204	Peranakan collection independent of nearby shops and house tours.
+72	S	National Museum of Singapore	w19203	Current gallery closures and operating exhibitions warrant checking.
+73	S	Singapore Art Museum Tanjong Pagar Distripark	w2421735	Verify whether generic SAM observations t310899 and c133537985 cover the former Bras Basah site. Even the current main rating alone is 10 below Standard.
+74	S	National Design Centre	w67900	Below applicable sight thresholds in the starting evidence.
+75	S	Red Dot Design Museum	w212783	Independent design collection. Verify plans for its Marina Bay location.
+76	S	Children's Museum Singapore	w571753	Public entry may require children and advance booking. Confirm age rules.
+77	S	Mint Museum of Toys	w74608	The combined 4.21 is below Standard, with 3.8/276 and 3.9/222 secondaries despite a good leading score.
+78	S	Singapore Chinese Cultural Centre	w98716	Cultural centre with independent support. Use a coherent exhibition programme.
+79	S	NUS Baba House	t1857193	Historic house tours have small support. Reservation terms matter.
+80	S	Chinatown Heritage Centre	w19205	Verify the reopened Chinatown collection and current visitor route.
+81	S	Indian Heritage Centre	w30651	-
+82	S	Malay Heritage Centre	w19202	Check post-renovation scope and whether current audiences cover the renewed galleries.
+83	S	Sun Yat Sen Nanyang Memorial Hall	-	-
+84	S	Buddha Tooth Relic Temple and Museum	w19195	-
+85	S	Sri Mariamman Temple	w212760	-
+86	S	Thian Hock Keng Temple	w19206	-
+87	S	Yueh Hai Ching Temple	w75219	-
+88	S	Nagore Dargah Indian Muslim Heritage Centre	w212910	-
+89	S	Sri Veeramakaliamman Temple	d6306321	-
+90	S	Sri Srinivasa Perumal Temple	d6306339	-
+91	S	Sri Krishnan Temple	d6306931	-
+92	S	Kwan Im Thong Hood Cho Temple	d6306937	-
+93	S	Sultan Mosque	w19201	-
+94	S	Abdul Gafoor Mosque	w212788	The local name appears as Masjid Abdul Gafoor.
+95	S	Masjid Jamae	w212815	-
+96	S	St Andrew's Cathedral	w19214	-
+97	S	Armenian Church	w19215	Independent support narrowly clears Exceptional at 307. Confirm church grounds and visiting access.
+98	S	Kong Meng San Phor Kark See Monastery	w212739	-
+99	S	Lian Shan Shuang Lin Monastery	t446424	-
+100	S	Former House of Tan Teng Niah	t13147635	Small evidence and a façade visit only.
+101	S	Fort Canning Park	w67860 w751650	The park deserves attention for hill and colonial history. The photo tunnel falls short for another rank.
+102	S	Battlebox	w30671	Separate bunker programme merits a distinct visit if public access and tour times are confirmed.
+103	S	Fort Siloso	w19210	Military site with an independent collection and memorial.
+104	S	Fort Siloso Skywalk	w460684	The skywalk is the arrival experience at Fort Siloso. Compare before adding another destination.
+105	S	Former Ford Factory	w30690	-
+106	S	Kranji War Memorial	w212732	-
+107	S	Changi Chapel and Museum	w212735	4.5/628 misses Standard. Test for suitable agreement.
+108	S	Reflections at Bukit Chandu	w212756	4.5/780 misses Standard. A distinct focus from the park’s trail.
+109	S	Old Hill Street Police Station	w212829	Government building exterior only.
+110	S	CHIJMES Hall	w19212	The complex rating cannot establish access to its function hall.
+111	S	Haw Par Villa	w212748	Open-air folktale statuary can stand alone.
+112	S	Hell's Museum	t23731383	Separate paid museum with a strong rating. Check age and content cautions.
+113	S	Singapore Botanic Gardens	w19194	-
+114	S	National Orchid Garden	w2287429	The orchid programme and paid gardens have their own very large audience.
+115	S	Jacob Ballas Children's Garden	w67919	Look for family-entry restrictions on accompanying adults.
+116	S	Southern Ridges	w30610	Check Southern Ridges link closures and duplicate treatment of individual parks.
+117	S	Henderson Waves	w2055440	A landmark bridge on the same walking route, with independent support. Check current access.
+118	S	Mount Faber Park	w2479882 w74869	Distinguish park and commercial peak from the separately rated cable car.
+119	S	Telok Blangah Hill Park	w74864	Own garden and terrace landscape. Avoid repeating the Southern Ridges route as the only reason.
+120	S	Labrador Nature Reserve	w1588999	-
+121	S	Kent Ridge Park	w74867	-
+122	S	Bukit Timah Nature Reserve	w74861	-
+123	S	Bukit Batok Nature Park	w212793	The Nature Park is distinct from Bukit Batok Town Park and Little Guilin.
+124	S	Little Guilin	w803758 w4136219	The Little Guilin quarry and Bukit Batok Town Park are one physical visit.
+125	S	MacRitchie Reservoir Park	w28069	A waterside reservoir walk is different from the elevated forest crossing.
+126	S	TreeTop Walk	w75235 w402142	The trailhead is about 1.6 km from the bridge. One route and no double rank.
+127	S	Windsor Nature Park	w410350	The nature park near the TreeTop Walk start needs its own wetland or boardwalk case.
+128	S	Rifle Range Nature Park	w5357876	-
+129	S	Dairy Farm Nature Park	w212934	-
+130	S	Sungei Buloh Wetland Reserve	w212734	Check the different entrances for the tidal bird reserve and visitor centre.
+131	S	Chinese Garden	w212736	The renewed public Chinese Garden needs its own reason beyond the lake grounds.
+132	S	Japanese Garden	w571749 t379346	Separate Japanese Garden evidence. Combined-trip reviews do not transfer to individual gardens.
+133	S	Jurong Lake Gardens	w979134	Check whether a Lakeside Garden route earns separate value beside the Chinese and Japanese gardens.
+134	S	Bishan-Ang Mo Kio Park	w212776	-
+135	S	East Coast Park	w60561	-
+136	S	Coney Island Park	w571766 w10014522	Use island park demand for a single on-foot route.
+137	S	Punggol Waterway Park	w212804	-
+138	S	Pasir Ris Park	c22846282 w10014544 w1833279	Coastal park rather than the town park across from Pasir Ris MRT. Mangrove Boardwalk clears independently.
+139	S	Changi Boardwalk	w12653394 w15088181	Both boardwalk sources small. Check access interruptions.
+140	S	Changi Beach Park	w212768	-
+141	S	Chek Jawa Wetlands	w418605	Separately rated wetland boardwalk requires island travel and tide planning.
+142	S	St John's Island	w763676 w1935813	Separate island and beach. Neither clears on starting evidence.
+143	S	Lazarus Island	w212840 w1584733	Separate island and beach. Neither clears on starting evidence.
+144	S	Kusu Island	w212823	-
+145	S	Singapore Zoo	w30593	-
+146	S	Night Safari	w19199	Animal collection as a sight is consistent with the zoo and other Mandai parks. The 3.9/12,480 dissent matters. Separate tram-only activity would miss E.
+147	S	River Wonders	w28071	The collection is distinct from optional boat tickets, with a 3.9/3,192 dissent.
+148	S	Bird Paradise	w5143873	Verify the earlier Chinese aggregate relates to Mandai Bird Paradise rather than former Jurong Bird Park. Main audience independently qualifies.
+149	S	Jurong Bird Park	w5143873	Different physical gardens at Mandai. Check the historical closure, no review transfer.
+150	S	Singapore Oceanarium	w28072	All three labels refer to Singapore Oceanarium, but volume may partly predate the redevelopment of S.E.A. Aquarium.
+151	S	Lee Kong Chian Natural History Museum	w212749	-
+152	S	Science Centre Singapore	w28073	-
+153	S	Singapore Discovery Centre	w474194	Verify current public exhibition hall and associated ticketed activities separately.
+154	S	Air Force Museum	w571767	-
+155	S	Rain Vortex	c104149103 w387748	Only five direct observations found for Rain Vortex. It can anchor a visit to Jewel under Jewel’s own rating.
+156	S	Shiseido Forest Valley	w831571 w387748	Same complex, limited specific volume. Keep as a component.
+157	S	Butterfly Garden Changi	c58325664	Small observation group. Access depends on terminal security.
+158	S	Changi Jurassic Mile	w807351	-
+159	S	Palawan Beach and suspension bridge	w67908 t10225263	Palawan Beach is independently supported. Avoid adding its bridge as a second destination.
+160	S	Tanjong Beach	w473451 w74850	The private beach club and public beach differ in scope.
+161	S	Siloso Beach	w401734	Island beach, separate from Siloso Beach Island.
+162	F	Maxwell Food Centre	w67911	Hawker hall clears. Keep separate from Tian Tian stall evidence.
+163	F	Chinatown Complex Food Centre	w67910	Food rating too weak. Only consider a wider traditional market circuit on its actual merits.
+164	F	Hong Lim Market and Food Centre	w417126	Substantial support for the Upper Cross Street hall.
+165	F	Amoy Street Food Centre	w121135	Volume alone misses Wide. Check separate suppliers for independent agreement.
+166	F	Lau Pa Sat	w26560	A distinctive hawker hall with Victorian ironwork. Its own reviews suffice.
+167	F	Satay Street	w2316883 t1516755	Separate Satay Street and Boon Tat Street do not support another rank. The evening grills can complete the Lau Pa Sat visit.
+168	F	Tiong Bahru Market food centre	w67928	Same unit as #15. One category and one rank.
+169	F	Tekka Centre hawker stalls	w7156270	The full market is a stronger independent fit than the lower-rated food-only visit.
+170	F	Golden Mile Food Centre	w75222	-
+171	F	Old Airport Road Food Centre	w121140	-
+172	F	Chomp Chomp Food Centre	-	-
+173	F	Newton Food Centre	w115071	The 4.2 leading stars miss Wide despite the substantial sample.
+174	F	East Coast Lagoon Food Village	w75245	-
+175	F	Changi Village Hawker Centre	w388231	A distinct hawker hall in Changi. Compare with market #31 before using both.
+176	F	Bedok 85 Fengshan Food Centre	-	Bedok Food Centre at 1 Bedok Road is a different centre from 85 Bedok North Street 4.
+177	F	ABC Brickworks Market and Food Centre	d3649329	-
+178	F	Adam Road Food Centre	d3649336	The listed building is at 2 Adam Road.
+179	F	Alexandra Village Food Centre	d3649324	-
+180	F	Ghim Moh Road Market and Food Centre	w1075769	-
+181	F	Kovan 209 Market and Food Centre	-	-
+182	F	Haig Road Market and Food Centre	-	Haig Road Putu Piring in this pool is in Geylang Serai and cannot support a separate market.
+183	F	Zion Riverside Food Centre	d3650862	-
+184	F	People's Park Food Centre	w776481	-
+185	F	Satay by the Bay	w121141	-
+186	F	Makansutra Gluttons Bay	w67873	-
+187	F	Tian Tian Hainanese Chicken Rice	w74693	The iconic Maxwell stall lacks the required paired rating.
+188	F	Ah Tai Hainanese Chicken Rice	c17036656	-
+189	F	Hainanese Chicken Rice Chin Chin Eating House	w479130	-
+190	F	Boon Tong Kee Balestier	w393698	The Balestier shop’s numbers remain below the food floor. Whampoa West is a different address.
+191	F	Wee Nam Kee	w436304	-
+192	F	Chatterbox	w438603	-
+193	F	Liao Fan Hawker Chan Smith Street	w121124	At 78 Smith Street the 3.4/729 triggers a veto.
+194	F	Hawker Chan Chinatown Complex	-	The Chinatown Complex stall and shop at 78 Smith Street are different. No transfer.
+195	F	Hill Street Tai Hwa Pork Noodle	w74619	-
+196	F	Tai Wah Pork Noodle Hong Lim	-	-
+197	F	Outram Park Fried Kway Teow Mee	-	-
+198	F	Hill Street Fried Kway Teow	-	-
+199	F	No. 18 Zion Road Fried Kway Teow	-	-
+200	F	Lao Fu Zi Fried Kway Teow	-	-
+201	F	328 Katong Laksa	w398805	-
+202	F	Janggut Laksa	-	Janggut is separate from Sungei Road Laksa, correcting the overlapping alias.
+203	F	Sungei Road Laksa	w417130	-
+204	F	Famous Sungei Road Trishaw Laksa	-	-
+205	F	Chomp Chomp Ah Hock Fried Hokkien Mee	-	-
+206	F	Nam Sing Hokkien Fried Mee	-	-
+207	F	Geylang Lor 29 Fried Hokkien Mee	w7599252	Check exact location. The available 2.4/134 cannot qualify.
+208	F	Beach Road Prawn Noodle House	-	-
+209	F	Blanco Court Prawn Mee	-	-
+210	F	Da Dong Prawn Noodles	-	-
+211	F	Whitley Road Big Prawn Noodle	-	-
+212	F	Song Fa Bak Kut Teh New Bridge Road	w429481 t8838414	Use 11 New Bridge Road’s own paired ratings. No. 17 is only metres away but separately reviewed.
+213	F	Ya Hua Bak Kut Teh	w401011	Same as #215 if referring to the Outram Park business.
+214	F	Founder Bak Kut Teh	w401015	-
+215	F	Outram Park Ya Hua Rou Gu Cha	w401011	-
+216	F	Kok Sen	w402983	-
+217	F	Keng Eng Kee Seafood	w398872	-
+218	F	Jumbo Seafood Riverside Point	w445212 w388343 d3649949	Riverside Point’s 3.8/3,441 against a 10,639 lead triggers a veto. ION and Dempsey stand independently.
+219	F	Jumbo Seafood East Coast	t1062685	East Coast has its own weak rating.
+220	F	No Signboard Seafood Geylang	w380741	-
+221	F	Long Beach Seafood	w388313 d9048487 t878152	Dempsey, Robertson and UDMC are different from Palm Beach Seafood.
+222	F	Roland Restaurant	w1075659	-
+223	F	Mellben Seafood Ang Mo Kio	w1075636	-
+224	F	New Ubin Seafood	w393450	-
+225	F	Alliance Seafood Newton	-	-
+226	F	Tekka Allauddin's Briyani	w2855481	-
+227	F	Bismillah Biryani	w1070311 w4961656	Dunlop Street and the NUS outlet have different ratings and neither clears.
+228	F	Zam Zam Restaurant	w74692	-
+229	F	Victory Restaurant	w1923253	-
+230	F	Bismillah Muslim Food	-	-
+231	F	The Banana Leaf Apolo	w74698	-
+232	F	Muthu's Curry	w460650	-
+233	F	Komala Vilas	-	-
+234	F	Tekka Sri Tiffin	-	-
+235	F	Allauddin's Biryani	w2855481	Same as #226. No extra rank.
+236	F	Mr and Mrs Mohgan's Super Crispy Roti Prata	-	-
+237	F	SpringLeaf Prata Place	w400986 w7229212 w410911	Rail Mall and SAFRA Yishun qualify on their own. The chain’s namesake address does not. Check public entry for SAFRA.
+238	F	The Roti Prata House	w478677	-
+239	F	RK Eating House	w2055376	-
+240	F	Al-Azhar Eating Restaurant	w400983	-
+241	F	Selera Rasa Nasi Lemak	-	-
+242	F	International Muslim Food Stall Nasi Lemak	-	-
+243	F	Ponggol Nasi Lemak	w478588 w1253340 w478581	Multiple outlets, no independent pass.
+244	F	The Coconut Club	w388294	-
+245	F	Hjh Maimunah Restaurant	w835154	Direct Jalan Pisang home-style cooking candidate.
+246	F	Hajjah Mariam Cafe	-	-
+247	F	Waroeng Nasi Pariaman	-	Alternate spellings for the same Pariaman concept. Other nasi padang businesses are separate.
+248	F	Warong Nasi Pariaman	-	Alternate spellings for the same Pariaman concept. Other nasi padang businesses are separate.
+249	F	Sinar Pagi Nasi Padang	-	-
+250	F	Beach Road Scissors Cut Curry Rice	-	-
+251	F	Loo's Hainanese Curry Rice	d3650178	-
+252	F	Jian Bo Shui Kueh	-	-
+253	F	Heng Heng Carrot Cake	-	-
+254	F	Ah Chew Desserts	w388347	-
+255	F	Chendol Melaka	-	-
+256	F	Old Amoy Chendol	-	-
+257	F	Ya Kun Kaya Toast Far East Square	w388307 t5788618	Far East Square is the target. Do not pool all chain evidence.
+258	F	Toast Box	c20460428 w9134703 t10499692	Multiple weak branches. No support transfer.
+259	F	Killiney Kopitiam original	w68024	-
+260	F	Chin Mee Chin Confectionery	w26559	-
+261	F	Tong Ah Eating House	-	-
+262	F	YY Kafei Dian	w783746	-
+263	F	Heap Seng Leong	w395767	Substantial but weak for a single 4.3 food record.
+264	F	Old Airport Road Lao Ban Soya Beancurd	-	-
+265	F	Old Chang Kee original	-	-
+266	F	Tip Top Curry Puff	-	-
+267	F	Goodwood Park durian pastries	w1077067	The hotel coffee lounge is different from a separate seasonal durian pastry counter.
+268	F	Bengawan Solo	w11969422 w3814604	Both available branch records are weak.
+269	F	Kim Choo Kueh Chang	w2172716	-
+270	F	Old Seng Choong	w8126072	-
+271	F	Lek Lim Nonya Cake	w1253782	-
+272	F	Birds of Paradise Katong	w402156 w4144098	Katong at 63 East Coast Road is the intended visit. The Beach Road boutique has separate strong evidence.
+273	F	Tiong Bahru Bakery Eng Hoon	w67932	The 56 Eng Hoon shop is the target. Raffles City refers to another outlet.
+274	F	Nylon Coffee Roasters	w395844	-
+275	F	Chye Seng Huat Hardware	w67890	-
+276	F	Common Man Coffee Roasters	w395800 w431227	Compare addresses. Neither starting record clears independently.
+277	F	Apartment Coffee	w1075893	-
+278	F	Tea Chapter	-	-
+279	F	Yixing Xuan Teahouse	-	-
+280	F	Candlenut	w393879	The 4.4/2,109 and 4.2/726 at Dempsey are below the required food tests.
+281	F	Violet Oon National Kitchen	w427951	-
+282	F	True Blue Cuisine	w1070335	-
+283	F	Guan Hoe Soon	w1253705	-
+284	F	Blue Ginger	w393782	Ginger at another address is a different restaurant.
+285	F	Labyrinth	w1075633	-
+286	F	Odette	w393499	-
+287	F	Zen	w426448	-
+288	F	Les Amis	w427912	-
+289	F	Burnt Ends	w393876	4.5/2,645 and 4.2/739 give combined stars of 4.396261. Check differing units at 7 Dempsey but do not round through the floor.
+290	F	Cloudstreet	w394254	4.7/407 is 43 below Exceptional. A small second sample has only five.
+291	F	Thevar	w393330	-
+292	F	Jaani Dosa	-	-
+293	F	Komala's	-	-
+294	F	Long Bar Raffles	w121157	Raffles’ signature bar has poor standing across a substantial audience.
+295	F	Atlas bar	w376546	-
+296	F	Jigger and Pony	w444783	-
+297	F	Manhattan Bar	w376544	-
+298	F	Native cocktail bar	w26558	-
+299	F	28 HongKong Street	-	Other businesses mentioning Hong Kong Street are not this bar.
+300	F	Nutmeg and Clove	w1075990	-
+301	F	No Sleep Club	-	-
+302	F	CÉ LA VI SkyBar	w67872	-
+303	F	Level33	w75252	4.4/4,455 misses the Wide count by 45. No qualifying second platform at present.
+304	F	Smoke and Mirrors	-	-
+305	F	Lantern Fullerton Bay	w393744	-
+306	F	Bar Stories	w393451	-
+307	F	Tanjong Beach Club	w74850	Assess as a private beach club. Do not substitute its count for the neighbouring public beach.
+308	F	FOC Sentosa	w1076271 w402985	FOC by the Beach is distinct from the qualifying Keong Saik restaurant.
+309	R	Mustafa Centre	w1101331	-
+310	R	Little India Arcade	w67887	-
+311	R	ION Orchard	w546222	-
+312	R	Ngee Ann City Takashimaya	w212747 w67881	Takashimaya directly supports a shopping trip. Ngee Ann City Public Space partly covers the forecourt. Avoid two mall ranks.
+313	R	Design Orchard	w395301	-
+314	R	Orchard Central	w75242	-
+315	R	Paragon	w74793	-
+316	R	The Shoppes at Marina Bay Sands	w5722404 w477411	Use The Shoppes’ direct pair rather than larger integrated-resort scores.
+317	R	VivoCity	w212741	Substantial foot traffic to Sentosa. Seek a retail or design draw beyond the interchange.
+318	R	Suntec City	w212753	Verify a distinct shopping payoff independent of the Fountain of Wealth.
+319	R	Funan	w536218 w3837689	The mall and theatre have independent evidence. Require a programme to consider the theatre.
+320	R	Raffles City Shopping Centre	w805968	-
+321	R	City Plaza	w1759961	-
+322	R	Golden Mile Complex	-	Former Thai complex distinct from Golden Mile Food Centre.
+323	R	Far East Plaza	w376460	-
+324	R	Sim Lim Square	-	-
+325	R	Peninsula Shopping Centre	w2607717	-
+326	R	Books Kinokuniya Singapore main store	-	-
+327	R	BooksActually	-	-
+328	R	Woods in the Books	-	-
+329	R	Grassroots Book Room	-	-
+330	R	The Littered Bookshop	-	-
+331	R	The Social Space	-	-
+332	R	Naiise	-	-
+333	R	Cat Socrates	-	-
+334	R	Supermama	-	-
+335	R	Wanton Seng and design shops	-	-
+336	R	Bynd Artisan	-	-
+337	R	Independent Market	-	-
+338	R	Singapore Trading Post	-	-
+339	R	Peranakan Rumah Bebe	-	-
+340	R	Kim Choo cultural shop	w2172716 w8797261	Food and HQ records differ in scope. A shop visit needs direct support.
+341	R	Batik and Arab Street textiles	w67899 t33400730	Arab Street clears as a street. A retailer cannot inherit street ratings.
+342	R	Thow Kwang Pottery Jungle	t5770223	Small historic kiln sample.
+343	R	Flea at Tanglin Mall	w212827	The mall is different from the flea market.
+344	R	TWG Tea shop	w2056439 w427973 w4855869	Separate TWG shops at Marina Bay Sands, ION and Takashimaya. Check salon and retail evidence.
+345	R	Apple Marina Bay Sands	w5722404	No independent rating for the glass sphere established here.
+346	R	Pokémon Center Singapore Jewel	-	-
+347	R	The Intan	w116888	A private collection visited by appointment. Consider the hosted programme rather than retail.
+348	E	Singapore Flyer	w19197	Rotation gives a primary ride-focused visit.
+349	E	Singapore River Cruise	w79491	Clarke Quay jetty marks a specific departure.
+350	E	DuckTours	c10570070	Seek the precise starting point for the amphibious tour.
+351	E	Big Bus Singapore	c33575332	-
+352	E	Garden Rhapsody	d6306918	Independent evening show evidence, compare the daytime grove.
+353	E	Spectra light and water show	w763665	Waterfront show independently rated. Confirm schedule.
+354	E	Wings of Time Fireworks Symphony	w78808	-
+355	E	Gardens by the Bay OCBC Skyway	w8948482	The elevated walkway evidence is different from the grove and the observatory.
+356	E	Singapore Cable Car Mount Faber line	w773344	Use the first departure by the Mount Faber line, not a general island pin.
+357	E	Universal Studios Singapore	w19193	-
+358	E	Skyline Luge Singapore	w75551	-
+359	E	SkyHelix Sentosa	-	-
+360	E	Adventure Cove Waterpark	w78807	-
+361	E	Dolphin Island	-	-
+362	E	iFly Singapore	-	-
+363	E	Mega Adventure Park	w67907	-
+364	E	HeadRock VR	-	-
+365	E	Skypark Sentosa by AJ Hackett	w402468	-
+366	E	HydroDash	w831145	-
+367	E	Palawan HyperDrive	-	-
+368	E	Trick Eye Museum	-	-
+369	E	Madame Tussauds Singapore	w74614	-
+370	E	Resorts World Casino	w571761	-
+371	E	Marina Bay Sands Casino	w6933349	-
+372	E	Royal Albatross sunset sail	w410532	Verify the sail-specific booking and landing.
+373	E	Lazarus Island yacht charter	w212840	No transfer from island listing to a charter operator.
+374	E	Wild Wild Wet	w212750	-
+375	E	Snow City	-	-
+376	E	Forest Adventure Bedok	w398634	4.5/836 is 64 below Standard.
+377	E	Mandai Rainforest Wild Asia	w12498027	Current name appears as Rainforest Wild Adventure WEST. Verify brand and exact entrance.
+378	E	Night Safari tram and walking trails	w19199	Same visit as #146. Do not split off a separate tram rank.
+379	E	Breakfast in the Wild	w30593	Only the zoo rating identified, no discrete breakfast evidence.
+380	E	Jewel Canopy Park	w505002 c71519160	Identical pins and Chinese name 星空花园 suggest the same park. Verify before joining. Together they would pass E Agreement.
+381	E	Changi Experience Studio	w2423439	-
+382	E	S.E.A. aquarium dive	w28072	No independent support for a specific dive.
+383	E	Esplanade performances	w26564	Live visit is an alternative to #64, not an additional venue.
+384	E	Victoria Theatre and Concert Hall	w1706123 w3837692	Two halls in the same complex. Choose one attending experience and respect individual doors.
+385	E	Singapore Symphony Orchestra	w1706123	Performance series cannot automatically inherit venue scores.
+386	E	Sands Theatre	w212925 w68188	Use only the precise B1-69/70 theatre identity.
+387	E	Capitol Theatre	-	-
+388	E	The Projector cinema	-	-
+389	E	Zouk Clarke Quay	w74713	-
+390	E	Marquee Singapore	w402055	-
+391	E	The Fragment Room	w427896	-
+392	E	The Intan guided visit	w116888	Same as #347. A hosted house museum by appointment.
+393	E	Chinatown wet-market cooking school	t3573947	Verify Food Playground’s address and programme. A perfect 5.0 at this volume warrants checking.
+394	E	Let's Go Cook Singapore	-	-
+395	E	Palate Sensations Cooking School	w4171798	4.7/274 just short of Exceptional.
+396	E	Original Singapore Walks	-	-
+397	E	Monster Day Tours walking tours	-	-
+398	E	Kayak mangroves Pulau Ubin	w28070	Island reviews cannot separately rank a bike or kayak operator.
+399	E	Pulau Ubin bicycle tour	w28070	Island reviews cannot separately rank a bike or kayak operator.
+400	E	Thow Kwang Dragon Kiln workshop	t5770223	Same kiln as #342. Weak workshop-specific support.
+401	E	Sembawang hot spring foot soak	w571787	Same spring as #47.
+402	E	Yunomori Onsen and Spa	w1727415	-
+403	E	Spa Esprit	w12194434 w1847569	Raffles City at 4.9/297 just meets the numerical test. Compare service-specific payoff and avoid generic convenience.

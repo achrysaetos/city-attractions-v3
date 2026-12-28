@@ -1,0 +1,114 @@
+alias	1	d1578886	F	Review	d1578886 Entire-Cow Store Bought Wagyu Yakiniku Dotombori Mitsur 4.7/6700 Yakiniku restaurant	t3778792 Dotonbori Mitsuru Honten 4.7/298 Japanese Barbecue
+alias	6	d1578980	F	Review	d1578980 Daibokujou 4.8/7400 Yakiniku restaurant	t26802629 Yakinikuya Daibokujo Dotombori 4.9/36
+alias	20	w126135	S	Review	w126135 Osaka-Takamatsu Cathedral St. Mary's Cathedral 4.7/665 Catholic church Sights & Landmarks	t1407227 Cathedral of the Immaculate Conception of the Blessed V 4.3/43 Churches & Cathedrals
+alias	20	w2611680	F	Review	w2611680 Aquaculture Research Institute, Kindai University, Osak 4.4/2843 Seafood restaurant Izakaya restaur	t4773012 Kinki Daigaku Suisan Kenkyujo, Osaka 4.1/164
+apart	143	w119396	F	Review	w119396 All-You-Can-Eat Beef Shabu-shabu & Beef Sukiyaki Tajima 4.3/1566 Sukiyaki and Shabu Shabu restauran	t5028927 Tajimaya Namba City 4.6/551
+apart	308	w6525651	E	Review	w6525651 THE PINK 4.8/3731 Night club	t25272762 The Pink 4.8/106 Bars & Clubs Dance Clubs & Discos
+apart	2823	d19096389	F	Review	d19096389 GYUKATSU Kyoto Katsugyu Doutonbori-nakaza-cuidaore BLD. 4.9/13600 Japanese restaurant	t33102350 Gyukatsu Kyoto Katsugyu Doutonbori Nakaza Cuidaore Bldg 4.8/364 Japanese Healthy
+apart,different	413	w461162	E	Review	w461162 Tombori River Cruise (Tazaemon Bridge Pier) 4.3/2602 Ferry service Cruise line company	c18315111 道顿堀水上观光船 4.4/486 夜游观景 乘船游览	t2271555 Tombori River Cruise 3.8/204 Boat Tours
+apart,different,border	796	w126080	S	Review	w126080 Tsurumi Ryokuchi Park 4.2/8012 Park Nature & Parks City park Gard	t1407305 Flower Expo Memorial Park Tsurumi Ryokuchi 4.2/149 Parks	c85116 花博纪念公园鹤见绿地 4.8/50 园林花园 公园&植物园
+border	0	t8551790	S	Review	t8551790 Limon Tours 4.8/1065 Sightseeing Tours Bus Tours
+border	44	w126106	S	Review	w126106 Sakuya Konohana Kan 4.2/2604 Botanical garden Nature & Parks Ga	t1425049 Sakuya Konohanakan 4.3/66 Nature & Wildlife Areas Gardens
+different	1	w551036	S	Review	w551036 Giant Ferris Wheel Ebisu Tower 4.2/4754 Ferris wheel Sights & Landmarks Ob	t1395642 Ebisu Tower Ferris Wheel 3.6/186 Observation Decks & Towers	c85147 道顿堀摩天轮 惠比寿塔 4.6/169 地标观景 夜游观景
+different	4	w37114	S	Review	w37114 Ebisu Bridge 4.3/5100 Bridge Sights & Landmarks Points o	t324057 Ebisu Bridge 3.9/657 Points of Interest & Landmarks Bri	j4104683148 戎橋 4.0/495 観光コース、劇場	c22950738 戎桥 4.5/17 地标观景 夜游观景
+different	6	w126098	S	Review	w126098 Glico Sign Dotonbori 4.5/20272 Exhibit Sights & Landmarks Points	t12730945 Dotombori Glico Sign 4.0/250 Points of Interest & Landmarks	c56008105 道顿堀格力高广告牌 4.7/32 地标观景 夜游观景
+different	8	d5888494	F	Review	d5888494 Ganko Sushi Dotonbori 4.7/3300 Japanese restaurant	t3839462 Ganko Dotonbori 3.7/119
+different	8	w126103	S	Below	w126103 Tsuyuno Shrine (Ohatsu Tenjin) 4.2/5103 Shinto shrine Sights & Landmarks S	j10318167 露天神社（お初天神） 3.9/303 その他神社・神宮・寺院	t1997900 Tsuyunoten Shrine 3.8/297 Religious Sites	c13455937 露天神社 5.0/46 历史建筑
+different	12	w55659	S	Below	w55659 Tsutenkaku 4.1/44879 Observation deck Sights & Landmark	j187184271 通天閣 3.9/3270 展望台・夜景スポット	t1195795 Tsutenkaku 3.7/1892 Architectural Buildings Observatio	c82442 通天阁 4.6/1438 地标观景 夜游观景
+different	14	w19834	S	Review	w19834 Osaka Castle 4.4/101883 Castle Sights & Landmarks Archaeol	t320970 Osaka Castle 4.1/8344 Historic Sites Castles	c82415 大阪城 4.7/2929 历史建筑 夜游观景	j2849399704 大阪城天守閣 4.1/1726 城郭
+different	16	w56880	S	Review	w56880 Hep Five Ferris wheel 4.5/7614 Ferris wheel Sights & Landmarks Po	t325232 Hep Five Ferris Wheel 4.1/1233 Points of Interest & Landmarks	c85137 大阪 梅田 HEP FIVE摩天轮 4.7/881 地标观景 夜游观景
+different	23	w119408	S	Review	w119408 Namba Yasaka Jinja 4.5/18169 Shinto shrine Sights & Landmarks P	t1788794 Namba Yasaka Shrine 4.1/337 Religious Sites	c22950650 难波八坂神社 4.7/91 历史建筑
+different	34	w377586	F	Below	w377586 Zauo Fishing Restaurant Namba 4.3/4137 Izakaya restaurant Family restaura	t1669971 Fishing Boat Restaurant Zauo Namba Main Branch 3.7/126
+different	44	w866	S	Review	w866 Umeda Sky Building 4.4/45193 Sights & Landmarks Business park E	j1348740675 梅田スカイビル・空中庭園展望台 4.1/3852 その他レジャー・体験	c10524250 梅田蓝天大厦 4.7/1558 地标观景 夜游观景	t10240005 Umeda Sky Building 4.2/1277 Architectural Buildings Points of
+different	53	w869	S	Review	w869 Harukas 300 4.6/24635 Observation deck Sights & Landmark	c29998779 Harukas300展望台 4.8/1726 地标观景 夜游观景	j2549577644 ハルカス300 4.2/1515 その他エンタメ・アミューズメント	t9606157 Harukas 300 Observation Deck 4.3/317 Observation Decks & Towers
+different	58	w19841	S	Review	w19841 Isshin-ji Temple 4.3/7786 Buddhist temple Sights & Landmarks	j1709640838 一心寺 3.8/235 その他神社・神宮・寺院	t554385 Isshin-ji Temple 4.0/199 Cemeteries Religious Sites	c22950751 一心寺 4.8/67 历史建筑
+different	65	w126115	E	Review	w126115 Osaka-Jo Hall 4.4/10669 Arena Concerts & Shows Concert hal	j311287309 大阪城ホール 4.2/969 その他名所、コンサート	t8667890 Osakajo Hall 3.8/72 Theaters Arenas & Stadiums	c56074029 大阪城大厅 4.7/6
+different	70	w37109	A	Below	j2004873193 御堂筋 4.0/1148 郷土景観	t1407270 Midosuji Street 3.9/539 Scenic Walking Areas	w37109 Mido-Suji 4.5/313 Notable street Sights & Landmarks	c85144 御堂筋 4.4/182 城市漫步 夜游观景
+different	72	w3451527	F	Review	w3451527 Bubba Gump Shrimp 4.6/1696 Restaurant American restaurant Wes	t1663496 Bubba Gump Shrimp Co. Osaka 4.0/179
+different	94	w126146	S	Review	w126146 Osaka Museum of Natural History 4.2/3282 Natural history museum Museums	j4143295128 大阪市立自然史博物館 4.1/302 博物館	c22950739 Osaka Museum of Natural History 4.6/66 科技馆 博物馆&展馆	t3325799 Osaka Museum of Natural History 3.8/60 Natural History Museums
+different	130	w852	A	Review	w852 Dotonbori 4.4/88210 Neighborhoods	t325333 Dotombori District 4.3/12761 Neighborhoods	j3088109371 道頓堀 4.0/4960 郷土景観	c10558946 道顿堀 4.7/2687 城市漫步 夜游观景
+different	141	w859	E	Review	w859 Universal Studios Japan 4.5/158332 Theme park Water & Amusement Parks	c81012 日本环球影城 4.7/44039 夜游观景 主题乐园&游乐场	t320976 Universal Studios Japan 4.1/11403 Amusement & Theme Parks	j1170556507 ユニバーサル・スタジオ・ジャパン（USJ） 4.4/4622 テーマパーク・遊園地・レジャーランド
+different	160	w37316	A	Review	w37316 Nipponbashi Denden Town 4.2/10028 Business park	j3622683635 日本橋でんでんタウン 3.8/573 名産品	t321314 Nipponbashi Denden Town 3.9/573 Neighborhoods	c56813781 电电城 4.6/16 城市漫步
+different	184	w55417	E	Below	w55417 LEGOLAND Discovery Center Osaka 4.2/6228 Children's amusement center Indoor	j1647447643 レゴランド・ディスカバリー・センター大阪 4.5/4963 テーマパーク・遊園地・レジャーランド	c30650987 大阪乐高探索中心 4.5/654 儿童乐园 主题乐园&游乐场	t8074854 Legoland Discovery Center Osaka 3.7/234 Specialty & Gift Shops Amusement &
+different	189	w856	S	Review	w856 Osaka Castle Park 4.4/53140 Park Nature & Parks	c22950745 大阪城公园 4.8/7555 夜游观景 乘船游览	t1407217 Osaka Castle Park 4.2/7055 Parks	j3250017603 大阪城公園 4.2/2106 公園・庭園
+different	220	w4250568	S	Below	w4250568 teamLab Botanical Garden Osaka 4.0/2818 Art museum Event venue Museum Plan	c135695005 大阪长居植物园teamLab 4.5/643 夜游观景	t25046946 teamLab Botanical Garden Osaka 3.6/63 Art Museums
+different	391	w19842	S	Below	w19842 Tennoji Zoo 4.1/17711 Zoo Outdoor Activities Park	j1536674806 天王寺動物園 4.2/2220 動物園・植物園	t1407277 Tennoji Zoo 3.4/783 Zoos	c13452352 天王寺动物园 4.5/537 动物园&水族馆
+different	463	w870	A	Review	w870 Shinsaibashi-Suji Shopping Street 4.3/22110 Market Business park	t325725 Shinsaibashi-suji Shopping Street 4.2/4954 Neighborhoods Points of Interest &	c10524206 心斋桥 4.7/4065 城市漫步 夜游观景	j1965271823 心斎橋筋商店街 3.9/2734 その他ショッピング
+hotel,different	9	w471666	E	Below	w471666 Solaniwa Onsen 3.9/5356 Day-use onsen Foot bath Garden Hot	c61891054 空庭温泉 OSAKA BAY TOWER 4.6/787 夜游观景 泡温泉	j2353428261 空庭温泉 OSAKA BAY TOWER 3.0/116 日帰り温泉、足湯、サウナ	t19506967 Sorraniwa Onsen Osaka Bay Tower 3.5/67 Onsen Resorts
+hotel,different	30	c10758523	E	Below	w26974 SPAWORLD HOTEL & RESORT 4.0/7968 Spa Aquatic center Day spa Hot bed	t320973 SpaWorld 4.0/889 Amusement & Theme Parks Onsen Reso	c10758523 大阪温泉大世界 4.7/651 夜游观景 泡温泉	j3903522186 SPAWORLD HOTEL&RESORT 4.0/528 日帰り温泉、その他風呂・スパ・サロン、サウナ
+no source point	0	t13570097	F	Unlocated	t13570097 Pinpoint Traveler 4.8/374 Bar, Club & Pub Tours Food Tours
+no source point	0	t17431336	S	Unlocated	t17431336 City Unscripted Osaka 4.8/515 Walking Tours
+no source point	0	t17752541	S	Unlocated	t17752541 Osaka Free Walking Tour Osaka Localized 4.9/402 Walking Tours Day Trips
+no source point	0	t21274161	F	Unlocated	t21274161 H.I.S. CO., LTD. 4.8/291 Multi-day Tours Bar, Club & Pub To
+no source point	0	t23718247	S	Unlocated	t23718247 HIS Kansai 4.8/576 Multi-day Tours Adrenaline & Extre
+no source point	0	t26799577	A	Review	t26799577 Shisha x Bar C.STAND Umeda Higashidori Shopping Street 4.8/659 Bars & Clubs
+no source point	0	t27532084	S	Unlocated	t27532084 KAWAII OSAKA Kimono Experience & Kimono Shop in Dotonbo 5.0/179 Cultural Tours
+no source point	0	t28048273	S	Unlocated	t28048273 Gogoday Travel 4.6/241 Multi-day Tours Taxis & Shuttles
+no source point	0	t32975345	F	Unlocated	t32975345 Welcome Japan 4.9/662 Bar, Club & Pub Tours Paint & Pott
+no source point	0	t34068391	E	Unlocated	t34068391 Namba Food Tours 5.0/446 Food Tours Day Trips
+no source point	0	t34327213	S	Unlocated	t34327213 BAC Osaka 5.0/276 Paint & Pottery Studios Cultural T
+perfect	0	d10871586	E	Review	d10871586 The Osaka | Osaka Tea Ceremony & Matcha Making 5.0/1800 Traditional teahouse	t25427799 Theosaka 5.0/873 Cooking Classes
+perfect	0	d13605699	F	Review	d13605699 Super Lucky 5.0/729 Bar
+perfect	0	d14468528	R	Review	d14468528 glänta osaka 心斎橋店 5.0/4800 Fashion accessories store Store
+perfect	0	d18176736	F	Review	d18176736 Hedonist 5.0/676 Cocktail bar
+perfect	0	t10298105	S	Review	t10298105 Photoguider-Japan 5.0/531 City Tours Walking Tours
+perfect	0	t32997824	E	Review	t32997824 Sushi Master Osaka - Sushi Making Class 5.0/709 Cultural Tours Lessons & Workshops
+perfect	0	t4063938	F	Review	t4063938 Nikusho Nakata Honten 5.0/626 Japanese Steakhouse
+perfect	0	t7221549	E	Review	t7221549 Eat Osaka 5.0/693 Lessons & Workshops Cooking Classe
+perfect	1	d21275677	F	Review	d21275677 Chisou Uosa 5.0/689 Japanese restaurant	t6921365 Chisou Uosa 4.8/18
+perfect	4	w13061508	E	Review	t28652137 Sushi Making Osaka 5.0/3895 Cultural Tours Lessons & Workshops	w13061508 Sushi Making Osaka | Cooking Class in Japan 5.0/1735 Cooking class Japanese restaurant
+perfect	5	d13563530	F	Review	d13563530 Matsusaka M Sennichimae Branch 5.0/1500 Yakiniku restaurant	t26866244 Matsusaka Gyu Yakiniku M Dotombori Sennichimae 5.0/317
+perfect	11	w11927573	E	Review	w11927573 Sushi Making Experience Namba 5.0/1069 Cooking class Sushi restaurant	t28297885 Sushi Making Experience Namba 5.0/417 Cultural Tours Lessons & Workshops
+perfect	11	w7991318	F	Review	w7991318 Ninja Experience Cafe Osaka Dotonbori 5.0/782 Cafe	t26694902 Ninja Experience Cafe Osaka Dotonbori 5.0/397
+perfect	37	w3595516	F	Review	t9675535 Teppanyaki Ousaka 5.0/545 Japanese Steakhouse	w3595516 Teppanyaki Ousaka 4.8/182 Steak house Fine dining restaurant
+perfect,no source point	0	t27736952	S	Review	t27736952 Samurai Training Experience KENDO in Osaka 5.0/571 Sports Camps & Clinics
+perfect,no source point	0	t28021069	F	Unlocated	t28021069 Osaka JOINER 5.0/602 Bar, Club & Pub Tours City Tours
+perfect,no source point	0	t28120839	S	Unlocated	t28120839 Scenic Japan Tour 5.0/538 Multi-day Tours Private Tours
+perfect,no source point	0	t33594973	E	Review	t33594973 Ramen & Chopsticks Making Studio 5.0/717 Paint & Pottery Studios Cooking Cl
+perfect,unconfirmed	0	d10871468	F	Review	d10871468 Kizuna 5.0/1500 Bar
+perfect,unconfirmed	0	d14468174	F	Review	d14468174 Ginshari Omusubi en 5.0/1000 Japanese restaurant
+perfect,unconfirmed	0	t11726958	S	Review	t11726958 Street Kart Osaka 5.0/2146 City Tours Adrenaline & Extreme To
+perfect,unconfirmed	0	t11746541	S	Review	t11746541 Akiba Kart Osaka 5.0/4513 City Tours Night Tours
+perfect,unconfirmed	0	t12571243	S	Review	t12571243 Osaka Free Walking Tour 5.0/1684 City Tours Cultural Tours
+perfect,unconfirmed	0	t12596375	F	Review	t12596375 Taste Osaka 5.0/1006 Bar, Club & Pub Tours City Tours
+perfect,unconfirmed	0	w13471254	E	Review	w13471254 Matcha Making Osaka | Cooking Class in Japan 5.0/1257 Cooking class Tea store
+perfect,unconfirmed,no source point	0	t26440702	S	Unlocated	t26440702 Hungry Osaka Tours 5.0/4619 Walking Tours Private Tours
+perfect,unconfirmed,no source point	0	t27472922	S	Unlocated	t27472922 Encounter Osaka 5.0/5507 Cultural Tours Night Tours
+perfect,unconfirmed,no source point	0	t33064171	F	Unlocated	t33064171 Japan Guide Star_Osaka 5.0/8346 Bar, Club & Pub Tours City Tours
+type	2	d18176806	S	Review	d18176806 MAGIC BAR FRENCH DROP SHINSAIBASHI 4.9/683 Bar	t10185467 Magic Bar French Drop Shinsaibashi 4.9/56 Bars & Clubs Points of Interest &
+type	2	w388131	F	Review	w388131 Bar Nayuta 4.6/1528 Cocktail bar	t6680141 Bar Nayuta 4.7/143 Bars & Clubs
+type	8	d5083617	F	Below	d5083617 Animeal 4.5/1900 Animal cafe	t17395768 Animeal 2.8/13 Game & Entertainment Centers
+type	12	w1073673	E	Review	w1073673 PICCADILLY PREMIUM 4.7/1008 Night club Bar	t7788526 Piccadilly Premium 4.8/120 Bars & Clubs Dance Clubs & Discos
+type	22	w126075	R	Review	w126075 Hankyu Umeda Main Store 4.2/38253 Department store Shopping Shopping	j1641364009 阪急うめだ本店 4.2/3086 名産品	t7154735 Hankyu Umeda Honten 4.2/426 Department Stores
+type	87	w55917	R	Review	w55917 Universal Citywalk Osaka 4.3/8944 Shopping mall Shopping	j4205613560 ユニバーサル・シティウォーク大阪 4.1/3089 その他名所	t1896860 Universal City Walk Osaka 4.0/357 Shopping Malls
+type,perfect	6	d14468104	F	Review	d14468104 マジックバー イレブン osaka-bar-magic 5.0/2600 Bar	t16667683 Magic Bar Eleven 5.0/47 Bars & Clubs
+unconfirmed	0	d10559347	F	Review	d10559347 Long Dinh Vietnam Restaurant 4.9/6300 Vietnamese restaurant
+unconfirmed	0	d13563408	F	Review	d13563408 Onigiri Gorichan 4.9/14000 Japanese restaurant
+unconfirmed	0	d13605692	F	Review	d13605692 Bar B 4.9/1800 Bar
+unconfirmed	0	d14468078	F	Review	d14468078 Kobe Beef Teppanyaki Steak WANOMIYA Oriental Hotel Stor 4.9/2600 Teppanyaki restaurant
+unconfirmed	0	d14468083	F	Review	d14468083 Yakiniku Hormone Uchida 4.9/5100 Yakiniku restaurant
+unconfirmed	0	d14468118	F	Review	d14468118 shisha cafe & bar suien in Osaka 4.9/1600 Hookah bar
+unconfirmed	0	d15595651	F	Review	d15595651 korean bar HEAVEN 4.9/2700 Bar
+unconfirmed	0	d1578907	F	Review	d1578907 Gyukatsu Motomura LUCUA 4.9/9600 Tonkatsu restaurant
+unconfirmed	0	d1578966	F	Review	d1578966 Matsuskagyu Yakiniku M 4.9/2700 Yakiniku restaurant
+unconfirmed	0	d16334488	F	Review	d16334488 Kobe Beef WANOMIYA Namba Midosuji Store 4.9/5500 Teppanyaki restaurant
+unconfirmed	0	d16425130	F	Review	d16425130 Tsukishima Monja Moheji Lucua Osaka 10th floor 4.9/12900 Monjayaki restaurant
+unconfirmed	0	d16425148	F	Review	d16425148 韓国スタンド Hyeongyeon 4.9/2300 Korean restaurant
+unconfirmed	0	d18176705	F	Review	d18176705 Wagyu Sukiyaki GYUMON／Osaka Halal 4.9/4100 Sukiyaki restaurant
+unconfirmed	0	d18176706	F	Review	d18176706 Gyumon Dotonbori 2nd 4.9/7400 Halal restaurant
+unconfirmed	0	d18176707	F	Review	d18176707 DOTONBORI KUROFUNE Higashishinsaibashi 4.9/2900 Unagi restaurant
+unconfirmed	0	d18176708	F	Review	d18176708 DOTONBORI KUROFUNE Amemura 4.9/2000 Unagi restaurant
+unconfirmed	0	d18176709	F	Review	d18176709 A5 Wagyu Yakiniku Osaka PANGA | Osaka halal restaurant 4.9/5200 Yakiniku restaurant
+unconfirmed	0	d18176800	F	Review	d18176800 Voyager Lounge Shinsaibashi 4.9/1500 Lounge bar
+unconfirmed	0	d19096414	F	Review	d19096414 Wagyu Katsu BANZAI 4.9/1600 Restaurant
+unconfirmed	0	d21275681	F	Review	d21275681 Osaka Halal Wagyu Steak Yakiniku Furusato 4.9/1600 Halal restaurant
+unconfirmed	0	d21275699	F	Review	d21275699 Muscle Bar Osaka Minami MACHO MACHO 4.9/2000 Bar
+unconfirmed	0	d21275756	F	Review	d21275756 Halal Beef bone ramen Ushibon Osaka Namba/牛骨ラーメン うしぼーん 4.9/2100 Japanese restaurant
+unconfirmed	0	d21544890	F	Review	d21544890 Kobe Beef WANOMIYA Kita Shinsaibashi Store 4.9/1000 Teppanyaki restaurant
+unconfirmed	0	t13847070	F	Review	t13847070 Magical Trip - Osaka 4.9/4479 Bar, Club & Pub Tours Walking Tour
+unconfirmed	0	t14911788	E	Review	t14911788 Osaka Food Tours 4.9/5673 Bar, Club & Pub Tours City Tours
+unconfirmed	0	t4430157	S	Review	t4430157 Cycle Osaka 4.9/1180 City Tours Bike Tours
+unconfirmed	0	w2989755	F	Review	w2989755 Kobe Beef WANOMIYA Kuromon Sennichimae Store 4.9/2913 Teppanyaki restaurant Steak house
+unconfirmed	0	w5949710	F	Review	w5949710 Takoyaki Mahō-dako 4.9/1151 Takoyaki restaurant
+unconfirmed	0	w7202222	E	Review	w7202222 Night Club 【CRAZY LAND by CHEVAL】 Osaka 4.9/2513 Night club Bar Dance club Dance ha
+unconfirmed,no source point	0	t33301229	S	Unlocated	t33301229 With Japan Osaka 4.9/1591 Paint & Pottery Studios

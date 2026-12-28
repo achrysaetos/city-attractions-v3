@@ -1,0 +1,281 @@
+[
+ {
+  "key": "p13203915",
+  "name": "Hong Kong's Tin Hau Hidden Gems Food Tour with 7+ Local Tastings",
+  "native": "",
+  "r": 4.9,
+  "v": 387,
+  "url": "https://www.tripadvisor.com/AttractionProductReview-g294217-d13203915-Hong_Kong_s_Tin_Hau_Hidden_Gems_Food_Tour_with_7_Local_Tastings-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Bookable tour"
+  ],
+  "kind": "s",
+  "lat": 22.28284,
+  "lon": 114.19185,
+  "addr": "Tin Hau MTR exit A1, King’s Road",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c42-t183-Hong_Kong.html",
+  "source": "Tripadvisor · activity",
+  "platform": "t",
+  "joint": "p13203915",
+  "closed": false
+ },
+ {
+  "key": "p11457460",
+  "name": "Small-Group Hong Kong Island Food Tour",
+  "native": "",
+  "r": 5.0,
+  "v": 301,
+  "url": "https://www.tripadvisor.com/AttractionProductReview-g294217-d11457460-Small_Group_Hong_Kong_Island_Food_Tour-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Bookable tour"
+  ],
+  "kind": "s",
+  "lat": 22.2878391,
+  "lon": 114.1467251,
+  "addr": "Outside 33 Des Voeux Road West, Sheung Wan",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c42-t183-Hong_Kong.html",
+  "source": "Tripadvisor · activity",
+  "platform": "t",
+  "joint": "p11457460",
+  "closed": false
+ },
+ {
+  "key": "t2084146",
+  "name": "Hong Kong Pub Crawl",
+  "native": "",
+  "r": 4.6,
+  "v": 328,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d2084146-Reviews-Hong_Kong_Pub_Crawl-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Bar, Club & Pub Tours"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c20-Hong_Kong.html",
+  "joint": "w6654503"
+ },
+ {
+  "key": "t589349",
+  "name": "Dragon-i",
+  "native": "",
+  "r": 3.6,
+  "v": 143,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d589349-Reviews-Dragon_i-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Bars & Clubs"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c20-Hong_Kong.html",
+  "joint": "w106341"
+ },
+ {
+  "key": "t7022746",
+  "name": "Cattle Depot Artist Village",
+  "native": "",
+  "r": 2.6,
+  "v": 29,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d7022746-Reviews-Cattle_Depot_Artist_Village-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Points of Interest & Landmarks",
+   "Historic Walking Areas"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c47-t19-Hong_Kong.html",
+  "joint": "t7022746"
+ },
+ {
+  "key": "t11914238",
+  "name": "Yuet Tung China Works",
+  "native": "",
+  "r": 4.6,
+  "v": 19,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d11914238-Reviews-Yuet_Tung_China_Works-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Specialty & Gift Shops"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c26-t144-Hong_Kong.html",
+  "joint": "t11914238"
+ },
+ {
+  "key": "t4886858",
+  "name": "Hau Wong Temple",
+  "native": "",
+  "r": 3.6,
+  "v": 18,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d4886858-Reviews-Hau_Wong_Temple-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Religious Sites"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c47-t10-Hong_Kong.html",
+  "joint": "t4886858"
+ },
+ {
+  "key": "t23642274",
+  "name": "Fuk Wing Street (toy Street)",
+  "native": "",
+  "r": 3.3,
+  "v": 4,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d23642274-Reviews-Fuk_Wing_Street_toy_Street-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Flea & Street Markets"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c26-t142-Hong_Kong.html",
+  "joint": "t23642274"
+ },
+ {
+  "key": "t23014068",
+  "name": "Yen Chow Fabric Market",
+  "native": "",
+  "r": 4.7,
+  "v": 3,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d23014068-Reviews-Yen_Chow_Fabric_Market-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Flea & Street Markets"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c26-t142-Hong_Kong.html",
+  "joint": "t23014068"
+ },
+ {
+  "key": "t3535102",
+  "name": "Tin Hau Temple (Stanley)",
+  "native": "",
+  "r": 3.7,
+  "v": 55,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d3535102-Reviews-Tin_Hau_Temple_Stanley-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Religious Sites"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c47-t10-Hong_Kong.html",
+  "joint": "t3535102"
+ },
+ {
+  "key": "t2050169",
+  "name": "Hung Shing Temple (Wan Chai)",
+  "native": "",
+  "r": 3.8,
+  "v": 35,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d2050169-Reviews-Hung_Shing_Temple_Wan_Chai-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Religious Sites"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c47-t10-Hong_Kong.html",
+  "joint": "t2050169"
+ },
+ {
+  "key": "t3547139",
+  "name": "Marble Road Market",
+  "native": "",
+  "r": 3.2,
+  "v": 28,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d3547139-Reviews-Marble_Road_Market-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Flea & Street Markets"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c26-t142-Hong_Kong.html",
+  "joint": "t3547139"
+ },
+ {
+  "key": "t8745787",
+  "name": "Tai Po Man Mo Temple",
+  "native": "",
+  "r": 3.9,
+  "v": 24,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d8745787-Reviews-Tai_Po_Man_Mo_Temple-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Historic Sites",
+   "Religious Sites"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c47-t10-Hong_Kong.html",
+  "joint": "t8745787"
+ },
+ {
+  "key": "t15193502",
+  "name": "Java Road Market",
+  "native": "",
+  "r": 3.6,
+  "v": 7,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d15193502-Reviews-Java_Road_Market-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Flea & Street Markets",
+   "Farmers Markets"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c26-t142-Hong_Kong.html",
+  "joint": "t15193502"
+ },
+ {
+  "key": "t12309744",
+  "name": "Sai Kung Street Market",
+  "native": "",
+  "r": 4.1,
+  "v": 7,
+  "url": "https://www.tripadvisor.com/Attraction_Review-g294217-d12309744-Reviews-Sai_Kung_Street_Market-Hong_Kong.html",
+  "date": "2026-12-26",
+  "cat": [
+   "Flea & Street Markets"
+  ],
+  "kind": "s",
+  "lat": null,
+  "lon": null,
+  "addr": "",
+  "listpage": "https://www.tripadvisor.com/Attractions-g294217-Activities-c26-t142-Hong_Kong.html",
+  "joint": "t12309744"
+ }
+]

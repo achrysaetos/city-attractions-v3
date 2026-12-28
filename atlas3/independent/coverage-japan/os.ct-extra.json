@@ -1,0 +1,145 @@
+[
+ {
+  "key": "c19770759",
+  "joint": "d5888445",
+  "kind": "r",
+  "name": "Takoyaki Wanaka Sennichimae",
+  "native": "Takoyaki Wanaka Sennichimae",
+  "r": 4.3,
+  "v": 35,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "11-19 Nanbasennichimae, Chuo Ward, Osaka, 542-0075日本",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/osaka293/19770759.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p9.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p9.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "わなか謹製　たこ焼　～定番。味付けも4種の中から選べます。",
+   "章鱼仙贝",
+   "わんこだこ　8個入",
+   "おおいり　～4種の味を1皿で楽しめる！～"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c17740332",
+  "joint": "w2611680",
+  "kind": "r",
+  "name": "近畿大学水産研究所",
+  "native": "近畿大学水産研究所",
+  "r": 4,
+  "v": 18,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "日本〒530-0011 Osaka, Kita Ward, Ofukacho, 3−1 グランフロント大阪 北館 6F",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/osaka293/17740332.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p10.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p10.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "刺身拼盘",
+   "海鲜寿司卷",
+   "披萨",
+   "熊野牛肉",
+   "酱油蒜蓉烤近金枪鱼背肉",
+   "鲷鱼茶泡饭"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c129394494",
+  "joint": "w1010482",
+  "kind": "r",
+  "name": "Mel Coffee Roasters",
+  "native": "Mel Coffee Roasters",
+  "r": 4.6,
+  "v": 9,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "1 Chome-20-4 Shinmachi, Nishi Ward, Osaka, 550-0013日本",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/osaka293/129394494.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p7.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p7.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "flat white",
+   "手冲肯尼亚",
+   "拿铁",
+   "手冲哥伦比亚",
+   "手冲瑰夏",
+   "手冲埃塞"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c68799550",
+  "joint": "w3595516",
+  "kind": "r",
+  "name": "逢坂铁板烧",
+  "native": "逢坂铁板烧",
+  "r": 5,
+  "v": 6,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "日本〒532-0025 Osaka, Yodogawa Ward, Shinkitano, 1 Chome−9−15 ホテルプラザオーサカ １９F",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/osaka293/68799550.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p2.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p2.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "オマールブルーのポアレ 根セロリのピューレと栗",
+   "フォアグラとシャラン鴨のグリエ リンゴのガレット添え",
+   "剣先イカ バジルオイル和え フランスキャビアをのせて",
+   "神户牛肉",
+   "近江和牛",
+   "国产活鲍鱼铁板烧"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c27547562",
+  "joint": "w26968",
+  "kind": "r",
+  "name": "LiLo Coffee Roasters",
+  "native": "LiLo Coffee Roasters",
+  "r": 4.8,
+  "v": 6,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "日本〒542-0086 Osaka, Chuo Ward, Nishishinsaibashi, 1 Chome−10−28 １階",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/osaka293/27547562.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p7.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/osaka293/p7.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "水洗手冲哥伦比亚",
+   "LATTE",
+   "瑰夏手冲",
+   "flat white",
+   "焦糖海盐曲奇",
+   "手冲Ethiopia"
+  ],
+  "lat": null,
+  "lon": null
+ }
+]

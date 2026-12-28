@@ -1,0 +1,68 @@
+A1,168 =t487243
+A2,65,137,169,201 =w30900
+A9,88 ~w30900 The full street and the evening market differ in scope.
+A6,79,171 =t2210636
+A7,21,45,62,93,157,176 =w36849
+A8,86 =t589348
+A11,16,167 =w36840
+A12 =t593139
+A15,139,267 =w483067
+A22,216 =t593126
+A24,117 =t543471
+A25,29,64,143,149,154,177 =w36973
+A27,83,91,148 =w999432
+A30,170,202,220 =w19187
+A31 - Border conditions and a tourism permit apply. No direct rating pair found.
+A32,240 - The Hakka village is different from Lai Chi Kok.
+A33,277 =w388195
+A38 - Cannon Street and Cat Street are different streets.
+A39,76,98,108,136,186 =t593057
+A40 - A listing for Des Voeux Road West does not cover the Central stretch.
+A41,73 - Shanghai Street has no direct match here.
+A43 =w77
+A48,183,191 =t7688903
+A49,190,224,266 =w483071
+A52 =t2210647
+A53 =t450875
+A58 =t9714455
+A66,118 =w19181
+A67,226,274 =w1717880
+A68 =w480622
+A69,70 ~w480622 One specialized stretch of the trading area.
+A75,142,285 =w4608580
+A80,213 =t315461
+A92,111 =c98954
+A94,232 =t593229
+A101,288 =w2384817
+A105,193,256,271 =w483044
+A110,141 =w5740259
+A119,152 =w4454135
+A129 =t2050172
+A131 =w978094
+A138 =t7022745
+A144,151,163,180 =w1861920
+A146,275 =w3935529
+A162 =w415348
+A185 =w420716
+A210,276 =c82597
+A243,260 =w375240
+A278 =w30905
+A279 =t3945363
+S13,18,42,49,55,111,152,255,267,387 1
+S29 - No confirmed pagoda rating separate from the longer Ping Shan walk.
+S36 - An office building needs a specific public architectural visit.
+S38 - Hok Tau and Pok Fu Lam are different reservoirs.
+S47 - The theatre and the district are different visits.
+S91 $w75 The wider region includes several parks.
+S151,160,313,352,371,515 =t593038
+S139,217,426,556,567 - Separate Tin Hau temples have different districts and access.
+S396 =w1717877
+F1-5,8-10,115,132,207,218,229,245,296,326,383,387,388,458-461,471,557,559,563,578,579,584,885,965,984,1000 1
+F127,236,259,939,981 ~1 The address does not match this outlet.
+F811 ?1 The unit letter differs.
+R1,3,4,6,9,10,11,13,16,55,68 1
+R8 ?1 Brand with several boutiques.
+R14 - The Tung Street address is clear but no suitable rating was found.
+E8,9,11,13,32,45,204,206 1
+E17 =w427950
+E235 ~w1717877 A rooftop programme at the centre is a separate activity from the arts village itself.

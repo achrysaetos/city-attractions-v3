@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.kkday.com/zh-tw/category/jp-osaka-city/workshops/list",
+  "title": "Top 43 大阪市 工作坊 - 2026 更新 - KKday",
+  "sha256": "4dff19836ad35b7e881e31c62695984eb0a0ee9aa4f48fc2287b33c369f91e07",
+  "city": "os",
+  "category": "directory",
+  "related": {
+    "https://www.kkday.com/zh-tw/destination/jp-osaka-city": "大阪市",
+    "https://www.kkday.com/zh-tw/product/526484": "mipig小豬咖啡廳體驗預約｜東京・大阪・福岡・札幌 4.2 (35)・300+ 個已訂購 立即確認 中文導覽 免費取消 NT$ 469 起",
+    "https://www.kkday.com/zh-tw/product/765523": "大阪相撲表演＆土俵體驗｜觀賞退役力士對決・登台挑戰體驗 立即確認 免費取消 今日可用 NT$ 1,957",
+    "https://www.kkday.com/zh-tw/product/933046": "大新柔道會｜大阪正宗柔道體驗（成人/兒童班・新手友善） 立即確認 免費取消 明日可用 NT$ 2,039 起",
+    "https://www.kkday.com/zh-tw/product/589488": "大阪｜【Muscle Entertainment Bar 筋肉愛】肌肉娛樂體驗｜心齋橋人氣特色酒吧・60分鐘無限暢飲 立即確認 免費取消 NT$ 1,019",
+    "https://www.kkday.com/zh-tw/product/249366": "大阪 大眾演劇場 梅田吳服座 池田吳服座 門票 4.7 (10)・50+ 個已訂購 立即確認 免費取消 NT$ 523 起",
+    "https://www.kkday.com/zh-tw/product/594319": "大阪黑門市場搗麻糬體驗：欣賞現場表演＋親手體驗，附自製草莓大福與抹茶 5.0 (1) 中文導覽 明日可用 出發前可免費取消 NT$ 408 起",
+    "https://www.kkday.com/zh-tw/product/536319": "【大阪和泉】百年佐竹玻璃珠 DIY 體驗 ＆ 信太森神社特別祈福 立即確認 免費取消 文化古蹟 NT$ 3,670 起",
+    "https://www.kkday.com/zh-tw/product/547904": "大阪歷史探索體驗｜走訪翡翠勾玉與銅鏡實地遺跡 立即確認 免費取消 NT$ 5,301",
+    "https://www.kkday.com/zh-tw/product/565009": "大阪阿保神社手作體驗｜神職人員導覽與專屬御守製作 5.0 (1) 立即確認 免費取消 文化古蹟 NT$ 4,077 起",
+    "https://www.kkday.com/zh-tw/product/931626": "日本刀具製作工作坊｜大阪道頓堀 信賴商家 立即確認 免費取消 明日可用 NT$ 737 起",
+    "https://www.kkday.com/zh-tw/product/536314": "日本大阪百年酒藏導覽體驗｜浪花酒造文化巡禮＆手作一合枡 立即確認 免費取消 文化古蹟 NT$ 1,305 起",
+    "https://www.kkday.com/zh-tw/product/285370": "大阪城附近武士刀試斬體驗 5.0 (1) 免費取消 NT$ 2,243",
+    "https://www.kkday.com/zh-tw/product/700987": "大阪書法體驗：在西成隱藏版酒吧寫漢字，色紙・扇子・掛軸任選帶回（天下茶屋） 中文導覽 免費取消 明日可用 NT$ 673",
+    "https://www.kkday.com/zh-tw/product/572424": "大阪和風布花髮夾製作體驗：用和服布料做兩用夾（日本橋 Kimono BOTAN） 中文導覽 免費取消 NT$ 673",
+    "https://www.kkday.com/zh-tw/product/287312": "在大阪城附近品嚐和果子並參加抹茶茶道課程，學習禪宗 免費取消 NT$ 1,346",
+    "https://www.kkday.com/zh-tw/product/571354": "大阪香氛蠟磚手作體驗：自選乾燥花與香味做 2 個，不用點火的香氛蠟燭（梅田 Candle Studio Lumiere） 5.0 (2) 中文導覽 免費取消 明日可用 NT$ 942",
+    "https://www.kkday.com/zh-tw/product/562124": "大阪絹印體驗：原創設計印上 T 恤或帆布袋，空手參加當天帶回（蒲生四丁目 gamoyon Art labo） 5.0 (3) 中文導覽 免費取消 NT$ 714",
+    "https://www.kkday.com/zh-tw/product/571356": "大阪大豆蠟蠟燭手作體驗：乾燥花瓶裝＋柱狀各 1 個，自選顏色香味（梅田 Candle Studio Lumiere） 中文導覽 免費取消 明日可用 NT$ 1,121",
+    "https://www.kkday.com/zh-tw/product/571335": "大阪浮游花植物燈手作體驗：瓶款 2 選 1＋加做香氛袋，擺飾點燈兩用（梅田 Candle Studio Lumiere） 5.0 (1) 中文導覽 免費取消 明日可用 NT$ 1,182",
+    "https://www.kkday.com/zh-tw/product/571333": "大阪磁磚蠟燭手作體驗：自選 2 色做 2 個可疊放的方塊蠟燭（梅田 Candle Studio Lumiere） 5.0 (1) 中文導覽 免費取消 明日可用 NT$ 856",
+    "https://www.kkday.com/zh-tw/product/563020": "【大阪府平野區】陶藝體驗－發揮您的想像力，創作您最愛的器皿！您可以選擇手工捏塑、榻榻米製作或電動拉坯！ 3.6 (5) 中文導覽 免費取消 NT$ 530",
+    "https://www.kkday.com/zh-tw/product/286505": "珍惜大阪城，體驗武士道的生活方式",
+    "https://www.kkday.com/zh-tw/category/jp-naha/workshops/list": "那霸·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-asakusa/workshops/list": "淺草·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-shinjuku/workshops/list": "新宿·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-fukuoka-city/workshops/list": "福岡市·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-harajuku/workshops/list": "原宿·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-sapporo/workshops/list": "札幌·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-ikebukuro/workshops/list": "池袋·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-nagoya/workshops/list": "名古屋·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-chiyoda-ward/workshops/list": "千代田區·工作坊",
+    "https://www.kkday.com/zh-tw/category/kr-jung-gu/workshops/list": "中區·工作坊",
+    "https://www.kkday.com/zh-tw/category/kr-mapo-gu/workshops/list": "麻浦區·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-port-area/workshops/list": "港區·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-shibuya/workshops/list": "澀谷·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto-city/workshops/list": "京都市·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-gion/workshops/list": "祇園·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-kanazawa/workshops/list": "金澤·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-kobe/workshops/list": "神戶·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-kagoshima-city/workshops/list": "鹿兒島市·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-nara-city/workshops/list": "奈良市·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-miyazaki-city/workshops/list": "宮崎市·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-suzuka/workshops/list": "鈴鹿·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-nakijin-village/workshops/list": "今歸仁村·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-shinsaibashi/workshops/list": "心齋橋·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-sendai/workshops/list": "仙台·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-koga/workshops/list": "甲賀·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-taito-ward/workshops/list": "台東區·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-kumamoto-city/workshops/list": "熊本市·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-hyogo-amagasaki/workshops/list": "尼崎市·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-nerima/workshops/list": "練馬·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-nagano-city/workshops/list": "長野市·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-japan/workshops/list": "工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/transport/list": "大阪市·交通",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/airport-transfers/list": "大阪市·機場交通",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/public-airport-transfers/list": "大阪市·機場鐵路與巴士",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/attraction-tickets/list": "大阪市·景點門票",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/amusement-parks/list": "大阪市·樂園",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/attraction-passes/list": "大阪市·景點通票",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/transport-cards-passes/list": "大阪市·交通卡＆通票",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/railway/list": "大阪市·鐵路",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/other-railways/list": "大阪市·其他鐵路",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/observation-decks/list": "大阪市·觀景台",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/japan-jr-pass/list": "大阪市·日本 JR Pass",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/other-transportation-passes/list": "大阪市·其他交通通票",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/charter-services/list": "大阪市·包車",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/travel-services/list": "大阪市·旅行服務",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/luggage-services/list": "大阪市·行李服務",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/private-charter-services/list": "大阪市·專車服務",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/aquariums-zoos/list": "大阪市·水族館 & 動物園",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/experiences/list": "大阪市·行程＆體驗",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/outdoor-sports-activities/list": "大阪市·戶外&運動",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/water-activities/list": "大阪市·水上活動",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/restaurants/list": "大阪市·美食",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/shared-shuttle-service/list": "大阪市·拼車接駁",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/private-airport-transfers/list": "大阪市·包車機場接送",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/shopping-discount-vouchers/list": "大阪市·購物折扣券",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/shopping/list": "大阪市·購物",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/buses/list": "大阪市·巴士",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/exhibition-events/list": "大阪市·展演活動",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/flights/list": "大阪市·機票",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/flight-tickets/list": "大阪市·機票",
+    "https://www.kkday.com/zh-tw/category/jp-osaka-city/festivals-carnivals/list": "大阪市·節慶&嘉年華"
+  },
+  "card_data": [
+    {
+      "name": "mipig小豬咖啡廳體驗預約｜東京・大阪・福岡・札幌",
+      "prod_oid": 526484,
+      "rating_count": 35,
+      "rating_star": 4.17,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪相撲表演＆土俵體驗｜觀賞退役力士對決・登台挑戰體驗",
+      "prod_oid": 765523,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "大新柔道會｜大阪正宗柔道體驗（成人/兒童班・新手友善）",
+      "prod_oid": 933046,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪｜【Muscle Entertainment Bar 筋肉愛】肌肉娛樂體驗｜心齋橋人氣特色酒吧・60分鐘無限暢飲",
+      "prod_oid": 589488,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪 大眾演劇場 梅田吳服座 池田吳服座   門票",
+      "prod_oid": 249366,
+      "rating_count": 10,
+      "rating_star": 4.7,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪黑門市場搗麻糬體驗：欣賞現場表演＋親手體驗，附自製草莓大福與抹茶",
+      "prod_oid": 594319,
+      "rating_count": 1,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "【大阪和泉】百年佐竹玻璃珠 DIY 體驗 ＆ 信太森神社特別祈福",
+      "prod_oid": 536319,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪歷史探索體驗｜走訪翡翠勾玉與銅鏡實地遺跡",
+      "prod_oid": 547904,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪阿保神社手作體驗｜神職人員導覽與專屬御守製作",
+      "prod_oid": 565009,
+      "rating_count": 1,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "日本刀具製作工作坊｜大阪道頓堀",
+      "prod_oid": 931626,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "日本大阪百年酒藏導覽體驗｜浪花酒造文化巡禮＆手作一合枡",
+      "prod_oid": 536314,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪城附近武士刀試斬體驗",
+      "prod_oid": 285370,
+      "rating_count": 1,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪書法體驗：在西成隱藏版酒吧寫漢字，色紙・扇子・掛軸任選帶回（天下茶屋）",
+      "prod_oid": 700987,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪和風布花髮夾製作體驗：用和服布料做兩用夾（日本橋 Kimono BOTAN）",
+      "prod_oid": 572424,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "在大阪城附近品嚐和果子並參加抹茶茶道課程，學習禪宗",
+      "prod_oid": 287312,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪香氛蠟磚手作體驗：自選乾燥花與香味做 2 個，不用點火的香氛蠟燭（梅田 Candle Studio Lumiere）",
+      "prod_oid": 571354,
+      "rating_count": 2,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪絹印體驗：原創設計印上 T 恤或帆布袋，空手參加當天帶回（蒲生四丁目 gamoyon Art labo）",
+      "prod_oid": 562124,
+      "rating_count": 3,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪大豆蠟蠟燭手作體驗：乾燥花瓶裝＋柱狀各 1 個，自選顏色香味（梅田 Candle Studio Lumiere）",
+      "prod_oid": 571356,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪浮游花植物燈手作體驗：瓶款 2 選 1＋加做香氛袋，擺飾點燈兩用（梅田 Candle Studio Lumiere）",
+      "prod_oid": 571335,
+      "rating_count": 1,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "大阪磁磚蠟燭手作體驗：自選 2 色做 2 個可疊放的方塊蠟燭（梅田 Candle Studio Lumiere）",
+      "prod_oid": 571333,
+      "rating_count": 1,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "【大阪府平野區】陶藝體驗－發揮您的想像力，創作您最愛的器皿！您可以選擇手工捏塑、榻榻米製作或電動拉坯！",
+      "prod_oid": 563020,
+      "rating_count": 5,
+      "rating_star": 3.6,
+      "sale_status": 1
+    }
+  ],
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "mipig小豬咖啡廳體驗預約｜東京・大阪・福岡・札幌",
+      "url": "https://www.kkday.com/zh-tw/product/526484",
+      "rating": {
+        "ratingValue": "4.17",
+        "reviewCount": "35",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大阪 大眾演劇場 梅田吳服座 池田吳服座   門票",
+      "url": "https://www.kkday.com/zh-tw/product/249366",
+      "rating": {
+        "ratingValue": "4.7",
+        "reviewCount": "10",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大阪黑門市場搗麻糬體驗：欣賞現場表演＋親手體驗，附自製草莓大福與抹茶",
+      "url": "https://www.kkday.com/zh-tw/product/594319",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "1",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大阪阿保神社手作體驗｜神職人員導覽與專屬御守製作",
+      "url": "https://www.kkday.com/zh-tw/product/565009",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "1",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大阪城附近武士刀試斬體驗",
+      "url": "https://www.kkday.com/zh-tw/product/285370",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "1",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大阪香氛蠟磚手作體驗：自選乾燥花與香味做 2 個，不用點火的香氛蠟燭（梅田 Candle Studio Lumiere）",
+      "url": "https://www.kkday.com/zh-tw/product/571354",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "2",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大阪絹印體驗：原創設計印上 T 恤或帆布袋，空手參加當天帶回（蒲生四丁目 gamoyon Art labo）",
+      "url": "https://www.kkday.com/zh-tw/product/562124",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "3",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大阪浮游花植物燈手作體驗：瓶款 2 選 1＋加做香氛袋，擺飾點燈兩用（梅田 Candle Studio Lumiere）",
+      "url": "https://www.kkday.com/zh-tw/product/571335",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "1",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "大阪磁磚蠟燭手作體驗：自選 2 色做 2 個可疊放的方塊蠟燭（梅田 Candle Studio Lumiere）",
+      "url": "https://www.kkday.com/zh-tw/product/571333",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "1",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【大阪府平野區】陶藝體驗－發揮您的想像力，創作您最愛的器皿！您可以選擇手工捏塑、榻榻米製作或電動拉坯！",
+      "url": "https://www.kkday.com/zh-tw/product/563020",
+      "rating": {
+        "ratingValue": "3.6",
+        "reviewCount": "5",
+        "bestRating": 5
+      }
+    }
+  ]
+}

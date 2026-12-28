@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/activity/103756-hop-dx-sports-shen-zhen/",
+  "title": "DX-PARK 2.0 Geocentric Park - Klook",
+  "sha256": "2db74236cbb06e7294781acb2d8ce15fb68d57bafeb86e26627426a6ebbe354c",
+  "links": {},
+  "visible_characters": 1158,
+  "structured": [
+    {
+      "@type": "Product",
+      "name": "DX-PARK 2.0 Geocentric Park - Klook",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Shenzhen",
+        "addressCountry": "CN",
+        "streetAddress": "HOP World Qianhai"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 22.550364,
+        "longitude": 113.886682
+      },
+      "sku": "103756",
+      "rating": {
+        "ratingValue": 4.6,
+        "reviewCount": 330,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    }
+  ],
+  "facts": [
+    "Home Mainland China Guangdong Shenzhen DX-PARK 2.0 Geocentric Park",
+    "DX-PARK 2.0 Geocentric Park",
+    "4.6 / 5 330 reviews 9K+ booked HOP World QianhaiSave to wishlist",
+    "4.6 / 5 330 reviews 9K+ booked HOP World Qianhai",
+    "4.6 / 5 330 reviews 9K+ booked",
+    "4.6 / 5 330 reviews",
+    "4.6 / 5",
+    "What to expect",
+    "VR Zone",
+    "Contact us"
+  ],
+  "summary": "Trendy sports are all in the HOP-DX trendy sports district",
+  "cards": {},
+  "single_card_notes": {},
+  "displayed_scores": [
+    {
+      "label": "common-score-wrap common-score normal desktop",
+      "text": "4.6 / 5 330 reviews 9K+ booked"
+    },
+    {
+      "label": "common-score__item-box",
+      "text": "4.6 / 5 330 reviews"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.6 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.6"
+    },
+    {
+      "label": "review-count review-count__clickable",
+      "text": "330 reviews"
+    },
+    {
+      "label": "common-score__item-box",
+      "text": "9K+ booked"
+    }
+  ],
+  "page_marks": [
+    "2.0 ",
+    "4.6 / 5"
+  ],
+  "coordinates": [
+    "latitude\":22.550364",
+    "longitude\":113.886682"
+  ],
+  "place_notes": [
+    "Home Mainland China Guangdong Shenzhen DX-PARK 2.0 Geocentric Park",
+    "Mainland China",
+    "DX-PARK 2.0 Geocentric Park",
+    "4.6 / 5 330 reviews 9K+ booked HOP World Qianhai",
+    "4.6 / 5 330 reviews 9K+ booked",
+    "4.6 / 5 330 reviews",
+    "4.6 / 5",
+    "HOP World Qianhai",
+    "Free lockers, no mainland China mobile number required, ready to use by scanning the QR code",
+    "Dining bar, water bar, and restrooms are fully equipped within the venue",
+    "Direct access via Shenzhen Metro, Baohua Station Exit B2, 2 minutes to the venue",
+    "What to expect",
+    "DX-PARK 2.0·Geoheart Park",
+    "9D Cinema Area",
+    "Capsule Room",
+    "Darts Area",
+    "Golf",
+    "Rock Layer Shooting",
+    "Esports Zone",
+    "Racing Zone",
+    "Board Game Area",
+    "VR Zone",
+    "National Essence Room",
+    "Slot Car Racing",
+    "Bowling",
+    "Bumper Cars"
+  ]
+}

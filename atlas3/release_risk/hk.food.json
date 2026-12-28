@@ -1,0 +1,147 @@
+[
+ {
+  "key": "c15139077",
+  "joint": "w37337",
+  "kind": "r",
+  "name": "OZONE顶楼酒吧",
+  "native": "OZONE顶楼酒吧",
+  "r": 4.6,
+  "v": 32,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "环球贸易广场(ICC) 118/F, The Ritz-Carlton, Hong Kong, 1 Austin Rd W, Tsim Sha Tsui, 香港",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/hongkong38/15139077.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p10.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p10.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "mini burger",
+   "smoked salmon",
+   "荔枝味鸡尾酒",
+   "Chocolate Lava Cake",
+   "Roasted German Pork Knuckles with Dark Beer",
+   "炖牛脸肉"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c17025760",
+  "joint": "w1081494",
+  "kind": "r",
+  "name": "ÉPURE",
+  "native": "",
+  "r": 4.8,
+  "v": 13,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "Shop 403, Level 4, Ocean Centre, Harbour City, Canton Rd, Tsim Sha Tsui, Kowloon, 香港",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/hongkong38/17025760.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p11.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p11.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "龙虾沙拉",
+   "银鳕鱼",
+   "鹅肝",
+   "黑蒜烤生蚝",
+   "海鲜酥皮配龙虾汁",
+   "蘑菇汤"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c130489059",
+  "joint": "w1081148",
+  "kind": "r",
+  "name": "Rajasthan Rifles",
+  "native": "",
+  "r": 4,
+  "v": 6,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "Shop G01 G/F, The Peak Galleria, 118 Peak Rd, Central, Hong Kong Island, 香港",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/hongkong38/130489059.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p15.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p15.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "Samosa",
+   "Plain Naan",
+   "Club Sandwich",
+   "Garlic Nann",
+   "Beef Kebab",
+   "Fish Curry"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c47854140",
+  "joint": "d1722441",
+  "kind": "r",
+  "name": "New Punjab Club",
+  "native": "",
+  "r": 4.2,
+  "v": 15,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "香港中環雲咸街34號, World Wide Commercial Building",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/hongkong38/47854140.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p16.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p16.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "酸奶配印度咖喱角",
+   "烤鸡",
+   "咖喱鸡",
+   "烤鱼",
+   "KEEMA PAU",
+   "Butter Naan"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "key": "c17026408",
+  "joint": "w416514",
+  "kind": "r",
+  "name": "口利福",
+  "native": "口利福",
+  "r": 4,
+  "v": 7,
+  "cat": [
+   "Restaurant"
+  ],
+  "addr": "香港中環伊利近街3-5號蘇豪",
+  "url": "https://you.ctrip.com/yougourmet/restdetail/hongkong38/17026408.html",
+  "listpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p18.html",
+  "ratingpage": "https://you.ctrip.com/yougourmet/restaurantlist/hongkong38/p18.html",
+  "date": "2026-12-26",
+  "platform": "c",
+  "source": "Ctrip",
+  "foods": [
+   "虾多士",
+   "鸡肉蔬菜沙拉",
+   "烤牛肋排",
+   "烧味拼盘",
+   "Not small dishes 中的牛肉",
+   "早餐2.0"
+  ],
+  "lat": null,
+  "lon": null
+ }
+]

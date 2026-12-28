@@ -1,0 +1,165 @@
+1	1	S	w64	Victoria Peak	4.4	36407	4.51	75.921	22	Central & Western	t311573,c76012,w64	apart
+2	1	E	t2228870	Star Ferry	4.6	24594	4.58	75.761	22	Yau Tsim Mong	t2228870,c92178	-
+3	2	E	w65	Hong Kong Disneyland	4.7	94829	4.53	75.554	22	Islands	c10558849,w65,t543602	-
+4	2	S	w63	Tian Tan Buddha	4.6	19915	4.56	74.484	22	Islands	w63,t537975,c23865321	-
+5	3	E	w121633	Ocean Park Hong Kong	4.6	50107	4.41	67.588	22	Southern	c10558616,w121633,t317431	apart
+6	4	E	w19169	Ngong Ping 360	4.5	19007	4.49	67.514	22	Islands	w19169,c81947,t624841	apart
+7	1	A	c10524147	Central	4.7	5849	4.7	66.54	22	Central & Western	c10524147	-
+8	3	S	w60	Victoria Harbour	4.7	7353	4.6	66.318	22	Yau Tsim Mong	c85219,t593054,w60	-
+9	2	A	w37451	Avenue of Stars	4.4	17499	4.37	65.745	22	Yau Tsim Mong	w37451,c81942,t1642695	different
+10	4	S	w70	Tsz Shan Monastery	4.6	5751	4.64	65.724	22	Tai Po	w70,t7362151,c56809610	-
+11	3	A	w30904	Tai Kwun	4.4	14038	4.41	65.557	22	Central & Western	w30904,t14143982,c13608402	-
+12	5	E	c13467069	Hong Kong Tramways	4.5	10804	4.52	63.29	22	Central & Western	t1992541,c13467069	-
+13	5	S	w4270775	Hong Kong Palace Museum	4.7	7061	4.56	63.226	22	Yau Tsim Mong	c134064807,w4270775,t24026222	-
+14	6	S	w417277	Nan Lian Garden	4.6	4237	4.6	60.41	22	Wong Tai Sin	t1645928,w417277,c30635139	-
+15	6	E	w19173	Peak Tram	4.3	26155	4.32	59.308	22	Central & Western	w19173,c92177,t317417	different
+16	7	S	w74	Hong Kong Museum of History	4.3	9287	4.44	58.887	22	Yau Tsim Mong	w74,t311604,c76024	-
+17	1	F	w1255668	Kam Tung Kitchen	4.7	3446	4.7	57.174	22	Eastern	w1255668	-
+18	4	A	w437245	West Kowloon Cultural District	4.2	9053	4.3	55.381	22	Yau Tsim Mong	w437245,c51834558,t15815241	different
+19	8	S	w71	Dragon’s Back	4.6	2145	4.6	53.469	22	Southern	t307766,w804818	-
+20	9	S	w1706239	M+	4.3	6224	4.42	53.346	22	Yau Tsim Mong	w1706239,c135990065,t23742759	different
+21	1	R	w403619	K11 MUSEA	4.3	8697	4.34	53.028	22	Yau Tsim Mong	w403619,c79042624,t17639106	type
+22	5	A	w46214	Lamma Island	4.7	2460	4.49	51.883	22	Islands	c84620,t537989,w46214	apart
+23	10	S	w28065	Hong Kong Museum of Art	4.5	4886	4.43	51.738	22	Yau Tsim Mong	w28065,c76031,t311603	different
+24	11	S	w19180	Sik Sik Yuen Wong Tai Sin Temple	4.3	6745	4.37	51.668	22	Wong Tai Sin	w19180,c76019,t311609	different
+25	12	S	w28064	Hong Kong Heritage Museum	4.3	7927	4.32	50.352	22	Sha Tin	w28064,t315462,c83331	-
+26	13	S	w121634	Kowloon Walled City Park	4.4	5581	4.37	49.633	22	Kowloon City	w121634,t593175,c76034	apart
+27	6	A	w385470	Central–Mid-Levels Escalator and Walkway	4.1	10730	4.15	49.532	22	Central & Western	w385470,t593159,c81943	-
+28	7	E	w4401200	Happy Valley Racecourse	4.6	2278	4.55	49.075	22	Wan Chai	t320717,w4401200,c147312879	type
+29	14	S	w28068	Ten Thousand Buddhas Monastery	4.5	2699	4.45	47.029	22	Sha Tin	w28068,t593160	-
+30	7	A	c78475	Sai Kung Town	4.4	1283	4.48	45.477	22	Sai Kung	t2050638,c78475	-
+31	15	S	w30898	High Island Reservoir East Dam	4.6	1417	4.62	45.364	22	Sai Kung	w30898,t7022757	-
+32	8	A	w47266	Cheung Chau	4.3	1517	4.45	45.156	22	Islands	t1367748,w47266,c81948	-
+33	16	S	w19175	Man Mo Temple, Sheung Wan	4.3	7308	4.25	44.783	22	Central & Western	w19175,t315463,c76018	-
+34	2	F	w102512	Tim Ho Wan, Sham Shui Po	4.3	6499	4.35	44.409	22	Sham Shui Po	w102512,t3749262,c13588817	different
+35	9	A	c76016	Tai O	4.2	1753	4.4	44.162	22	Islands	t662499,c76016,w1081619	-
+36	3	F	w8441866	Kinsman	4.7	576	4.7	38.228	22	Central & Western	w8441866	-
+37	17	S	w38678	Lion Rock	4.6	531	4.57	38.167	22	Sha Tin	w38678,t590331	apart
+38	4	F	w397346	Quinary	4.6	1036	4.6	38.026	22	Central & Western	w397346	-
+39	5	F	w1256002	Islamic Centre Canteen	4.5	1579	4.44	36.589	22	Wan Chai	w1256002,t3330314	-
+40	6	F	d19117186	Bakehouse, Wan Chai	4.4	3300	4.4	36.123	22	Wan Chai	d19117186	-
+41	2	R	w449305	PMQ	4.2	5317	4.18	33.553	22	Central & Western	w449305,t6725566	-
+42	10	A	t593158	Mong Kok	4.1	3215	4.17	33.256	22	Yau Tsim Mong	t593158,c136007533	apart
+43	7	F	w171457	Lung King Heen	4.3	1068	4.44	33.061	22	Central & Western	t1062729,w171457,c10562962	-
+44	8	E	kl22655	Aberdeen 1773 boat and houseboat tour	4.5	424	4.48	28.704	22	Southern	kl22655,kk24165	-
+45	18	S	w415394	Mai Po Nature Reserve	4.4	648	4.43	27.329	22	Yuen Long	w415394,t487256	apart
+46	19	S	w1715974	Heritage of Mei Ho House	4.4	613	4.42	26.458	22	Sham Shui Po	w1715974,t12951484	-
+47	8	F	d1722441	New Punjab Club	4.5	568	4.4	24.75	22	Central & Western	d1722441,t12946653,c47854140	-
+48	9	F	d15868770	Pakeeza Food Restaurant	4.9	10300	4.9	82.759	21	Yau Tsim Mong	d15868770	unconfirmed
+49	10	F	w8602838	Avoca	4.9	1917	4.9	69.514	21	Yau Tsim Mong	w8602838,t27970670	-
+50	11	A	c10524148	Tsim Sha Tsui	4.7	7740	4.57	67.711	12	Yau Tsim Mong	c10524148,t506206	-
+51	20	S	w76	Po Lin Monastery	4.5	10533	4.48	62.661	21	Islands	w76,t447111,c76025	-
+52	21	S	w1706233	Chi Lin Nunnery	4.6	3394	4.63	60.199	21	Wong Tai Sin	t437839,w1706233	-
+53	12	A	w36854	Lan Kwai Fong	4.2	10528	4.35	59.316	21	Central & Western	w36854,c10758354,t320284	-
+54	11	F	w1255835	Pici, Wan Chai	4.7	3924	4.64	59.217	12	Wan Chai	w1255835,t12161151	-
+55	9	E	w869978	Hong Kong Observation Wheel	4.3	14659	4.35	55.705	12	Central & Western	w869978,c18446632,t7296243	different
+56	22	S	d1262280	Sha Tin Che Kung Temple	4.5	5800	4.45	54.541	21	Sha Tin	d1262280,t487231,c22847210	different
+57	23	S	w429317	Hong Kong Space Museum	4.2	7058	4.38	52.738	12	Yau Tsim Mong	w429317,c76033,t456275	different
+58	12	F	w1081148	Rajasthan Rifles	4.8	1459	4.69	52.577	12	Central & Western	w1081148,t17623759,c130489059	different
+59	10	E	d14655329	Shrimp Fishing, Lai Chi Kok	4.9	622	4.9	51.958	21	Sham Shui Po	d14655329	-
+60	13	F	d13435759	My Kitchen, Jordan	4.8	1100	4.8	51.741	21	Yau Tsim Mong	d13435759	-
+61	3	R	t3357351	Bobby’s Fashions	4.9	568	4.9	51.633	21	Yau Tsim Mong	t3357351	-
+62	14	F	w375232	One Dim Sum, Prince Edward	4.4	7485	4.42	50.816	12	Yau Tsim Mong	w375232,t2540306,c17021435	-
+63	24	S	w388194	Hong Kong Park	4.4	3163	4.49	50.616	12	Central & Western	t311565,w388194,c92179	-
+64	15	F	w1081659	The Optimist, Wan Chai	4.6	3644	4.52	50.32	21	Wan Chai	w1081659,t8702546	-
+65	16	F	d14654947	Wakaran	4.6	1000	4.71	50.123	21	Wan Chai	d14654947,t26778313	-
+66	17	F	w480611	Tin Lung Heen	4.7	1839	4.62	49.929	12	Yau Tsim Mong	t2399904,w480611,c11750096	-
+67	18	F	w15857275	O’rm	4.9	526	4.9	49.424	21	Central & Western	w15857275	-
+68	11	E	p11457460	Hello Hong Kong Island Small-Group Food Tour	5.0	301	5.0	47.821	12	Central & Western	p11457460	-
+69	4	R	t2296809	Harbour City	4.2	20000	4.18	47.564	12	Yau Tsim Mong	d4224464,t2296809	-
+70	12	E	v42990P5	Dark Side of Hong Kong, Kowloon housing walk	4.8	704	4.8	47.489	21	Yau Tsim Mong	v42990P5	-
+71	19	F	w1081188	Lai Ching Heen	4.7	1288	4.63	46.917	12	Yau Tsim Mong	t927163,w1081188,c11740938	-
+72	25	S	w394928	Former Kowloon–Canton Railway Clock Tower	4.4	5464	4.33	46.721	21	Yau Tsim Mong	w394928,t593234,c83321	different
+73	13	E	d1262209	Hong Kong Cultural Centre	4.3	9800	4.28	46.443	21	Yau Tsim Mong	d1262209,c10558981,t592379	-
+74	26	S	w549952	Hong Kong Science Museum	4.4	3626	4.39	46.314	12	Yau Tsim Mong	w549952,t311605,c76032	-
+75	14	E	p13203915	Secret Food Tours in Tin Hau	4.9	387	4.9	46.0	21	Wan Chai	p13203915	-
+76	27	S	w36838	Victoria Peak Garden	4.5	2796	4.5	45.235	21	Central & Western	w36838,t10383402	-
+77	20	F	w386157	Man Wah	4.7	1238	4.59	43.882	21	Central & Western	t1792423,w386157	apart
+78	13	A	w19178	Mong Kok Flower Market	4.1	12692	4.1	43.519	21	Yau Tsim Mong	w19178	-
+79	21	F	w4940063	Cheung Hing Kee, Central	4.7	929	4.7	43.398	12	Central & Western	w4940063	-
+80	28	S	w37329	Victoria Park	4.2	6610	4.24	43.217	21	Wan Chai	w37329,c76030,t593052	different
+81	29	S	w1404653	Kowloon Park	4.2	2141	4.43	43.21	12	Yau Tsim Mong	t1944740,w1404653,c76768	-
+82	22	F	w382502	Amber	4.6	1192	4.57	42.665	21	Central & Western	t939504,w382502,c487246	-
+83	30	S	w4013667	Red Incense Burner Summit	4.6	1179	4.6	42.545	21	Eastern	w4013667	-
+84	14	A	w1715887	The Mills	4.2	6574	4.21	42.536	21	Tsuen Wan	w1715887,t15687373,c143351831	-
+85	23	F	w37337	Ozone	4.4	4568	4.37	42.528	21	Yau Tsim Mong	t2198231,w37337,c15139077	-
+86	24	F	w7677248	+Bread Bakery, Mong Kok	4.8	492	4.8	42.515	21	Yau Tsim Mong	w7677248	-
+87	31	S	w427892	Shek O Beach	4.3	3960	4.3	41.83	12	Southern	w427892,t311568	-
+88	15	A	w443588	Kwun Tong Promenade	4.2	6211	4.21	41.817	21	Kwun Tong	w443588,t10148796	-
+89	32	S	w121622	Kadoorie Farm and Botanic Garden	4.3	3084	4.34	41.765	21	Tai Po	w121622,t593179	-
+90	15	E	w6971387	Maggie Choo’s Hong Kong	4.7	847	4.67	41.491	21	Central & Western	w6971387,t25454334	-
+91	16	A	w2437598	Central Market	4.1	9681	4.11	41.317	12	Central & Western	w2437598,c133967682,t537996	-
+92	25	F	w6165272	Hashtag B, Causeway Bay	4.6	1411	4.6	41.15	21	Wan Chai	w6165272	-
+93	26	F	w171456	Chilli Fagara	4.6	2895	4.49	40.961	12	Central & Western	w171456,t1048140	-
+94	27	F	w446195	Dragonfly	4.6	1374	4.6	40.881	21	Central & Western	w446195,t15114029	-
+95	33	S	c81946	Hong Kong Wetland Park	4.2	5690	4.22	40.491	21	Yuen Long	w21880,c81946,t548055	-
+96	28	F	w1081521	Teppanyaki Mihara Goten	4.7	295	4.78	39.987	21	Wan Chai	w1081521,t23243897	-
+97	16	E	v9910P14	Hello Hong Kong, Kowloon street food walk	4.9	249	4.9	39.89	21	Sham Shui Po	v9910P14	-
+98	17	E	t1741383	Dialogue in the Dark Hong Kong	4.7	590	4.7	39.666	21	Sham Shui Po	t1741383	-
+99	29	F	w451359	Ho Lan Jeng	4.6	1143	4.6	39.019	21	Central & Western	w451359	-
+100	30	F	d20434643	Big Boil’s Club, Yuen Long	4.5	698	4.6	38.931	21	Yuen Long	d20434643,t14987005	-
+101	17	A	d5929261	Ma On Shan Promenade	4.4	1700	4.4	38.928	21	Sha Tin	d5929261,t2154977	apart
+102	31	F	t25222671	The Steak House, Regent Hong Kong	4.9	358	4.71	38.48	12	Yau Tsim Mong	t25222671,w6043727	-
+103	34	S	w999382	Plover Cove Reservoir Dam	4.5	1338	4.5	38.046	21	Tai Po	w999382	-
+104	35	S	w121635	St John’s Cathedral	4.5	1401	4.4	37.975	21	Central & Western	w121635,t543472,c87842	-
+105	32	F	w171460	Little Bao, Central	4.5	1190	4.5	37.838	21	Central & Western	w171460,t6420711	-
+106	33	F	w1081127	Caprice	4.5	987	4.53	37.741	21	Central & Western	t912108,w1081127,c10562965	-
+107	36	S	w121624	Repulse Bay Beach	4.3	5822	4.24	37.237	12	Southern	w419592,t593142,c136007522	-
+108	34	F	d14654750	Chart Coffee, Central Market	4.7	521	4.7	37.111	12	Central & Western	d14654750	-
+109	35	F	w445415	The Old Man	4.6	932	4.6	36.957	21	Central & Western	w445415	-
+110	37	S	w455172	Clear Water Bay Country Park	4.4	1922	4.41	36.475	21	Sai Kung	w455172,c144080884	-
+111	5	R	t2482891	Sam’s Tailor	4.5	1032	4.5	36.302	21	Yau Tsim Mong	t2482891	-
+112	6	R	w121642	1881 Heritage	4.2	6869	4.18	36.296	21	Yau Tsim Mong	w121642,t1776172	type
+113	36	F	d2220676	Mr Wong’s Restaurant	4.6	922	4.51	36.077	21	Yau Tsim Mong	d2220676,t7226818	-
+114	38	S	w861369	Tai Mo Shan Country Park	4.3	3433	4.31	35.916	21	Tsuen Wan	w861369,t2004047	apart
+115	39	S	w30915	Hong Kong Maritime Museum	4.3	1854	4.32	35.885	21	Central & Western	w30915,t604894,c13631929	-
+116	40	S	w121631	Tsing Ma Bridge	4.4	1563	4.35	35.845	21	Kwai Tsing	w121631,t487176	-
+117	18	E	w4950061	Water World Ocean Park	4.6	2345	4.41	35.67	12	Southern	c130257860,w4950061	-
+118	37	F	w37464	Mott 32, Central	4.4	2579	4.35	35.502	21	Central & Western	w37464,t6579151,c19610115	-
+119	41	S	w30908	Hong Kong Museum of the War of Resistance and Coastal Defence	4.3	2037	4.3	35.398	21	Eastern	w30908,t315464	-
+120	38	F	w1081425	Halfway Coffee, Sheung Wan	4.5	1546	4.5	35.391	21	Central & Western	w1081425	-
+121	42	S	d1723514	Sunset Peak	4.6	544	4.6	35.045	21	Islands	d1723514	-
+122	39	F	d20440241	House of Culture	4.7	429	4.7	34.905	21	Central & Western	d20440241	-
+123	18	A	t2050639	Stanley	4.2	3049	4.2	34.31	12	Southern	t2050639	-
+124	19	E	w1081390	The Wanch	4.5	802	4.47	34.231	21	Wan Chai	w1081390,t1823666	type
+125	20	E	c83753	Aqua Luna	4.4	699	4.49	34.078	21	Yau Tsim Mong	t2039777,c83753	apart
+126	40	F	t23164340	The Aubrey	4.8	408	4.61	34.043	12	Central & Western	t23164340,w1081213	-
+127	43	S	w5145506	Reservoir Islands Viewpoint	4.5	861	4.5	33.926	21	Tuen Mun	w5145506	-
+128	41	F	w1081122	Woodlands, Tsim Sha Tsui	4.6	2606	4.4	33.761	12	Yau Tsim Mong	w1081122,t1216071	different
+129	42	F	w4788368	Shek Kee Wonton Noodles	4.5	1303	4.5	33.719	12	Yau Tsim Mong	w4788368	-
+130	44	S	w369041	Hong Kong Heritage Discovery Centre	4.3	1692	4.3	33.682	21	Yau Tsim Mong	w369041,t5116872	-
+131	45	S	d7801524	Ham Tin Beach	4.6	396	4.63	33.279	21	Sai Kung	d7801524,t23356470	apart
+132	43	F	w171466	Samsen, Wan Chai	4.4	1691	4.37	32.772	12	Wan Chai	w171466,t10786930	-
+133	46	S	d1723414	Jamia Mosque	4.6	431	4.6	32.771	21	Central & Western	d1723414	-
+134	44	F	w416514	Ho Lee Fook	4.4	1443	4.39	32.107	12	Central & Western	w416514,t6758068,c17026408	-
+135	45	F	d20435579	ChorLand Cookfood Stall, Tsuen Wan	4.5	1100	4.5	32.077	21	Tsuen Wan	d20435579	-
+136	47	S	w36573	Lantau Peak	4.7	253	4.7	32.042	21	Islands	w36573	-
+137	46	F	w382495	8½ Otto e Mezzo Bombana	4.5	648	4.5	31.935	21	Central & Western	w382495,t2423554,c10791833	-
+138	48	S	w482718	Lingnan Garden	4.3	2338	4.3	31.696	21	Sham Shui Po	w482718	-
+139	19	A	w36972	Tung Choi Street	4.6	442	4.38	31.646	21	Yau Tsim Mong	c10533275,w36972	-
+140	47	F	w7003486	Ăn Chơi	4.5	1046	4.5	31.591	12	Central & Western	w7003486	-
+141	21	E	t593132	Sha Tin Racecourse	4.4	434	4.51	30.824	21	Sha Tin	t593132,c82615	-
+142	48	F	w420719	Chachawan	4.5	930	4.42	30.184	12	Central & Western	w420719,t4558177	-
+143	49	S	w6592223	Wilson Trail	4.4	947	4.42	30.173	21	Eastern	w6592223,t2050167	apart
+144	49	F	d9050588	The Verandah, Repulse Bay	4.4	728	4.45	29.994	21	Southern	d9050588,c487077,t788800	-
+145	50	F	w4066504	Ziafat, Harilela Mansion	4.5	865	4.5	29.766	21	Yau Tsim Mong	w4066504	-
+146	51	F	w420720	Man Mo Dim Sum	4.4	1271	4.37	29.734	21	Central & Western	w420720,t5772314	-
+147	52	F	w1081825	Manakamana Nepali Restaurant	4.4	704	4.44	29.32	21	Yau Tsim Mong	w1081825,t1321684	-
+148	50	S	w1518906	Ng Tung Chai Waterfalls	4.5	508	4.5	29.125	21	Tai Po	w1518906	-
+149	7	R	w1081317	Craftissimo Sheung Wan	4.7	184	4.7	28.989	21	Central & Western	w1081317	-
+150	20	A	w4282136	Tap Mun (Grass Island)	4.4	267	4.4	28.642	21	Tai Po	w4282136,c13345840,t4039361	-
+151	53	F	w440208	The Chairman	4.4	778	4.41	28.248	21	Central & Western	w440208,t2461243,c487190	-
+152	51	S	d7802602	Fu Shan Viewing Point	4.4	838	4.4	28.125	21	Islands	d7802602	-
+153	52	S	d7802519	Yuen Long Park	4.2	3100	4.19	27.998	21	Yuen Long	d7802519,t8705326	-
+154	53	S	d20453527	East Coast Park breakwater	4.4	817	4.4	27.905	12	Eastern	d20453527	-
+155	21	A	w66641	Peng Chau	4.3	371	4.3	26.652	21	Islands	w66641,t2050166,c83344	-
+156	54	S	w1725900	Ma On Shan Country Park	4.2	2681	4.19	26.563	21	Sai Kung	w1725900,t593161	apart
+157	55	S	w1739812	Hoi Ha Wan Marine Park	4.4	642	4.4	25.836	21	Tai Po	w1739812,t593217	apart
+158	22	A	w1717877	Jockey Club Creative Arts Centre	4.1	2031	4.1	25.489	21	Sham Shui Po	w1717877	-
+159	56	S	d4224021	Jockey Club Museum of Climate Change	4.6	206	4.6	25.284	21	Sha Tin	d4224021	-
+160	57	S	w1836763	Lau Shui Heung Reservoir	4.2	2024	4.2	24.488	21	North	w1836763	-
+161	54	F	w1081494	Épure	4.3	622	4.38	23.941	12	Yau Tsim Mong	w1081494,t7234263,c17025760	-
+162	58	S	w1814194	Kam Shan Country Park	4.2	2266	4.17	23.859	21	Sha Tin	w1814194,t2050164	-
+163	59	S	d9050695	Lin Fa Temple, Tai Hang	4.4	713	4.33	22.858	21	Wan Chai	d9050695,t3749563	-
+164	23	A	c10524152	Fa Yuen Street	4.4	653	4.22	21.997	21	Yau Tsim Mong	c10524152,t1993238	-
+165	55	F	w1081914	Spring Moon	4.3	739	4.31	21.478	21	Yau Tsim Mong	w1081914,t812337,c11740836	hotel

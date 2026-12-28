@@ -1,0 +1,403 @@
+A	Marina Bay waterfront circuit	濱海灣|Marina Bay Waterfront Promenade|Marina Bay Sands Boardwalk
+A	Esplanade Park and Jubilee Walk	Queen Elizabeth Walk|Jubilee Bridge
+A	Civic District	Padang|Empress Place|Fullerton Heritage
+A	Boat Quay	駁船碼頭|Singapore River
+A	Clarke Quay	克拉碼頭
+A	Robertson Quay	羅拔申碼頭
+A	Chinatown shophouse streets	牛車水|Chinatown Street Market|Pagoda Street
+A	Chinatown markets and Smith Street	Chinatown Food Street|Smith Street
+A	Upper Cross Street traditional shops	Upper Cross Street
+A	Telok Ayer	直落亞逸|Telok Ayer Street|Amoy Street
+A	Ann Siang Hill and Club Street	安祥山|Club Street
+A	Kreta Ayer and Keong Saik	Keong Saik Road|恭錫路
+A	Duxton Hill and Tanjong Pagar Road	達士敦|Duxton Road
+A	Tiong Bahru estate	中峇魯|Tiong Bahru Heritage Trail
+A	Tiong Bahru wet market	中峇魯巴刹|Tiong Bahru Market
+A	Kampong Gelam	甘榜格南|Kampong Glam|Arab Street|Bussorah Street
+A	Haji Lane	哈芝巷|Haji Lane Murals
+A	Little India	小印度|Serangoon Road|Little India Heritage Trail
+A	Tekka Centre market	竹腳中心|Tekka Market
+A	Bugis Street	白沙浮|Bugis Street Market
+A	Waterloo Street historic worship places	四馬路|Bencoolen Street
+A	Chijmes	讚美廣場|CHIJMES
+A	Orchard Road	烏節路
+A	Emerald Hill	翡翠山|Emerald Hill Road
+A	Dempsey Hill	登布西山|Dempsey Road
+A	Holland Village	荷蘭村
+A	Joo Chiat and Katong	如切|加東|Joo Chiat Road|East Coast Road
+A	Koon Seng Road	坤成路|Peranakan Houses
+A	Geylang and its food lanes	芽籠|Geylang Road
+A	Geylang Serai Market	芽籠士乃|Geylang Serai Wet Market
+A	Changi Village	樟宜村
+A	Bedok 85	鳳山|Fengshan
+A	Lavender and Jalan Besar	惹蘭勿剎|Jalan Besar Heritage Trail
+A	Balestier Road	馬里士他|Balestier Heritage Trail
+A	Toa Payoh town centre	大巴窯|Toa Payoh Heritage Trail
+A	Queenstown heritage sites	女皇鎮|Queenstown Heritage Trail
+A	Rail Corridor	Bukit Timah Railway Station|Green Corridor
+A	Gillman Barracks	吉門營房
+A	Sentosa Boardwalk	聖淘沙跨海步行道
+A	Resorts World Sentosa	聖淘沙名勝世界
+A	Sentosa Sensoryscape	心之音|Sensoryscape
+A	Palawan and Siloso beaches	聖淘沙海灘|Beach Station
+A	Pulau Ubin village and island	烏敏島|Ubin Town
+A	Jurong Lake Gardens precinct	裕廊湖花園
+A	Punggol Settlement	榜鵝尾|Punggol Point
+A	Yishun and Chong Pang City	義順|忠邦城
+A	Sembawang Hot Spring Park	三巴旺溫泉
+A	Seletar Aerospace Park	實里達|The Oval Seletar
+A	Pasir Ris Park and fish farms	巴西立|Pasir Ris Town Park
+A	Kranji countryside	克蘭芝|Kranji Farmers
+A	Jewel Changi Airport	星耀樟宜|Jewel
+S	Gardens by the Bay	濱海灣花園
+S	Cloud Forest conservatory	雲霧林
+S	Flower Dome	花穹
+S	Supertree Grove	超級樹叢|OCBC Skyway|Supertree Observatory
+S	Floral Fantasy	奇幻花園
+S	Dragonfly and Kingfisher Lakes	Gardens by the Bay lakes
+S	Bay East Garden	濱海東花園
+S	Marina Barrage	濱海堤壩
+S	Marina Bay Sands SkyPark Observation Deck	金沙空中花園|Sky Park
+S	ArtScience Museum	藝術科學博物館|Future World
+S	Helix Bridge	螺旋橋
+S	Merlion Park	魚尾獅公園
+S	Esplanade Theatres on the Bay	濱海藝術中心
+S	Raffles Hotel public arcades	萊佛士酒店
+S	Singapore City Gallery	新加坡城市展覽館|URA Gallery
+S	CapitaSpring Sky Garden	CapitaSpring|Green Oasis
+S	Pinnacle at Duxton Skybridge	達士敦摩天組屋|Pinnacle@Duxton
+S	National Gallery Singapore	新加坡國家美術館
+S	Asian Civilisations Museum	亞洲文明博物館
+S	Peranakan Museum	土生文化館
+S	National Museum of Singapore	新加坡國家博物館
+S	Singapore Art Museum Tanjong Pagar Distripark	新加坡美術館|SAM
+S	National Design Centre	國家設計中心
+S	Red Dot Design Museum	紅點設計博物館
+S	Children's Museum Singapore	兒童博物館|Singapore Philatelic Museum
+S	Mint Museum of Toys	玩具博物館
+S	Singapore Chinese Cultural Centre	新加坡華族文化中心
+S	NUS Baba House	峇峇屋|Baba House
+S	Chinatown Heritage Centre	原貌館
+S	Indian Heritage Centre	印度文化館
+S	Malay Heritage Centre	馬來傳統文化館
+S	Sun Yat Sen Nanyang Memorial Hall	晚晴園
+S	Buddha Tooth Relic Temple and Museum	佛牙寺龍華院
+S	Sri Mariamman Temple	馬里安曼興都廟
+S	Thian Hock Keng Temple	天福宮
+S	Yueh Hai Ching Temple	粵海清廟
+S	Nagore Dargah Indian Muslim Heritage Centre	Nagore Durgha
+S	Sri Veeramakaliamman Temple	維拉瑪卡里雅曼興都廟
+S	Sri Srinivasa Perumal Temple	斯里尼瓦沙柏魯馬興都廟
+S	Sri Krishnan Temple	斯里克里斯南廟
+S	Kwan Im Thong Hood Cho Temple	四馬路觀音堂
+S	Sultan Mosque	蘇丹回教堂|Masjid Sultan
+S	Abdul Gafoor Mosque	阿都卡夫回教堂
+S	Masjid Jamae	詹美回教堂
+S	St Andrew's Cathedral	聖安德烈座堂
+S	Armenian Church	亞美尼亞教堂
+S	Kong Meng San Phor Kark See Monastery	光明山普覺禪寺
+S	Lian Shan Shuang Lin Monastery	蓮山雙林寺
+S	Former House of Tan Teng Niah	陳東齡故居
+S	Fort Canning Park	福康寧公園|Fort Canning Tree Tunnel
+S	Battlebox	福康寧戰鬥指揮中心
+S	Fort Siloso	西樂索炮台
+S	Fort Siloso Skywalk	西樂索天空步道
+S	Former Ford Factory	福特舊車廠
+S	Kranji War Memorial	克蘭芝陣亡戰士公墳
+S	Changi Chapel and Museum	樟宜禮拜堂博物館
+S	Reflections at Bukit Chandu	昭南時代|Bukit Chandu
+S	Old Hill Street Police Station	舊禧街警察局
+S	CHIJMES Hall	聖嬰修道院
+S	Haw Par Villa	虎豹別墅
+S	Hell's Museum	地獄博物館
+S	Singapore Botanic Gardens	新加坡植物園
+S	National Orchid Garden	國家胡姬花園
+S	Jacob Ballas Children's Garden	雅格巴拉斯兒童花園
+S	Southern Ridges	南部山脊
+S	Henderson Waves	亨德森波浪橋
+S	Mount Faber Park	花柏山公園|Faber Point
+S	Telok Blangah Hill Park	直落布蘭雅山公園
+S	Labrador Nature Reserve	拉柏多自然保護區
+S	Kent Ridge Park	肯特崗公園
+S	Bukit Timah Nature Reserve	武吉知馬自然保護區
+S	Bukit Batok Nature Park	武吉巴督自然公園
+S	Little Guilin	小桂林|Bukit Batok Town Park
+S	MacRitchie Reservoir Park	麥里芝蓄水池
+S	TreeTop Walk	HSBC TreeTop Walk|MacRitchie Treetop Walk
+S	Windsor Nature Park	溫莎自然公園
+S	Rifle Range Nature Park	步槍靶場自然公園
+S	Dairy Farm Nature Park	奶牛場自然公園
+S	Sungei Buloh Wetland Reserve	雙溪布洛濕地保護區
+S	Chinese Garden	裕華園
+S	Japanese Garden	星和園
+S	Jurong Lake Gardens	裕廊湖花園|Lakeside Garden
+S	Bishan-Ang Mo Kio Park	碧山宏茂橋公園
+S	East Coast Park	東海岸公園
+S	Coney Island Park	實龍崗島|Coney Island
+S	Punggol Waterway Park	榜鵝水道公園
+S	Pasir Ris Park	巴西立公園
+S	Changi Boardwalk	樟宜木板路
+S	Changi Beach Park	樟宜海灘公園
+S	Chek Jawa Wetlands	仄爪哇
+S	St John's Island	聖約翰島
+S	Lazarus Island	拉扎魯斯島
+S	Kusu Island	龜嶼
+S	Singapore Zoo	新加坡動物園
+S	Night Safari	夜間野生動物園
+S	River Wonders	河川生態園|River Safari
+S	Bird Paradise	飛禽天堂
+S	Jurong Bird Park	裕廊飛禽公園
+S	Singapore Oceanarium	新加坡海洋生態館|S.E.A. Aquarium
+S	Lee Kong Chian Natural History Museum	李光前自然歷史博物館
+S	Science Centre Singapore	新加坡科學館
+S	Singapore Discovery Centre	新加坡知新館
+S	Air Force Museum	空軍博物館
+S	Rain Vortex	雨漩渦|HSBC Rain Vortex
+S	Shiseido Forest Valley	資生堂森林谷
+S	Butterfly Garden Changi	樟宜機場蝴蝶園
+S	Changi Jurassic Mile	侏羅紀步道
+S	Palawan Beach and suspension bridge	巴拉灣海灘|Southernmost Point
+S	Tanjong Beach	丹戎海灘
+S	Siloso Beach	西樂索海灘
+F	Maxwell Food Centre	麥士威熟食中心
+F	Chinatown Complex Food Centre	牛車水大廈熟食中心
+F	Hong Lim Market and Food Centre	芳林巴刹
+F	Amoy Street Food Centre	廈門街熟食中心
+F	Lau Pa Sat	老巴刹|Telok Ayer Market
+F	Satay Street	沙爹街|Boon Tat Street
+F	Tiong Bahru Market food centre	中峇魯熟食中心
+F	Tekka Centre hawker stalls	竹腳中心
+F	Golden Mile Food Centre	黃金坊熟食中心
+F	Old Airport Road Food Centre	舊機場路熟食中心
+F	Chomp Chomp Food Centre	忠忠熟食中心
+F	Newton Food Centre	紐頓熟食中心
+F	East Coast Lagoon Food Village	東海岸人工湖美食村
+F	Changi Village Hawker Centre	樟宜村熟食中心
+F	Bedok 85 Fengshan Food Centre	鳳山熟食中心
+F	ABC Brickworks Market and Food Centre	ABC磚廠巴刹
+F	Adam Road Food Centre	亞當路熟食中心
+F	Alexandra Village Food Centre	亞歷山大村
+F	Ghim Moh Road Market and Food Centre	錦茂巴刹
+F	Kovan 209 Market and Food Centre	高文
+F	Haig Road Market and Food Centre	海格路
+F	Zion Riverside Food Centre	錫安路河畔
+F	People's Park Food Centre	珍珠巴刹
+F	Satay by the Bay	濱海灣花園沙爹
+F	Makansutra Gluttons Bay	餮灣
+F	Tian Tian Hainanese Chicken Rice	天天海南雞飯
+F	Ah Tai Hainanese Chicken Rice	阿仔海南雞飯
+F	Hainanese Chicken Rice Chin Chin Eating House	津津餐室
+F	Boon Tong Kee Balestier	文東記
+F	Wee Nam Kee	威南記
+F	Chatterbox	Chatterbox Chicken Rice
+F	Liao Fan Hawker Chan Smith Street	了凡香港油雞飯麵
+F	Hawker Chan Chinatown Complex	香港油雞飯麵
+F	Hill Street Tai Hwa Pork Noodle	大華豬肉粿條麵
+F	Tai Wah Pork Noodle Hong Lim	大華肉脞麵
+F	Outram Park Fried Kway Teow Mee	歐南園炒粿條麵
+F	Hill Street Fried Kway Teow	禧街炒粿條
+F	No. 18 Zion Road Fried Kway Teow	錫安路炒粿條
+F	Lao Fu Zi Fried Kway Teow	老夫子炒粿條
+F	328 Katong Laksa	328加東叻沙
+F	Janggut Laksa	結霜橋|The Original Katong Laksa
+F	Sungei Road Laksa	結霜橋叻沙
+F	Famous Sungei Road Trishaw Laksa	馳名結霜橋三輪車叻沙
+F	Chomp Chomp Ah Hock Fried Hokkien Mee	亞福福建麵
+F	Nam Sing Hokkien Fried Mee	南星福建炒蝦麵
+F	Geylang Lor 29 Fried Hokkien Mee	芽籠29巷福建麵
+F	Beach Road Prawn Noodle House	美芝路大蝦麵
+F	Blanco Court Prawn Mee	白蘭閣街大蝦麵
+F	Da Dong Prawn Noodles	大東蝦麵
+F	Whitley Road Big Prawn Noodle	惠利路大蝦麵
+F	Song Fa Bak Kut Teh New Bridge Road	松發肉骨茶
+F	Ya Hua Bak Kut Teh	亞華肉骨茶
+F	Founder Bak Kut Teh	發起人肉骨茶
+F	Outram Park Ya Hua Rou Gu Cha	歐南園亞華肉骨茶
+F	Kok Sen	國成球記餐室
+F	Keng Eng Kee Seafood	瓊榮記海鮮
+F	Jumbo Seafood Riverside Point	珍寶海鮮
+F	Jumbo Seafood East Coast	珍寶海鮮東海岸
+F	No Signboard Seafood Geylang	無招牌海鮮
+F	Long Beach Seafood	長堤海鮮
+F	Roland Restaurant	龍海鮮
+F	Mellben Seafood Ang Mo Kio	龍海鮮螃蟹王|Mellben
+F	New Ubin Seafood	新烏敏海鮮
+F	Alliance Seafood Newton	聯合海鮮
+F	Tekka Allauddin's Briyani	Allauddin
+F	Bismillah Biryani	Bismillah Biryani
+F	Zam Zam Restaurant	Singapore Zam Zam
+F	Victory Restaurant	Victory Murtabak
+F	Bismillah Muslim Food	Indian Muslim
+F	The Banana Leaf Apolo	Banana Leaf Apollo
+F	Muthu's Curry	Muthu's
+F	Komala Vilas	Komala Vilas
+F	Tekka Sri Tiffin	Sri Tiffin
+F	Allauddin's Biryani	Allauddin’s
+F	Mr and Mrs Mohgan's Super Crispy Roti Prata	Mr Mohgan
+F	SpringLeaf Prata Place	Springleaf Prata
+F	The Roti Prata House	Upper Thomson
+F	RK Eating House	RK Prata
+F	Al-Azhar Eating Restaurant	Al Azhar
+F	Selera Rasa Nasi Lemak	Adam Road No 2
+F	International Muslim Food Stall Nasi Lemak	International Nasi Lemak
+F	Ponggol Nasi Lemak	Punggol Nasi Lemak
+F	The Coconut Club	The Coconut Club
+F	Hjh Maimunah Restaurant	Jalan Pisang
+F	Hajjah Mariam Cafe	Hajjah Mariam
+F	Waroeng Nasi Pariaman	Nasi Padang
+F	Warong Nasi Pariaman	Pariaman
+F	Sinar Pagi Nasi Padang	Geylang Serai
+F	Beach Road Scissors Cut Curry Rice	美芝路剪刀剪咖喱飯
+F	Loo's Hainanese Curry Rice	老字號海南咖喱飯
+F	Jian Bo Shui Kueh	楗柏水粿
+F	Heng Heng Carrot Cake	興興菜頭粿
+F	Ah Chew Desserts	阿秋甜品
+F	Chendol Melaka	Cendol
+F	Old Amoy Chendol	老廈門
+F	Ya Kun Kaya Toast Far East Square	亞坤
+F	Toast Box	土司工坊
+F	Killiney Kopitiam original	基里尼
+F	Chin Mee Chin Confectionery	真美珍
+F	Tong Ah Eating House	東亞餐室
+F	YY Kafei Dian	喜園
+F	Heap Seng Leong	協勝隆
+F	Old Airport Road Lao Ban Soya Beancurd	老伴豆花
+F	Old Chang Kee original	老曾記
+F	Tip Top Curry Puff	頂好咖喱卜
+F	Goodwood Park durian pastries	良木園
+F	Bengawan Solo	孟加拉灣梭羅
+F	Kim Choo Kueh Chang	金珠肉粽
+F	Old Seng Choong	老成昌
+F	Lek Lim Nonya Cake	力林娘惹糕
+F	Birds of Paradise Katong	Birds of Paradise Gelato
+F	Tiong Bahru Bakery Eng Hoon	TBB
+F	Nylon Coffee Roasters	Nylon Coffee
+F	Chye Seng Huat Hardware	再成發五金
+F	Common Man Coffee Roasters	Common Man
+F	Apartment Coffee	Apartment
+F	Tea Chapter	茶淵
+F	Yixing Xuan Teahouse	宜興軒
+F	Candlenut	Candlenut
+F	Violet Oon National Kitchen	National Kitchen
+F	True Blue Cuisine	True Blue
+F	Guan Hoe Soon	源和春
+F	Blue Ginger	Blue Ginger
+F	Labyrinth	Restaurant Labyrinth
+F	Odette	Odette
+F	Zen	Zén
+F	Les Amis	Les Amis
+F	Burnt Ends	Burnt Ends
+F	Cloudstreet	Cloudstreet
+F	Thevar	Thevar
+F	Jaani Dosa	Jaani
+F	Komala's	Komala
+F	Long Bar Raffles	萊佛士長廊酒吧
+F	Atlas bar	ATLAS
+F	Jigger and Pony	Jigger & Pony
+F	Manhattan Bar	Manhattan
+F	Native cocktail bar	Native
+F	28 HongKong Street	28HKS
+F	Nutmeg and Clove	Nutmeg & Clove
+F	No Sleep Club	No Sleep Club
+F	CÉ LA VI SkyBar	Ce La Vi
+F	Level33	LeVeL33
+F	Smoke and Mirrors	Smoke & Mirrors
+F	Lantern Fullerton Bay	Lantern
+F	Bar Stories	Bar Stories
+F	Tanjong Beach Club	Tanjong Beach Club
+F	FOC Sentosa	FOC
+R	Mustafa Centre	慕達發中心
+R	Little India Arcade	小印度拱廊
+R	ION Orchard	愛雍烏節
+R	Ngee Ann City Takashimaya	義安城|高島屋
+R	Design Orchard	Design Orchard
+R	Orchard Central	烏節中央城
+R	Paragon	百利宮
+R	The Shoppes at Marina Bay Sands	濱海灣金沙購物商城
+R	VivoCity	怡豐城
+R	Suntec City	新達城
+R	Funan	福南
+R	Raffles City Shopping Centre	萊佛士城
+R	City Plaza	城市廣場
+R	Golden Mile Complex	黃金坊
+R	Far East Plaza	遠東商業中心
+R	Sim Lim Square	森林廣場
+R	Peninsula Shopping Centre	半島購物中心
+R	Books Kinokuniya Singapore main store	紀伊國屋
+R	BooksActually	Books Actually
+R	Woods in the Books	Woods in the Books
+R	Grassroots Book Room	草根書室
+R	The Littered Bookshop	The Littered Bookshop
+R	The Social Space	The Social Space
+R	Naiise	Naiise
+R	Cat Socrates	Cat Socrates
+R	Supermama	Supermama
+R	Wanton Seng and design shops	The Farm Store
+R	Bynd Artisan	Bynd Artisan
+R	Independent Market	Independent Market
+R	Singapore Trading Post	Singapore Trading Post
+R	Peranakan Rumah Bebe	Rumah Bebe
+R	Kim Choo cultural shop	Kim Choo
+R	Batik and Arab Street textiles	Arab Street Textiles
+R	Thow Kwang Pottery Jungle	陶光龍窯
+R	Flea at Tanglin Mall	Tanglin Flea
+R	TWG Tea shop	TWG
+R	Apple Marina Bay Sands	Apple MBS
+R	Pokémon Center Singapore Jewel	Pokemon Center
+R	The Intan	The Intan
+E	Singapore Flyer	新加坡摩天觀景輪
+E	Singapore River Cruise	新加坡河遊船|Bumboat
+E	DuckTours	DUCKtours|Original DUCKtours
+E	Big Bus Singapore	BIG BUS
+E	Garden Rhapsody	花園狂想曲|Supertree light show
+E	Spectra light and water show	幻彩生輝
+E	Wings of Time Fireworks Symphony	時光之翼
+E	Gardens by the Bay OCBC Skyway	華僑銀行空中步道
+E	Singapore Cable Car Mount Faber line	新加坡纜車
+E	Universal Studios Singapore	新加坡環球影城
+E	Skyline Luge Singapore	斜坡滑車|Skyride
+E	SkyHelix Sentosa	聖淘沙天際線
+E	Adventure Cove Waterpark	水上探險樂園
+E	Dolphin Island	海豚園
+E	iFly Singapore	室內跳傘
+E	Mega Adventure Park	奧樂奇探險樂園|MegaZip
+E	HeadRock VR	HeadRock
+E	Skypark Sentosa by AJ Hackett	AJ Hackett Bungy
+E	HydroDash	浮動水上樂園
+E	Palawan HyperDrive	HyperDrive
+E	Trick Eye Museum	特麗愛
+E	Madame Tussauds Singapore	新加坡杜莎夫人蠟像館
+E	Resorts World Casino	聖淘沙賭場
+E	Marina Bay Sands Casino	濱海灣金沙賭場
+E	Royal Albatross sunset sail	Royal Albatross
+E	Lazarus Island yacht charter	Lazarus yacht
+E	Wild Wild Wet	水上樂園
+E	Snow City	雪城
+E	Forest Adventure Bedok	森林探險
+E	Mandai Rainforest Wild Asia	亞洲雨林探險園
+E	Night Safari tram and walking trails	夜間野生動物園
+E	Breakfast in the Wild	Zoo breakfast
+E	Jewel Canopy Park	星空花園
+E	Changi Experience Studio	樟宜時空體驗館
+E	S.E.A. aquarium dive	Open Ocean Dive
+E	Esplanade performances	Theatres on the Bay
+E	Victoria Theatre and Concert Hall	維多利亞劇院及音樂會堂
+E	Singapore Symphony Orchestra	新加坡交響樂團
+E	Sands Theatre	金沙劇院
+E	Capitol Theatre	首都劇院
+E	The Projector cinema	The Projector
+E	Zouk Clarke Quay	Zouk
+E	Marquee Singapore	Marquee Nightclub
+E	The Fragment Room	The Fragment Room
+E	The Intan guided visit	Peranakan Experience
+E	Chinatown wet-market cooking school	Food Playground
+E	Let's Go Cook Singapore	Let's Go Cook
+E	Palate Sensations Cooking School	Palate Sensations
+E	Original Singapore Walks	The Original Singapore Walks
+E	Monster Day Tours walking tours	Monster Day
+E	Kayak mangroves Pulau Ubin	Adventures by Asian Detours
+E	Pulau Ubin bicycle tour	Pulau Ubin Cycling
+E	Thow Kwang Dragon Kiln workshop	陶光龍窯工作坊
+E	Sembawang hot spring foot soak	三巴旺溫泉
+E	Yunomori Onsen and Spa	Yunomori
+E	Spa Esprit	Spa Esprit

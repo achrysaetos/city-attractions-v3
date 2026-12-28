@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.kkday.com/zh-tw/category/jp-kyoto/cultural-experiences/list",
+  "title": "Top 248 京都 文化體驗 - 2026 更新 - KKday",
+  "sha256": "32a3342703becbe3941951f6ebd37837a42ac5a09bdb789e418986387a38563b",
+  "city": "ky",
+  "category": "directory",
+  "related": {
+    "https://www.kkday.com/zh-tw/destination/jp-kyoto": "京都",
+    "https://www.kkday.com/zh-tw/product/574785": "歲末倒數狂歡祭 京都和服浴衣租借體驗：Ookini和服・清水寺店 4.8 (364)・9K+ 個已訂購 立即確認 中文導覽 免費取消 京都文化體驗熱賣 No.1 NT$ 612 起 特別優惠",
+    "https://www.kkday.com/zh-tw/product/114983-kyoto-kimono-rental-at-okimonoya-japan": "京都Okimono屋清水寺店：和服・浴衣租借 ｜外拍攝影服務（可追加日系彩妝） 4.8 (980)・10K+ 個已訂購 立即確認 中文導覽 免費取消 京都文化體驗熱賣 No.2 NT$ 550 起 獨家販售",
+    "https://www.kkday.com/zh-tw/product/554216": "京都清水寺和服租借：和服・浴衣・振袖・化妝・外拍攝影服務（MOCOMOCO和服清水寺店） 4.6 (438)・3K+ 個已訂購 立即確認 中文導覽 免費取消 京都文化體驗熱賣 No.3 NT$ 224 起",
+    "https://www.kkday.com/zh-tw/product/574784": "歲末倒數狂歡祭 京都和服浴衣租借體驗｜｜Ookini八坂神社（祇園）店｜日系妝容、攝影、精緻髮型 5.0 (76)・2K+ 個已訂購 立即確認 中文導覽 免費取消 文化古蹟 連續 26 則好評 NT$ 612 起 特別優惠",
+    "https://www.kkday.com/zh-tw/product/139998": "日本京都宇治｜抹茶茶道製作體驗（含日式甜點・高級宇治抹茶） 4.7 (115)・2K+ 個已訂購 中文導覽 8天前可免費取消 連續 32 則好評 NT$ 336",
+    "https://www.kkday.com/zh-tw/product/156144-first-kimono-rental-kiyomizudera-kyoto": "京都和服浴衣租賃體驗：清水寺、祗園、伏見稻荷等景點附近（First清水寺總店） 5.0 (168)・1K+ 個已訂購 立即確認 中文導覽 免費取消 連續 168 則好評 NT$ 338 起 NT$ 363 7% OFF",
+    "https://www.kkday.com/zh-tw/product/156613-rei-kimono-yukata-rental-kiyomizudera-yasaka-shrine-kyoto": "京都和服浴衣租借體驗：清水寺、八坂神社等景點附近（麗・清水寺店） 4.9 (152)・1K+ 個已訂購 立即確認 中文導覽 免費取消 文化古蹟 連續 38 則好評 NT$ 237 起 NT$ 363 35% OFF",
+    "https://www.kkday.com/zh-tw/product/574768": "歲末倒數狂歡祭 日本京都｜ookini和服伏見稻荷店｜和服浴衣租借體驗｜專業攝影、髮型免費｜店員親切、飾品漂亮不加價、可跨店還件 4.7 (13)・400+ 個已訂購 立即確認 中文導覽 免費取消 NT$ 612 起 特別優惠",
+    "https://www.kkday.com/zh-tw/product/554310": "京都和服租借體驗：和服・浴衣・振袖・化妝・外拍攝影服務（MOCOMOCO和服嵐山店） 4.6 (139)・1K+ 個已訂購 立即確認 中文導覽 免費取消 NT$ 224 起 NT$ 449 50% OFF",
+    "https://www.kkday.com/zh-tw/product/574661": "歲末倒數狂歡祭 京都和服租借體驗：ookini和服・嵐山站店（精致髮型、日系化妝、拍照攝影） 5.0 (46)・800+ 個已訂購 立即確認 中文導覽 免費取消 NT$ 612 起 特別優惠",
+    "https://www.kkday.com/zh-tw/product/265316": "京都八坂神社・祇園｜人氣和服租借體驗｜和服・浴衣・振袖・化妝・外拍攝影服務｜MOCOMOCO和服八坂神社・祇園店 4.7 (38)・300+ 個已訂購 立即確認 中文導覽 免費取消 文化古蹟 連續 35 則好評 NT$ 224 起 NT$ 449 50% OFF",
+    "https://www.kkday.com/zh-tw/product/932874": "京都南座｜火影忍者 NARUTO 真人舞台劇門票｜光雕投影忍術秀 立即確認 NT$ 3,670 起",
+    "https://www.kkday.com/zh-tw/product/135027-kyoto-kimono-miyabi-kimono-rental-and-photo-shoot-service-from-kiyomizu-temple-branch-japan": "歲末倒數狂歡祭 日本京都清水寺｜傳統和服體驗／浴衣租借＆彩妝攝影服務｜和裝工房雅 京都清水寺店｜KKday獨家方案 4.5 (183)・2K+ 個已訂購 信賴商家 立即確認 中文導覽 免費取消 連續 37 則好評 NT$ 305 起",
+    "https://www.kkday.com/zh-tw/product/151287": "日本京都超人氣和服租借｜蕾絲／復古／情侶／訪問服／華麗振袖／女性和服／男性和服／兒童和服｜璃光kimono祇園店 4.7 (36)・600+ 個已訂購 免費取消 連續 22 則好評 NT$ 897 起",
+    "https://www.kkday.com/zh-tw/product/604295": "歲末倒數狂歡祭 京都｜祇園 & 八坂神社｜和服・浴衣 租借 ｜外拍攝影服務 (Okimono屋 祇園店) 立即確認 中文導覽 免費取消 文化古蹟 NT$ 916 起 NT$ 1,019 10% OFF",
+    "https://www.kkday.com/zh-tw/product/554311": "京都伏見稻荷｜人氣和服租借體驗｜和服・浴衣・振袖・化妝・外拍攝影服務｜MOCOMOCO和服伏見稻荷店 4.9 (122)・700+ 個已訂購 立即確認 免費取消 明日可用 NT$ 224 起 NT$ 449 50% OFF",
+    "https://www.kkday.com/zh-tw/product/580701": "歲末倒數狂歡祭 京都清水｜瑞光窯 電動陶藝拉胚體驗 立即確認 免費取消 明日可用 NT$ 591 起 NT$ 917 36% OFF",
+    "https://www.kkday.com/zh-tw/product/931044": "歲末倒數狂歡祭 京都：祇園壽司製作課程 – 握壽司大師（小班制） 立即確認 免費取消 明日可用 NT$ 1,514 NT$ 2,018 25% OFF",
+    "https://www.kkday.com/zh-tw/product/596430": "京都宇治｜惠心院宇治抹茶香香薰手作體驗 立即確認 免費取消 NT$ 1,570 起",
+    "https://www.kkday.com/zh-tw/product/615651": "歲末倒數狂歡祭 京都 Eclat 攝影工作室｜清水寺・祇園高質感旅拍寫真 ・大阪奈良旅拍 立即確認 中文導覽 免費取消 NT$ 4,072 起 NT$ 5,097 20% OFF",
+    "https://www.kkday.com/zh-tw/product/151436": "日本京都 ｜和服浴衣租借體驗｜和月wazuki 清水寺店｜化妝攝影｜髪型免費",
+    "https://www.kkday.com/zh-tw/category/jp-tokyo/cultural-experiences/list": "東京·文化體驗",
+    "https://www.kkday.com/zh-tw/category/kr-busan/cultural-experiences/list": "釜山·文化體驗",
+    "https://www.kkday.com/zh-tw/category/kr-seoul/cultural-experiences/list": "首爾·文化體驗",
+    "https://www.kkday.com/zh-tw/category/tw-taipei/cultural-experiences/list": "台北·文化體驗",
+    "https://www.kkday.com/zh-tw/category/tw-yilan/cultural-experiences/list": "宜蘭·文化體驗",
+    "https://www.kkday.com/zh-tw/category/tw-new-taipei-city/cultural-experiences/list": "新北市·文化體驗",
+    "https://www.kkday.com/zh-tw/category/th-bangkok/cultural-experiences/list": "曼谷·文化體驗",
+    "https://www.kkday.com/zh-tw/category/tw-nantou/cultural-experiences/list": "南投·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-okinawa-main-island/cultural-experiences/list": "沖繩本島·文化體驗",
+    "https://www.kkday.com/zh-tw/category/th-chiang-mai/cultural-experiences/list": "清邁·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-osaka/cultural-experiences/list": "大阪·文化體驗",
+    "https://www.kkday.com/zh-tw/category/tw-hsinchu/cultural-experiences/list": "新竹·文化體驗",
+    "https://www.kkday.com/zh-tw/category/tw-taichung/cultural-experiences/list": "台中·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-fukuoka-prefecture/cultural-experiences/list": "福岡·文化體驗",
+    "https://www.kkday.com/zh-tw/category/tw-hualien/cultural-experiences/list": "花蓮·文化體驗",
+    "https://www.kkday.com/zh-tw/category/vn-hanoi/cultural-experiences/list": "河內·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-yamanashi-prefecture/cultural-experiences/list": "山梨·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-chiba-prefecture/cultural-experiences/list": "千葉·文化體驗",
+    "https://www.kkday.com/zh-tw/category/tw-kaohsiung/cultural-experiences/list": "高雄·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-aichi-prefecture/cultural-experiences/list": "愛知縣·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-kagawa-prefecture/cultural-experiences/list": "香川縣·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-ishikawa-prefecture/cultural-experiences/list": "石川縣·文化體驗",
+    "https://www.kkday.com/zh-tw/category/tw-tainan/cultural-experiences/list": "台南·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-nara-prefecture/cultural-experiences/list": "奈良·文化體驗",
+    "https://www.kkday.com/zh-tw/category/kr-jeju/cultural-experiences/list": "濟州島·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-oita-prefecture/cultural-experiences/list": "大分縣·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-okinawa-islands/cultural-experiences/list": "沖繩離島·文化體驗",
+    "https://www.kkday.com/zh-tw/category/id-bali/cultural-experiences/list": "峇里島·文化體驗",
+    "https://www.kkday.com/zh-tw/category/vn-da-nang/cultural-experiences/list": "峴港·文化體驗",
+    "https://www.kkday.com/zh-tw/category/tw-taoyuan/cultural-experiences/list": "桃園·文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-japan/cultural-experiences/list": "文化體驗",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/transport/list": "京都·交通",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/experiences/list": "京都·行程＆體驗",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/sightseeing-tours/list": "京都·觀光行程",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/day-tours/list": "京都·半/一日遊",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/airport-transfers/list": "京都·機場交通",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/public-airport-transfers/list": "京都·機場鐵路與巴士",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/transport-cards-passes/list": "京都·交通卡＆通票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/attraction-tickets/list": "京都·景點門票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/charter-services/list": "京都·包車",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/private-charter-services/list": "京都·專車服務",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/attraction-passes/list": "京都·景點通票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/japan-jr-pass/list": "京都·日本 JR Pass",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/costume-rental/list": "京都·服裝租借",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/other-transportation-passes/list": "京都·其他交通通票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/wifi-sim-cards/list": "京都·WiFi & SIM 卡",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/esim/list": "京都·eSIM",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/railway/list": "京都·鐵路",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/other-railways/list": "京都·其他鐵路",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/travel-services/list": "京都·旅行服務",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/luggage-services/list": "京都·行李服務",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/museums-art-galleries/list": "京都·博物館 & 美術館",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/restaurants/list": "京都·美食",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/flights/list": "京都·機票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/flight-tickets/list": "京都·機票",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/observation-decks/list": "京都·觀景台",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/exhibition-events/list": "京都·展演活動",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/exhibitions/list": "京都·展覽",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/multi-day-tours/list": "京都·多日遊",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/workshops/list": "京都·工作坊",
+    "https://www.kkday.com/zh-tw/category/jp-kyoto/shopping-discount-vouchers/list": "京都·購物折扣券"
+  },
+  "card_data": [
+    {
+      "name": "京都和服浴衣租借體驗：Ookini和服・清水寺店",
+      "prod_oid": 574785,
+      "rating_count": 364,
+      "rating_star": 4.85,
+      "sale_status": 1
+    },
+    {
+      "name": "京都Okimono屋清水寺店：和服・浴衣租借 ｜外拍攝影服務（可追加日系彩妝）",
+      "prod_oid": 114983,
+      "rating_count": 980,
+      "rating_star": 4.75,
+      "sale_status": 1
+    },
+    {
+      "name": "京都清水寺和服租借：和服・浴衣・振袖・化妝・外拍攝影服務（MOCOMOCO和服清水寺店）",
+      "prod_oid": 554216,
+      "rating_count": 438,
+      "rating_star": 4.61,
+      "sale_status": 1
+    },
+    {
+      "name": "mipig小豬咖啡廳體驗預約｜東京・大阪・福岡・札幌",
+      "prod_oid": 526484,
+      "rating_count": 35,
+      "rating_star": 4.17,
+      "sale_status": 1
+    },
+    {
+      "name": "京都和服浴衣租借體驗｜｜Ookini八坂神社（祇園）店｜日系妝容、攝影、精緻髮型",
+      "prod_oid": 574784,
+      "rating_count": 76,
+      "rating_star": 4.95,
+      "sale_status": 1
+    },
+    {
+      "name": "日本京都宇治｜抹茶茶道製作體驗（含日式甜點・高級宇治抹茶）",
+      "prod_oid": 139998,
+      "rating_count": 115,
+      "rating_star": 4.69,
+      "sale_status": 1
+    },
+    {
+      "name": "京都和服浴衣租賃體驗：清水寺、祗園、伏見稻荷等景點附近（First清水寺總店）",
+      "prod_oid": 156144,
+      "rating_count": 168,
+      "rating_star": 4.99,
+      "sale_status": 1
+    },
+    {
+      "name": "京都和服浴衣租借體驗：清水寺、八坂神社等景點附近（麗・清水寺店）",
+      "prod_oid": 156613,
+      "rating_count": 152,
+      "rating_star": 4.89,
+      "sale_status": 1
+    },
+    {
+      "name": "日本京都｜ookini和服伏見稻荷店｜和服浴衣租借體驗｜專業攝影、髮型免費｜店員親切、飾品漂亮不加價、可跨店還件",
+      "prod_oid": 574768,
+      "rating_count": 13,
+      "rating_star": 4.69,
+      "sale_status": 1
+    },
+    {
+      "name": "京都和服租借體驗：和服・浴衣・振袖・化妝・外拍攝影服務（MOCOMOCO和服嵐山店）",
+      "prod_oid": 554310,
+      "rating_count": 139,
+      "rating_star": 4.6,
+      "sale_status": 1
+    },
+    {
+      "name": "京都和服租借體驗：ookini和服・嵐山站店（精致髮型、日系化妝、拍照攝影）",
+      "prod_oid": 574661,
+      "rating_count": 46,
+      "rating_star": 4.96,
+      "sale_status": 1
+    },
+    {
+      "name": "京都八坂神社・祇園｜人氣和服租借體驗｜和服・浴衣・振袖・化妝・外拍攝影服務｜MOCOMOCO和服八坂神社・祇園店",
+      "prod_oid": 265316,
+      "rating_count": 38,
+      "rating_star": 4.74,
+      "sale_status": 1
+    },
+    {
+      "name": "京都南座｜火影忍者 NARUTO 真人舞台劇門票｜光雕投影忍術秀",
+      "prod_oid": 932874,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "日本京都清水寺｜傳統和服體驗／浴衣租借＆彩妝攝影服務｜和裝工房雅 京都清水寺店｜KKday獨家方案",
+      "prod_oid": 135027,
+      "rating_count": 183,
+      "rating_star": 4.52,
+      "sale_status": 1
+    },
+    {
+      "name": "日本京都超人氣和服租借｜蕾絲／復古／情侶／訪問服／華麗振袖／女性和服／男性和服／兒童和服｜璃光kimono祇園店",
+      "prod_oid": 151287,
+      "rating_count": 36,
+      "rating_star": 4.72,
+      "sale_status": 1
+    },
+    {
+      "name": "京都｜祇園 & 八坂神社｜和服・浴衣 租借 ｜外拍攝影服務 (Okimono屋 祇園店)",
+      "prod_oid": 604295,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都伏見稻荷｜人氣和服租借體驗｜和服・浴衣・振袖・化妝・外拍攝影服務｜MOCOMOCO和服伏見稻荷店",
+      "prod_oid": 554311,
+      "rating_count": 122,
+      "rating_star": 4.91,
+      "sale_status": 1
+    },
+    {
+      "name": "京都清水｜瑞光窯 電動陶藝拉胚體驗",
+      "prod_oid": 580701,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都：祇園壽司製作課程 – 握壽司大師（小班制）",
+      "prod_oid": 931044,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都宇治｜惠心院宇治抹茶香香薰手作體驗",
+      "prod_oid": 596430,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "京都 Eclat 攝影工作室｜清水寺・祇園高質感旅拍寫真 ・大阪奈良旅拍",
+      "prod_oid": 615651,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    }
+  ],
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "京都和服浴衣租借體驗：Ookini和服・清水寺店",
+      "url": "https://www.kkday.com/zh-tw/product/574785",
+      "rating": {
+        "ratingValue": "4.85",
+        "reviewCount": "364",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都Okimono屋清水寺店：和服・浴衣租借 ｜外拍攝影服務（可追加日系彩妝）",
+      "url": "https://www.kkday.com/zh-tw/product/114983-kyoto-kimono-rental-at-okimonoya-japan",
+      "rating": {
+        "ratingValue": "4.75",
+        "reviewCount": "980",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都清水寺和服租借：和服・浴衣・振袖・化妝・外拍攝影服務（MOCOMOCO和服清水寺店）",
+      "url": "https://www.kkday.com/zh-tw/product/554216",
+      "rating": {
+        "ratingValue": "4.61",
+        "reviewCount": "438",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "mipig小豬咖啡廳體驗預約｜東京・大阪・福岡・札幌",
+      "url": "https://www.kkday.com/zh-tw/product/526484",
+      "rating": {
+        "ratingValue": "4.17",
+        "reviewCount": "35",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都和服浴衣租借體驗｜｜Ookini八坂神社（祇園）店｜日系妝容、攝影、精緻髮型",
+      "url": "https://www.kkday.com/zh-tw/product/574784",
+      "rating": {
+        "ratingValue": "4.95",
+        "reviewCount": "76",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "日本京都宇治｜抹茶茶道製作體驗（含日式甜點・高級宇治抹茶）",
+      "url": "https://www.kkday.com/zh-tw/product/139998",
+      "rating": {
+        "ratingValue": "4.69",
+        "reviewCount": "115",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都和服浴衣租賃體驗：清水寺、祗園、伏見稻荷等景點附近（First清水寺總店）",
+      "url": "https://www.kkday.com/zh-tw/product/156144-first-kimono-rental-kiyomizudera-kyoto",
+      "rating": {
+        "ratingValue": "4.99",
+        "reviewCount": "168",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都和服浴衣租借體驗：清水寺、八坂神社等景點附近（麗・清水寺店）",
+      "url": "https://www.kkday.com/zh-tw/product/156613-rei-kimono-yukata-rental-kiyomizudera-yasaka-shrine-kyoto",
+      "rating": {
+        "ratingValue": "4.89",
+        "reviewCount": "152",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "日本京都｜ookini和服伏見稻荷店｜和服浴衣租借體驗｜專業攝影、髮型免費｜店員親切、飾品漂亮不加價、可跨店還件",
+      "url": "https://www.kkday.com/zh-tw/product/574768",
+      "rating": {
+        "ratingValue": "4.69",
+        "reviewCount": "13",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都和服租借體驗：和服・浴衣・振袖・化妝・外拍攝影服務（MOCOMOCO和服嵐山店）",
+      "url": "https://www.kkday.com/zh-tw/product/554310",
+      "rating": {
+        "ratingValue": "4.6",
+        "reviewCount": "139",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都和服租借體驗：ookini和服・嵐山站店（精致髮型、日系化妝、拍照攝影）",
+      "url": "https://www.kkday.com/zh-tw/product/574661",
+      "rating": {
+        "ratingValue": "4.96",
+        "reviewCount": "46",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都八坂神社・祇園｜人氣和服租借體驗｜和服・浴衣・振袖・化妝・外拍攝影服務｜MOCOMOCO和服八坂神社・祇園店",
+      "url": "https://www.kkday.com/zh-tw/product/265316",
+      "rating": {
+        "ratingValue": "4.74",
+        "reviewCount": "38",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "日本京都清水寺｜傳統和服體驗／浴衣租借＆彩妝攝影服務｜和裝工房雅 京都清水寺店｜KKday獨家方案",
+      "url": "https://www.kkday.com/zh-tw/product/135027-kyoto-kimono-miyabi-kimono-rental-and-photo-shoot-service-from-kiyomizu-temple-branch-japan",
+      "rating": {
+        "ratingValue": "4.52",
+        "reviewCount": "183",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "日本京都超人氣和服租借｜蕾絲／復古／情侶／訪問服／華麗振袖／女性和服／男性和服／兒童和服｜璃光kimono祇園店",
+      "url": "https://www.kkday.com/zh-tw/product/151287",
+      "rating": {
+        "ratingValue": "4.72",
+        "reviewCount": "36",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "京都伏見稻荷｜人氣和服租借體驗｜和服・浴衣・振袖・化妝・外拍攝影服務｜MOCOMOCO和服伏見稻荷店",
+      "url": "https://www.kkday.com/zh-tw/product/554311",
+      "rating": {
+        "ratingValue": "4.91",
+        "reviewCount": "122",
+        "bestRating": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+1	1	S	w950	Taipei Zoo	4.6	78896	4.58	80.294	22	Wenshan	w950,t1656808,c80594	-
+2	1	A	w19892	Huashan 1914 Creative Park	4.5	75361	4.49	78.631	22	Zhongzheng	w19892,t2465898,c10520725	different
+3	2	S	w953	National Palace Museum	4.6	64376	4.54	77.925	22	Shilin	w953,c80595,t321216	-
+4	1	F	w4128159	Moon Moon Food, Qingdao East Road	4.8	25420	4.78	76.869	22	Zhongzheng	w4128159,t12238567	alias
+5	3	S	w948	Chiang Kai-shek Memorial Hall	4.5	83318	4.45	72.803	22	Zhongzheng	w948,t456231	-
+6	2	A	w19890	Songshan Cultural and Creative Park	4.4	53003	4.41	72.712	22	Xinyi	w19890,t4582979,c10523535	different
+7	4	S	w126705	Xingtian Temple	4.7	19912	4.61	70.07	22	Zhongshan	w126705,t1383208,c85911	different
+8	5	S	w954	Longshan Temple	4.5	50034	4.45	70.027	22	Wanhua	w954,t1372926,c80599	different
+9	6	S	w116931	Taipei 101 Observatory	4.5	40358	4.48	69.664	22	Xinyi	w116931,t6554047,c23865324	-
+10	3	A	w79089	Raohe Street Night Market	4.3	82417	4.32	69.476	22	Songshan	w79089,t561371,c10539673	-
+11	7	S	w19894	Taipei Fine Arts Museum	4.6	19483	4.57	67.427	22	Zhongshan	w19894,c80596,t456227	different
+12	8	S	w947	Yangmingshan National Park	4.5	26035	4.5	66.523	22	Beitou	w947,t487352,c80592	apart
+13	9	S	w126730	Nung Chan Monastery	4.7	12796	4.69	65.665	22	Beitou	w126730,t8550805,c102478253	-
+14	10	S	w538203	Qingtiangang Grassland	4.6	19851	4.62	65.417	22	Shilin	w538203,t6957001,c24652298	-
+15	11	S	w941	Guandu Temple	4.7	6799	4.67	62.552	22	Beitou	w941,t552559	-
+16	4	A	w79397	Ningxia Night Market	4.2	61704	4.19	62.447	22	Datong	w79397,t1768987	-
+17	5	A	w79405	Dihua Street	4.4	19240	4.4	61.273	22	Datong	w79405,t1383133,c10524143	different
+18	12	S	w126725	National Taiwan Museum	4.6	14254	4.52	61.056	22	Zhongzheng	w126725,t2284097,c10520764	different
+19	1	E	w126752	Kuo Yuan Ye Pastry Museum, Shilin	4.8	5539	4.76	60.415	22	Shilin	w126752,t6554402,c22846555	-
+20	13	S	w79224	Elephant Mountain	4.7	6277	4.64	60.29	22	Xinyi	w79224,t2019764,c10520699	-
+21	14	S	w942	Dalongdong Baoan Temple	4.7	4842	4.65	58.022	22	Datong	w942,t552579,c85927	-
+22	2	F	w1497373	Xing Fu Tang, Ximending	4.6	13522	4.6	57.609	22	Wanhua	w1497373	-
+23	15	S	w79411	Lin An Tai Historical House	4.6	6889	4.56	56.553	22	Zhongshan	w79411,t321213	-
+24	6	A	w443289	Ximending Pedestrian District	4.4	15714	4.35	56.353	22	Wanhua	w443289,t7811748,c146437358	different
+25	1	R	w79400	Guang Hua Digital Plaza	4.3	56140	4.27	56.233	22	Zhongzheng	w79400,t1175747	different
+26	2	E	w6498234	Taipei Dome	4.6	8787	4.6	54.776	22	Xinyi	w6498234,c136849170	-
+27	16	S	w949	Songshan Ciyou Temple	4.6	5135	4.57	53.818	22	Songshan	w949,t2428953,c13425818	-
+28	2	R	w454355	Eslite Spectrum Songyan	4.4	20121	4.38	51.939	22	Xinyi	w454355,t7202751	-
+29	17	S	w126713	Xiaoyoukeng	4.6	6506	4.58	51.823	22	Beitou	w126713,t4749955	apart
+30	3	F	w2321241	Din Tai Fung, Xinsheng	4.6	7264	4.6	51.298	22	Zhongzheng	w2321241	-
+31	7	A	w1018095	Nanmen Market	4.2	18516	4.19	50.071	22	Zhongzheng	w1018095,t1788724	-
+32	18	S	w19898	The Red House	4.3	19997	4.27	49.323	22	Wanhua	w19898,t1024907,c10524144	type different
+33	19	S	w19900	Taipei Xia Hai City God Temple	4.6	7651	4.5	48.682	22	Datong	w19900,t2428957,c10520712	different
+34	20	S	w19888	228 Peace Memorial Park	4.2	25268	4.2	47.973	22	Zhongzheng	w19888,t552540,c85890	different
+35	21	S	w4884910	National Railway Museum	4.6	3281	4.61	47.424	22	Xinyi	w4884910,c152859227	-
+36	22	S	d10807200	Taipei Music Center Cultural Cube	4.7	1400	4.7	45.01	22	Nangang	d10807200	-
+37	3	E	w1145153	Maokong Gondola	4.5	5107	4.46	44.962	22	Wenshan	w1145153,t662649,c10572530	apart
+38	4	F	d8443091	Taihodien, Xinyi Road	4.4	5300	4.44	42.029	22	Da’an	d8443091,c13587752	-
+39	5	F	w419968	Le Palais	4.5	3258	4.5	41.709	22	Datong	w419968,t4505038	hotel
+40	8	A	w32918	Treasure Hill Artist Village	4.3	7828	4.28	40.988	22	Zhongzheng	w32918,t2428715	-
+41	6	F	w471694	Yao Yue Teahouse	4.4	6213	4.39	40.067	22	Wenshan	w471694,t6151471	-
+42	7	F	w1464741	Shin Tung Nan Seafood, Tingzhou	4.3	12370	4.29	35.272	22	Zhongzheng	w1464741,c13587848	-
+43	9	A	c85951	Maokong	4.1	1099	4.36	33.628	22	Wenshan	t552576,c85951	different
+44	8	F	w462491	Niu Dian Beef Noodles	4.3	4064	4.35	33.196	22	Wanhua	w462491,c13587935,t3700274	different
+45	4	E	w116926	TaipeiEYE	4.5	1106	4.48	33.138	22	Zhongshan	w116926,t1596376,c24941075	-
+46	10	A	w1145204	Yongkang Street	4.2	1783	4.27	32.335	22	Da’an	w1145204,t1529717,c100304	-
+47	9	F	w419948	Indulge Experimental Bistro	4.5	2010	4.49	31.5	22	Da’an	w419948,t6133874	-
+48	3	R	d2723510	Wang Tea, Dadaocheng	4.6	427	4.6	30.479	22	Datong	d2723510	-
+49	23	S	w79346	Thermal Valley	4.6	1727	4.41	29.818	22	Beitou	w79346,t550252,c134448751	-
+50	24	S	w126732	National 228 Memorial Museum	4.5	1746	4.39	28.631	22	Zhongzheng	w126732,t4801244	-
+51	25	S	w79409	Presidential Office Building	4.4	4508	4.25	28.557	22	Zhongzheng	w79409,t552565	-
+52	10	F	d18132863	Taiwan Salt and Pepper Chicken, Dazhi	4.3	5600	4.3	27.934	22	Zhongshan	d18132863	-
+53	26	S	w951	Daan Forest Park	4.6	43787	4.58	76.345	12	Da’an	w951,t2557209,c10523108	-
+54	11	F	w6142712	Taiwanese Handmade Fruit Ice Cream	5.0	6780	5.0	72.198	21	Da’an	w6142712	perfect unconfirmed
+55	5	E	w952	Taipei Children’s Amusement Park	4.5	37807	4.51	68.955	12	Shilin	w952,c22846533,t7610213	-
+56	12	F	w1461747	Hanko 60	4.8	7975	4.79	65.416	21	Wanhua	w1461747,t10399870	type
+57	6	E	w79274	National Concert Hall	4.7	9337	4.67	64.456	21	Zhongzheng	w79274,t561369	apart
+58	27	S	w126749	Taipei Astronomical Museum	4.6	13752	4.57	63.744	12	Shilin	w126749,c13425886,t3354709	different
+59	7	E	w6839949	TourMeAway Old Town Walk	5.0	2250	5.0	62.753	21	Zhongzheng	w6839949	perfect unconfirmed
+60	28	S	w79339	Taipei Botanical Garden	4.6	12253	4.57	62.638	12	Zhongzheng	w79339,t321209,c10520758	different
+61	29	S	w19885	Chiang Kai-shek Shilin Residence	4.4	23778	4.45	62.443	21	Shilin	w19885,c85906,t6553882	apart different
+62	11	A	w419964	Nanjichang Night Market	4.3	35076	4.3	62.366	21	Zhongzheng	w419964,t2259139	-
+63	30	S	w126707	Dahu Park	4.5	19571	4.48	62.339	12	Neihu	w126707,t6952609	-
+64	12	A	w126734	Dadaocheng Wharf	4.5	13469	4.48	61.944	12	Datong	w126734,t6554105,c13423230	apart different
+65	13	A	w126727	Zhuzihu	4.3	25238	4.33	60.413	21	Beitou	w126727,c96065,t6955832	different
+66	8	E	w3996595	Witch House	4.8	3281	4.82	59.361	21	Da’an	w3996595,c47879517	type
+67	4	R	w126735	Syntrend	4.4	37464	4.39	59.096	12	Zhongzheng	w126735,t9712738	-
+68	13	F	w1461749	Geography Bar	4.8	3681	4.81	59.085	21	Wanhua	w1461749,t13141914	-
+69	31	S	w32913	National Taiwan Museum, Natural History Branch	4.6	7695	4.58	58.487	21	Zhongzheng	w32913,t6553105	-
+70	14	F	w3605408	Yi Pin Huadiao Chicken, Civic Boulevard	4.7	6618	4.7	57.32	21	Songshan	w3605408	-
+71	14	A	w837242	Jianguo Holiday Flower Market	4.4	20675	4.4	57.041	21	Da’an	w837242	-
+72	15	A	w79375	Linjiang Street Night Market	4.2	29097	4.22	56.401	12	Da’an	w79375,t2077265,c98017	different
+73	9	E	d13386276	Ximen Wuchang Marble Arcade	4.9	1300	4.9	55.56	21	Wanhua	d13386276	unconfirmed
+74	15	F	d13386185	Kasasagi Coffee Roasters	4.9	1300	4.9	55.344	21	Xinyi	d13386185	unconfirmed
+75	32	S	w944	National Taiwan University	4.6	7397	4.53	55.286	21	Da’an	w944,t1383174	apart
+76	33	S	d18132933	Period Museum	5.0	660	5.0	54.991	21	Datong	d18132933	perfect
+77	5	R	w3543000	Lai Hao, Yongkang	4.8	2413	4.78	54.918	12	Da’an	w3543000,t10103907	-
+78	10	E	w79273	National Theater	4.7	7637	4.63	54.714	21	Zhongzheng	w79273,t552578	different
+79	6	R	d4312155	Taipei Design Materials Center	4.8	2100	4.8	54.583	21	Neihu	d4312155	-
+80	16	F	w9979796	Douhua Sen	4.9	1135	4.9	54.04	21	Xinyi	w9979796	unconfirmed
+81	17	F	w4936732	Bandao Beef Noodle	4.6	8618	4.6	53.011	12	Xinyi	w4936732	-
+82	34	S	w4907332	Railway Department Park	4.6	6508	4.6	52.909	21	Datong	w4907332,c146320929,t16695626	-
+83	11	E	w813530	Miramar Ferris Wheel	4.3	22868	4.34	52.271	12	Zhongshan	w813530,c30637274	-
+84	18	F	w478512	Maokong Tea House, Gondola Branch	4.8	3008	4.73	51.872	21	Wenshan	w478512,t10737010	-
+85	35	S	w79238	Beitou Public Library	4.6	3565	4.58	51.09	21	Beitou	w79238,c10523111,t3538169	-
+86	12	E	w1577630	Taipei Music Center	4.5	9579	4.53	51.069	21	Nangang	w1577630,c98540666,t23498664	-
+87	19	F	d7153336	Lao Peng You, Anhe Road	4.7	3400	4.7	50.837	12	Da’an	d7153336	-
+88	36	S	w126745	Battleship Rock	4.6	5089	4.6	50.739	21	Beitou	w126745	-
+89	37	S	w126771	Jinmianshan Trail	4.6	5743	4.58	50.732	21	Neihu	w126771,t6978013	apart
+90	38	S	w79342	Beitou Park	4.4	17254	4.39	50.348	12	Beitou	w79342,t10798131,c142857908	-
+91	20	F	w83242	SunnyHills, Minsheng Park	4.5	8362	4.48	49.212	21	Songshan	w83242,t4600419	-
+92	39	S	d13386320	Taipei Rose Garden	4.5	7800	4.5	48.898	21	Zhongshan	d13386320	-
+93	40	S	w126737	Zhishan Garden	4.5	4970	4.49	48.872	21	Shilin	w126737,c94700,t2229979	apart different
+94	16	A	w528030	Shilin Night Market	4.1	21456	4.13	48.492	21	Shilin	w528030,t1367969,c10524212	different
+95	41	S	w32916	Miniatures Museum of Taiwan	4.4	6682	4.43	48.378	21	Zhongshan	w32916,c10520704,t2167352	-
+96	17	A	w470214	Yongle Fabric Market	4.3	15376	4.28	47.891	21	Datong	w470214,t3800523,c102769	different
+97	13	E	v194587P2	Taipei Bike Works morning ride	4.9	459	4.85	47.599	21	Datong	v194587P2,gy331206	scope
+98	42	S	w79349	Taipei Grand Mosque	4.7	2514	4.65	47.015	21	Da’an	w79349,t8127156	-
+99	18	A	w82640	Bopiliao Historical Block	4.2	13965	4.19	46.853	21	Wanhua	w82640,t2413762,c10520717	different
+100	43	S	w126758	Dajia Riverside Park	4.4	11046	4.41	46.745	12	Zhongshan	w126758,t6964082,c22846580	-
+101	44	S	w19893	Museum of Contemporary Art Taipei	4.4	7580	4.38	46.451	12	Datong	w19893,t547332,c13452220	different
+102	14	E	kk12030	HUBOX lamp workshop	4.92	459	4.92	46.375	21	Xinyi	kk12030	-
+103	45	S	d2723833	LOHAS Park	4.4	10000	4.4	45.347	21	Neihu	d2723833	-
+104	46	S	w84400	National Taiwan Science Education Center	4.3	9825	4.32	45.279	12	Shilin	w84400,c13425894,t5892935	different
+105	47	S	w126714	Evergreen Maritime Museum	4.6	3793	4.55	45.119	21	Zhongzheng	w126714,t2071593,c22846595	different
+106	15	E	t11879872	VIVELAND Taipei	4.7	1900	4.68	45.062	21	Zhongzheng	d8619570,t11879872	-
+107	19	A	w5095209	Shidong Market	4.3	10305	4.31	45.022	12	Shilin	w5095209,t12639620,c32041924	-
+108	48	S	w1786710	MoNTUE	4.6	2632	4.6	44.636	21	Da’an	w1786710	-
+109	49	S	w946	Zhinan Temple	4.5	2441	4.53	44.563	21	Wenshan	w946,t2051614,c10354603	-
+110	16	E	p13285644	Withlocals, The 10 Tastings of Taipei	4.9	423	4.9	44.344	21	Da’an	p13285644	-
+111	21	F	w467493	A Cheng Goose, Jilin Road Takeaway	4.4	8067	4.41	44.263	21	Zhongshan	w467493,t6134377	-
+112	50	S	w126706	Taipei Guest House	4.6	1760	4.56	43.625	21	Zhongzheng	w126706,t7655988	-
+113	22	F	w3632287	Qin Wei Guan	4.6	4120	4.57	43.465	21	Da’an	w3632287,t6142429	-
+114	51	S	w126704	National Revolutionary Martyrs’ Shrine	4.4	5826	4.37	43.009	21	Zhongshan	w126704,t1237192,c10354600	-
+115	52	S	w126757	Tianmu Historic Trail	4.5	4417	4.49	43.006	21	Shilin	w126757,t6978125	-
+116	53	S	w126720	Beitou Museum	4.5	4202	4.49	42.645	21	Beitou	w126720,t3237433,c22846567	-
+117	23	F	d13362734	Qingcheng Hainanese Chicken Rice	4.4	8100	4.39	42.644	12	Songshan	d13362734,t5566284	-
+118	54	S	w467138	Bishan Temple	4.6	2407	4.58	42.548	21	Neihu	w467138,t6553512	-
+119	55	S	d2723809	Shezi Daotou Park	4.5	3900	4.5	42.519	21	Shilin	d2723809,t10784646	-
+120	56	S	w126795	Songshan Cihui Temple	4.5	3805	4.51	42.417	21	Xinyi	w126795,t8354701	-
+121	57	S	w461643	Qixing Mountain	4.7	831	4.73	42.376	21	Beitou	w461643,t6955907,c13425750	-
+122	20	A	w4878032	Rongjin Gorgeous Time	4.4	3817	4.43	42.065	21	Da’an	w4878032,c140821214	-
+123	58	S	w19884	Taipei Confucius Temple	4.6	2511	4.48	41.995	21	Datong	w19884,t1148252,c85919	-
+124	59	S	w126773	Fuyang Eco Park	4.5	3951	4.49	41.966	21	Da’an	w126773,t6955757	apart
+125	60	S	w126760	AMA Museum	4.7	960	4.7	41.845	21	Datong	w126760	-
+126	24	F	w5371540	Healing Herbar	4.8	623	4.8	41.808	21	Wanhua	w5371540	-
+127	61	S	w126813	Shuanglian Wenchang Temple	4.7	2027	4.58	41.473	21	Zhongshan	w126813,t3472288,c22846542	-
+128	25	F	d19124539	A Joy at Taipei 101	4.5	5200	4.5	41.084	12	Xinyi	d19124539	-
+129	7	R	w388937	White Wabbit Records	4.8	456	4.8	41.074	21	Da’an	w388937	-
+130	21	A	d2230462	Beitou Heart Village	4.6	1200	4.6	40.871	21	Beitou	d2230462	-
+131	26	F	w5038216	Jingimoo, Yongkang	4.6	2359	4.6	40.633	21	Da’an	w5038216	-
+132	62	S	w79384	Xinbeitou Historic Station	4.4	6001	4.4	40.331	21	Beitou	w79384	-
+133	22	A	w82849	Jingmei Night Market	4.1	18113	4.1	40.04	12	Wenshan	w82849	-
+134	8	R	w126726	Taipei City Mall	4.2	22492	4.15	39.989	21	Zhongzheng	w126726,t2049208,c10568414	type different
+135	27	F	w1278969	Yang Shin Vegetarian, Songjiang	4.3	8874	4.33	39.796	21	Zhongshan	w1278969,t5998674	-
+136	28	F	w3577527	Yangming Spring, Shilin	4.6	1729	4.63	39.722	21	Shilin	w3577527,t6547165	type
+137	63	S	w126785	Guandu Nature Park	4.4	5455	4.4	39.421	21	Beitou	w126785,t6955772	-
+138	29	F	w1497305	Taihu Driftwood, Ximen	4.6	2034	4.6	39.319	12	Wanhua	w1497305	-
+139	9	R	w1864242	Pon Ding	4.7	665	4.7	39.224	21	Zhongshan	w1864242	-
+140	23	A	w419970	Gongguan Night Market	4.1	16292	4.1	38.954	12	Zhongzheng	w419970	-
+141	30	F	w99001	Yu Chocolatier	4.6	1909	4.6	38.763	21	Da’an	w99001,t8300257	-
+142	64	S	w466433	Whitestone Gallery Taipei	4.7	663	4.7	38.758	21	Neihu	w466433	-
+143	65	S	w79101	Taipei Tianhou Temple	4.7	1609	4.57	38.445	21	Wanhua	w79101,t1848814,c13426345	different
+144	31	F	w1552152	Paris 1930 de Hideki Takayama	4.7	781	4.63	38.434	21	Zhongshan	w1552152,t1132569	-
+145	66	S	t623490	Taipei National University of the Arts	4.6	1600	4.57	38.394	21	Beitou	d6920254,t623490	apart
+146	67	S	t14214520	Sin Hong Choon Tea Museum	4.5	2400	4.51	38.276	21	Datong	d10187304,t14214520	-
+147	68	S	w4540984	National Center of Photography and Images	4.6	1233	4.6	38.226	21	Zhongzheng	w4540984	-
+148	69	S	w126782	Jiantanshan Trail	4.5	2479	4.5	38.215	21	Zhongshan	w126782	-
+149	70	S	w551244	Postal Museum, Taipei	4.5	3832	4.43	37.897	21	Zhongzheng	w551244,t561366	-
+150	24	A	w126772	Guangzhou Street Night Market	4.1	15646	4.09	37.828	12	Wanhua	w126772,t10791484,c10561077	-
+151	71	S	d16194560	Entobuzz Taipei	4.8	335	4.8	37.667	21	Songshan	d16194560	-
+152	32	F	w419955	Draft Land, Zhongxiao	4.6	1626	4.6	37.374	21	Da’an	w419955	-
+153	17	E	d1274742	EZ5 Live House	4.6	2700	4.51	37.367	21	Da’an	d1274742,t4688261	-
+154	72	S	w4942746	Not Just Library	4.7	559	4.7	37.313	21	Xinyi	w4942746	-
+155	73	S	w126776	Dadaocheng Cisheng Temple	4.5	2905	4.46	37.259	21	Datong	w126776,t6553556	-
+156	74	S	w5659732	Xianjiyan	4.5	2210	4.5	37.233	21	Wenshan	w5659732	-
+157	33	F	w445447	Fika Fika Cafe, Yitong	4.4	4711	4.39	37.204	12	Zhongshan	w445447,t6562981	-
+158	25	A	w5033937	Taipei Flower Market	4.3	4545	4.3	36.867	21	Neihu	w5033937	-
+159	26	A	w5156426	Xinzhongshan Linear Park	4.5	2018	4.43	36.463	12	Datong	w5156426,t11885548	-
+160	34	F	w5039105	Kavalan Whisky Bar	4.7	673	4.7	36.277	21	Zhongshan	w5039105	-
+161	75	S	w79341	National Museum of History	4.3	4537	4.29	36.013	21	Zhongzheng	w79341,t2435700,c80597	different
+162	35	F	w437929	CÉ LA VI Taipei	4.5	3305	4.49	35.973	12	Xinyi	w437929,t17477374	-
+163	36	F	d19346928	Golden Taiwanese Vermicelli	4.5	3000	4.5	35.962	21	Songshan	d19346928	-
+164	18	E	w3996530	Legacy Taipei	4.5	2371	4.5	35.598	21	Zhongzheng	w3996530	-
+165	76	S	w398383	Juansi Waterfall Trail	4.5	1731	4.5	35.203	21	Shilin	w398383	-
+166	37	F	w436870	Simple Kaffa, Huashan Flagship	4.4	5749	4.4	35.118	21	Zhongzheng	w436870	-
+167	77	S	w5743669	Taipei Fa Zhu Gong Temple	4.7	403	4.7	34.451	21	Datong	w5743669	-
+168	78	S	w126855	Nylon Cheng Memorial Museum	4.7	336	4.73	34.388	21	Songshan	w126855,t9562812	-
+169	79	S	d1276841	Zhishanyan Cultural and Historical Park	4.4	3100	4.4	34.25	21	Shilin	d1276841	-
+170	80	S	w79399	Kishu An Forest of Literature	4.3	5840	4.3	34.072	21	Zhongzheng	w79399,t6553697	apart type
+171	27	A	w470944	Yansan Night Market	4.1	9483	4.1	33.521	21	Datong	w470944	-
+172	38	F	w4814169	Serenity Vegetarian, Qingcheng	4.5	2220	4.5	33.305	21	Songshan	w4814169	-
+173	39	F	w3066525	Tien Hsiang Lo	4.5	1792	4.45	33.062	21	Zhongshan	w3066525,t2290658	-
+174	81	S	w126794	Garden 91	4.6	824	4.56	33.054	21	Shilin	w126794,t8728870	-
+175	40	F	w1718151	Taipei Leechi	4.3	5038	4.31	32.86	21	Zhongshan	w1718151,t1945522	-
+176	28	A	w4616389	Four Four South Village	4.4	2932	4.29	32.609	21	Xinyi	w4616389,t12276422	-
+177	82	S	d2723503	Taipei Zhongshan Hall	4.3	7000	4.25	32.541	21	Zhongzheng	d2723503,t2276342	-
+178	41	F	w442504	Chun Shan Tea Shop	4.5	2018	4.5	32.486	12	Da’an	w442504	-
+179	83	S	w126746	Baishihu Suspension Bridge	4.2	9578	4.19	32.459	21	Neihu	w126746,t6554061	apart
+180	29	A	d19124611	Taiwan Contemporary Culture Lab	4.4	1400	4.4	32.179	21	Da’an	d19124611	-
+181	84	S	w126791	Zhangshu Trail	4.4	2759	4.38	31.912	21	Wenshan	w126791,t6554671	apart
+182	85	S	w4826267	Sun Yun-suan Memorial Museum	4.5	1063	4.5	31.383	21	Zhongzheng	w4826267	-
+183	42	F	d20053357	Sugar Bistro, Yongkang	4.5	1700	4.5	31.042	21	Zhongzheng	d20053357	-
+184	10	R	d6919786	Plain Stationery and Café	4.6	458	4.6	31.034	21	Zhongzheng	d6919786	-
+185	43	F	w4863294	Comida Toast, Beimen	4.5	1658	4.5	30.834	12	Zhongzheng	w4863294	-
+186	86	S	w126805	National Taiwan Museum, Nanmen Branch	4.4	2761	4.35	30.54	21	Zhongzheng	w126805,t8734972	-
+187	44	F	w84175	Wulao, Zhongshan	4.3	3301	4.33	30.344	21	Zhongshan	w84175,t8290937	-
+188	87	S	w126837	Yangmingshan Chung-Shan Hall	4.4	1939	4.4	30.296	21	Beitou	w126837,t10794024	-
+189	88	S	w52249	Museum of Drinking Water	4.3	5095	4.26	30.243	21	Zhongzheng	w52249,t2071614	alias
+190	89	S	w446718	Jut Art Museum	4.5	1276	4.45	30.157	21	Da’an	w446718,t14125162	-
+191	19	E	w1461640	PIPE Live Music	4.5	1076	4.51	30.054	21	Zhongzheng	w1461640,t14176627	-
+192	30	A	w126711	Shuangcheng Street Market	4.1	6087	4.09	28.519	21	Zhongshan	w126711,t6707399	-
+193	31	A	w4011351	Taipei Expo Farmers’ Market	4.3	1644	4.3	28.397	21	Zhongshan	w4011351	-
+194	11	R	d10882290	NOKE	4.3	2200	4.3	26.436	12	Zhongshan	d10882290	-
+195	45	F	w3605344	Hao Ji Danzai Noodles	4.3	5543	4.26	25.39	21	Zhongshan	w3605344,t1383398,c13587883	-
+196	90	S	w4019509	Linji Huguo Chan Temple	4.4	1300	4.33	23.307	21	Zhongshan	w4019509,t6963650	-
+197	32	A	w59588	Jianguo Holiday Jade Market	4.2	1182	4.2	21.151	21	Da’an	w59588	-

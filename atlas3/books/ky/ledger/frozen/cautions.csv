@@ -1,0 +1,438 @@
+﻿guide,topic,name,flag,reason,url
+G011,R,Bic Camera,Check,Station shop may be closed. Omitted pending confirmation.,https://www.japan-guide.com/e/e3958.html
+G012,E,Nishijin Textile Center,Check,Japan Guide says that hands-on activities require advance reservations.,https://www.japan-guide.com/e/e3962.html
+G014,A,Gion,Check,Respect private access and geiko and maiko privacy. Use named public performance venues for visits.,https://www.japan-guide.com/e/e3902.html
+G015,S,Kizakura brewery museum,Check,Japan Guide reports advance booking required. Separate from Kappa Country restaurant.,https://www.japan-guide.com/e/e3938.html
+G016,E,Kurama Onsen,Check,Japan Guide reports reopening November 2024 after pandemic closure.,https://www.japan-guide.com/e/e3933.html
+G018,S,Kotoin,Check,Japan Guide reports indefinite closure. Omitted from current list.,https://www.japan-guide.com/e/e3910.html
+G019,E,Cormorant Fishing (Ukai),Check,"July to September, weather-dependent sightseeing launches by Togetsukyo Bridge with same-day ticketing per guide.",https://www.japan-guide.com/e/e3912.html
+G020,S,Myoshinji,Check,Gate and Butsuden observable only from outside. Most subtemples private.,https://www.japan-guide.com/e/e3961.html
+G051,S,Kyoto Botanical Garden,Check,Evening events and tickets require a current schedule check.,https://www.japan-guide.com/e/e3951.html
+G058,S,Shugakuin Imperial Villa,Check,Guided entry only. Advance arrangements recommended.,https://www.japan-guide.com/e/e3953.html
+G058,S,Enkoji,Check,The source specifies online reservations for 10 Nov to 10 Dec 2026. Check future seasons independently.,https://www.japan-guide.com/e/e3953.html
+G060,R,Fujii Daimaru Department Store,Check,Possible current closure or redevelopment. Confirm Shijo address.,https://www.fodors.com/world/asia/japan/kyoto/things-to-do/shopping
+G063,S,Observation Deck,Check,Japan Guide finds the rooftop deck view compromised by dark tinted glass. Differentiate from Skyway.,https://www.japan-guide.com/e/e3922.html
+G107,A,Nishiki Market,Check,"The market discourages eating while walking, according to Japan Guide.",https://www.japan-guide.com/e/e3931.html
+G002,R,Marui,Check,"Older retail recommendation, omitted pending confirmation of continued trade at Shijo.",https://www.afar.com/travel-guides/japan/kyoto/guide
+G003,E,Aizen-kōbō,Check,The published guide specifies reservations at weekends. Verify current access and demonstrations.,https://www.roughguides.com/japan/kyoto/
+G003,E,Gion Hatanaka Ryokan,Check,The article describes a public maiko dinner formerly held at the ryokan. Check continued operation before listing.,https://www.roughguides.com/japan/kyoto/
+G003,R,Hankyū,Check,Older retailer named in historical text. Omitted pending verification of current Kyoto branch.,https://www.roughguides.com/japan/kyoto/
+G045,F,Apple,Check,The guide reports a men-only door policy. Confirm current rules and opening before visiting.,https://theculturetrip.com/asia/japan/kyoto/articles/queer-nightlife-the-best-lgbtq-bars-and-clubs-in-kyoto
+G045,F,Bar Look Me,Check,The guide reports Saturday nights are women only. Confirm current rules and opening before visiting.,https://theculturetrip.com/asia/japan/kyoto/articles/queer-nightlife-the-best-lgbtq-bars-and-clubs-in-kyoto
+G046,S,Koke-dera,Check,Check advance application and visitor participation conditions.,https://www.afar.com/travel-tips/the-best-things-to-do-in-kyoto
+G048,E,Toei Kyoto Studio Park,Check,The historical name in Frommer’s differs from the current name in Japan Guide.,https://www.frommers.com/destinations/kyoto/things-to-do/
+G050,F,Restaurant Yonemura,Check,2015 Kyoto recommendations include historical addresses. Confirm the current branch and name before use.,https://www.theguardian.com/travel/2015/mar/10/best-restaurants-kyoto-tokyo-japan-chefs-choice
+G056,E,Kyoto Sanga,Check,Current home games in Kameoka lie outside the Kyoto City scope. Omitted.,https://www.worldtravelguide.net/guides/asia/japan/kyoto/things-to-do-0/
+G057,S,Katsura Rikyu,Check,Historical free entry and booking instructions from 2012 are unsuitable for current trip planning.,https://www.theguardian.com/travel/2012/feb/03/kyoto-budget-city-guide-japan
+G062,R,The Cube,Check,Station basement shopping name may now be Porta. Omitted pending verification.,https://www.worldtravelguide.net/guides/asia/japan/kyoto/shopping/
+G071,S,Jishu Shrine,Check,Removed from this walk due to construction restrictions in G129. Verify any reopening before visiting.,https://www.frommers.com/destinations/kyoto/walking-tours/walking-tour-1/
+G079,A,Mount Hiei,Check,"Only the Kyoto approach via Shugakuin is relevant here. Enryakuji is in Otsu, Shiga.",https://theculturetrip.com/asia/japan/kyoto/articles/peaceful-forests-and-sparkling-streams-the-best-day-hikes-in-kyoto
+G088,F,Gion Nanba,Check,The guide says reservations are required at this small restaurant.,https://theculturetrip.com/asia/japan/kyoto/articles/a-complete-one-day-itinerary-to-kyoto-how-to-spent-24-hours-in-japans-former-imperial-capital
+G095,S,Mt.Hiei Enryaku-ji Temple,Check,"The municipal district guide links to a site in Otsu, Shiga. Excluded.",https://kyoto.travel/en/areas/ohara/
+G098,A,Gion,Check,Municipal guide specifically prohibits photographing maiko without permission. Avoid walking in the middle of Hanami-koji Street.,https://kyoto.travel/en/areas/gion-kiyomizu/
+G099,A,Takao,Check,Municipal guide says advance reservations are needed for riverbank meals.,https://kyoto.travel/en/areas/takao/
+G104,A,Keihoku,Check,Municipal guide reports no taxi service. Check the bus route and final departures.,https://kyoto.travel/en/areas/keihoku/
+G050,F,The best restaurants in Tokyo and Kyoto,Check,Article discloses travel provided by Inside Japan Tours and the Japanese National Tourism Organisation. Chef interviews retained only as background.,https://www.theguardian.com/travel/2015/mar/10/best-restaurants-kyoto-tokyo-japan-chefs-choice
+G149,A,Gion,Check,AFAR describes photography limits on private roads. Check posted signs. Article 233 discusses the December 2026 changes.,https://www.afar.com/magazine/kyotos-gion-district-bans-photographing-geisha-on-private-streets
+G151,A,Gion,Check,Historical reporting on restrictions for private roads. Follow current signs and stay off private lanes.,https://www.theguardian.com/world/2019/nov/05/geisha-selfies-banned-in-kyoto-as-foreign-tourism-boom-takes-toll
+G233,A,花見小路,Check,"December 2026 signs prohibit waiting for, following, photographing or filming geiko, maiko, other people connected with the district and customers without permission. Do not approach or obstruct them.",https://kyotopi.jp/articles/hanamikoji-manner
+G233,A,小袖小路,Check,The report describes a tourist and guided-tour entry ban as well as a photo ban posted in 2024. Stay out of private alleys and obey signs. Do not infer a blanket ban on the entire Gion district.,https://kyotopi.jp/articles/hanamikoji-manner
+G233,E,八坂神社,Check,Setsubun dance offerings are a public occasion mentioned in the article. Always check photography rules with organizers and avoid obstructing others.,https://kyotopi.jp/articles/hanamikoji-manner
+G247,E,大正湯,Check,"KYOTOPI reports the bath at 南区西九条院町22 south of Kyoto Station will close on December 31, 2026. Other baths of this name are distinct.",https://kyotopi.jp/articles/taishoyu-close
+G285,A,Nishiki Market,Check,The city prohibits walking while eating or drinking. Eat at the stall or its designated space and return waste to the shop.,https://kyoto.travel/en/travel-inspiration/things-to-keep-in-mind-while-exploring-kyoto-and-its-kiyomizu-arashiyama-and-gion-areas/
+G285,A,Hanamikoji Street,Check,"The city advises walking at the edges and avoiding tripods, touching lanterns, leaning on fences or stopping performers for photos. See the newer signage in 233.",https://kyoto.travel/en/travel-inspiration/things-to-keep-in-mind-while-exploring-kyoto-and-its-kiyomizu-arashiyama-and-gion-areas/
+G285,A,Kiyomizudera Monzen,Check,Crowded approach with scarce parking. The guide suggests early arrival and public transportation. Avoid bringing large luggage on city buses.,https://kyoto.travel/en/travel-inspiration/things-to-keep-in-mind-while-exploring-kyoto-and-its-kiyomizu-arashiyama-and-gion-areas/
+G285,A,Arashiyama,Check,Stay off tracks. Street smoking is prohibited. The guide suggests early entry by Kameyama Park to avoid crowds.,https://kyoto.travel/en/travel-inspiration/things-to-keep-in-mind-while-exploring-kyoto-and-its-kiyomizu-arashiyama-and-gion-areas/
+G155,S,Shigemori Mirei Garden Museum,Check,Advance booking required. Kyoto city partner guide gives a ten-day booking window as of September 2026.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Arashiyama Yusai-tei,Check,"Advance booking required according to Kyoto city partner guide, September 2026.",https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Nijo Jinya,Check,Reserve a guided visit and arrange an interpreter if needed. Family tours are in Japanese.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Hata-ke Residence,Check,Reserve at least one day in advance. Historic property is still in use.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Hakuryu-en Garden,Check,Reservation only in limited spring and autumn windows. The 2026 autumn session ended December 26. Weather can cancel it.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,E,Lake Biwa Canal Cruise,Check,Limited seasonal departures crossing the city boundary. Book ahead and select the appropriate Kyoto or Otsu endpoint.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Saiho-ji Temple,Check,Advance booking required. Check current temple instructions before planning a Moss Temple visit.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Kyoto Sento Imperial Palace,Check,Limited tour places. Advance booking recommended. Check current Imperial Household Agency eligibility and dates.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Katsura Imperial Villa,Check,Limited tour places. Advance booking recommended. Check current Imperial Household Agency eligibility and dates.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Shugakuin Imperial Villa,Check,Limited tour places. Advance booking recommended. Check current Imperial Household Agency eligibility and dates.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Murin-an,Check,The city partner guide recommends booking ahead during crowded seasons. Verify current slots.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Former Retreat of Iwakura Tomomi,Check,The city partner guide recommends booking ahead during crowded seasons. Verify current slots.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Kyoto State Guest House,Check,Check opening days and reserve. The partner guide gives noon the day before as the online deadline.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,E,Sagano Romantic Train,Check,The city partner lists January and February as winter downtime and says same-day tickets sell out. Verify each annual timetable.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Gekkeikan Okura Sake Museum,Check,Book ahead for a museum tour and tasting. Confirm available times with the operator.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,E,Gion Corner,Check,Book ahead for traditional performances. Verify current schedule before visiting.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Ruriko-in Temple,Check,Opens only in seasonal windows and part of the autumn period requires advance booking. Check current dates.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G155,S,Enko-ji Temple,Check,Fall foliage viewing is by reservation. The 2026 window ended December 10. Recheck for future seasons.,https://kyoto.travel/en/travel-inspiration/kyoto-reservation-guide/
+G138,S,Shugaku-in Imperial Villa,Check,Guided visits only. Bring photo ID for the ticket and tour. Any same-day supply is limited and opens early.,https://kyoto.travel/en/travel-inspiration/kyoto-garden-guide/
+G138,S,Murin-an Villa,Check,Timed garden entry. Booking may close one hour before the visit. Walk-ins can be refused when busy.,https://kyoto.travel/en/travel-inspiration/kyoto-garden-guide/
+G196,F,CAFE HATCH,Check,"City guide lists Thursday lunch and Friday and Saturday evenings only, subject to irregular closures. Check current opening days.",https://kyoto.travel/en/hidden-gems/stamp-rally-yamashina-daigo/
+G245,S,Imahara Machiya,Check,The guide cites festival access in 2024. Do not assume daily entry.,https://kyoto.travel/en/travel-inspiration/11-secret-tips-for-enjoying-kyoto-from-a-local-taxi-driver/
+G245,S,SHIKIAMI CONCON,Check,Historic festival example. Confirm any public openings before visiting.,https://kyoto.travel/en/travel-inspiration/11-secret-tips-for-enjoying-kyoto-from-a-local-taxi-driver/
+G245,E,Okayama Kogei,Check,"Stoles and handkerchiefs are shipped after finishing, to Japanese addresses only. The small fabric sample is the same-day option.",https://kyoto.travel/en/travel-inspiration/11-secret-tips-for-enjoying-kyoto-from-a-local-taxi-driver/
+G251,E,Ohara Sanso,Check,The footbath café requires a drink order and the 2025 guide limits it to weekends and holidays. Confirm day access.,https://kyoto.travel/en/hidden-gems/hidden-gems-of-kyoto-ohara/
+G251,F,OHARA FARMY,Check,The 2025 guide lists weekends and holidays only. Check cafe hours directly.,https://kyoto.travel/en/hidden-gems/hidden-gems-of-kyoto-ohara/
+G257,S,Koetsu-ji Temple,Check,Historical official morning schedule notes November 10 to 13 closure. Check current rules.,https://kyoto.travel/en/travel-inspiration/kyoto-shrines-and-temples-open-to-morning-prayers-and-visits/
+G257,S,Nanzen-ji Temple,Check,The 2022 morning schedule lists December 28 to 31 restrictions on visits. Check which interiors and gardens are affected this year.,https://kyoto.travel/en/travel-inspiration/kyoto-shrines-and-temples-open-to-morning-prayers-and-visits/
+G257,S,Nanzen-in Temple,Check,The 2022 morning schedule lists December 28 to 31 closure. Check current dates.,https://kyoto.travel/en/travel-inspiration/kyoto-shrines-and-temples-open-to-morning-prayers-and-visits/
+G257,S,Ryozen Kannon,Check,Historical official schedule gives a shortened December 30 and no access December 31. Confirm current dates.,https://kyoto.travel/en/travel-inspiration/kyoto-shrines-and-temples-open-to-morning-prayers-and-visits/
+G267,F,Tsuruya Yoshinobu Main Shop,Check,Reservations take priority for the upstairs confectionery experience. Check current openings.,https://kyoto.travel/en/travel-inspiration/traditional-sweets/
+G267,E,Nishijin Textile Center,Check,Book hands-on activities in advance. Loom demonstrations depend on the time of visit.,https://kyoto.travel/en/travel-inspiration/traditional-sweets/
+G271,E,Sasaki Brewery,Check,Book the Nishijin brewery tour ahead.,https://kyoto.travel/en/travel-inspiration/sake-guide/
+G271,F,Haneda Brewery,Check,Guide discusses Keihoku brewing but gives no walk-in tasting or tour assurance. Confirm visitor access.,https://kyoto.travel/en/travel-inspiration/sake-guide/
+G271,E,Saito Brewery,Check,Arrange the Fushimi brewery visit by phone in advance.,https://kyoto.travel/en/travel-inspiration/sake-guide/
+G271,F,Junmai Sake Kasu Tamano Hikari,Check,The Shijo Karasuma restaurant is open to visitors. The brewery itself does not offer tours.,https://kyoto.travel/en/travel-inspiration/sake-guide/
+G275,F,Momijiya,Check,Kawadoko is seasonal. Reserve dinner and verify which nights have a maiko program. Lunch walk-ins depend on available seats.,https://kyoto.travel/en/hidden-gems/riverside-dining-in-takao/
+G279,R,Chiikawa Mogu Mogu Honpo,Check,"December 2024 guidance for Kyoto Fushimi required reservations before 1 pm, then numbered tickets. Verify the current shop procedure.",https://kyoto.travel/en/hidden-gems/hidden-gems-of-kyoto-fushimi-in-winter/
+G284,S,Chourakukan,Check,Onari-no-Ma is normally closed. Event examples in the guide are time limited.,https://kyoto.travel/en/travel-inspiration/experience-traditional-culture-in-a-residence-that-hosted-various-dignitaries-for-over-a-century/
+G289,A,Keihoku,Check,The city guide advises advance booking for cedar forest tours and craft experiences.,https://kyoto.travel/en/hidden-gems/hidden-gems-of-kyoto-keihoku-2/
+G246,E,My Sake World 京都河原町店,Check,The guide advises booking the Japanese or English blending activity. The shorter tasting is listed as Japanese only.,https://www.leafkyoto.net/260727-kyoto-ryospot/
+G246,E,ナイトファーム2026,Check,"The described farm event ran to November 3, 2026. No new edition assumed.",https://www.leafkyoto.net/260727-kyoto-ryospot/
+G276,F,X.COFFEE,Check,The egg toast shown in this guide is explicitly marked as no longer served.,https://www.leafkyoto.net/251117-kyoto-yodo/
+G143,R,Robert Yellin’s Gallery,Check,The guide republishes much older shopping advice. Check access directly. Culture Trip guide 222 advises making contact ahead.,https://www.deepkyoto.com/where-to-buy-kyusu-teapots-in-kyoto/
+G163,S,Nijo Jinya,Check,Book ahead for the Japanese-language guided visit. Arrange an interpreter if needed.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-nijo-castle_kyoto-imperial-palace/article-a2000145/
+G166,E,Jidai Matsuri,Check,The shifted October 26 date applied to 2019 only. Consult this year’s procession calendar and viewing arrangements.,https://www.afar.com/magazine/what-to-do-in-kyoto-this-fall
+G185,F,Akatsuki Coffee,Check,This café guide reports a no-laptops rule. Check current house rules.,https://theculturetrip.com/asia/japan/kyoto/articles/an-experts-guide-to-the-must-visit-cafes-and-coffee-shops-in-kyoto
+G222,R,The Kura/MJC Gallery,Check,No regular hours given. The article recommends booking an appointment before visiting.,https://theculturetrip.com/asia/japan/kyoto/articles/an-insiders-guide-to-the-best-art-museums-and-galleries-in-kyoto
+G222,R,Robert Yellin Yakimono Gallery,Check,The gallery keeps irregular hours according to the article. Make contact through the official website before going.,https://theculturetrip.com/asia/japan/kyoto/articles/an-insiders-guide-to-the-best-art-museums-and-galleries-in-kyoto
+G180,S,Kyoto Station Sky Garden,Check,"Rooftop above the Grand Staircase reportedly closed November 27, 2026 until around winter 2031 for construction. The 10th-floor Skyway and staircase are separate.",https://japancheapo.com/travel/kyoto-station-guide/
+G180,E,Kyoto Theater,Check,Shows in the station’s east wing are mostly in Japanese. Check program and ticketing.,https://japancheapo.com/travel/kyoto-station-guide/
+G193,R,"Marukyu Koyamaen, JR Kyoto Isetan",Check,December update says the JR Kyoto Isetan counter requires advance matcha orders and personal collection. Verify purchase limits and stock.,https://japancheapo.com/food-and-drink/where-to-buy-matcha-kyoto/
+G193,R,"Marukyu Koyamaen, Kyoto Takashimaya",Check,"Guide reports no matcha sales at Kyoto Takashimaya from December 26, 2026 through January 5, 2027.",https://japancheapo.com/food-and-drink/where-to-buy-matcha-kyoto/
+G193,R,"Marukyu Koyamaen, Nishinotoin",Check,Nishinotoin branch listed closed December 30 to January 4 for New Year 2026–27. Verify purchase limits.,https://japancheapo.com/food-and-drink/where-to-buy-matcha-kyoto/
+G220,E,Chion-in Temple,Check,"Watching the December 31, 2026 bell required advance tickets. Listed sale deadlines have passed. Visitors cannot ring it.",https://japancheapo.com/entertainment/kyoto-new-years-eve/
+G220,E,Daigo-ji,Check,New Year’s Eve 2026 bell sign-up is listed as in person at Sanbō-in. The guide says phone bookings are unavailable.,https://japancheapo.com/entertainment/kyoto-new-years-eve/
+G220,E,Kurama-dera,Check,No night cable car for the 2026 year-end bell. Expect cold conditions and a dark climb.,https://japancheapo.com/entertainment/kyoto-new-years-eve/
+G220,E,Tenryū-ji,Check,New Year’s Eve 2026 bell open to the first 108 groups with numbered tags. No parking.,https://japancheapo.com/entertainment/kyoto-new-years-eve/
+G220,E,Kōdai-ji,Check,New Year’s Eve 2026 bell limited to 108 groups. The guide gives 10 pm as the start for tickets.,https://japancheapo.com/entertainment/kyoto-new-years-eve/
+G220,S,Nanzen-ji,Check,"Temple buildings listed closed December 28 to 31, 2026 while grounds remain open. The year-end bell event was unconfirmed at publication.",https://japancheapo.com/entertainment/kyoto-new-years-eve/
+G220,S,Fushimi Inari,Check,The guide reports holiday car park closure for New Year. Confirm transport and use public transit.,https://japancheapo.com/entertainment/kyoto-new-years-eve/
+G212,A,Arashiyama Bamboo Forest Path,Check,The claimed December Hanatouro festival is an unreliable historical reference. Verify any current nighttime opening or illumination separately.,https://blog.japanwondertravel.com/kyoto-evenings-10-best-things-to-do-in-kyoto-after-sunset-63573
+G221,E,Daitoku-ji Daiji-in,Check,Meditation and meal require advance arrangements. Check session dates and language.,https://blog.japanwondertravel.com/2-days-kyoto-trip-highlight-7692
+G221,F,Kyo no Yakinikudokoro “Hiro” Pontocho,Check,The guide requires reservations at this Pontocho branch. Check current rules.,https://blog.japanwondertravel.com/2-days-kyoto-trip-highlight-7692
+G225,F,ますたに 北白川本店,Check,"December 26, 2026 local article reports an indefinite suspension. Distinct from new とっちゃんラーメン at the former Shirakawa branch.",https://kyotopi.jp/articles/ramen-2026
+G225,F,とっちゃんラーメン,Check,"Opened December 18, 2026 in the old ますたに 白川店 space, 京都市左京区浄土寺西田町63-1. A different restaurant from ますたに.",https://kyotopi.jp/articles/ramen-2026
+G225,F,らーめん 紫蔵,Check,Guide confirms a move and reopening in 2026 at 京都市北区大将軍川端町21 ルミエール白梅. Verify current hours.,https://kyotopi.jp/articles/ramen-2026
+G280,A,嵐山 花灯路,Check,Kyotopi says 2021 was the final Arashiyama Hanatouro. This conflicts with an outdated closing line and the 2025 evening guide 212. Verify any distinct successor events.,https://kyotopi.jp/articles/o7I1n
+G190,S,安養寺（倒蓮華）,Check,The six-temple Amida pilgrimage is held on designated monthly days only. The article lists Anyoji from 10 am to 3 pm on those days. Verify the dates.,https://plus.kyoto.travel/entry/rakuyo-rokuamida-meguri
+G200,S,北野天満宮,Check,A steep ramp and a 2–3 cm lip at the gate may require assistance. The city guide describes accessible toilets near the plum garden and east gate.,https://plus.kyoto.travel/entry/wheelchair-travel
+G200,A,上七軒,Check,"Narrow doorways, shared roadway and traffic mean wheelchair users should plan access with individual shops.",https://plus.kyoto.travel/entry/wheelchair-travel
+G200,F,桜井屋,Check,"The restaurant asks wheelchair users to arrange a visit with a companion. The accessible-side door still has a 6 cm step, the seating area a 14.5 cm step and the toilet route crosses gravel.",https://plus.kyoto.travel/entry/wheelchair-travel
+G200,S,西陣織会館,Check,The front ramp can be steep. Accessible toilet on the first floor. Elevator entrance about 89 cm.,https://plus.kyoto.travel/entry/wheelchair-travel
+G200,F,鶴屋吉信 本店,Check,Elevator about 80 cm wide. Contact the shop in advance for the 菓遊茶屋 demonstration. Remaining in a wheelchair during it can be difficult.,https://plus.kyoto.travel/entry/wheelchair-travel
+G218,E,二条城公式ガイドツアー,Check,Same-day bookings only if places remain. Confirm language and available dates before travel.,https://plus.kyoto.travel/entry/nijojo-castle-guided-tour
+G243,E,香盛（こうもり）,Check,Ninna-ji incense experience was offered by advance booking. Check for a current session.,https://plus.kyoto.travel/entry/ninnaji-koumori
+G249,E,京都五山送り火共通護摩木,Check,"The described offering window was in August 2026 only, while supplies lasted. Confirm annual arrangements.",https://plus.kyoto.travel/entry/okuribi_gomagi
+G129,S,地主神社,Check,Rakuten’s June 2026 guide reports closure since August 2022 for repairs with no confirmed reopening. Check independently before planning access.,https://travel.rakuten.co.jp/mytrip/ranking/spot-kyoto
+G129,S,西芳寺（苔寺）,Check,The June 2026 feature says the Moss Temple requires advance application and excludes elementary-school children and younger. Confirm current eligibility.,https://travel.rakuten.co.jp/mytrip/ranking/spot-kyoto
+G129,S,寺田屋,Check,The historical inn in Fushimi reportedly excludes preschoolers from the visit. Verify current age limits and holiday dates.,https://travel.rakuten.co.jp/mytrip/ranking/spot-kyoto
+G144,R,カスガ東林書房,Check,"Books remain on sale, but the café, gelato and general goods pause from December through March for textbook season.",https://kyoto.graphic.co.jp/blog/blog/archives/43965
+G208,F,貴船 ひろ文,Check,Advance reservation required for kawadoko kaiseki. Confirm seasonal dates. The guide does not apply this rule to all menu items.,https://souda-kyoto.jp/guide/theme/kawadoko/index.html
+G234,S,平岡八幡宮,Check,The flower ceiling is usually closed to visitors. Check special spring and autumn viewing dates.,https://souda-kyoto.jp/guide/theme/wabana/index.html
+G234,S,大覚寺,Check,The lotus hall 蓮華殿 is normally closed. Confirm special access before planning to see its ceiling.,https://souda-kyoto.jp/guide/theme/wabana/index.html
+G242,S,東福寺,Check,The cited autumn evening garden opening required advance booking. Recheck the annual program.,https://souda-kyoto.jp/guide/comfort/trip.html
+G242,S,白龍園,Check,Limited admission by reservation only. Verify seasonal opening windows.,https://souda-kyoto.jp/guide/comfort/trip.html
+G242,S,京都国立博物館,Check,The feature reports seismic work in 明治古都館. Confirm which galleries are open. This is not an all-site closure.,https://souda-kyoto.jp/guide/comfort/trip.html
+G260,F,すはま屋,Check,The 2022 guide gives two days’ notice for 州濱 and four for pressed sweets. Reconfirm current ordering rules.,https://souda-kyoto.jp/guide/season/late_spring/
+G270,F,いっ福café,Check,Guide requires advance orders for both dining in and takeout. Recheck current hours before hiking.,https://souda-kyoto.jp/guide/trail/vol03.html
+G270,A,高雄～清滝コース,Check,"Daylight only in fair weather. Check route notices, rocky stretches and infrequent return buses.",https://souda-kyoto.jp/guide/trail/vol03.html
+G274,A,清水山～蹴上コース,Check,Check current Kyoto Trail notices before setting out. Avoid darkness and bad weather.,https://souda-kyoto.jp/guide/trail/vol04.html
+G278,A,稲荷山～泉涌寺コース,Check,Check current Kyoto Trail notices before setting out. Avoid darkness and bad weather.,https://souda-kyoto.jp/guide/trail/vol05.html
+G197,S,角屋もてなしの文化美術館,Check,"Timed guided visits. The second floor requires advance reservations, separate admission and first-floor admission. No elementary school age or younger upstairs.",https://www.leafkyoto.net/260904-kyoto-anaba/
+G197,S,空中経路Skyway,Check,Kyoto Station walkway. Verify separately from the roof terrace closure noted in G180.,https://www.leafkyoto.net/260904-kyoto-anaba/
+G206,F,漬け野菜 isoism,Check,The guide suggests advance reservations for timed lunch sittings.,https://www.leafkyoto.net/230731-kyoto-ekilunch-2/
+G215,E,両足院,Check,Book meditation in advance online. Dates vary.,https://www.leafkyoto.net/260617-kyoto-amenohi/
+G215,E,福寿園 京都本店,Check,"Reserve tea programs in advance. The article gives separate class days, group sizes and booking routes.",https://www.leafkyoto.net/260617-kyoto-amenohi/
+G215,E,扇や 半げしょう,Check,Fan game and fan painting require reservations. The listed ranges are two to six and two to four respectively. Finished painted fans take about a month.,https://www.leafkyoto.net/260617-kyoto-amenohi/
+G215,S,元離宮二条城,Check,Palace-specific closed days differ. Honmaru Palace requires an additional ticket and advance booking per this feature.,https://www.leafkyoto.net/260617-kyoto-amenohi/
+G215,E,圓光寺,Check,Morning Zen program must be reserved by 17:00 the preceding day according to the guide.,https://www.leafkyoto.net/260617-kyoto-amenohi/
+G224,S,チームラボ バイオヴォルテックス 京都,Check,Timed online ticket required. No re-entry.,https://www.leafkyoto.net/240828-kyoto-datespots/
+G224,A,嵐山,Check,Visit multiple food stops but stay in one place while eating. The guide mentions benches near Togetsukyo.,https://www.leafkyoto.net/240828-kyoto-datespots/
+G224,E,ANDO 京都本店,Check,Reserve the dyeing workshop on the official site by the day before.,https://www.leafkyoto.net/240828-kyoto-datespots/
+G224,S,ニンテンドーミュージアム,Check,"Located in Uji, outside Kyoto City. The article describes an advance lottery.",https://www.leafkyoto.net/240828-kyoto-datespots/
+G240,S,東福寺,Check,The 2026 night illumination required a reservation. Check the new season separately.,https://www.leafkyoto.net/251014-kyoto-lightup/
+G240,S,くろ谷 金戒光明寺,Check,The 2026 premium evening visit was a reserved option. Verify next season.,https://www.leafkyoto.net/251014-kyoto-lightup/
+G240,E,嵯峨野トロッコ列車,Check,The illuminated train was seasonal. The Kyoto City departure is Torokko Saga. The other end is in Kameoka.,https://www.leafkyoto.net/251014-kyoto-lightup/
+G263,E,atelier京ばあむ,Check,"Reserve the full cake-baking class. Elementary age or older, with adult accompaniment for grades one to three.",https://www.leafkyoto.net/260715-kyoto-kidskanko/
+G263,E,嵯峨野トロッコ列車,Check,The article anticipates the end of the existing trainsets in 2026 and new equipment in spring 2027. Verify schedule and reopening before travel.,https://www.leafkyoto.net/260715-kyoto-kidskanko/
+G326,E,東野湯,Check,Yamashina. February 2026 local report indicates closure after an extended suspension. Verify separately if newer evidence appears.,https://kyotopi.jp/articles/7RI0j
+G344,E,軍人湯,Check,"Fukakusa, Fushimi. The article reports a posted closure for March 31, 2026.",https://kyotopi.jp/articles/UjXee
+G358,F,うどん・丼物 殿田,Check,"The Minami-ku restaurant south of Kyoto Station closed October 27, 2024 per the notice.",https://kyotopi.jp/articles/El9vs
+G449,F,京都 一の傳,Check,"Article reports relocation and reopening on January 11, 2026. Do not assume the former Yanaginobanba location.",https://kyotopi.jp/articles/iKXt4
+G449,F,京都サンボア,Check,Reported move from Sanjo Teramachi to Gokomachi Sanjo.,https://kyotopi.jp/articles/iKXt4
+G449,F,常盤,Check,The Sanjo Teramachi diner planned a temporary renovation closure from late February 2026. Verify current access.,https://kyotopi.jp/articles/iKXt4
+G449,R,カンフル,Check,"The Urateramachi site closed December 28, 2025. The guide reports a move to Gokomachi.",https://kyotopi.jp/articles/iKXt4
+G454,F,天下一品 銀閣寺店,Check,Branch reported closed May 2025. This is not the same as the chain’s other Kyoto locations.,https://kyotopi.jp/articles/0w0Bj
+G454,F,Ginkakuji area closures,Check,"The guide also reports closures of 銀閣寺キャンデー店, 梨門邸, 㐂み家, お多やん, セカンドハウス ケーキワークス 銀閣寺店, 麺や向日葵 and 花凛. Verify exact addresses before using older guides.",https://kyotopi.jp/articles/0w0Bj
+G454,R,大黒屋,Check,The local supermarket near Shirakawa Imadegawa reportedly closed in 2023.,https://kyotopi.jp/articles/0w0Bj
+G496,F,ラーメン しらかわ,Check,Closed at the end of August 2026 according to this article. A separate restaurant at the same address is reported open in G225.,https://kyotopi.jp/articles/ramen-shirakawa-close
+G496,F,ますたに,Check,"Article of October 28, 2026 describes the separate Kitashirakawa main restaurant as suspended since July. See the later G225 report too.",https://kyotopi.jp/articles/ramen-shirakawa-close
+G498,F,本家尾張屋,Check,"Restaurant service ended January 11, 2026 at the historic branch at 仁王門突抜町322 per the posted notice reported here. Planned online sales do not imply a reopened physical shop.",https://kyotopi.jp/articles/a9nZV
+G500,F,欧風料理 開陽亭,Check,"August 6, 2026 report confirms closure after a February suspension at 東山区博多町95-3.",https://kyotopi.jp/articles/kaiyotei-closing
+G502,F,ワールドコーヒー白川本店,Check,"Posted notice reported for February 28, 2026 closure of the Kitashirakawa main branch.",https://kyotopi.jp/articles/AtwoK
+G504,R,京都ヨドバシ,Check,"October 2026 renovation article reports the departure of サーティワンアイスクリーム, ムラサキスポーツ, ニトリ デコホーム and ヴィレッジヴァンガード. Check current tenants.",https://kyotopi.jp/articles/kyoto-yodobashi-renewal-2026
+G325,S,妙心寺天球院,Check,The 2025 feature mentions a special opening. The subtemple is normally closed.,https://souda-kyoto.jp/guide/kyuyogaku/
+G343,F,ENFUSE,Check,Reserve the museum café picnic plan at least two days ahead in its designated seasons.,https://souda-kyoto.jp/guide/theme/obento/index.html
+G343,F,菱岩 and 二傳,Check,"For pickup at JR Kyoto Isetan, arrange in advance.",https://souda-kyoto.jp/guide/theme/obento/index.html
+G343,F,紫野和久傳,Check,Advance pickup arrangement for the listed counter inside the Kyoto Station Shinkansen gates.,https://souda-kyoto.jp/guide/theme/obento/index.html
+G343,F,開晴亭,Check,Different name from the closed 開陽亭 in G500. Verify the particular restaurant.,https://souda-kyoto.jp/guide/theme/obento/index.html
+G370,R,黒香師工房,Check,An appointment is required for an in-person visit.,https://souda-kyoto.jp/guide/theme/harenohi/index.html
+G370,R,Ren,Check,Prior reservation required to visit. The workshop opens to the public only on studio or exhibition days.,https://souda-kyoto.jp/guide/theme/harenohi/index.html
+G383,F,くっきんぐ えくすぺりめんと 番,Check,"The featured morning ramen is listed for Tuesday, Thursday and Saturday mornings only. Verify the current schedule.",https://souda-kyoto.jp/guide/theme/ramen/index.html
+G395,F,よこやまろうそく,Check,Six counter seats at Takase Kaikan. Reserve ahead.,https://souda-kyoto.jp/guide/theme/kaikan-nomi/index.html
+G395,E,餃子湯,Check,Paid sauna inside the dumpling venue. Reservations required.,https://souda-kyoto.jp/guide/theme/kaikan-nomi/index.html
+G404,S,京都市立芸術大学ギャラリー@KCUA,Check,The feature identifies the campus near Kyoto Station after the 2023 move. Verify the current exhibition entrance.,https://souda-kyoto.jp/guide/theme/art/index.html
+G412,S,東福寺塔頭,Check,"Most subtemples are closed to the public outside special openings. Confirm dates for 龍吟庵, 一華院, 天得院, 即宗院, 同聚院 and 栗棘庵 especially. The latter had an autumn meal program.",https://souda-kyoto.jp/guide/theme/tacchu/index.html
+G412,E,勝林寺,Check,Reserve zazen or Buddhist image tracing beforehand. Special icons have restricted viewing dates.,https://souda-kyoto.jp/guide/theme/tacchu/index.html
+G412,S,妙心寺塔頭,Check,"The guide lists 退蔵院, 桂春院 and 大心院 as ordinarily open. Verify others separately.",https://souda-kyoto.jp/guide/theme/tacchu/index.html
+G412,S,天龍寺塔頭,Check,Check spring and autumn special openings of 宝厳院 and 弘源寺.,https://souda-kyoto.jp/guide/theme/tacchu/index.html
+G420,F,TOWERLAND and マールカフェ,Check,The featured rooftop barbecue programs need advance reservations. Check seasonal operation.,https://souda-kyoto.jp/guide/theme/cool_night/index.html
+G420,A,大文字山,Check,The guide warns of darkness after sunset. Do not treat the mountain as an ordinary illuminated night walk.,https://souda-kyoto.jp/guide/theme/cool_night/index.html
+G433,S,国立京都国際会館,Check,Normally closed to the public. The guide refers to a small number of open days per month for visits to the interior and garden.,https://souda-kyoto.jp/guide/theme/oyakotabi/index.html
+G443,E,東林院,Check,The temple is normally closed. Its vegetarian cooking class runs on selected Tuesdays and Fridays.,https://souda-kyoto.jp/guide/theme/tsukuru/index.html
+G453,F,蕎麦屋にこら,Check,Reserve for the regular meal. Only a limited soba and starter set is indicated for walk-ins.,https://souda-kyoto.jp/guide/theme/soba/index.html
+G453,E,醍醐寺,Check,Advance application for the New Year’s Eve bell is required. Soba is for those participants only.,https://souda-kyoto.jp/guide/theme/soba/index.html
+G458,F,Les Deux Garçons,Check,The weekend picnic set by the Kamo River requires advance booking and is seasonal.,https://souda-kyoto.jp/guide/theme/wine/index.html
+G458,F,NISHITOMIYA,Check,Former 西冨家コロッケ店. Moved from Kawaramachi Gojo to near Higashiyama Station in 2021.,https://souda-kyoto.jp/guide/theme/wine/index.html
+G458,F,京つけもの 西利本店,Check,Book the wine and pickles event in advance with the main store. It takes place on the second floor.,https://souda-kyoto.jp/guide/theme/wine/index.html
+G462,F,居雨,Check,The tearoom inside KYO AMAHARE requires a reservation.,https://souda-kyoto.jp/guide/theme/doutaiken/index.html
+G465,F,麩屋町103,Check,Breakfast requires a reservation.,https://souda-kyoto.jp/guide/theme/odashi/index.html
+G468,F,鈍考 donkou ／喫茶 芳 Kissa Fang,Check,A private library and café with booked seating. Reserve first.,https://souda-kyoto.jp/guide/theme/book/index.html
+G471,F,酒菓喫茶かしはて,Check,Reserve the morning sweets gathering.,https://souda-kyoto.jp/guide/theme/asa/index.html
+G471,S,東寺,Check,The monk-led early opening and access to normally closed areas require a reservation on selected dates.,https://souda-kyoto.jp/guide/theme/asa/index.html
+G471,F,喫茶マドラグ,Check,Advance booking recommended for breakfast.,https://souda-kyoto.jp/guide/theme/asa/index.html
+G471,F,旧三井家下鴨別邸,Check,The seasonal vegetarian breakfast and special visit to the upper floor require a reservation on selected dates.,https://souda-kyoto.jp/guide/theme/asa/index.html
+G471,F,Lignum,Check,Advance booking recommended for breakfast.,https://souda-kyoto.jp/guide/theme/asa/index.html
+G471,F,香雲亭,Check,"Nijo Castle breakfast dates in the guide were for summer 2024, with a 40-person daily cap and reservations. Check for any new program.",https://souda-kyoto.jp/guide/theme/asa/index.html
+G474,F,ぎおん徳屋,Check,No advance reservations indicated. Numbered tickets when full.,https://souda-kyoto.jp/guide/theme/kakigori/index.html
+G474,F,手作りあんみつ みつばち,Check,Seasonal apricot ice in limited amounts. No advance reservations.,https://souda-kyoto.jp/guide/theme/kakigori/index.html
+G474,F,ヨリドコロヒヨリ,Check,The article specifies bookings only through the official Instagram account.,https://souda-kyoto.jp/guide/theme/kakigori/index.html
+G474,F,京の氷屋 さわ,Check,No advance bookings indicated. Join waiting list when busy.,https://souda-kyoto.jp/guide/theme/kakigori/index.html
+G474,F,お茶と酒 たすき 新風館店,Check,Alcoholic shaved ice is seasonal. Advance booking gives access to the priority queue.,https://souda-kyoto.jp/guide/theme/kakigori/index.html
+G474,F,嘘と僕,Check,The article specifies reservations only through the shop’s official Instagram.,https://souda-kyoto.jp/guide/theme/kakigori/index.html
+G483,E,TOKINOHA Ceramic Studio,Check,Reserve the pottery workshop. The show floor can be visited separately.,https://souda-kyoto.jp/guide/theme/kyoto_item/index.html
+G489,A,大将軍一の市,Check,The first Sunday only during March–June and September–December according to the guide.,https://souda-kyoto.jp/guide/theme/ichi/index.html
+G489,A,小町手づくり市,Check,The January and August editions can be cancelled. Check the current market dates.,https://souda-kyoto.jp/guide/theme/ichi/index.html
+G491,F,欧風料理 開陽亭,Check,The earlier article predates the closure reported by source 500. Excluded.,https://souda-kyoto.jp/guide/theme/yoshoku/index.html
+G491,F,喫茶マドラグ 藤井大丸店,Check,The Fujii Daimaru in-store branch needs a current address and status check. Keep separate from the café in the breakfast guide.,https://souda-kyoto.jp/guide/theme/yoshoku/index.html
+G493,S,福田寺,Check,Contact the temple before visiting to see its dragon sculpture.,https://souda-kyoto.jp/guide/theme/butsuzo/index.html
+G493,S,清凉寺,Check,The treasure hall is open for special spring and autumn viewing. Check the dates.,https://souda-kyoto.jp/guide/theme/butsuzo/index.html
+G499,F,進々堂 京大北門前,Check,Order takeaway French bread two days ahead.,https://souda-kyoto.jp/guide/theme/kyoto-bread-coffee/index.html
+G499,F,ENFUSE 京都市京セラ美術館カフェ,Check,Reserve the picnic plan in advance.,https://souda-kyoto.jp/guide/theme/kyoto-bread-coffee/index.html
+G501,E,梅小路醗酵所,Check,Reserve the periodic rice koji class. Salt and soy sauce koji activities were available without booking when published.,https://souda-kyoto.jp/guide/theme/kyoto_hakkou/index.html
+G503,S,香老舗 松栄堂 薫習館,Check,The incense-making workshop tour upstairs at the Kyoto main store needs at least one week’s notice. This restriction is separate from the exhibition.,https://souda-kyoto.jp/guide/theme/kyoto_kaori/index.html
+G503,E,山田松香木店,Check,Reserve the incense appreciation session a week ahead. Check the calendar for dates.,https://souda-kyoto.jp/guide/theme/kyoto_kaori/index.html
+G506,E,龍岸寺,Check,The full-day carving course requires a reservation on a class date.,https://souda-kyoto.jp/guide/theme/otera_taiken/index.html
+G506,E,妙心寺 東林院,Check,Book the Tuesday or Friday temple cooking class in advance. Blackout dates apply.,https://souda-kyoto.jp/guide/theme/otera_taiken/index.html
+G506,E,建仁寺 両足院,Check,Reserve the meditation and cleaning experience.,https://souda-kyoto.jp/guide/theme/otera_taiken/index.html
+G506,E,大徳寺 大慈院,Check,Book the morning meditation program. The temple is ordinarily closed to general visits.,https://souda-kyoto.jp/guide/theme/otera_taiken/index.html
+G506,E,高台寺,Check,The 2022 guide lists the android Kannon sermon on weekends and holidays. Verify current program.,https://souda-kyoto.jp/guide/theme/otera_taiken/index.html
+G506,E,笠原寺,Check,Advance booking required for a day of training as a nun. Confirm eligibility with the temple.,https://souda-kyoto.jp/guide/theme/otera_taiken/index.html
+G509,A,あじき路地,Check,Some workshops are homes or private studios. Keep to public areas and respect residents.,https://souda-kyoto.jp/guide/theme/kyoto-roji/index.html
+G509,R,切り絵工房望月,Check,The workshop interior is not open to visitors. Not listed as a visitor stop.,https://souda-kyoto.jp/guide/theme/kyoto-roji/index.html
+G509,E,GAJUMARU,Check,Reserve weekend watercolor classes.,https://souda-kyoto.jp/guide/theme/kyoto-roji/index.html
+G509,E,三味線職人・野中智史,Check,A workshop visit requires an enquiry in advance.,https://souda-kyoto.jp/guide/theme/kyoto-roji/index.html
+G510,R,山田松香木店,Check,The custom fragrance consultation requires about two weeks’ notice.,https://souda-kyoto.jp/guide/theme/kyoto-oatsurae/index.html
+G510,R,itono brooch,Check,By appointment at least one week ahead.,https://souda-kyoto.jp/guide/theme/kyoto-oatsurae/index.html
+G510,R,唐長,Check,Private address. Order consultations only by appointment. No sightseeing visits.,https://souda-kyoto.jp/guide/theme/kyoto-oatsurae/index.html
+G511,E,一乗寺ブリュワリー,Check,"Tour reservations are required. Beer purchases are possible, with no tasting on the tour.",https://souda-kyoto.jp/guide/theme/kyoto-craftbeer/index.html
+G512,A,二条通り,Check,Check timed cycling restrictions in central Kyoto and park only in designated areas.,https://souda-kyoto.jp/guide/theme/cycling_kyoto/index.html
+G514,E,サウナ&カプセルホテル ルーマプラザ,Check,The sauna is for men only.,https://souda-kyoto.jp/guide/theme/kyoto-sauna/index.html
+G514,E,ぎょうざ湯,Check,Reservation-only private sauna with timed sessions.,https://souda-kyoto.jp/guide/theme/kyoto-sauna/index.html
+G515,E,京つけもの本家こじま,Check,Book the year-round pickling class in advance.,https://souda-kyoto.jp/guide/theme/kyoto-tsukemono/index.html
+G515,E,川勝總本家 本店,Check,Reserve the main-store class in advance.,https://souda-kyoto.jp/guide/theme/kyoto-tsukemono/index.html
+G515,E,京つけもの もり 本社三条店,Check,"Reserve the pickling class, scheduled January through October in the article.",https://souda-kyoto.jp/guide/theme/kyoto-tsukemono/index.html
+G516,E,齊藤酒造,Check,Brewery tours were suspended at publication. Check before planning a tour.,https://souda-kyoto.jp/guide/theme/natsuzake/index.html
+G516,E,松井酒造,Check,Brewery tours were suspended at publication. Check before planning a tour.,https://souda-kyoto.jp/guide/theme/natsuzake/index.html
+G516,E,藤岡酒造,Check,Brewery tours are listed for June–September only with reservations. Confirm dates.,https://souda-kyoto.jp/guide/theme/natsuzake/index.html
+G518,E,蝶矢,Check,The make-your-own plum drink session requires a reservation.,https://souda-kyoto.jp/guide/season/ume/
+G519,S,等持院,Check,The 2019 article noted indoor access suspended during works. This historical notice is not evidence of a current closure.,https://souda-kyoto.jp/blog/00789.html
+G519,S,鹿王院,Check,Night openings have limited capacity and require prior application. The cited dates were in 2019.,https://souda-kyoto.jp/blog/00789.html
+G520,S,瑠璃光院,Check,Autumn visits can require reservations for daytime and evening. Verify this year’s dates.,https://souda-kyoto.jp/blog/01045.html
+G520,S,白龍園,Check,"Autumn special openings are by reservation. Confirm current process, as the article describes the 2021 postal ticket application.",https://souda-kyoto.jp/blog/01045.html
+G413,F,京都伊勢丹老舗・名店弁当コーナー,Check,The counter stocks some bento only on certain days or by reservation. Late arrivals can find them sold out.,https://kyotopi.jp/articles/qskJ2
+G428,F,長五郎餅,Check,The stall at Kitano Tenmangu operates only for the monthly Tenjin market and selected holidays or plum-season dates. Check the separate main shop for ordinary days.,https://kyotopi.jp/articles/WWBg2
+G459,R,勧修寺観光農園,Check,"The local grape season was over as of the October 13, 2026 article. Check dates before detouring.",https://kyotopi.jp/articles/NZlnW
+G469,F,まる源,Check,Reserve the Mizuo yuzu bath and meal for at least two people on weekdays or four on weekends and holidays.,https://kyotopi.jp/articles/oRj1i
+G472,R,山利商店,Check,Year-end white miso sales generally require advance orders.,https://kyotopi.jp/articles/mUl3B
+G478,S,大悲山峰定寺,Check,No photography on the grounds. Closed to visits from December through March according to the September 2026 guide.,https://kyotopi.jp/articles/0OIGJ
+G481,A,京都市中央卸売市場,Check,The article identifies the outer market and associated buildings as public. Follow any restrictions on working areas.,https://kyotopi.jp/articles/DkKkT
+G484,F,チャイナキッチン餃子王,Check,Moved from Shogoin to the Yamashina arcade in 2019 according to the local guide. Verify the current address.,https://kyotopi.jp/articles/rx1nr
+G492,F,RECORD BAR YAMADA,Check,The June 2026 tour is over. Confirm admission at each bar individually.,https://kyotopi.jp/articles/r38pA
+G494,F,中華そば ますたに,Check,The Kitashirakawa location named in the older guide was suspended indefinitely according to the December 2026 report in source 225. Excluded.,https://kyotopi.jp/articles/wAWrA
+G323,E,廬山寺,Check,Setsubun programs and schedules can change. Confirm the current festival date before attending any of the five rites.,https://plus.kyoto.travel/entry/setsubun
+G341,E,泉山七福神めぐり,Check,"The additional nine-site circuit at Sennyuji is announced for January 11, 2027, from 8 am to 4 pm.",https://plus.kyoto.travel/entry/miyakosichifukujin-mairi
+G341,E,京都伏見福めぐり,Check,"The four-site Fushimi route and commemorative gift program run January 1–15, 2027.",https://plus.kyoto.travel/entry/miyakosichifukujin-mairi
+G355,E,京都御苑,Check,"No holding spaces for Okuribi. No smoking, litter or unattended belongings. Stay clear of roads, bridges, private property and dark riverbanks.",https://plus.kyoto.travel/entry/okuribi_spot
+G355,E,ニデック京都タワー,Check,The 2026 Okuribi viewing required a separate ticket issued by advance lottery. General admission did not suffice.,https://plus.kyoto.travel/entry/okuribi_spot
+G355,E,宝池自動車教習所,Check,Only use areas opened by the driving school on Okuribi night. Confirm current participation.,https://plus.kyoto.travel/entry/okuribi_spot
+G355,S,京都駅ビル,Check,"No general public Okuribi viewing event on the upper floors, aerial passage or station plaza was offered in 2026.",https://plus.kyoto.travel/entry/okuribi_spot
+G368,E,瓦工房YOU家,Check,The Jizo class described was part of a dated reservation program. Confirm availability directly with the studio.,https://plus.kyoto.travel/entry/kawarakoubou
+G327,E,Sauna no Umeyu,Check,Check each sento’s morning hours and regular closing days. The list contains Sunday-only morning baths and holiday variations.,https://kyoto.travel/en/travel-inspiration/morning-public-baths/
+G345,E,Chokei-in,Check,The temple is usually closed to general visits. Arrange a program in advance.,https://kyoto.travel/en/travel-inspiration/inishie/
+G345,E,Sennyu-ji Temple,Check,The article’s special service includes areas ordinarily closed to visitors.,https://kyoto.travel/en/travel-inspiration/inishie/
+G359,E,Okayama Kōgei,Check,The hand-painted piece is finished after the class and mailed. Confirm shipping arrangements.,https://kyoto.travel/en/travel-inspiration/kyo-yuzen-painting/
+G372,E,INCENSE KITCHEN,Check,Regular matcha-incense classes are held in Uji. Kyoto City sessions are possible by arrangement only.,https://kyoto.travel/en/travel-inspiration/incense-kitchen/
+G406,A,Katsura-gawa River Cycling Road,Check,"The municipal page states a 2020 basis for the route, despite its more recent page date. Check current closures and cycling rules.",https://kyoto.travel/en/destinations/cycling-course-west-area/
+G429,A,Horikawa Promenade,Check,Look for vehicle and pedestrian traffic at the nearby Higashi-Otemon Gate. Share paths and sidewalks considerately.,https://kyoto.travel/en/travel-inspiration/five-runs/
+G352,S,Sento Gosho,Check,Enter only by guided tour. Check the Imperial Household Agency for current applications.,https://www.japan.travel/en/destinations/kansai/kyoto/central-kyoto/
+G378,S,Saihoji Temple,Check,Reservation required for the moss garden visit.,https://www.japan.travel/en/destinations/kansai/kyoto/sagano-and-arashi-yama-area/
+G378,S,Katsura Imperial Villa,Check,Access to the garden and grounds is by guided tour only.,https://www.japan.travel/en/destinations/kansai/kyoto/sagano-and-arashi-yama-area/
+G304,E,CHOYA,Check,Official online booking is required for plum wine making at the Kyoto Sanjo branch.,https://enjoy-osaka-kyoto-kobe.com/article/a/kyoto-for-adult/
+G304,F,K36 Rooftop,Check,Weather can close the rooftop bar. The indoor K36 The Bar may serve guests instead.,https://enjoy-osaka-kyoto-kobe.com/article/a/kyoto-for-adult/
+G321,E,Yumekoubou,Check,The old makeover guide labels this studio reported closed. No active recommendation retained.,https://japancheapo.com/entertainment/kyoto-maiko-makeovers-10000-yen/
+G339,E,Shinmonso,Check,This seasonal beer garden was listed for groups of at least two. Confirm the dates and reservation rules directly.,https://japancheapo.com/food-and-drink/geisha-beer-gardens-in-kyoto/
+G353,A,Kyoto Antique Fair,Check,Several fairs per year at Kyoto Pulse Plaza. Check dates separately from the street and shrine markets.,https://japancheapo.com/shopping/kyoto-flea-markets/
+G366,E,Chion-in Temple,Check,"December 31, 2026 bell ringing has mandatory timed tickets and no re-entry. Online places sold out. In-person sales ended December 24, with no sales on the night. No flash, tripods, selfie sticks, microphones, drones or personal livestreams.",https://japancheapo.com/events/chion-in-joya-no-kane/
+G379,S,Jishu Shrine,Check,See the closure information in G129 for the Kiyomizu site.,https://japancheapo.com/entertainment/kyoto-top-attractions/
+G306,F,アスタルテ書茶房,Check,"This café and bar inherited the collection of アスタルテ書房, the former bookshop which closed in 2024.",https://www.kyotoside.jp/entry/261117-kyoto-bookcafe/
+G348,S,松尾大社,Check,"Seasonal oversized votive plaque from November 25, 2026 through the end of March 2027.",https://www.kyotoside.jp/entry/261214-kyoto-sheep/
+G348,S,北野天満宮,Check,"The special plaque is scheduled through January 25, 2027.",https://www.kyotoside.jp/entry/261214-kyoto-sheep/
+G348,S,護王神社,Check,At the front of the worship hall through the end of January 2027. The plaque is due to move onto a side wall from February.,https://www.kyotoside.jp/entry/261214-kyoto-sheep/
+G361,F,晦庵 河道屋,Check,Moved in autumn 2025 to 京都市中京区姉小路通麩屋町西入ル姉大東町556-1. Reserve the 芳香炉 dish.,https://www.kyotoside.jp/entry/261210-kyoto-soba/
+G374,S,大徳寺 大光院,Check,Ordinarily closed to visits. The advertised winter 2026 opening was temporary and did not include close access to the grave.,https://www.kyotoside.jp/entry/kyoto-toyotomi-brothers/
+G374,S,方広寺,Check,The hall is normally closed. The bell is visible from outside. Confirm any special openings.,https://www.kyotoside.jp/entry/kyoto-toyotomi-brothers/
+G313,S,地主神社,Check,The 2018 article predates the closure noted in article 129. Omitted here.,https://travel.rakuten.co.jp/mytrip/howto/kyoto-girls
+G336,S,仁和寺,Check,Special tearoom viewing was for groups of at least five with seven days’ notice in 2019. Reconfirm present arrangements.,https://travel.rakuten.co.jp/mytrip/howto/kyoto-koshitsu
+G350,F,茶寮 八翠,Check,Afternoon tea requires a reservation.,https://travel.rakuten.co.jp/mytrip/ranking/spot-arashiyama
+G376,E,黄桜 伏水蔵,Check,Book in advance. The guide describes restaurant service for reserved menus only.,https://travel.rakuten.co.jp/mytrip/howto/sakagura-fushimi
+G389,A,貴船川,Check,Book riverside dining ahead. Rain can move the meal indoors and access depends on the restaurant.,https://travel.rakuten.co.jp/mytrip/howto/kifune-kawadoko-guide
+G408,S,地主神社,Check,Earlier travel guide predates the closure reported in article 129. Omitted.,https://travel.rakuten.co.jp/mytrip/howto/kyoto-taiken-plan
+G416,S,地主神社,Check,Older suggestion predates the closure reported in article 129. Omitted.,https://travel.rakuten.co.jp/mytrip/howto/kyoto-solo-spot
+G423,F,京都・伏見神聖酒蔵 鳥せい 本店,Check,Reserve the private storehouse dining course.,https://travel.rakuten.co.jp/mytrip/gourmet/kyoto-gurume
+G322,S,Haradani-en Garden,Check,Seasonal spring and fall public opening. Confirm dates before making the trip.,https://blog.japanwondertravel.com/best-parks-in-kyoto-61575
+G402,F,Honke Tankuma Honten,Check,Advance reservation required by the guide.,https://blog.japanwondertravel.com/best-kaiseki-restaurants-in-kyoto-35897
+G418,F,% Arabica,Check,The 2023 Fujii Daimaru outlet needs a current status check. Kept the Arashiyama and Higashiyama branches separately.,https://blog.japanwondertravel.com/best-coffee-shops-kyoto-24079
+G319,S,Fushimi-Momoyama Castle,Check,This stop is for the castle grounds and blossoms. Confirm access before making plans involving the building.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-kyoto-station_to-ji-temple/article-a2000785/
+G351,F,Ichiriki Ochaya,Check,Historic teahouse. Do not assume public entry or walk-in service from the dining mention.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/article-a2000741/
+G364,S,Arashiyama Yusai-tei,Check,"The November 2026 guide recommends advance reservations, especially around special viewing periods.",https://livejapan.com/en/in-kansai/in-pref-kyoto/in-arashiyama_uzumasa/article-a2000530/
+G364,E,Sagano Romantic Train,Check,Book ahead to secure a desired departure during peak seasons.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-arashiyama_uzumasa/article-a2000530/
+G377,S,Teradaya,Check,The inn burned down in 1868. The current historic site is a Meiji-period reconstruction.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-fushimi_uji/article-a2000041/
+G417,F,Masutani Kyoto Ramen Koji,Check,The Kyoto Station branch should be checked separately. The Kitashirakawa main shop suspension in article 225 concerns another address.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-kyoto-station_to-ji-temple/article-a2000888/
+G424,R,ShinPuhKan,Check,The temporary closure mentioned dates to redevelopment in 2016. This guide describes the rebuilt 2020 complex.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-kyoto-station_to-ji-temple/article-a2000788/
+G430,E,Kyoto Sumo Club,Check,Ask about special diets at least two days ahead.,https://livejapan.com/en/in-kansai/in-pref-osaka/in-namba_dotonbori_shinsaibashi/article-a2001151/?sc_lid=lj_pc_article_new_frame_3
+G460,S,Nishijin Textile Center,Check,Book hands-on workshops. The free admission article dates to 2021. Check current program availability.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/article-a2000480/?sc_lid=lj_pc_article_html_frame_3
+G332,F,HiTOHi,Check,"April issue gives breakfast only on weekends and holidays, with pre-booking specified for the two dinner sittings.",https://savvy.jp/post/food/post-48053/
+G332,F,To.,Check,SAVVY suggests booking the morning brunch.,https://savvy.jp/post/food/post-48053/
+G332,F,そのば,Check,SAVVY gives weekend mornings only for breakfast.,https://savvy.jp/post/food/post-48053/
+G347,F,ワールドコーヒー 白川店,Check,Stale breakfast recommendation. See G502 for the February 2026 closure of the Shirakawa main store.,https://www.kyotokan.jp/read_category/morning/
+G310,R,京都高島屋S.C.,Check,The 2025 lineup concerns specific confectionery counters. Check current concessions and seasonal items.,https://anna-media.jp/archives/1100750
+G399,R,おたべ きょうこのみ店,Check,"Kyoto Porta's Kyokonomi zone was due to close January 29, 2026 for complete refurbishment according to G617. Exclude the historical basement counter, independently of the other outlets.",https://travel.rakuten.co.jp/mytrip/howto/kyoto-souvenir
+G417,F,京都ヨドバシ and 京都拉麺小路,Check,"Confirm individual tenants. G504, G614 and G615 report changes at Yodobashi. The separately compiled Leaf list in G488 differs for Ramen Koji.",https://livejapan.com/en/in-kansai/in-pref-kyoto/in-kyoto-station_to-ji-temple/article-a2000888/
+G488,F,京都拉麺小路,Check,The source has 19 profiles despite the headline count of 18. Confirm current 10F tenants before including a specific bowl.,https://www.leafkyoto.net/240123-kyoto-ramen/
+G491,F,ますや,Check,"Legacy yoshoku listing withheld. The over-50-year history and A/B lunch set details correspond to the announced final day of December 26, 2026 in G612.",https://souda-kyoto.jp/guide/theme/yoshoku/index.html
+G539,E,東野湯,Check,The Yamashina bath is obsolete according to G326. Only the other three bathhouses are retained.,https://kyotopi.jp/articles/JHbdk
+G554,F,喫茶マリヤ,Check,"Senbon-dori Nishijin café. The local article reports closure January 15, 2023.",https://kyotopi.jp/articles/GS1Dw
+G563,R,茨木屋,Check,The Kyotopi article reports the end of trading for this Teramachi kamaboko merchant in January 2023.,https://kyotopi.jp/articles/V0m4S
+G576,F,元祖京都 第一旭 龍谷大横店,Check,The Fushimi outlet next to Ryukoku University closed after a fire. It is distinct from Honke Daiichi Asahi at Takabashi and the Sanjo branch.,https://kyotopi.jp/articles/daiichiasahi-ryukoku-close
+G586,E,京都タワー大浴場～YUU～,Check,Obsolete Kyoto Tower bath omitted. Do not rely on this 2018 list for New Year opening schedules.,https://kyotopi.jp/articles/Hnc7J
+G590,E,大黒湯,Check,"Gojo, Higashiyama branch reopened in September 2025 after closure earlier that year, with different management. Article photographs had special permission.",https://kyotopi.jp/articles/rHvS4
+G594,F,めんめん 五条店,Check,"Yamashina branch lists December 31, 2026 as its planned final day.",https://kyotopi.jp/articles/menmen-close
+G597,S,TIME’S（タイムズ）,Check,The author encountered fencing preventing entry to Tadao Ando’s complex by the Takase River. Omitted pending current access verification.,https://kyotopi.jp/articles/zLfcA
+G600,F,セカンドハウス ケーキワークス 銀閣寺店,Check,"Ginkakuji shop reported closed December 31, 2025. Other branches require separate checks.",https://kyotopi.jp/articles/Vbymq
+G603,S,聖母女学院,Check,A listed school building seen on a public street walk. Do not enter the campus.,https://kyotopi.jp/articles/Hq9ng
+G606,S,全和鳳美術館,Check,The article calls this a ruin on the old Tokaido. Omitted. Do not treat it as an open museum.,https://kyotopi.jp/articles/cpxT1
+G608,S,京都市中央市場 水産棟見学エリア,Check,Visitor corridor is separate from the market floor. The guide gives roughly one hour from 5:10 a.m. for auction viewing on trading days. Check the market calendar. Gallery closes Wednesdays except holidays and Dec 31 to Jan 4.,https://kyotopi.jp/articles/3aXiM
+G610,F,珍元,Check,The 2018 local report confirms the ramen shop at 四条壬生川 had closed.,https://kyotopi.jp/articles/nQA0x
+G612,F,ますや,Check,"The Shijo Karasuma yoshoku shop at 杉屋町265 lists December 26, 2026 as final service. Distinguish similarly named businesses.",https://kyotopi.jp/articles/masuya-close
+G614,F,京都ヨドバシ,Check,"May 2026 report groups Capricciosa, Tonkatsu Satsuma, Kamakura Pasta, HIRO, Taiwan Xiaolongbao and Tsuruhashi Fugetsu as closed or renovating. It does not settle which were permanent closures. See later G504.",https://kyotopi.jp/articles/yodobashinew
+G615,R,京都ヨドバシ,Check,Yuzawaya planned a move to Aeon Mall Kyoto Gojo. Can Do and American Holic were also due to leave this site in April 2026.,https://kyotopi.jp/articles/zhnkk
+G616,F,どい,Check,"SUINA Muromachi restaurant closed November 2025. Kyoto Katsugyu was announced for February 3, 2026. The Ohara pickle maker is a separate destination.",https://kyotopi.jp/articles/11ZIo
+G617,R,きょうこのみ,Check,"The Kyoto Porta report announced all stores in this zone would close January 29, 2026 ahead of summer refurbishment. Check replacement tenants separately.",https://kyotopi.jp/articles/JPisQ
+G617,F,北極星 and 天ぷらと手まり寿司 都,Check,"Kyoto Porta dining branch and 11F Sky Dining outlet reported closed January 12, 2026.",https://kyotopi.jp/articles/JPisQ
+G525,S,白龍園,Check,The railway guide specifies spring and autumn special openings only. Confirm the actual opening and ticket dates.,https://eizandensha.co.jp/spot/
+G525,S,川島織物文化館,Check,The railway guide lists reservation-only enquiries. Arrange admission before visiting.,https://eizandensha.co.jp/spot/
+G525,S,駒井家住宅,Check,The guide gives Friday and Saturday opening with 3 p.m. final entry. Verify individual public dates.,https://eizandensha.co.jp/spot/
+G532,A,My Local Guide Kyoto,Check,The display title no longer reflects the number of contributor sections in the text. One municipal source only. Branch and category of briefly captioned leads remain provisional.,https://www.kyotokan.jp/my-local-guide-kyoto/
+G532,S,廣誠院 and 大徳寺真珠庵,Check,Historic compounds. Confirm any special opening or reservation before assuming public admission.,https://www.kyotokan.jp/my-local-guide-kyoto/
+G536,E,Public baths,Check,"Kyoto city etiquette prohibits swimming or jumping, bathing under the influence of alcohol, dipping towels in the water and splashing others.",https://kyoto.travel/en/travel-inspiration/onsen-sento-public-bath/
+G541,F,登喜和,Check,Reserve sukiyaki. Verify separately whether any other meal requires advance arrangements.,https://kyotolove.kyoto/keihoku_bus/
+G541,A,京北,Check,"The account follows the Saturday itinerary. Check route dates, transfers and the final return service when using rural transportation.",https://kyotolove.kyoto/keihoku_bus/
+G543,A,Eizan walks,Check,"Two advertised early 2027 walks are subject to cancellation for rain, severe weather or unsafe route conditions.",https://eizandensha.co.jp/hiking/
+G529,A,御室八十八ヶ所霊場,Check,The December 2026 Keihan guide explicitly prohibits entry to the mountain pilgrimage route. This restriction does not mean Ninnaji itself is closed.,https://www.keihan.co.jp/navi/kyoto_tsu/tsu202612.html
+G546,S,醍醐寺 五重塔,Check,Ground-floor interior closed to the public in this account.,https://www.keihan.co.jp/navi/kyoto_tsu/tsu202611.html
+G546,S,知恩院 三門,Check,The guide describes the upstairs paintings as normally inaccessible. A special opening would need separate confirmation.,https://www.keihan.co.jp/navi/kyoto_tsu/tsu202611.html
+G564,E,アトリエ劇研,Check,The former theatre closed in 2017 according to Keihan. Continuing activities of NPO劇研 do not reopen that site.,https://www.keihan.co.jp/navi/kyoto_tsu/tsu202511.html
+G571,E,来迎院,Check,Sunday shomyo is described at the Ohara main hall. Check the current observance and observe worship rules.,https://www.keihan.co.jp/navi/kyoto_tsu/tsu202508.html
+G595,S,蹴上発電所,Check,The 2023 account describes Friday visits. Verify any current booking and tour conditions. Historic waterworks are not general-access buildings.,https://www.keihan.co.jp/navi/kyoto_tsu/tsu202308.html
+G598,E,Kyogen at four temple venues,Check,"Performances occur only on specific dates. Check individual temple calendars, admission and participation restrictions.",https://www.keihan.co.jp/navi/kyoto_tsu/tsu202304.html
+G601,A,弘法市 and 天神市,Check,Recurring markets described on the 21st and 25th respectively. Confirm calendar and vendor attendance. The surrounding rituals have separate schedules.,https://www.keihan.co.jp/navi/kyoto_tsu/tsu202301.html
+G609,S,東福寺 蒼龍図,Check,The guide refers to a limited special opening in 2020. Normal admission should not be assumed to include this ceiling painting.,https://www.keihan.co.jp/navi/kyoto_tsu/tsu202011.html
+G609,S,高台寺 and 永観堂 臥龍廊,Check,Article described passage restrictions at both sites. Verify current access and do not enter a closed corridor.,https://www.keihan.co.jp/navi/kyoto_tsu/tsu202011.html
+G611,S,Kyoto Vories architecture,Check,Admire the exteriors from public space. The Komai residence has limited public days per G525.,https://www.keihan.co.jp/navi/kyoto_tsu/tsu202005.html
+G312,S,嵐山公園 亀山地区 展望台,Check,The spring 2026 update explicitly lists only lookout 1 available. Lookouts 2 and 3 were closed. G559 repeats the restriction in November.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/arashiyama/kyoto-arashiyama-sakura/
+G312,S,清凉寺,Check,Worship services can limit admission.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/arashiyama/kyoto-arashiyama-sakura/
+G531,E,老松 嵐山店,Check,Wagashi making requires advance booking. Afternoon tea and the class are separate.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/arashiyama/randen-cafe/
+G559,S,亀山公園,Check,As in G312 only the first viewpoint is listed as open. Do not assume access to Nos. 2 or 3.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/arashiyama/arashiyama-kouyou/
+G559,E,嵯峨野トロッコ列車,Check,"All seats reserved. Same-day tickets are limited, and the Kameoka terminus is outside Kyoto City.",https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/arashiyama/arashiyama-kouyou/
+G559,S,宝厳院,Check,Seasonal visitor access only. The autumn 2026 opening listed by the author has passed.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/arashiyama/arashiyama-kouyou/
+G566,S,旧三井家下鴨別邸,Check,Tea-room interior normally closed. Second and third floor special access required separate opening dates. Reservations prioritized.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/omo-kyoto-kouyou/
+G566,S,無鄰菴,Check,Check the current time slot and booking limits. The guide describes reservation priority and capacity limits each hour.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/omo-kyoto-kouyou/
+G579,F,ぎおんおはぎ小多福,Check,2021 closure followed by a 2022 reopening under a successor according to this profile.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/kyoto-neosweets/
+G599,E,和菓子サロン一祥,Check,Advance website booking required for the roughly two-hour wagashi class.,https://hanako.tokyo/learn/519478/
+G537,A,Hanamikouji,Check,The guide notes no-photography signs and many private lanes. Stay on public through roads and follow local notices. Do not photograph or pursue performers.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/article-a2000492/
+G537,S,Gion Kobu Kaburenjo,Check,The closure statement refers to earthquake work in 2020 despite the 2026 article timestamp. Do not rely on it for current access or performances.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/article-a2000492/
+G537,E,Kenninji Temple zazen,Check,Scheduled meditation sessions subject to cancellation. Recheck current participation rules with the temple.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/article-a2000492/
+G540,S,瑠璃光院 and 建仁寺 両足院,Check,Seasonal and special openings only in this 2019 guide. Check new dates and booking windows.,https://souda-kyoto.jp/blog/00715.html
+G549,S,伏見稲荷大社,Check,"According to KYOTO SIDE, fox votive tablets are distributed only at the 奥社奉拝所.",https://www.kyotoside.jp/entry/kyoto-ema/
+G551,F,Kifune Hiroya and Kifune Beniya,Check,Advance reservations required for platform dining. Beniya’s station shuttle also requires booking. Check dates for the summer dining season.,https://enjoy-osaka-kyoto-kobe.com/article/a/kyoto-kawadoko/
+G552,R,Kyoto vintage kimono shops,Check,"2020 article. Several items pictured were out of production. Recheck store status and current inventory, particularly the CHICAGO branch.",https://livejapan.com/en/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/article-a2000019/?sc_lid=lj_pc_article_html_frame_6
+G568,R,Kyoto Station shops,Check,January 2021 guide. Major changes to Kyoto Porta including the 2026 tenant changes in G617 make individual listings time-sensitive.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-kyoto-station_to-ji-temple/article-a2000322/
+G575,E,Kyo no Tanabata Festival,Check,"Nijo Castle site and programme are from an older guide. Check this season's venue, programme and reservation policy.",https://livejapan.com/en/in-kansai/in-pref-kyoto/in-kyoto-station_to-ji-temple/article-a2000136/?sc_lid=lj_pc_article_html_frame_4_teiban
+G581,R,ShinPuhKan,Check,2020 shop list retained only as background for the opening. Do not treat as a current directory.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-kyoto-station_to-ji-temple/article-a2000529/
+G320,S,Kyoto Costume Museum,Check,"Although included by JNTO as an indoor suggestion, this museum is listed as closed from April 2025 in G648.",https://www.japan.travel/en/destinations/kansai/kyoto/around-kyoto-station/
+G618,S,Kyoto Buddhist sculpture route,Check,Special exhibitions may be the only opportunity to see some of the normally hidden images. Confirm temple schedules.,https://shugakuryoko.kyoto.travel/walk/%e4%bb%8f%e5%83%8f%e3%82%92%e8%a6%8b%e3%82%8b/
+G630,A,Historic machiya districts,Check,Private homes remain occupied. View from public streets and keep entrances clear.,https://shugakuryoko.kyoto.travel/walk/%e5%8f%a4%e3%81%84%e7%94%ba%e4%b8%a6%e3%82%92%e3%82%81%e3%81%90%e3%82%8b/
+G636,A,表千家・裏千家家元,Check,The route specifies a walk in the vicinity. Do not assume permission to enter either tea school or join classes.,https://shugakuryoko.kyoto.travel/walk/%e8%8c%b6%e9%81%93%e3%81%ab%e8%a7%a6%e3%82%8c%e3%82%8b/
+G636,E,南禅寺,Check,A school-course matcha experience. Confirm current availability and whether individual travellers can participate.,https://shugakuryoko.kyoto.travel/walk/%e8%8c%b6%e9%81%93%e3%81%ab%e8%a7%a6%e3%82%8c%e3%82%8b/
+G642,S,地主神社,Check,Omitted due to long-term closure information in G129. The school-course wording does not establish access.,https://shugakuryoko.kyoto.travel/walk/%e3%81%94%e5%88%a9%e7%9b%8a%e3%82%81%e3%81%90%e3%82%8a/
+G648,S,風俗博物館,Check,"The municipal itinerary identifies closure for about three years from April 1, 2025. Earlier tourist lists may be stale. Reopening date unconfirmed.",https://shugakuryoko.kyoto.travel/walk/%e6%ba%90%e6%b0%8f%e7%89%a9%e8%aa%9e%e3%82%86%e3%81%8b%e3%82%8a%e3%81%ae%e5%9c%b0%e3%82%81%e3%81%90%e3%82%8a/
+G619,F,アラビカ京都 嵐山,Check,Separate reservations apply for the private terrace. The guide distinguishes the seasonal Kamo River dining platforms from ordinary café seats.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/river_cafe/
+G621,F,土鍋彩膳とよあけ and 丹,Check,Book breakfast in advance. Both are reservation services in the article.,https://hanako.tokyo/food/519110/
+G624,E,◯間-MA-,Check,The tea salon and tea experience are by reservation. Confirm current website or telephone booking arrangements.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/monzen-cafe/
+G624,F,KULM,Check,Evening café by reservation in the 2022 article. Check current opening.,https://hoshinoresorts.com/jp/guide/area/kinki/kyoto-shiga/monzen-cafe/
+G625,R,POJ Studio,Check,Moved from Higashiyama to 京都市下京区下鱗形町528-1 according to the October 2026 article.,https://hanako.tokyo/food/519308/
+G625,F,BERRY BUTTON,Check,"The shop moved from near Nijo Castle to STANDZ, Kyoto, Kawaramachi Gojo. Use the article’s 下京区本覚寺前町811 address.",https://hanako.tokyo/food/519308/
+G625,F,ALLOUNENO,Check,The 2026 Gojo route refers to a renewal of this shop. Recheck the bento service in G659.,https://hanako.tokyo/food/519308/
+G631,F,dews cafe kyoto,Check,Former KILN COFFEESHOP moved from Shijo Kiyamachi and changed name in 2023 per Hanako.,https://hanako.tokyo/food/484247/
+G634,F,樽酒と蕎麦 VIBES,Check,May 2024 reopening in its own premises. Breakfast described on weekends. Check reservations and attire.,https://hanako.tokyo/food/451886/
+G634,F,京都小川生薬 レストラン,Check,The breakfast service requires a website reservation for a specific seating.,https://hanako.tokyo/food/451886/
+G640,F,にこみ鈴や,Check,Moved to the Marutamachi area from Karasuma in August 2025 according to this October 2026 article. New site at 中京区鍵屋町74.,https://hanako.tokyo/food/519379/
+G643,F,喫茶よるべ,Check,Moved from Okazaki under a new name. Use 左京区下鴨上川原町77.,https://hanako.tokyo/travel/519414/
+G643,F,ROASTERY DAUGHTER ／ANTIQUES SON,Check,Roastery and antique operation moved from Shichijo to 北区小山西花池町6-9. Separate from the original WIFE&HUSBAND café.,https://hanako.tokyo/travel/519414/
+G655,F,Kyoto boxed meals,Check,All four require reservations. 菱岩 by the day before and 瓢樹 three days ahead in this guide. Ask 井政 about delivery options.,https://hanako.tokyo/food/485628/
+G657,F,"嵯峨嘉, たから餅老舗 and 小松屋",Check,Reservations required for boxed red rice.,https://hanako.tokyo/food/485631/
+G663,R,京都村上開新堂 and Maison de Murakami,Check,"Separate cookie tins and supply. Over a year’s wait at the main shop, possible sell-out within an hour at Maison de Murakami.",https://hanako.tokyo/food/517535/
+G666,F,名代おめん 四条先斗町店,Check,"The lunch is at the Shijo Pontocho branch, not the Ginkakuji outlet.",https://hanako.tokyo/food/517549/
+G667,F,花梓侘,Check,For 17:00 or later the article requires reservations by the day before.,https://hanako.tokyo/food/517507/
+G668,F,キッチンパパ,Check,Numbered tickets can run out by noon per the September 2026 article.,https://hanako.tokyo/food/517503/
+G622,E,衣笠温泉,Check,"The open-air bath, cold sauna and hinoki bath were reportedly suspended due to age in September 2025. Recheck amenities before making a special trip.",https://kyotopi.jp/articles/BJv6V
+G629,E,京乃湯,Check,Equipment trouble and suspended operation reported in October 2025 at 京都市右京区梅津南上田町47-1. Reopening not established.,https://kyotopi.jp/articles/CWy2T
+G632,F,喫茶マリヤ,Check,"Left off the 2020 café shortlist. G554 reports closure on January 15, 2023.",https://kyotopi.jp/articles/c7UF2
+G635,F,井上佃煮店,Check,The original Nishiki Market shop closed in December 2019. This October 2020 revival concerns foods at Friend Food Shimogamo. It does not establish a reopened Nishiki shop.,https://kyotopi.jp/articles/5VSA2
+G638,F,Kamigyo-ku bakeries,Check,Dated 2020. Verify current shop locations and seasonal chestnut products. Addresses distinguish the local branches of 進々堂 and パンドブルー.,https://kyotopi.jp/articles/TSjJN
+G644,F,Sakyo-ku bakeries,Check,The 2020 guide flags pandemic changes. Check the limited weekend opening at 吉田パン and preorders at ベーカリー白川.,https://kyotopi.jp/articles/u9xRY
+G647,E,衣笠温泉,Check,G622 reports the signature cold sauna suspended by September 2025. Retain the bathhouse only through the more recent article.,https://kyotopi.jp/articles/687FN
+G650,E,京都タワー大浴場～YUU～,Check,Same obsolete basement bath as G586. Do not use the 2019 list as a current bath schedule.,https://kyotopi.jp/articles/tGGYZ
+G652,F,天下一品 知恩院前店,Check,"Article reports a posted notice of closure for January 31, 2027. Separate from the Ichijoji main shop. It also reports the Uzumasa and Gojo Katsura outlets closed in 2026.",https://kyotopi.jp/articles/tenkaippin-chionin-close
+G654,S,先斗町歌舞練場,Check,Architectural stop. Theatre access and performance schedules must be checked separately.,https://kyotopi.jp/articles/RMAIh
+G658,E,都湯-島原-,Check,The former 島原温泉 closed. A successor reopened the renovated bath at the address in April 2025.,https://kyotopi.jp/articles/PfGly
+G660,F,ますや and 竈炊きたて御飯どい,Check,These older Shijo-Karasuma suggestions were removed due to later closure reports in G612 and G616.,https://kyotopi.jp/articles/7z0fs
+G662,F,Kyoto Yodobashi dining floor,Check,This January 2026 report confirms 大山 京都店 closed. It only infers possible closures for CHABUTON and とろ麦. Compare the May 2026 update in G614.,https://kyotopi.jp/articles/0KVi2
+G154,F,Honke Owariya,Check,The historic restaurant is excluded due to the January 2026 cessation of in-person service reported in G498.,https://theculturetrip.com/asia/japan/articles/gourmet-guide-to-kyoto-s-top-10-cultural-restaurants
+G187,F,TRATTORIA LICATA,Check,"The June 24, 2026 address after the move is 京都市下京区新町通仏光寺上ル船鉾町397-1.",https://www.leafkyoto.net/261218-kyoto-shinten/
+G217,E,葵祭,Check,The Shato-no-gi ceremonies at Shimogamo and Kamigamo are closed to the general public. Outdoor processions have separate access and schedules.,https://souda-kyoto.jp/guide/theme/yondaigyoji/index.html
+G269,F,モリタ屋ジェーアール京都伊勢丹店,Check,Book the August Gozan no Okuribi viewing meal in advance. Verify this year’s programme and available seats.,https://kyotopi.jp/articles/6zEjP
+G285,S,Kameyama Park Observatory,Check,Use only the first lookout per G312 and G559. Observe current closure notices.,https://kyoto.travel/en/travel-inspiration/things-to-keep-in-mind-while-exploring-kyoto-and-its-kiyomizu-arashiyama-and-gion-areas/
+G307,F,Vegan Ramen UZU,Check,Kyoto shop described as reservation only with no admission under age six. Verify current policy.,https://jw-webmagazine.com/tips/ramen-restaurants-in-kyoto/
+G370,R,八代目儀兵衛,Check,The rice gift profiled here is online only. Removed from the shop stops.,https://souda-kyoto.jp/guide/theme/harenohi/index.html
+G370,R,POJ Studio,Check,The October 2026 location is given in G625. Use the Gojo-area shop address.,https://souda-kyoto.jp/guide/theme/harenohi/index.html
+G415,S,Ryosokuin,Check,"Normally closed to the public. Special viewings in early summer, autumn and winter need date checks.",https://enjoy-osaka-kyoto-kobe.com/article/a/chinese-zodiac/
+G417,F,Tajimaya Kyoto Yodobashi,Check,Guide from 2024. A later renovation was planned with reopening targeted for August 2026 per G662. Check current tenant status.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-kyoto-station_to-ji-temple/article-a2000888/
+G435,S,Kyoto Aquarium,Check,The guide advises possible unannounced closures for maintenance.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/article-a2000305/?sc_lid=lj_pc_article_html_frame_6
+G440,E,Yumeyakata Gojo Shop,Check,Advance reservations are required for the Sightseeing Kimono Rental Plan in the article.,https://livejapan.com/en/in-kansai/in-pref-kyoto/in-gion_kawaramachi_kiyomizu-dera-temple/article-a2000499/
+G499,F,Roastery DAUGHTER & Gallery SON,Check,Older address near Kyoto Station. Use the newer Kitaoji address and naming from G643.,https://souda-kyoto.jp/guide/theme/kyoto-bread-coffee/index.html
+G669,F,"Bread, Espresso & Fukuda Art Museum",Check,Only museum visitors have access to this café. The Arashiyama Garden branch is separate.,https://enjoy-osaka-kyoto-kobe.com/article/a/arashiyama-sweets/
+G672,E,Shoboji Temple,Check,Reserve the guided Samonhiki sand-raking experience in advance.,https://enjoy-osaka-kyoto-kobe.com/article/a/kyoto-nishiyama/
+G672,E,Kyoto Takenosato Onsen Manyonoyu,Check,Check day-use bathing terms. A twenty-four-hour complex does not imply all baths are always open.,https://enjoy-osaka-kyoto-kobe.com/article/a/kyoto-nishiyama/
+G677,S,地主神社,Check,The 2016 listing predates the repairs. G129 dates the closure to August 2022 and gives no confirmed reopening date.,https://shugakuryoko.kyoto.travel/spot/392/
+G678,S,風俗博物館,Check,"The museum-specific page, updated January 15, 2026, repeats the three-year approximate closure beginning April 1, 2025.",https://shugakuryoko.kyoto.travel/spot/510/
+G679,S,南禅寺,Check,"Older school information flags three steps at the Hojo, stairs at Sanmon, a toilet with rails and December 28–31 holiday closures. Reconfirm current accessibility and dates directly.",https://shugakuryoko.kyoto.travel/spot/416/
+G679,E,Nanzenji school zazen,Check,"The 2009 instructions refer school-group meditation to the Zen centre at Kounji, by reservation and official school request. They do not confirm individual walk-in participation.",https://shugakuryoko.kyoto.travel/spot/416/

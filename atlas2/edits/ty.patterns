@@ -1,0 +1,73 @@
+gyukatsu motomura
+gyu.?katsu kyoto katsu
+asakusa gyukatsu
+gyopao
+gyumon\b
+maidreamin
+mo-?mo[- ]?paradise
+monja okoge
+moheji
+tamatoya
+shinjuku-?tei
+c[.]stand
+goku.*asakusa|goku.*ikebukuro|goku wagyu
+mipig
+age\.?3
+tsujita
+nobunaga
+tamago.?(ken|ken )
+darts?\s*up
+darts?\s*cafe\s*delta
+^afuri
+ichiran
+dog cafe rio
+kan agari
+roast beef (ohno|ōno)
+bouya
+yakiniku en\b
+d\.p\.s
+tomboy
+haidilao
+dynamic kitchen.*hibiki
+bistro fukumimi
+grove.*(錦糸町|hachioji)
+rokkasen
+gonpachi
+pignic
+katsugyu
+wagyumafia
+(?:wagyu.*sukiyaki.*\bgoku\b|goku.*(?:asakusa|ikebukuro)|goku wagyu)
+yakiniku futago\b
+\bmacho macho\b
+\byakiniku motoyama
+\byakiniku panga\b
+\bichinoya\b.*asakusa
+nikuto[tT]amago
+\bhonolu\b
+\bc\.stand\b
+\bDandadan\b
+\bKushikatsu Tanaka\b
+(?:^|\s)fukumimi\b
+\bKamo to Negi\b
+\b(?:bar )?grove\b.*(?:shinjuku|錦糸町|上野|hachi[oō]ji|ビアポン)|beer pong bar grove
+sumibi yakiniku.*koei
+itamae sushi 
+Kyushu Jangara
+^Barbacoa\b
+dining darts bar bee
+^Sankyu Halal Ramen
+\bhyoki\b.*shabu
+^Delta Shinjuku|darts?\s*cafe\s*delta
+\bmusch\b
+(?:ビアポンバー|beer pong bar|Biaponba)\s*GROVE
+^Kobe beef Daia
+^voyager (stand|lounge) shibuya
+^Shinjuku shisha club|^Ebisu Shisha Club
+^Kurukuru Wanko|^Amusement Wanko Soba
+^Shinjuku Sushi Hatsume|^Ebisu Sushi Hatsume
+^nikuya no daidokoro|^肉屋の台所
+^(?:shinjuku|asakusa) sumo club$
+^Kobe Beef.*Emperor Steak
+^sushi restaurant fujiyama tokyo
+Haretsubame
+\bsuage\b

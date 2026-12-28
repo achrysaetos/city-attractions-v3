@@ -1,0 +1,48 @@
+{
+  "city": "Kyoto",
+  "firstRequest": "2026-12-27T06:18:06+00:00",
+  "started": "2026-12-27T06:23:13+00:00",
+  "sealed": "2026-12-27T09:39:46+00:00",
+  "baseline": "ea0f29e5a92361951ddb44891daae8498768484dbbef9f546b87719351e4822e",
+  "policy": "a036f4c7627e2bf7d6801e652525a30f92f26ee11b4fe5bc77214d3ada0dfd90",
+  "attempts": 679,
+  "reused": 31,
+  "usablePublicPages": 620,
+  "articles": 353,
+  "mentions": 4188,
+  "publisherLabels": 32,
+  "families": 28,
+  "roles": {
+    "Operator": 126,
+    "Travel editorial": 87,
+    "Local reporting": 78,
+    "Government or institution": 53,
+    "Specialist": 9
+  },
+  "language": {
+    "ja": 195,
+    "en": 158
+  },
+  "topic": {
+    "S": 1599,
+    "F": 1263,
+    "A": 509,
+    "R": 462,
+    "E": 355
+  },
+  "vintage": {
+    "2024–26": 168,
+    "2020–23": 98,
+    "Undated": 62,
+    "Before 2020": 25
+  },
+  "ageEvidence": {
+    "First publication": 169,
+    "Update only": 122,
+    "Undated": 62
+  },
+  "otherSources": 104,
+  "otherMentions": 405,
+  "flags": 437,
+  "pagesUsed": 489
+}

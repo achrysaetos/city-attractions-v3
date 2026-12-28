@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/zh-TW/",
+  "title": "Klook 台灣 - 熱門景點、一日遊、交通、飯店住宿、租車、美食及旅遊體驗",
+  "sha256": "b25ec3319fca2f21a19489581882bbc4a322b9dbcce4757a2c24b2ab780e4ccd",
+  "city": "ky",
+  "category": "directory",
+  "related": {
+    "https://www.klook.com/zh-TW/destination/c28-tokyo/": "人氣玩樂 東京",
+    "https://www.klook.com/zh-TW/destination/c29-osaka/": "人氣玩樂 大阪",
+    "https://www.klook.com/zh-TW/destination/c2-hong-kong/": "人氣玩樂 香港",
+    "https://www.klook.com/zh-TW/destination/c30-kyoto/": "人氣玩樂 京都",
+    "https://www.klook.com/zh-TW/destination/p50014798-tokyo-disney-resort/": "東京迪士尼度假區 日本",
+    "https://www.klook.com/zh-TW/destination/p50001627-gamcheon-culture-village/": "甘川洞文化村 韓國",
+    "https://www.klook.com/zh-TW/destination/p50237873-beitou-district/": "北投區 台灣",
+    "https://www.klook.com/zh-TW/destination/c22-kaohsiung/1-things-to-do/": "高雄活動",
+    "https://www.klook.com/zh-TW/destination/c25-taichung/1-things-to-do/": "台中活動",
+    "https://www.klook.com/zh-TW/destination/c164-tainan/1-things-to-do/": "台南活動",
+    "https://www.klook.com/zh-TW/destination/c19-taipei/1-things-to-do/": "台北活動",
+    "https://www.klook.com/zh-TW/destination/c28-tokyo/1-things-to-do/": "東京活動",
+    "https://www.klook.com/zh-TW/destination/c42-yilan/1-things-to-do/": "宜蘭活動",
+    "https://www.klook.com/zh-TW/destination/c4737-taoyuan/1-things-to-do/": "桃園活動",
+    "https://www.klook.com/zh-TW/destination/c47-taitung/1-things-to-do/": "台東活動",
+    "https://www.klook.com/zh-TW/destination/c2-hong-kong/3-hotel/": "香港飯店",
+    "https://www.klook.com/zh-TW/destination/c29-osaka/3-hotel/": "大阪飯店",
+    "https://www.klook.com/zh-TW/destination/c28-tokyo/3-hotel/": "東京飯店",
+    "https://www.klook.com/zh-TW/destination/c30-kyoto/3-hotel/": "京都飯店"
+  },
+  "card_labels": {},
+  "schema": []
+}

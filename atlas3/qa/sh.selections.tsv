@@ -1,0 +1,148 @@
+1	1	A	c75611	The Bund	4.8	157135	4.76	92.406	22	Huangpu	c75611,t311595,w923	-
+2	1	S	c69572753	Shanghai Astronomy Museum	4.8	9918	4.78	92.148	22	Pudong	c69572753,w4399731	apart
+3	2	A	t1927351	South Bund Fabric Market	4.9	3161	4.9	91.542	22	Huangpu	t1927351,w924	alias
+4	2	S	c90596	Chenshan Botanical Garden	4.8	6211	4.75	84.956	22	Songjiang	c90596,t2234026	apart
+5	3	A	c10524093	City God Temple district and Yuyuan Bazaar	4.7	10120	4.7	84.248	22	Huangpu	c10524093	-
+6	3	S	c76790	Shanghai Natural History Museum	4.7	11404	4.64	84.098	22	Jing’an	c76790,w930,t9732101	-
+7	4	A	c24302219	Lujiazui	4.8	3981	4.8	84.074	22	Pudong	c24302219	-
+8	4	S	c75627	Oriental Pearl Tower	4.7	180410	4.63	83.577	22	Pudong	c75627,w19868,t311602	-
+9	5	S	c10534110	Guangfulin Cultural Relics Park	4.7	8018	4.68	81.106	22	Songjiang	c10534110,w6721372,t17427307	-
+10	5	A	c10524119	East Nanjing Road pedestrian street	4.7	44286	4.54	81.017	22	Huangpu	c10524119,t321173,w407687	apart different
+11	6	S	c75615	Yu Garden	4.7	57474	4.56	79.573	22	Huangpu	c75615,t324259,w938	-
+12	7	S	c124908212	Museum of Art Pudong	4.7	3127	4.69	78.732	22	Pudong	c124908212,w4588822,t28126444	apart
+13	8	S	c30745956	Top of Shanghai Observatory	4.6	14959	4.6	76.563	22	Pudong	c30745956	-
+14	6	A	c79170	Zhujiajiao	4.6	4456	4.43	71.351	22	Qingpu	c79170,t1805650,w410197	-
+15	1	F	c452020	Flair Rooftop Restaurant and Bar	4.8	2702	4.59	67.801	22	Pudong	t2257238,c452020,w371422	apart type different
+16	2	F	c11147086	Jia Jia Tangbao, Liyuan Road	4.7	2290	4.66	65.912	22	Huangpu	c11147086,t3391016	apart
+17	7	A	c10524092	Xintiandi	4.7	2360	4.45	65.234	22	Huangpu	c10524092,t324169,w4720054	scope type different
+18	8	A	w66191	Former French Concession	4.3	3992	4.33	65.113	22	Xuhui	t1143615,w66191	apart
+19	9	A	c10524091	Tianzifang	4.5	3690	4.34	64.694	22	Huangpu	c10524091,t1372928,w19878	-
+20	3	F	c10562919	Dragon Phoenix, Peace Hotel	4.8	676	4.77	62.143	22	Huangpu	t1052934,c10562919,w2612818	apart
+21	1	E	c98472	Huangpu River cruise from Shiliupu	4.4	16661	4.4	61.785	22	Huangpu	c98472	-
+22	2	E	c18087223	ERA at Shanghai Circus World	4.6	1066	4.64	61.486	22	Jing’an	t2146669,c18087223	alias
+23	4	F	c340902	Chenglonghang Crab Palace, Jiujiang Road	4.7	2268	4.52	61.173	22	Huangpu	c340902,w443348,t1196240	different
+24	5	F	c484369	Mr & Mrs Bund by Paul Pairet	4.4	2043	4.53	60.505	22	Huangpu	t1550812,c484369,w2612810	apart
+25	9	S	c92088	Shanghai Jewish Refugees Museum	4.7	968	4.61	59.915	22	Hongkou	c92088,t2239837,w926	-
+26	10	S	c75617	Jade Buddha Temple	4.2	1643	4.49	59.807	22	Putuo	t311596,w19876,c75617	-
+27	10	A	c10559490	Wukang Road	4.7	824	4.66	58.666	22	Xuhui	c10559490,t9778716	-
+28	6	F	c11190234	Fu He Hui	4.8	1068	4.68	57.89	22	Changning	c11190234,w372084,t10232557	-
+29	11	S	c75616	Longhua Temple	4.7	721	4.62	57.083	22	Xuhui	c75616,t1237345,w935	-
+30	12	S	c130847455	Shanghai Museum East	4.8	412	4.74	55.808	22	Pudong	c130847455,w8936668,t27460596	-
+31	11	A	c10559160	Suzhou Creek waterfront	4.7	982	4.56	55.683	22	Huangpu	c10559160,t1979457	apart
+32	13	S	t1887174	Shanghai Propaganda Poster Art Centre	4.5	917	4.53	55.033	22	Changning	t1887174,w116895	apart
+33	3	E	p11479212	UnTour Shanghai Street Eats Breakfast	5.0	256	5.0	54.6	22	Xuhui	p11479212	no source point
+34	14	S	c75618	Jing’an Temple	4.6	1605	4.4	54.334	22	Jing’an	c75618,w19882,t311585	-
+35	15	S	t554654	Shanghai Urban Planning Exhibition Hall	4.4	1411	4.4	52.67	22	Huangpu	t554654,w19874	-
+36	7	F	c11145209	Da Hu Chun, Middle Sichuan Road	4.7	884	4.63	52.176	22	Huangpu	c11145209,t32811065	apart
+37	8	F	c10561787	Lao Zheng Xing, Fuzhou Road	4.7	922	4.61	51.344	22	Huangpu	c10561787,t3449908	-
+38	1	R	t33368286	1000 Trees	4.9	326	4.71	50.935	22	Putuo	t33368286,d20465700,c84433135	apart type
+39	4	E	w489768	Shanghai Disneyland	4.5	3844	4.28	48.239	22	Pudong	w489768,t10383031	apart
+40	9	F	t3803001	Long Bar, Waldorf Astoria Shanghai on the Bund	4.6	637	4.6	45.812	22	Huangpu	t3803001,w418861	-
+41	16	S	c78448	Fuxing Park	4.6	574	4.46	45.733	22	Huangpu	c78448,t311581,w19880	-
+42	10	F	c11142955	Guang Ming Cun, Middle Huaihai Road	4.7	622	4.59	44.815	22	Huangpu	c11142955,t3450009	-
+43	11	F	c20817937	Lan Xin, Jinxian Road	4.6	555	4.56	41.252	22	Huangpu	c20817937,t3450339	-
+44	12	A	w31678	M50 Creative Park	4.2	405	4.3	38.369	22	Putuo	t1793297,w31678	alias
+45	17	S	t2178971	Peace Museum	5.0	8527	5.0	95.0	21	Huangpu	t2178971	perfect unconfirmed
+46	12	F	t6373304	Yong Yi Ting	4.8	6218	4.77	90.206	21	Pudong	c11173693,t6373304	-
+47	5	E	c80719	Shanghai Maglev	4.8	9558	4.73	88.085	21	Pudong	c80719,t9594458	-
+48	6	E	c140950753	Shanghai L+Snow Indoor Skiing Theme Resort	4.8	7213	4.8	87.802	21	Pudong	c140950753	-
+49	13	F	c28409361	Royal Banquet Hall, Shanghai Disneyland	4.8	13168	4.8	87.629	21	Pudong	c28409361	-
+50	7	E	v37849P1	Shanghai Foodie, from Xintiandi to People’s Square	5.0	1777	4.95	86.728	21	Huangpu	v37849P1,gy68420	scope alias perfect
+51	18	S	c90595	China Maritime Museum	4.8	6421	4.75	85.252	21	Pudong	c90595,w126577,t2220946	-
+52	19	S	c75624	Shanghai Wild Animal Park	4.7	130447	4.65	84.766	12	Pudong	c75624,w126528,t459922	apart different
+53	20	S	c76154	Century Park	4.8	11753	4.63	83.23	12	Pudong	c76154,w1722708,t549395	apart different
+54	2	R	c28450634	LEGO Store, Disneytown	4.7	14928	4.7	82.937	21	Pudong	c28450634	no source point
+55	21	S	c148886229	Shanghai Greenhouse Garden	4.8	3536	4.8	81.725	21	Pudong	c148886229	-
+56	14	F	c15157584	Yong Fu, Huangpu	4.7	11970	4.7	80.611	21	Huangpu	c15157584	-
+57	22	S	c91770	Shanghai Auto Museum	4.7	6682	4.66	80.19	21	Jiading	c91770,w126543,t1979498	-
+58	8	E	c140068129	Shanghai Romance Park	4.7	5059	4.7	78.711	21	Pudong	c140068129	-
+59	13	A	c91002	People’s Square	4.7	10475	4.49	78.211	12	Huangpu	c91002,d6575005,t311591	different
+60	23	S	c80261	Shanghai Science and Technology Museum	4.7	41313	4.52	76.989	12	Pudong	c80261,w66843,t550362	different
+61	3	R	c30244367	JIC Books, Pujiang	4.7	3752	4.7	76.799	21	Hongkou	c30244367	no source point
+62	9	E	c10559194	Happy Valley Shanghai	4.7	30779	4.61	76.009	12	Songjiang	c10559194,t1889821,w126522	apart
+63	24	S	c80473	Shanghai Ocean Aquarium	4.7	51518	4.56	74.292	12	Pudong	c80473,t459905,w66842	different
+64	25	S	c76144	Shanghai Museum, People’s Square	4.6	10368	4.48	74.245	21	Huangpu	c76144,t311592,w932	-
+65	26	S	c75613	Gongqing Forest Park	4.8	2948	4.71	74.074	12	Yangpu	c75613,w126548,t1793329	apart
+66	27	S	c90992	Gucun Park	4.5	7081	4.46	72.76	21	Baoshan	c90992,w126554,t2234022	apart
+67	10	E	c149628236	Legoland Shanghai Resort	4.6	3923	4.6	69.33	21	Jinshan	c149628236	-
+68	11	E	c150005760	Taste of China	4.7	947	4.76	67.091	21	Huangpu	c150005760,t33346211	apart
+69	28	S	c91339	Xisha Pearl Lake Scenic Area	4.8	1060	4.8	67.025	21	Chongming	c91339	-
+70	29	S	c91536	Guyi Garden	4.7	1925	4.57	65.815	21	Jiading	c91536,w126531,t1793248	-
+71	30	S	c76797	Shanghai Grand View Garden	4.6	3801	4.51	65.428	21	Qingpu	c76797,w126642,t491432	-
+72	15	F	c10561290	Shanghai Classic House, Yu Garden	4.7	3226	4.59	65.345	21	Huangpu	c10561290,t1883253	-
+73	14	A	c10524066	Middle Huaihai Road	4.7	1628	4.51	64.133	12	Xuhui	c10524066,d7290627,t1018223	different
+74	12	E	c145736045	Xuyan, Wenshui Road	4.8	862	4.8	63.382	21	Jing’an	c145736045	-
+75	31	S	c10524120	Shanghai Film Museum	4.6	3049	4.52	63.27	21	Xuhui	c10524120,w126615,t4724771	-
+76	15	A	c99882	Sinan Road	4.8	677	4.8	62.528	21	Huangpu	c99882	-
+77	16	F	c11146833	Shao Wan Sheng, East Nanjing Road	5.0	344	4.96	62.392	21	Huangpu	t3618701,c11146833	type
+78	17	F	t4596850	Jasmine Lounge, Peace Hotel	4.9	568	4.88	61.244	21	Huangpu	t4596850,c11155359	-
+79	18	F	t3465564	Wu Guan Tang	5.0	482	4.92	61.149	21	Changning	t3465564,w3680732	-
+80	32	S	c25276237	Shanghai Guanfu Museum	4.6	1435	4.6	59.381	21	Pudong	c25276237	-
+81	13	E	v18406P1	Culture Shock Old Town bike tour	5.0	320	5.0	58.91	21	Huangpu	v18406P1	-
+82	19	F	c43855154	Starbucks Reserve Roastery Shanghai	4.6	877	4.64	57.716	21	Jing’an	w393737,c43855154	-
+83	20	F	c443543	Dong Tai Xiang, North Chongqing Road	4.7	1529	4.6	56.963	21	Huangpu	c443543,w4636138	-
+84	16	A	t311576	Pudong Riverside Promenade	4.5	1400	4.5	56.957	12	Pudong	t311576	-
+85	33	S	c76151	Lu Xun Park	4.5	1023	4.54	56.853	21	Hongkou	c76151,w126538,t23159781	-
+86	34	S	c10533320	Aurora Museum	4.7	736	4.68	55.704	21	Pudong	c10533320,t7141861,w126542	-
+87	17	A	c10520110	Yuyuan Road historic quarter	4.7	541	4.7	54.919	21	Changning	c10520110	-
+88	21	F	c55447181	Maison Lameloise Shanghai	4.8	505	4.8	54.753	21	Pudong	c55447181,t15326967	-
+89	35	S	c75612	Shanghai Botanical Garden	4.5	1643	4.4	54.645	21	Xuhui	c75612,t1555465,w126544	apart
+90	18	A	c82775	Fengjing	4.4	1995	4.37	54.322	21	Jinshan	c82775,t1793250	-
+91	14	E	c76783	Shanghai Film Park	4.3	10354	4.28	54.093	21	Songjiang	c76783,t1979520	apart
+92	36	S	c10548698	City God Temple	4.7	2079	4.43	53.69	21	Huangpu	c10548698,t555286	alias different
+93	37	S	c80268	China Art Museum, Shanghai	4.6	1367	4.42	53.462	21	Pudong	c80268,w28267,t5114484	-
+94	38	S	c87854	Shanghai Postal Museum	4.7	774	4.54	53.389	21	Hongkou	c87854,w126590,t1979519	different
+95	19	A	t2312338	Tianshan Tea Market	4.8	251	4.8	53.236	21	Changning	t2312338,w1722714	-
+96	39	S	t1979464	Former Headquarters of the Provisional Government of the Republic of Korea	4.7	598	4.58	52.525	21	Huangpu	d7290648,t1979464	-
+97	4	R	t6222867	Shanghai International Eyewear City	4.8	369	4.8	52.361	21	Jing’an	t6222867	-
+98	40	S	c90439	Shanghai Museum of Glass	4.4	2081	4.4	52.143	21	Baoshan	c90439,w66529,t3451504	-
+99	41	S	c76153	St Ignatius Cathedral	4.6	1029	4.45	52.126	21	Xuhui	c76153,w126541,t1967885	different
+100	22	F	c10773080	8½ Otto e Mezzo Bombana, Rockbund	4.8	568	4.64	51.48	21	Huangpu	c10773080,t2639454	-
+101	42	S	c76792	Zuibaichi Garden	4.7	791	4.59	51.472	21	Songjiang	c76792,t1793319	-
+102	43	S	c92123	Jing’an Sculpture Park	4.7	704	4.51	50.716	12	Jing’an	c92123,t4178437,w1722659	-
+103	44	S	c75610	People’s Park	4.7	955	4.44	50.53	21	Huangpu	c75610,w19875,t1400427	different
+104	23	F	c11151623	Dun Huang Lou, North Zhongshan Road	4.6	886	4.6	50.174	21	Putuo	c11151623	-
+105	24	F	c11154724	The House of Rong, Nanyang Road	4.8	470	4.74	50.152	21	Jing’an	c11154724,w1078925	alias
+106	25	F	c34292354	Le Comptoir de Pierre Gagnaire	4.8	461	4.74	49.831	21	Xuhui	c34292354,t12703316,w2612845	-
+107	15	E	p13075817	Lost Plate Shanghai Coffee and Breakfast	5.0	182	5.0	47.629	21	Jing’an	p13075817	no source point
+108	26	F	c352394	Hai Jin Zi, Jinxian Road	4.6	858	4.56	47.44	21	Huangpu	c352394,t3391412	apart
+109	20	A	c10520291	Xujiahui heritage precinct	4.7	303	4.7	46.965	21	Xuhui	c10520291	-
+110	27	F	c11142773	Da Fu Gui, Zhonghua Road	4.6	845	4.56	46.807	12	Huangpu	c11142773,t3449879	-
+111	45	S	c103374534	Yuanwang No. 1	4.7	354	4.7	46.361	21	Huangpu	c103374534	-
+112	28	F	c67818768	Da Vittorio Shanghai	4.8	338	4.76	45.879	21	Huangpu	c67818768,w3333502,t17707240	-
+113	5	R	c13460589	Shanghai K11 Art Mall	4.7	608	4.53	45.431	12	Huangpu	c13460589,w126581,t9601050	type
+114	46	S	d7290355	North Bund Green Land	4.8	233	4.8	44.501	12	Hongkou	d7290355	-
+115	21	A	c98507	Nanxiang	4.4	1065	4.31	44.376	21	Jiading	c98507,t1850820	-
+116	16	E	gy1085657	China Glopen’s Shanghai Tech Discovery	4.9	177	4.9	42.484	21	Pudong	gy1085657	-
+117	47	S	c90594	Dongtan Wetland Park	4.2	2511	4.2	42.356	21	Chongming	c90594	-
+118	48	S	c131917111	Shanghai Expo Culture Park	4.6	373	4.6	42.127	12	Pudong	c131917111	-
+119	29	F	c11142889	Ye Olde Station, Xujiahui	4.7	330	4.7	42.116	21	Xuhui	c11142889	-
+120	6	R	c10520462	Zhongshuge, Thames Town	4.7	250	4.7	41.665	21	Songjiang	c10520462	no source point
+121	49	S	c75626	Guilin Park	4.5	683	4.44	41.294	21	Xuhui	c75626,t1793325,w551185	apart
+122	17	E	c143174242	INS Land	4.5	626	4.5	41.23	21	Huangpu	c143174242	-
+123	30	F	c11144643	Fu 1039	4.7	511	4.57	40.798	21	Changning	c11144643,t15556078,w2612908	-
+124	22	A	c24652122	Qibao Old Town	4.2	780	4.2	40.739	21	Minhang	w66846,t1979462,c24652122	different
+125	31	F	c15371328	Lü Yang Cun, Jiangning Road branch	4.6	442	4.6	40.728	21	Jing’an	c15371328	-
+126	23	A	c10520131	Anfu Road	4.7	174	4.7	38.905	12	Xuhui	c10520131	-
+127	32	F	t2293276	Lost Heaven on the Bund	4.3	2102	4.27	38.456	12	Huangpu	t2293276,w422454	-
+128	50	S	c10533456	World Expo Museum	4.6	712	4.36	37.754	21	Huangpu	c10533456,t1774609	-
+129	18	E	c94637110	Jin Mao Tower Skywalk	4.5	476	4.5	37.714	21	Pudong	c94637110	-
+130	24	A	c91000	Xinchang	4.3	703	4.25	37.312	21	Pudong	c91000,t1979450	-
+131	51	S	c10772982	Power Station of Art	4.5	426	4.37	37.073	21	Huangpu	c10772982,w28269,t3610717	-
+132	25	A	c31659493	Zhangyuan	4.6	134	4.6	36.765	21	Jing’an	c31659493,d20457242	-
+133	33	F	c15768041	Lai Lai Xiaolong	4.4	559	4.39	36.164	21	Huangpu	d18538001,c15768041,t3391179	-
+134	34	F	c15774273	Changshou Thick Noodles, West Yingao Road	4.5	418	4.5	34.025	21	Baoshan	c15774273	-
+135	7	R	t14159368	Bund Finance Centre	4.6	135	4.62	33.999	21	Huangpu	c31972486,d20436980,t14159368	type
+136	35	F	c11144335	Park Hotel Bakery, Huanghe Road	4.6	313	4.46	32.552	21	Huangpu	c11144335,w6515605,t3692437	hotel
+137	36	F	w66667	The Captain	4.3	317	4.45	32.318	12	Huangpu	t3337259,w66667	-
+138	37	F	c28576182	Ren He Guan, Xuhui	4.6	358	4.51	32.25	21	Xuhui	c28576182,t10835963	apart
+139	38	F	w1254691	Cejerdary, Guangdong Road	4.8	185	4.69	32.142	21	Huangpu	w1254691,c31570992,t25574248	apart
+140	8	R	c154215212	Shanghai International Fashion Center	4.6	172	4.6	31.786	21	Yangpu	c154215212	-
+141	39	F	w1254696	Di Shui Dong, South Maoming Road	4.3	459	4.34	30.702	12	Huangpu	t816047,w1254696	alias
+142	40	F	t2367319	Xibo, Changshu Road	4.4	278	4.44	30.122	12	Jing’an	t2367319,w982687	-
+143	26	A	c10520035	Panlong Tiandi	4.4	159	4.46	29.303	12	Qingpu	c10520035,t27691009	-
+144	52	S	d7290651	Longhua Martyrs’ Cemetery	4.6	217	4.47	28.461	21	Xuhui	d7290651,t1793321	alias
+145	19	E	t1396508	Shanghai International Circuit	4.3	294	4.34	28.112	21	Jiading	c81680,t1396508	apart
+146	9	R	w126574	New World Daimaru	4.5	276	4.35	27.189	21	Huangpu	w126574,t10020962	alias
+147	20	E	c83716862	Shui Guo, Hongqiao	4.5	215	4.5	26.971	12	Minhang	c83716862	-
+148	53	S	d18538241	Shanghai History Museum	4.6	102	4.56	21.975	21	Huangpu	d18538241,t14028261	-

@@ -1,0 +1,60 @@
+A131 ~*25 Adjacent street.
+A150 ~*70 Wider dining area.
+A189 - Zhujia and Shijia are separate lanes.
+S88,916 =c78102
+S108 *16
+S172 *111
+S174,372 =c99182
+S179,363 *126
+S183 ~*119 Separate admission to the site.
+S210 *99
+S238 =c90866
+S259 =c76652
+S302,861 =c76680
+S439,580 =w124827 National Aquatics Centre, not the park ticket.
+S508 ~*34 Lake inside Shougang.
+S570 *114
+S571 - Separate tomb from Changling and Dingling.
+S614,656 =c76630
+S617,755 =c90851
+S624,975 =c101430186
+S763 =c18061291
+S764,920 =c90795
+S800 =c10523549
+S814 =c90809
+S824 ~c90851 Memorial square in the park.
+S833 ~*27 Tower in the Olympic precinct.
+S838 =c90830
+S841 =c64263803
+S844 *56
+S921 =c90824
+S938 *37 National Museum and not the natural history museum.
+S944 ~w124827 A kiosk at the venue.
+S945 =w124794 Campus from the west gate. No evidence of entry.
+S946 =c90937
+S962 =c94946
+F45,64,277 - A chain reference gives no proof that the specified branch is open.
+F107 =d10025921 The link in the article specifies No. 8 Jiangjia Courtyard Hutong, Meishuguan East Street. This is the full address on the other review listing.
+F241 ~*97 Wangfujing.
+F250 =c11084962 Number 79, Chaoyangmen Inner Street.
+F308 ?*141 Address by Guang’anmen is insufficient to confirm No. 6 at the Niujie junction.
+R20 *35
+R32,48,196 =c102555
+R97,117,191 =t3318853 G377 specifies the present Beijing APM mall.
+R108,137,198 =c10565226
+R138 =c18175616
+R194,231 =c56706189
+R197 =c10521081
+R199 =c18100815
+R201 =c32469383
+E7,20,88,97,114 !c80053387 Previous kung fu production at the Red Theatre.
+E11 =t2080269 Class listing. Dinner has a separate record.
+E22 *57
+E41,73 =t1714028 Current operating address unconfirmed.
+E58 =t1185521
+E59 =t1382699
+E145,202 =c76641
+E151,190 =c133953093
+E165 *65
+E189 =c80053387 Heroes of Shu acrobatics at 44 Xingfu Street.
+E174 ~c10523549 Activity at Houhai.

@@ -1,0 +1,335 @@
+1	t593057 w60 w37451	The whole promenade has independent support. The skyline and film-trail selections already use the same stretch.
+2	w37451	Selected, direct match.
+3	w403619	K11 MUSEA is the specific shop visit. No wider Victoria Dockside street rating established.
+4	w437245 w1836682	One visit to the district including Art Park. Collection ratings stay separate.
+5	w30900	Below the paired A threshold at 3.8 from 23,587 on the largest listing.
+6	w19187	Jade market, not an independent rating for the neighbouring street.
+7	w375240	Below the paired A threshold at 3.9 from 3,823 on the largest listing.
+8	-	No reliable matching place in the evidence pool.
+9	w36849 w36972	Separate Ladies’ Market support falls short. The north-to-south Tung Choi route qualifies.
+10	c10524152	Only the whole Fa Yuen Street comparison is selected.
+11	w36973 w36972	Goldfish Street is a stretch of the rated Tung Choi walk. Its own reviews are lower.
+12	w19178 w36974	Same road and market circuit. One rank for the flower market.
+13	w1861920	Below the paired A threshold at 4.1 from 935 on the largest listing.
+14	w483067 t593139	Apliu Street and a wider district match. Neither passes.
+15	t593139	Wider district only. No independent support for specific fabric streets.
+16	w483071 t23642274	Fuk Wing Street toy shops have substantial traffic with a weaker leading score.
+17	w1715974	The museum in the estate qualifies separately. No wider area inference.
+18	w4454135 c10524152	The market is weaker than the whole street. Keep the combined route.
+19	c136007770	District listing with few observations, not a specific culinary street.
+20	w443588	Selected, direct match.
+21	w1255803	Below the paired A threshold at 3.6 from 1,586 on the largest listing.
+22	w1255803	Nearby seafood market only. No specific Sam Ka Tsuen area support.
+23	t19274074	Limited evidence and privacy concerns in a residential estate.
+24	-	Bowrington Road Market is in another district.
+25	w1725872 w2283395 t17450219	Independent walk and lookout support. Avoid adding another version of the selected Peak visit.
+26	d4230137	Qualifies numerically. Compare the distinct visit and alternatives.
+27	t487243 c10564888	Hollywood Road evidence is insufficient even in combination.
+28	w36840	Below the paired A threshold at 3.9 from 296 on the largest listing.
+29	t593229	Below the paired A threshold at 4.0 from 40 on the largest listing.
+30	-	The Peak’s Chinese alias would be a false match for this street.
+31	w19176 t593041	Temporary closure signal plus low standing for the market. The tram ride is independent.
+32	w978094	Below the paired A threshold at 4.2 from 129 on the largest listing.
+33	-	No reliable matching place in the evidence pool.
+34	w2437598	Selected, direct match.
+35	w385470 t593126	The selected escalator crosses SoHo. The unpicked district pin lies further west in Sheung Wan.
+36	w36854	Selected, direct match.
+37	w30904	Selected, direct match.
+38	w449305	The focal visit is shopping at designer studios.
+39	w30902 w1715857 t589348	Visits to the Blue House and House of Stories are separate from a district walk. The 4.1 building rating is insufficient as a sight.
+40	t9795041	Below the paired A threshold at 4.0 from 140 on the largest listing.
+41	w4608580 w4148280	Both the market and street fall short.
+42	t2210636 w5740259	The district and Jardine’s Crescent Market fall short.
+43	w419200	Below the paired A threshold at 4.0 from 1,705 on the largest listing.
+44	d9050695	Specific Tai Hang temple only. No rated neighbourhood walk.
+45	w483044 t16698660	Belcher Bay promenade is supported. The wider Kennedy Town sample is small.
+46	w4795064 w1518910	Avoid directing visitors into private residential courtyards for a photograph.
+47	w30907 t2515049 c22847102	Street, market and district each fall short. A tram ride has its own separate audience.
+48	w30905 t450875	Harbour and promenade each fall short.
+49	w388195 t2050639	Use the independent whole-village rating. Market alone fails.
+50	c82597 w427892	Separate district support, but highly overlapping with the selected beach approach.
+51	w46214 w2384817	The island walk is supported. The village alone has too little evidence.
+52	w440380 w46214	A natural end of the island walk with insufficient standalone evidence.
+53	w47266	Selected, direct match.
+54	w66641	Selected, direct match.
+55	c76016	Selected, direct match.
+56	w19181	The commercial village qualifies numerically but competes with three stronger Ngong Ping outings.
+57	t2050174 w1739737	The low-volume village and separately rated beach differ in scope. The beach alone falls short as a sight.
+58	t2226385	Qualifies numerically. Compare the distinct visit and alternatives.
+59	c78475	Selected, direct match.
+60	w1717880	Below the paired A threshold at 4.4 from 115 on the largest listing.
+61	w1715933	Correction to my seed, the enclosed village museum is in Tsuen Wan. Insufficient leading stars for a sight.
+62	w5340366 w6402806	Food centre and wider market each fall short.
+63	c10644823	District support. No narrower Shing Mun riverside rating established.
+64	-	No reliable matching place in the evidence pool.
+65	w30910	Below the paired A threshold at 3.8 from 119 on the largest listing.
+66	-	No reliable matching place in the evidence pool.
+67	-	No reliable matching place in the evidence pool.
+68	-	No reliable matching place in the evidence pool.
+69	w1785443	Below the paired A threshold at 3.1 from 508 on the largest listing.
+70	w64	Selected, direct match.
+71	w36564 w389375	Distinct platform and tower listings yet near-identical skyline payoff to the free Peak viewpoints.
+72	t2457976	Already the selected Peak start. Avoid another lookout rank.
+73	w36838	Selected, direct match.
+74	w37454	Sky100 carries a closure flag. The Observation Wheel is a different attraction across the harbour.
+75	w394928	Selected, direct match.
+76	w28065	Selected, direct match.
+77	w429317	Selected, direct match.
+78	w74	Selected, direct match.
+79	w549952	Selected, direct match.
+80	w1706239	Selected, direct match.
+81	w4270775	Selected, direct match.
+82	w1404653 d4224035	Kowloon Park includes the Bird Lake stop. No need for two ranks.
+83	w369041	Selected, direct match.
+84	d15868535	Numerically strong, but the façade is already the opening stop of the Nathan Road route.
+85	w121642	Ranked as a retail complex with historical fabric.
+86	-	No reliable matching place in the evidence pool.
+87	t593038	Below the paired S threshold at 4.0 from 412 on the largest listing.
+88	w1715974	Selected, direct match.
+89	w19180	Selected, direct match.
+90	w1706233	Selected, direct match.
+91	w417277	Selected, direct match.
+92	w121634	Selected, direct match.
+93	t4886858	Verify district if evidence improves. Several Hau Wong temples share the name.
+94	t7022746	Below the paired S threshold at 2.6 from 29 on the largest listing.
+95	w38678	Use the Hong Kong ridge, distinct from same-name peaks.
+96	-	No reliable matching place in the evidence pool.
+97	w19175	Sheung Wan, distinct from Tai Po.
+98	w2606729 w1717982	The rated gardens and their greenhouse each fail the sight test.
+99	w388194	Selected, direct match.
+100	w19172	Below the paired S threshold at 4.3 from 792 on the largest listing.
+101	w121635	Selected, direct match.
+102	w19170 w1706215 c10524147	The square and court are stops on Central’s architecture walk and do not independently clear the sight test.
+103	w19185	4.2 from 1,947 misses Wide by 53 and lacks agreement.
+104	w1717887	Below the paired S threshold at 4.1 from 887 on the largest listing.
+105	w397364	Below the paired S threshold at 4.2 from 790 on the largest listing.
+106	w30902 w1715857	Blue House misses the sight threshold. The smaller House of Stories has little evidence.
+107	t2439567	Wan Chai name and district, not the Cheung Chau Pak Tai Temple.
+108	c81945	Below the paired S threshold at 4.3 from 1,024 on the largest listing.
+109	w37329	Selected, direct match.
+110	-	No reliable matching place in the evidence pool.
+111	d9050695	Selected, direct match.
+112	w4795064	Strong reviews do not justify a visit to private residential courtyards.
+113	w30908	Renamed Museum of the War of Resistance and Coastal Defence.
+114	w71	Selected, direct match.
+115	w2398796	An Exceptional rating for the cape. Access restrictions and the long unshaded road matter for this excursion.
+116	w121640 w36853	The beach misses Wide by 83. It is already the endpoint of Dragon’s Back.
+117	w427892	Selected, direct match.
+118	w121624 c76014	The beach is selected. Broader bay rating cannot establish its specific shrine.
+119	d8930443 d8930470	Two listings for overlapping portions of the seafront religious complex. Already the beach walk’s endpoint.
+120	w1722668	Insufficient as a separate sight but a highlight of the Stanley walk.
+121	-	No reliable matching place in the evidence pool.
+122	w873230 t7927766	Lovers’ Rock and the whole Hong Kong Trail are different in scope from a Bowen Road walk.
+123	w443206	Island only. No secure Hung Shing or Yuk Hui Temple match.
+124	w63	Selected, direct match.
+125	w76	Selected, direct match.
+126	t8036157	Below the paired S threshold at 4.4 from 139 on the largest listing.
+127	w36573	Selected, direct match.
+128	d1723514	Selected, direct match.
+129	d9050047 w47641	Upper and lower beaches require separate support. Both fall short.
+130	w1739742	Below the paired S threshold at 4.3 from 1,844 on the largest listing.
+131	w47266	Island route visits the temple. The like-named temple t2439567 is in Wan Chai.
+132	w3933586	Below the paired S threshold at 4.0 from 2,072 on the largest listing.
+133	w6555943 w46214	The trail listing itself has few reviews. Selected at island level.
+134	w1722685	Natural stopping point on Lamma’s crossing. No separate sight.
+135	w28068	Selected, direct match.
+136	w28064	Selected, direct match.
+137	d1262280	Selected, direct match.
+138	w70	Selected, direct match.
+139	w1715854	Below the paired S threshold at 4.1 from 3,721 on the largest listing.
+140	w121622	Selected, direct match.
+141	w999382 t593147	The dam is the independently rated visit from Tai Mei Tuk.
+142	w861369 w861368	Use the public country park, since the separately listed peak is below threshold and the actual summit has restricted access.
+143	w1885929 t12152552	Two related reservoir records with relatively small samples.
+144	c81946	Selected, direct match.
+145	w415394	Selected, direct match.
+146	w1715933	Below the paired S threshold at 4.1 from 890 on the largest listing.
+147	w1715887 d9844703	The mill is a selected mixed-use walk. CHAT has a separate identity but its own reviews do not earn another stop.
+148	w121631	Selected, direct match.
+149	w6776855 w5145506	Wide park fails the leading floor. The Tai Lam Chung Reservoir lookout qualifies independently.
+150	w30898 w30914	Choose the East Dam as the precise accessible visit. The encompassing geopark listing overlaps several outings.
+151	d7801524 w428317 t2003133	Ham Tin is a specific Sai Kung beach. Avoid the ambiguous Big Wave Bay on Hong Kong Island.
+152	w3935529	Below the paired S threshold at 4.3 from 152 on the largest listing.
+153	w116925 d7801524	Generic trail sample insufficient. Ham Tin Beach and its approach are covered as a narrower visit.
+154	w5861066 w1459095	Two Devil’s Peak listings, insufficient standing or count to rank independently.
+155	-	No reliable matching place in the evidence pool.
+156	w869920	Properly an experience. A dissenting 3.4 from 198 triggers a veto.
+157	w102512	Selected, direct match.
+158	w102509	The IFC transport-hub outlet clears numerically despite a 3.9/1,791 dissent. Three sources align more consistently at the Sham Shui Po shop.
+159	w375232 d20440387	Prince Edward wins the branch comparison. No transfer from Central.
+160	w482696 t2437900	Two branch candidates. Neither has adequate leading stars for its sample.
+161	w119937	A matching brand on Des Voeux Road Central with low scores. Do not transfer to earlier sites.
+162	w387706	Lin Heung Kui has a permanent closure signal at 40–50 Des Voeux Road West. Do not conflate with Lin Heung Lau.
+163	w384213	Below the paired F threshold at 3.6 from 1,843 on the largest listing.
+164	-	No reliable matching place in the evidence pool.
+165	w105519	City Hall in Central. The Kowloon Bay shop is a different address.
+166	w480623	Below the paired F threshold at 4.1 from 2,235 on the largest listing.
+167	t17761357	Below the paired F threshold at 4.4 from 83 on the largest listing.
+168	w393677	Three sources on the Stanley Street shop. A 3.4 from 6,047 is a clear veto.
+169	w119939	Below the paired F threshold at 4.1 from 6,445 on the largest listing.
+170	w70432	Below the paired F threshold at 3.8 from 3,485 on the largest listing.
+171	w448250	Below the paired F threshold at 3.9 from 2,738 on the largest listing.
+172	w5075194	Below the paired F threshold at 3.5 from 1,620 on the largest listing.
+173	w119936	Insufficient as its own restaurant rank even if covered by a guided walk.
+174	-	No reliable matching place in the evidence pool.
+175	w1081615	Hau Fook Street’s Fat Boy Shop, different from Fei Jie on Dundas Street.
+176	w387355	Below the paired F threshold at 4.0 from 6,628 on the largest listing.
+177	w2047946	Below the paired F threshold at 4.0 from 1,622 on the largest listing.
+178	w119940	Below the paired F threshold at 3.7 from 6,606 on the largest listing.
+179	w171453 t7688603	Central and Tsim Sha Tsui listings each fall short.
+180	w461370	Below the paired F threshold at 3.2 from 840 on the largest listing.
+181	t7733409 t3642610	Only airport and Carnarvon Road matches identified here. No inference for Central.
+182	w4222006 d20455137	Separate outlets both inadequate.
+183	w480619	Below the paired F threshold at 3.9 from 1,143 on the largest listing.
+184	w387709	Below the paired F threshold at 4.0 from 2,039 on the largest listing.
+185	-	No reliable matching place in the evidence pool.
+186	w389471 w1255944	Wan Chai and Mong Kok each fall short.
+187	-	No reliable matching place in the evidence pool.
+188	-	No reliable matching place in the evidence pool.
+189	w429340	The Wellington Street shop alone is relevant.
+190	w393639 d14655001	Wellington Street and Queen’s Road Central fail separately.
+191	w428015	Below the paired F threshold at 3.9 from 1,620 on the largest listing.
+192	w119935	Below the paired F threshold at 4.1 from 4,093 on the largest listing.
+193	w119943	Below the paired F threshold at 3.6 from 4,801 on the largest listing.
+194	w437767	Below the paired F threshold at 4.0 from 2,944 on the largest listing.
+195	w171446	Below the paired F threshold at 3.9 from 2,100 on the largest listing.
+196	w480680	Below the paired F threshold at 3.7 from 1,109 on the largest listing.
+197	t2719190	Below the paired F threshold at 4.3 from 550 on the largest listing.
+198	-	No reliable matching place in the evidence pool.
+199	d1261426	Below the paired F threshold at 3.8 from 1,700 on the largest listing.
+200	w1081812	Below the paired F threshold at 3.7 from 4,098 on the largest listing.
+201	w171438	Below the paired F threshold at 3.1 from 1,118 on the largest listing.
+202	w171455	Below the paired F threshold at 3.7 from 1,997 on the largest listing.
+203	w394059	Below the paired F threshold at 3.9 from 1,936 on the largest listing.
+204	w1081497	Below the paired F threshold at 3.7 from 2,726 on the largest listing.
+205	w1081473	Below the paired F threshold at 3.4 from 631 on the largest listing.
+206	w1699824	Stanley Street listing in Central.
+207	w429991	Below the paired F threshold at 4.0 from 3,553 on the largest listing.
+208	-	The similarly named Yuen Kee restaurants are elsewhere and no evidence ties them to the dessert shop.
+209	w445715	Over 6,000 ratings for a local dessert specialist, but 4.2 misses the Wide floor for food.
+210	w3530098	Po Tung Road in Sai Kung.
+211	-	No reliable matching place in the evidence pool.
+212	w387640	Below the paired F threshold at 4.0 from 2,987 on the largest listing.
+213	w6606571	Below the paired F threshold at 3.3 from 386 on the largest listing.
+214	w387671	Below the paired F threshold at 4.0 from 3,358 on the largest listing.
+215	w2613575	The Lockhart Road shop is different from Lee Keung Kee.
+216	w1699783	A Jordan branch, insufficient independent demand at its rating.
+217	c11740962 w119933	The King’s Road outlet in North Point and Nathan Road outlet in Kowloon each fall short.
+218	w36966	Below the paired F threshold at 3.9 from 2,987 on the largest listing.
+219	d19117186	Only the Wan Chai flagship here. Other branches have their own ratings.
+220	w6165272 w14573835	Causeway Bay is preferred as the founding shop. Mong Kok qualifies independently but offers the same core reason.
+221	w171441	Historical shop at 136 Nga Tsin Wai Road has a permanent closure signal.
+222	w1699784	Dundas Street only. No use as a rating for Yuen Long.
+223	w2613448	A branch on Castle Peak Road.
+224	-	No reliable matching place in the evidence pool.
+225	w1081425 w6022743	The Upper Lascar Row shop is the independently supported café among these two.
+226	w1405051 w1081277 w1088897	Several locations. No qualifying branch, and Queen’s Road Central is flagged as closed.
+227	w455197	Below the paired F threshold at 4.3 from 589 on the largest listing.
+228	w445193 w1255727	Separate outlets with insufficient standing.
+229	t866518 w1082050	Hong Kong Park and Tai Kwun tea houses both fall short.
+230	t7693632	Members’ club and insufficient evidence for general public access.
+231	w440208	Selected, direct match.
+232	w171457	Selected, direct match.
+233	w1081766	Below the paired F threshold at 4.2 from 636 on the largest listing.
+234	w1081151	Below the paired F threshold at 4.4 from 226 on the largest listing.
+235	w1081771	Below the paired F threshold at 4.2 from 320 on the largest listing.
+236	w394088	Below the paired F threshold at 4.2 from 573 on the largest listing.
+237	t793088 w382540	Wan Chai and Central addresses are not interchangeable. Neither passes on its own.
+238	w382521	The name fragment in Above and Beyond is a false match.
+239	w386157	Mandarin Oriental location only. The similarly named cafe is a separate restaurant.
+240	w382502	Selected, direct match.
+241	w1081127	Selected, direct match.
+242	w442734	Below the paired F threshold at 4.5 from 402 on the largest listing.
+243	w416514	Selected, direct match.
+244	w37464	Selected, direct match.
+245	w36841	Below the paired F threshold at 4.2 from 1,988 on the largest listing.
+246	-	Historical floating restaurant. No viable current location.
+247	w438177	Below the paired F threshold at 3.9 from 1,539 on the largest listing.
+248	w450524	Below the paired F threshold at 4.1 from 544 on the largest listing.
+249	w1081407	Below the paired F threshold at 4.5 from 346 on the largest listing.
+250	w999404 w76	Monastery restaurant has weaker independent scores. The sacred site’s ratings do not support a separate lunch rank.
+251	d2428845	Despite two supporting sources, the leading visit rating is 4.2 from 1,689 and misses the 4.3 leading floor for Agreement.
+252	w1081181	Permanent closure at Prince’s Building.
+253	w1081413	COA has 4.6 from 748, just two short of Standard. Exceptional requires 4.7.
+254	w2077777	Below the paired F threshold at 4.4 from 314 on the largest listing.
+255	w1081228	Below the paired F threshold at 4.3 from 375 on the largest listing.
+256	w1081470	Below the paired F threshold at 4.1 from 1,116 on the largest listing.
+257	w37337	Selected, direct match.
+258	w7021740	Bar Leone has the count at 836 but misses Standard leading stars by 0.1.
+259	w397346	Selected, direct match.
+260	w445415	Selected, direct match.
+261	w1081361	Below the paired F threshold at 4.6 from 292 on the largest listing.
+262	w403619	Selected, direct match.
+263	t2296809	Selected, direct match.
+264	w121626	A strong rating with heavy rail and office traffic. No distinct shopping concept established relative to the selected arcades.
+265	w84985	Ample scores, but the retail case must distinguish this site from other luxury malls.
+266	w382468	Wide support despite interchangeable luxury tenants. A restaurant in a connected building requires its own ratings.
+267	w37471	Below the paired R threshold at 4.1 from 16,128 on the largest listing.
+268	w445650	Below the paired R threshold at 4.1 from 8,304 on the largest listing.
+269	w1405502	Below the paired R threshold at 4.0 from 15,252 on the largest listing.
+270	w1404648	Below the paired R threshold at 4.1 from 7,502 on the largest listing.
+271	w121636	Below the paired R threshold at 4.1 from 14,793 on the largest listing.
+272	w1806281	Below the paired R threshold at 4.0 from 16,473 on the largest listing.
+273	w1806277	Below the paired R threshold at 3.7 from 963 on the largest listing.
+274	w398694	Starting landmark for the Stanley walk. The shops alone fall short.
+275	w1405438	High-volume computer market misses the shop rating floor.
+276	t3362858	Below the paired R threshold at 3.4 from 103 on the largest listing.
+277	t3362583	A worthwhile stop on the wider Mong Kok route without a stand-alone shop rating.
+278	t11832504	Below the paired R threshold at 4.4 from 33 on the largest listing.
+279	t9856988	Below the paired R threshold at 4.3 from 15 on the largest listing.
+280	w121642	Selected, direct match.
+281	w999432	Low-rated standalone complex. A view of the trading arcades is part of the Tsim Sha Tsui walk.
+282	t3440035	Only 102 observations and below the applicable rating thresholds.
+283	-	No reliable matching place in the evidence pool.
+284	-	No reliable matching place in the evidence pool.
+285	-	No reliable matching place in the evidence pool.
+286	-	No reliable matching place in the evidence pool.
+287	-	No reliable matching place in the evidence pool.
+288	-	No reliable matching place in the evidence pool.
+289	w4595933	Below the paired R threshold at 3.5 from 32 on the largest listing.
+290	-	No reliable matching place in the evidence pool.
+291	w371138	Below the paired R threshold at 4.1 from 674 on the largest listing.
+292	-	No reliable matching place in the evidence pool.
+293	w384213	Tea house only. No separate retail rating found.
+294	t866518 w1082050	Tea house and restaurant ratings cannot clear a separate teaware shop.
+295	-	No reliable matching place in the evidence pool.
+296	t2482891	Selected, direct match.
+297	w387704	A food souvenir, well below either food or retail thresholds.
+298	w66641	The island is rated, but no independent evidence for the porcelain shop.
+299	t2228870	Selected ferry trip described in reverse across the same strait.
+300	w5648073 t2228870	Ferry company or pier evidence alone does not establish a separate scheduled harbour tour.
+301	c83753	Selected, direct match.
+302	t1183098	Below the experience threshold. The selected Aqua Luna is a different operator.
+303	t548052 w8229152	Both sources are notably weak. Harbour views have separate evidence.
+304	c13467069	Selected, direct match.
+305	c13467069	Only the ordinary public tram ride has adequate separate support.
+306	w19173	Selected, direct match.
+307	w19169	Selected, direct match.
+308	w65	Selected, direct match.
+309	w121633	Selected, direct match.
+310	w4950061	Selected, direct match.
+311	w4401200	Selected, direct match.
+312	t593132	Selected, direct match.
+313	w369043	Venue score is inadequate and cannot establish support for a particular short opera.
+314	-	No reliable matching place in the evidence pool.
+315	d1262209	Selected, direct match.
+316	d1262209	The venue and orchestra calendar support an evening here. No separate rating for a named programme.
+317	w30904	The complex is a selected area, not an independent rating for its performances.
+318	-	No reliable matching place in the evidence pool.
+319	t2210647	Wider Aberdeen only. No reliable operator and start match.
+320	c76016	Village rating is insufficient evidence for a particular boat operator.
+321	-	No reliable matching place in the evidence pool.
+322	w47266	No individual cycle activity can inherit the island ratings.
+323	-	No reliable matching place in the evidence pool.
+324	c151074081 w57462	Recent redevelopment and island listings are too broad for a specific zipline experience.
+325	-	No reliable matching place in the evidence pool.
+326	t1741383	Selected, direct match.
+327	w799970	Strong visit scores for the collection but considerable overlap with similar international wax museums and other Peak stops.
+328	w4221960	Below the paired E threshold at 3.7 from 378 on the largest listing.
+329	w1943902	Below the paired E threshold at 4.2 from 990 on the largest listing.
+330	w1081914	Spring Moon has separate restaurant reviews. These do not rate a cooking class.
+331	-	No reliable matching place in the evidence pool.
+332	w419240	Permanent closure signal at The Pemberton. The Mixing Room is an unrelated food listing.
+333	t2535511	Operator-wide 4.9/1,424 is material, but a specific food route and verified present meeting point are needed.
+334	t10519576 v42990P5	The broader operator’s Statue Square start belongs to a different walk. Use the particular Kowloon housing tour rating separately.
+335	c149855052	Few observations for the stadium, and a programme would need its own visit case.

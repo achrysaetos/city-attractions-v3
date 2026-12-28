@@ -1,0 +1,143 @@
+7	95	w126079	w376080	F	A	Matsusakagyu Yakiniku M Hozenji Yokocho	Hozenji Yokocho
+14	35	w126079	w462629	F	F	Matsusakagyu Yakiniku M Hozenji Yokocho	Hozenji Sanpei
+14	60	w462629	w376080	F	A	Hozenji Sanpei	Hozenji Yokocho
+25	53	w409198	d7367790	F	F	Dotonbori Imai	Kushikatsu Shirotaya
+28	26	w37111	w4728734	A	R	Sennichimae Doguyasuji	U-Arts Namba
+30	25	d7367790	w462629	F	F	Kushikatsu Shirotaya	Hozenji Sanpei
+33	30	w126079	d7367790	F	F	Matsusakagyu Yakiniku M Hozenji Yokocho	Kushikatsu Shirotaya
+36	24	d5888445	d18921845	F	E	Takoyaki Wanaka Sennichimae	Miracle World Osaka
+37	32	w472246	d5888948	F	F	Bar Freedom	Eorzea Cafe Osaka
+37	33	w861	d5888445	E	F	Namba Grand Kagetsu	Takoyaki Wanaka Sennichimae
+39	30	d7367790	w376080	F	A	Kushikatsu Shirotaya	Hozenji Yokocho
+45	38	w409198	w462629	F	F	Dotonbori Imai	Hozenji Sanpei
+46	29	d1436968	w37116	F	F	Halal Ramen Naniwaya	Space Station
+46	34	w4728734	w436588	R	F	U-Arts Namba	Shabuchin Namba Sennichimae
+46	38	d15595612	w2284468	F	F	Takoyaki Lab	Unotake Kasu Udon
+47	44	w36574	w376080	F	A	Hanamaruken Hozenji	Hozenji Yokocho
+49	45	w462629	w36574	F	F	Hozenji Sanpei	Hanamaruken Hozenji
+52	38	w115127	w126078	S	A	Umeda Sky Building observatory	Shin Umeda City gardens
+53	21	w409198	w126079	F	F	Dotonbori Imai	Matsusakagyu Yakiniku M Hozenji Yokocho
+54	49	w126079	w36574	F	F	Matsusakagyu Yakiniku M Hozenji Yokocho	Hanamaruken Hozenji
+56	28	w13061508	w5896732	E	F	Sushi Making Osaka	Osaka Cocktail Library Akashic Records
+56	73	w870	w1340588	A	R	Shinsaibashisuji	Shinsaibashi Parco
+58	22	w409198	w376080	F	A	Dotonbori Imai	Hozenji Yokocho
+60	29	t6884802	w388131	E	F	The Silver Ball Planet	Bar Nayuta
+60	48	w37111	w436588	A	F	Sennichimae Doguyasuji	Shabuchin Namba Sennichimae
+66	35	w861	d18921845	E	E	Namba Grand Kagetsu	Miracle World Osaka
+67	51	v425662P3	w55975	E	A	Hungry Osaka, Shinsekai food walk	Shinsekai Market
+70	15	d19096392	c22950688	F	A	Zojirushi Shokudo Osaka	Namba
+70	58	w865	w853742	S	S	Nakanoshima Park	Nakanoshima Children’s Book Forest
+72	22	w6364601	w117070	F	R	Hakkakuan Lucua South	Pokémon Center Osaka
+73	21	w7991318	w525401	E	A	Ninja Experience Cafe Osaka	Ebisubashisuji
+76	17	w852	w525401	A	A	Dotonbori	Ebisubashisuji
+76	62	w870	d1578771	A	F	Shinsaibashisuji	Ali’s Kitchen Shinsaibashi
+77	24	w7991318	w126079	E	F	Ninja Experience Cafe Osaka	Matsusakagyu Yakiniku M Hozenji Yokocho
+78	27	d7367790	w36574	F	F	Kushikatsu Shirotaya	Hanamaruken Hozenji
+80	26	w7991318	w376080	E	A	Ninja Experience Cafe Osaka	Hozenji Yokocho
+82	37	w861	w4728734	E	R	Namba Grand Kagetsu	U-Arts Namba
+83	22	w852	d1577664	A	F	Dotonbori	Bar Masuda
+85	37	d18176709	w474287	F	S	Osaka Panga	Osaka Ukiyoe Museum
+86	32	d18176709	d1577664	F	F	Osaka Panga	Bar Masuda
+87	26	w409198	w36574	F	F	Dotonbori Imai	Hanamaruken Hozenji
+89	36	t6433646	d16247853	R	F	Tower Knives Osaka	Rokusen Tsutenkaku
+91	26	c82412	w117070	A	R	Umeda	Pokémon Center Osaka
+91	32	w7991318	w462629	E	F	Ninja Experience Cafe Osaka	Hozenji Sanpei
+91	33	w7991318	d7367790	E	F	Ninja Experience Cafe Osaka	Kushikatsu Shirotaya
+92	30	w387317	d1436968	E	F	Osaka Comedy Club	Halal Ramen Naniwaya
+93	38	w861	w436588	E	F	Namba Grand Kagetsu	Shabuchin Namba Sennichimae
+102	30	w387317	w37116	E	F	Osaka Comedy Club	Space Station
+102	64	d5888445	w436588	F	F	Takoyaki Wanaka Sennichimae	Shabuchin Namba Sennichimae
+104	21	w4863991	c82412	F	A	Unagi Kushiyaki Izumo Lucua	Umeda
+106	23	w472246	t7729326	F	F	Bar Freedom	Rock Cafe Bar Usagi
+106	29	d5888445	w4728734	F	R	Takoyaki Wanaka Sennichimae	U-Arts Namba
+106	60	w1340588	d1578771	R	F	Shinsaibashi Parco	Ali’s Kitchen Shinsaibashi
+107	26	d1436968	w1304134	F	F	Halal Ramen Naniwaya	OKO Fun Okonomiyaki Bar
+109	37	w861	w37111	E	A	Namba Grand Kagetsu	Sennichimae Doguyasuji
+110	45	d5888948	t7729326	F	F	Eorzea Cafe Osaka	Rock Cafe Bar Usagi
+111	20	w2611680	d10308124	F	F	Kindai Fisheries Lab at Grand Front Osaka	Whisky Dining WWW.W
+115	32	w409198	w7991318	F	E	Dotonbori Imai	Ninja Experience Cafe Osaka
+116	34	w387317	w1304134	E	F	Osaka Comedy Club	OKO Fun Okonomiyaki Bar
+117	24	w36574	d5888948	F	F	Hanamaruken Hozenji	Eorzea Cafe Osaka
+117	39	w5896732	w474287	F	S	Osaka Cocktail Library Akashic Records	Osaka Ukiyoe Museum
+117	44	d16247853	w55975	F	A	Rokusen Tsutenkaku	Shinsekai Market
+119	29	w7991318	w36574	E	F	Ninja Experience Cafe Osaka	Hanamaruken Hozenji
+121	36	w409198	d1577664	F	F	Dotonbori Imai	Bar Masuda
+121	37	w2284468	w37116	F	F	Unotake Kasu Udon	Space Station
+123	29	w472246	w36574	F	F	Bar Freedom	Hanamaruken Hozenji
+127	21	w409198	d5888948	F	F	Dotonbori Imai	Eorzea Cafe Osaka
+130	29	d7367790	d1577664	F	F	Kushikatsu Shirotaya	Bar Masuda
+132	24	d1436968	w2284468	F	F	Halal Ramen Naniwaya	Unotake Kasu Udon
+132	36	w462629	d5888948	F	F	Hozenji Sanpei	Eorzea Cafe Osaka
+133	28	d1436968	d15595612	F	F	Halal Ramen Naniwaya	Takoyaki Lab
+136	55	w2305260	w19847	S	S	Nakanoshima Museum of Art	Osaka Science Museum
+137	21	w376080	w525401	A	A	Hozenji Yokocho	Ebisubashisuji
+138	26	d15595612	w37116	F	F	Takoyaki Lab	Space Station
+139	95	w852	w409198	A	F	Dotonbori	Dotonbori Imai
+143	24	d7367790	d5888948	F	F	Kushikatsu Shirotaya	Eorzea Cafe Osaka
+146	20	w126079	d5888948	F	F	Matsusakagyu Yakiniku M Hozenji Yokocho	Eorzea Cafe Osaka
+151	12	w1304134	w37116	F	F	OKO Fun Okonomiyaki Bar	Space Station
+151	17	w472246	w462629	F	F	Bar Freedom	Hozenji Sanpei
+151	95	c22950688	w436588	A	F	Namba	Shabuchin Namba Sennichimae
+155	26	w409198	w472246	F	F	Dotonbori Imai	Bar Freedom
+160	18	w462629	d1577664	F	F	Hozenji Sanpei	Bar Masuda
+160	26	w852	w376080	A	A	Dotonbori	Hozenji Yokocho
+162	23	w126079	d1577664	F	F	Matsusakagyu Yakiniku M Hozenji Yokocho	Bar Masuda
+163	13	w126079	w472246	F	F	Matsusakagyu Yakiniku M Hozenji Yokocho	Bar Freedom
+166	21	w472246	d7367790	F	F	Bar Freedom	Kushikatsu Shirotaya
+176	34	d10845612	w3589110	F	F	Saru Shokudo Honmachi	Hakugintei
+177	32	d18176709	w5896732	F	F	Osaka Panga	Osaka Cocktail Library Akashic Records
+182	50	d10559330	d1578771	F	F	Green Spot	Ali’s Kitchen Shinsaibashi
+183	26	d19096392	w436588	F	F	Zojirushi Shokudo Osaka	Shabuchin Namba Sennichimae
+189	25	w388131	w2284468	F	F	Bar Nayuta	Unotake Kasu Udon
+197	95	w4728734	c22950688	R	A	U-Arts Namba	Namba
+202	45	d15595612	w1304134	F	F	Takoyaki Lab	OKO Fun Okonomiyaki Bar
+204	23	w37111	c22950688	A	A	Sennichimae Doguyasuji	Namba
+205	26	w409198	d18176709	F	F	Dotonbori Imai	Osaka Panga
+207	30	w36574	d1577664	F	F	Hanamaruken Hozenji	Bar Masuda
+207	38	d18176709	d15595612	F	F	Osaka Panga	Takoyaki Lab
+216	34	d18176709	d7367790	F	F	Osaka Panga	Kushikatsu Shirotaya
+217	32	w126075	w117070	R	R	Hankyu Umeda Main Store	Pokémon Center Osaka
+219	33	w37316	w55975	A	A	Nippombashi Den Den Town	Shinsekai Market
+219	95	w861	c22950688	E	A	Namba Grand Kagetsu	Namba
+221	34	w1304134	w2284468	F	F	OKO Fun Okonomiyaki Bar	Unotake Kasu Udon
+222	29	w388131	w37116	F	F	Bar Nayuta	Space Station
+224	50	t27989191	kl86721	E	E	Itoaware Osaka	SAORI Toyosaki Nagaya
+225	29	w36574	t7729326	F	F	Hanamaruken Hozenji	Rock Cafe Bar Usagi
+225	33	d5888948	d1577664	F	F	Eorzea Cafe Osaka	Bar Masuda
+228	24	w26968	w388131	F	F	LiLo Coffee Roasters	Bar Nayuta
+230	34	w409198	t7729326	F	F	Dotonbori Imai	Rock Cafe Bar Usagi
+234	0	w410064	w895473	F	F	Green Earth	wad
+234	30	d15595612	w388131	F	F	Takoyaki Lab	Bar Nayuta
+234	40	d18176709	w2284468	F	F	Osaka Panga	Unotake Kasu Udon
+235	29	w55459	w853742	S	S	Osaka City Central Public Hall	Nakanoshima Children’s Book Forest
+238	30	d15595612	d1577664	F	F	Takoyaki Lab	Bar Masuda
+240	31	w126080	w126106	S	S	Tsurumi Ryokuchi	Sakuya Konohana Kan
+242	34	w462629	t7729326	F	F	Hozenji Sanpei	Rock Cafe Bar Usagi
+243	47	w6364601	w4863991	F	F	Hakkakuan Lucua South	Unagi Kushiyaki Izumo Lucua
+245	35	d18176709	w462629	F	F	Osaka Panga	Hozenji Sanpei
+248	27	d18176709	w126079	F	F	Osaka Panga	Matsusakagyu Yakiniku M Hozenji Yokocho
+249	29	d7367790	t7729326	F	F	Kushikatsu Shirotaya	Rock Cafe Bar Usagi
+253	40	w1073957	w1073517	F	F	Gokan Kitahama	Honke Shibato
+255	24	w126079	t7729326	F	F	Matsusakagyu Yakiniku M Hozenji Yokocho	Rock Cafe Bar Usagi
+256	28	w5896732	d1577664	F	F	Osaka Cocktail Library Akashic Records	Bar Masuda
+257	26	d5888445	d19096392	F	F	Takoyaki Wanaka Sennichimae	Zojirushi Shokudo Osaka
+258	42	w2071404	t32851247	E	E	Maidreamin Ota Road	Sumo Hall Hirakuza Osaka
+259	50	w472246	d1577664	F	F	Bar Freedom	Bar Masuda
+263	53	w126233	w126146	S	S	Nagai Botanical Garden	Osaka Museum of Natural History
+264	44	d1436968	w388131	F	F	Halal Ramen Naniwaya	Bar Nayuta
+276	42	w2284468	d1577664	F	F	Unotake Kasu Udon	Bar Masuda
+278	30	w26968	d1578771	F	F	LiLo Coffee Roasters	Ali’s Kitchen Shinsaibashi
+279	95	w126075	c82412	R	A	Hankyu Umeda Main Store	Umeda
+284	31	w2611680	w4863991	F	F	Kindai Fisheries Lab at Grand Front Osaka	Unagi Kushiyaki Izumo Lucua
+291	29	d18176709	w36574	F	F	Osaka Panga	Hanamaruken Hozenji
+292	40	d18176709	d5888948	F	F	Osaka Panga	Eorzea Cafe Osaka
+296	35	w5896732	d10559330	F	F	Osaka Cocktail Library Akashic Records	Green Spot
+298	0	w1010482	w895473	F	F	Mel Coffee Roasters	wad
+300	37	d5888445	w36574	F	F	Takoyaki Wanaka Sennichimae	Hanamaruken Hozenji
+363	86	w26968	w1010482	F	F	LiLo Coffee Roasters	Mel Coffee Roasters
+534	95	w119408	c22950688	S	A	Namba Yasaka Shrine	Namba
+546	95	w55973	w55975	A	A	Shinsekai	Shinsekai Market
+562	95	w126078	c82412	A	A	Shin Umeda City gardens	Umeda
+599	95	w115127	c82412	S	A	Umeda Sky Building observatory	Umeda
+613	95	w55973	v425662P3	A	E	Shinsekai	Hungry Osaka, Shinsekai food walk
+8031	85	w19837	w126146	S	S	Osaka Museum of History	Osaka Museum of Natural History

@@ -1,0 +1,56 @@
+# Each number after an asterisk is the locked first shortlist position, before any guide review.
+S149,498,270,140,256,497 *1 The advice specifies the observation level at Ping An.
+S81 *1 The visitor description is of the ascent and view.
+E130,94,52,5,126,3,4,42 *2
+E1,129,26,51 *3
+F182 *4 Fenghuang Road branch only.
+F995,1002,458 ~*4 Other branches in Shuiwei and Huanggang.
+F347,348,349 ~*5 Separate Futian and Longhua branches.
+S2,108,5,62,292 *6 The public park walk.
+A81 ~*6 The bay is wider than the park.
+S77,142,272,9,12,176 *7
+S325,11,46,100,150,127 *8
+S451,314,153 *9 Guangming. Earlier buildings in Futian require separate treatment.
+F566,567,568 ~*10 Other branches.
+A1,13,59,102,69,89,125,170,188 *11
+A47,60,100,108,95 *12
+A172,227/S1,135,165,184,285,500 *13 The old walled settlement in Dapeng, distinct from the erroneous same-name pin in Futian.
+A9,21,56,17,24,121,174,106,39 *14
+F590 *15 Hongli Road branch.
+A2,98,222,239,117,169,49,58,115 *16
+A171,66 ~*16 Specific night market or underground section.
+E7,27,2 *17
+E83,242,145 *18
+E139,20 *20
+A4,72,107 *21
+E14 ~*21 Night show only.
+S42,104,154,441,599,129,269,6,377,440 *22
+S348,600 ~*22 The adjoining boardwalk covers a different stretch of coast.
+A7,118,147,97,15,76/E21 *23 The onshore plaza and ship in Shekou.
+A53 ~*23 The broader Shekou area.
+S3,242,437,87,8,14,133,675 *24
+S472 ~*24 The river greenway alone is a distinct trip.
+A12,45,104,70,129,164,173,26,88 *25
+A5,74,103,144,40,71,156,8,99,44,83 *26 The commercial pedestrian area at Laojie.
+A57 ~*26 Names the Baima clothing market, one part of the destination.
+R77,92,360,237,28,42 *27
+R238 ~*27 Communications market only.
+F79,290 *29 Zhonghai building on Xinyuan Road.
+R93,246,361,29 *30
+S43,128,157,267,120 *31
+S210,302 *32 Pingshan museum. Check booking status.
+S183,579,664,37,254,266 *33
+S130,488,74,240,504,159,47 *34
+S642,515 *35 The same exhibition park at Zhuzilin.
+F180 ?*38 The guide lists Leyuan Road, the candidate lists Zhongxing Road. The street number alone is insufficient.
+F8 ~*39 The Coco Park branch differs from Zhenxing Road.
+R20,111 *40 Central branch in Futian.
+R8,13,64,85,273,261 *43 The precinct on Shennan Boulevard in Nanshan.
+S638 *44
+F615 *46 The 40th floor of the Futian Shangri-La at street number 4088 resolves the street-name typo.
+S17,286,335,529 *48
+A54,234,124,203,177 *49
+S97,362,403,132,407,171,188,641 *50
+S61,295 =c31675438 The ecological park in Futian is a separate park by the former Shazui pier.
+S90 =t2051281 The reserve has its own entry rules and visitor listing.
+S106 ~*19 The bay’s mangroves can be seen from several parks.

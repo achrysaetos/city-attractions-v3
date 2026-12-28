@@ -1,0 +1,36 @@
+A344 *17 Tsukiji’s surviving outer market is explicitly described.
+F5 *51 The west side reference leads to the main restaurant at 3-1-12 Nishiasakusa. The Kappabashi article only identifies the company.
+F132 ?*57 The link opens the group’s general page. A restaurant elsewhere in Ginza serves under the same name.
+F4 ?*153 The old Keiyo Street Tokyo Station outlet was inside the gates. The other reference lacks a station floor.
+F431 ?*153 The directory index gives the station address without a floor or side of the barrier.
+F130 *317 The article links to an address at 4-9-7 in Ueno.
+F597 ?*289 The phone number and individual hotpots are given without the present mall location.
+F546 ?*313 The article links to multiple locations and leaves the store uncertain.
+R78 *205 The linked profile confirms 6-9-5 Ginza and twelve floors.
+R36 *176 The Shinjuku shopping link gives the flagship address. Two other mentions need separate review.
+R604 ?*346 An older children’s store at this address predates the café.
+R835 ~d5738254 The guide discusses the brand across Aoyama and Omotesando.
+S150 *39 The Roppongi Art Triangle article and late opening guide identify the art museum upstairs in Mori Tower.
+S630 ~*34 General gardens without a clear entrance or East Gardens name.
+A49 *60 Only the illuminated walk directly identifies the cherry tree promenade. Two generic moat references are excluded.
+S110,299 =w126862 Garden beside Hamamatsucho rather than Hama-rikyu.
+S130,462 =t561722 Akasaka in Minato, including two exact addresses.
+S109,1179,844,550,92 =w80033 Hanazono Shrine in Shinjuku.
+S761,878,916 =w551310 Yushukan is a separate museum next to the shrine.
+S315,663,99,621 =w117134 Rooftop at Sunshine City in Ikebukuro.
+S605 ?w117134 The guide address is 3-1-3 and the aquarium uses 3-1-1.
+A471 ~w80033 The antique market uses the shrine grounds. The shrine rating cannot stand in for a market.
+A90,190 =w551300 The name in Japanese explicitly identifies Palm, the covered arcade.
+A477 ~w551300 The neighborhood has its own shops away from the arcade.
+A189,528 =w741703 The Togoshi Ginza shopping street in Shinagawa.
+F586 =w433196 The Ginza restaurant on floors four and five. The third-floor salon has a separate menu.
+F391 *57 The restaurant index gives the exact 8-7-6 Ginza address.
+S285 *168 Hongo Campus is the named destination, distinct from its ginkgo trees.
+F589,1335 =w1072266 The tasting counter in Koto is a separate Mameya branch.
+S133 =w127468 Basho museum in Koto.
+R65 =w79428 S.C. off the Nihonbashi bridge.
+R57 =w387273 The Harajuku branch.
+R53 =w126887 KITTE as a shopping center. The rooftop has its own identity.
+R71 - Shibuya outlet cannot support the Shinjuku store.
+R26 - The matching review name is a different business in Shibuya.
+E18 - The building is identified. No separate rating pair emerged for a game in the venue.

@@ -1,0 +1,16 @@
+S43,179 *8
+S398 ~*116
+S399/E31,241 *116
+E242 *37
+E87,249 ~*104
+S224 - Hospital rather than Taipei’s main university campus.
+S39,192 ~w4675422
+S159 =t561796
+S391 *79
+F47,232,441,618 =w79373
+F450 =w79372
+F1092 *81
+A49 =t552542
+A146 ?w126767 Address given in the guide is on Guangming Road. The municipal market record points to Huanggang Road. Confirm the current trading site.
+A42 - This is the underground street. The visitor records for Longshan Temple measure the religious site.
+F318 - The knife-cut noodle shop has a different name and address from the Danzai noodle shop.

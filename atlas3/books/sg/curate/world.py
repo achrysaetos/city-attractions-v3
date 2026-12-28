@@ -1,0 +1,52 @@
+G(2,'A','Chinatown|Little India|Arab Street|Katong',take='Areas in the culture section',note='Earlier rooftop reference excluded.')
+G(3,'ASSSS SSSAA FFAAS S','Chinatown|Singapore City Gallery|Thian Hock Keng|Buddha Tooth Relic|Sri Mariamman Temple|Chinatown Heritage Centre|Baba House|Katong Antiques House|Telok Ayer|Joo Chiat Road|Tea Chapter|Yixing Yuan Teahouse|Tanjong Pagar|Duxton Hill|Jinrikisha Building|Pinnacle@Duxton',alt={12:'Yixing Xuan Teahouse'},take='Neighbourhood and culture chapters',by='Rough Guides Editors',note='Check tea house spelling and private house access.')
+_stalls=iter(re.findall(r'Stall:\s*(#[0-9A-Za-z\-/–]+)',string(article(13))))
+_food=[]
+for el in article(13).xpath('//main//h2|//main//h3'):
+ s=string(el)
+ if el.tag=='h2':
+  parent=s;_food.append((s,''))
+ else:_food.append((s,parent+' '+next(_stalls)))
+assert not next(_stalls,None)and len(_food)==38
+G(13,'F',_food,take='All ten hawker centres and their 28 featured stalls',note='A stall number and its parent centre identify a single stall. The whole centre has a separate record.')
+G(22,'SSSSAAFRSSFFFAFSSSRRFFFAESS','National Gallery Singapore|National Museum of Singapore|Singapore Art Museum|Peranakan Museum|Orchard Road|Emerald Hill|Candlenut|Design Orchard|TreeTop Walk|Windsor Nature Park|Yi Jia Bakery House Cafe|Sin Ming Roti Prata Faisal & Aziz Curry Muslim Food|Udders Ice Cream|Tanjong Pagar|Maxwell Food Centre|Singapore City Gallery|Buddha Tooth Relic Temple|Sri Mariamman Temple|Book Bar Singapore|Littered with Books|Fieldnotes|Tong Heng|Lau Pat Sat|Sentosa Island|Palawan @ Sentosa|Fort Siloso|Singapore Oceanarium',loc={11:'Upper Thomson',12:'Upper Thomson',13:'Upper Thomson'},alt={23:'Lau Pa Sat'},take='Itinerary and cultural suggestions. Hotel omitted.')
+G(26,'AASFSS','Chinatown|Geylang|Arulmigu Velmurugan Gnanamuneeswarar|Heap Seng Leong Coffeeshop|Civilian War Memorial|Chinese Garden',take='Named stops and neighbourhoods in three-day photo essay',by='Aik Beng Chia',note='2015 account. Temporary street stalls and unnamed playground excluded.')
+def fod(n,main,replace={},drop=()):
+ a=[];b=''
+ for i,el in enumerate(article(n).xpath('//article[.//h2]'),1):
+  if i in drop:continue
+  s=string(el.xpath('.//h2')[0]);loc=re.sub(', Singapore(, Singapore)?$','',string(el.xpath('.//address')[0]))
+  a.append((s,loc));b+=replace.get(i,main)
+ G(n,b,a,take='First available editorial page, excluding generic infrastructure, accommodation and performing companies without a destination',note='Undated editorial listing. Historical addresses and venue names require independent checks.')
+fod(15,'F')
+fod(24,'S',{1:'E',5:'A',15:'A',17:'A',20:'F',23:'F',27:'A',28:'E',30:'A'},(14,21))
+fod(35,'R',{6:'A',12:'A',16:'F'})
+fod(40,'F',{9:'E',20:'E',30:'E'})
+fod(44,'E',{},(2,10,11,12,14,15,19))
+M(48,'F','//h2',r='3-17',loc=[string(a).split('WHERE:')[-1]for a in article(48).xpath('//h3')if string(a).startswith('WHERE:')],note='Original addresses retained. Check restaurant moves and multi-branch brands before use.')
+M(56,'ASSASASSSS','//h2',r='3-12',alt={3:'MacRitchie Reservoir'},note='Reservoir spelling follows the article.')
+omit('7 8 10 11 12 19 20 21 27 28 33 34 39 43 47 51 55 59 62 64','Landing page or index. Follow specific stories.')
+omit('18 32','Video introduction without a list of stops.')
+omit('37 42 46 50 54 58 61','Sponsored series. Not counted as an independent editorial source.')
+omit('14 23','Introductory advice, little specificity.')
+G(4,'AAS S A S A F F','Rail Corridor|Orchard Road|Sungei Buloh Wetland Reserve|MacRitchie Reservoir|Pulau Ubin|Chek Jawa Wetlands|Lazarus Island|Newton Food Centre|Tekka Centre',take='Outdoor and hawker recommendations')
+G(30,'A','Bugis|Bukit Merah|Queenstown|Bukit Timah|Kranji|Changi|Chinatown|Civic District|Clementi|Jurong|Dempsey Hill|Holland Village|East Coast Park|Katong|Joo Chait|Gaylang Serai|Kampong Glam|Little India|Marina Bay|Orchard Road|River Valley|Sentosa Island|Singapore River|Tanjong Pagar|Tiong Bahru',alt={15:'Joo Chiat',16:'Geylang Serai'},take='Individual neighbourhoods named in editorial entries. Compound headings split.',note='Some district labels are very broad. They alone do not identify a walk.')
+G(52,'S','Changi Chapel Museum',tier='Reference',by='Sarah Rose',take='Single heritage destination')
+def older(n,cat,names,take,**kw):
+ G(n,cat,names,take=take,tier='Reference',note='Undated chapter from a guide that includes pre-2011 material. Use for historical context only.',**kw)
+older(5,'ASASS SSAR A AA EAA FAA','Orchard Road|Buddha Tooth Relic Temple|Singapore River|Asian Civilizations Museum|Botanic Gardens|Sri Mariamman Temple|Padang|Sentosa Island|Takashimaya|Dempsey Hill|Haji Lane|Arab Quarter|Zouk|Emerald Hill|Chinatown Night Market|Lau Pa Sat|East Coast Parkway|Little India','Introductory overview')
+older(45,'A S A SSSS','Kampong Glam|Istana Kampong Glam|Arab Street|Sultan Mosque|Hajjah Fatimah Mosque|Jamae Mosque|Nagore Durgha Shrine','Neighbourhood and mosque discussion')
+older(53,'SA A A A S S','Fort Canning Park|Singapore River|Boat Quay|Clarke Quay|Robertson Quay|Asian Civilisation Museum|Padang','Riverside and historic district')
+older(57,'A RRRR RRRR AA F RRRR A RRR A RR A','Orchard Road|ION Orchard|Takashimaya|Isetan|Kinokuniya|Raffles City Shopping Centre|City Link Mall|Yue Hwa|Chinatown Point|Chinatown Street Market|Chinatown Complex|Tea Chapter|Eu Yan Sang|Siong Moh Paper Products|Hadjee Textiles|Gim Joo Trading|Arab Street|Jamal Kazura Aromatics|Mustafa Centre|Little India Arcade|Campbell Lane|Punjab Bazaar|Roopalee Fashions|Tekka Centre','Selected local shops, centres and streets')
+older(60,'E','Singapore Conference Hall|Victoria Concert Hall|DBS Arts Centre|The Arts House|Chinese Theatre Circle','Named theatre buildings')
+older(75,'S','Thian Hock Keng|Armenian Church|Hajjah Fatimah Mosque','Three named religious buildings')
+older(77,'F A A A S S E S','Long Bar|Little India|Kampong Glam|Chinatown|Sri Thandayuthapani Temple|Esplanade Park|The Esplanade|Bukit Timah Nature Reserve','City highlights')
+older(78,'S A A A A S','East Coast Park|Sentosa Island|Changi Village|Changi Point|Pulau Ubin|Siloso Beach','Outdoor activity areas')
+older(79,'E','DUCKTour|Singapore Walks|Singapore River Cruises|Watertours','Named providers')
+older(81,'A A A A A F F F F A A A','Boat Quay|Clarke Quay|Club Street|Holland Village|Chip Bee Gardens|Original Sin|Newton Circus Hawker Center|Maxwell Road Food Centre|Lau Pa Sat|Smith Street|Tekka Market|Race Course Road','Food hubs and local favourites')
+older(82,'ASAS SSRF','Little India|Asian Civilisations Museum|Serangoon Road|Old Parliament House|Supreme Court|City Hall|Raffles City Shopping Centre|Long Bar','Second day route')
+older(83,'S','Singapore Botanic Gardens|National Museum of Singapore|National Orchid Garden','Third day route excluding defunct bird park')
+older(84,'ASAS SSR S','Kampong Glam|Singapore Zoological Gardens|Arab Street|Sultan Mosque|Malay Heritage Centre|Chinatown Heritage Centre|Yue Hwa|Thian Hock Keng Temple','First day route')
+omit('6 16 25 29 31 36 41 49 63 65 67 69 71 73 74 76 80','General information, too few distinct stops, repeated or outdated suggestions.')
+omit('275-343','Official portal. Only page titles or summary metadata available in static view.')
+G(38,'AAA E A ES E S E SSS S S S E S S A A A A A A S S A A S S','Joo Chiat|Little India|Duxton Hill|Slingshot|Clarke Quay|Forest Adventure|Admiralty Park Playground|Como Adventure Grove|West Coast Park|Marine Cove Playground|Haw Par Villa|Changi Jurassic Mile|Coney Island|Singapore Zoo|Bird Paradise|River Wonders|Night Safari|Palawan Beach|Marina Barrage|Pulau Ubin|Spottiswoode Park Road|Kampong Glam|Telok Ayer|Tiong Bahru|Kampong Lorong Buangkok|Old Hill Street Police Station|Fort Siloso|Emerald Hill|Chinatown|East Coast Park|Hell’s Museum',loc={6:'Bedok Reservoir'},note='Outdoor list with some leads named only in image captions. Check attraction access.',by='Venkat Gunasellan',date='2024-06-14')

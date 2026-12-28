@@ -1,0 +1,674 @@
+A	Asakusa	浅草
+A	Asakusa Nakamise	浅草仲見世商店街|仲見世通り
+A	Asakusa Shin Nakamise	浅草新仲見世商店街
+A	Asakusa Denboin Dori	伝法院通り
+A	Asakusa Hoppy Dori	ホッピー通り|煮込み通り
+A	Asakusa Rokku	浅草六区
+A	Kappabashi street	かっぱ橋道具街|合羽橋
+A	Sumida River Walk	すみだリバーウォーク|隅田公園|隅田川テラス
+A	Tokyo Mizumachi	東京ミズマチ
+A	Kuramae	蔵前
+A	Ueno Ameyoko	アメ横商店街|アメヤ横丁
+A	Okachimachi 2k540	アキオカアルチザン
+A	Yanaka Ginza	谷中銀座商店街
+A	Yanaka temple district	谷中霊園|夕やけだんだん|谷中
+A	Nezu and Sendagi	谷根千|根津|千駄木
+A	Nippori Textile Town	日暮里繊維街
+A	Sugamo Jizo-dori	巣鴨地蔵通り商店街
+A	Kita Senju	北千住飲み屋横丁|宿場町通り
+A	Minowa Joyful	ジョイフル三の輪
+A	Minami Senju Yoshiwara	吉原|見返り柳
+A	Kameido Tenjin and market	亀戸中央通り商店街|亀戸横丁
+A	Tateishi retro bars	立石仲見世商店街|呑んべ横丁
+A	Shibamata Taishakuten approach	柴又帝釈天参道|柴又
+A	Ryogoku	両国|両国江戸NOREN
+A	Kiyosumi Shirakawa coffee and warehouses	清澄白河
+A	Monzen Nakacho	門前仲町|辰巳新道
+A	Sunamachi Ginza	砂町銀座商店街
+A	Tsukishima Monja Street	月島もんじゃストリート|西仲通り商店街
+A	Toyosu Market	豊洲市場|豊洲市場見学者通路
+A	Toyosu Senkyaku Banrai	豊洲千客万来
+A	Tsukiji Outer Market	築地場外市場
+A	Tsukiji Uogashi	築地魚河岸
+A	Odaiba waterfront	お台場海浜公園|お台場
+A	Shimbashi bars	新橋|烏森通り|ガード下
+A	Yurakucho Gado-shita	有楽町ガード下|有楽町産直飲食街
+A	Ginza Chuo Dori	銀座中央通り|銀座四丁目交差点
+A	Ginza Namiki Dori	銀座並木通り
+A	Ginza corridor	銀座コリドー街
+A	Marunouchi Naka Dori	丸の内仲通り
+A	Tokyo Station Yaesu underground	八重洲地下街
+A	Tokyo Ramen Street	東京ラーメンストリート
+A	Tokyo Character Street	東京キャラクターストリート
+A	Nihonbashi	日本橋|日本橋室町
+A	Ningyocho Amazake Yokocho	人形町甘酒横丁
+A	Kodemmacho and Bakurocho	小伝馬町|馬喰町
+A	Akihabara Electric Town	秋葉原電気街|秋葉原
+A	Kanda and Akihabara railway arches	マーチエキュート神田万世橋
+A	Ochanomizu guitar street	御茶ノ水楽器街
+A	Jimbocho book town	神田古書店街|神保町古書店街
+A	Kagurazaka	神楽坂|兵庫横丁|かくれんぼ横丁
+A	Suidobashi and Tokyo Dome City	東京ドームシティ
+A	Chidorigafuchi Greenway	千鳥ヶ淵緑道|千鳥ヶ淵
+A	Imperial Palace moat walk	皇居外苑|皇居ランニング
+A	Akasaka Hitotsugi Dori	赤坂一ツ木通り
+A	Aoyama Jingu Gaien Ginkgo Avenue	明治神宮外苑いちょう並木
+A	Azabujuban	麻布十番商店街
+A	Azabudai Hills	麻布台ヒルズ
+A	Roppongi Hills	六本木ヒルズ
+A	Roppongi Keyakizaka	けやき坂|六本木けやき坂通り
+A	Tokyo Midtown	東京ミッドタウン
+A	Toranomon Hills	虎ノ門ヒルズ
+A	Omotesando architecture walk	表参道
+A	Harajuku Takeshita Street	竹下通り
+A	Cat Street	キャットストリート|旧渋谷川遊歩道
+A	Ura Harajuku	裏原宿
+A	Aoyama Miyuki Dori	みゆき通り
+A	Shibuya Scramble	渋谷スクランブル交差点
+A	Shibuya Center Gai	渋谷センター街
+A	Shibuya Nonbei Yokocho	のんべい横丁
+A	Miyashita Park	宮下公園|ミヤシタパーク
+A	Shibuya Yokocho	渋谷横丁
+A	Oku Shibuya	奥渋谷|神山町
+A	Daikanyama	代官山|代官山Tサイト
+A	Nakameguro and Meguro River	中目黒|目黒川
+A	Ebisu Yokocho	恵比寿横丁
+A	Yebisu Garden Place	恵比寿ガーデンプレイス
+A	Hiroo shopping street	広尾散歩通り
+A	Shinagawa-juku old Tokaido	旧東海道品川宿
+A	Tennozu Isle canals	天王洲アイル
+A	Togoshi Ginza	戸越銀座商店街
+A	Musashi Koyama Palm	武蔵小山商店街パルム
+A	Jiyugaoka	自由が丘|九品仏川緑道
+A	Todoroki Gorge	等々力渓谷
+A	Sangenjaya Sankaku Chitai	三軒茶屋三角地帯
+A	Shimokitazawa	下北沢|下北線路街
+A	Shin-Okubo Koreatown	新大久保コリアンタウン|イケメン通り
+A	Kabukicho	歌舞伎町|ゴジラロード
+A	Shinjuku Golden Gai	新宿ゴールデン街|ゴールデン街
+A	Shinjuku Omoide Yokocho	思い出横丁
+A	Shinjuku Ni-chome	新宿二丁目
+A	Yotsuya Arakicho	四谷荒木町
+A	Otsuka Norengai	東京大塚のれん街
+A	Ikebukuro Otome Road	乙女ロード
+A	Ikebukuro Sunshine 60 street	サンシャイン60通り
+A	Nakano Sun Mall	中野サンモール商店街
+A	Nakano Broadway	中野ブロードウェイ
+A	Nakano north bars	中野飲み屋街|中野レンガ坂
+A	Koenji Pal and Look	高円寺パル商店街|高円寺ルック商店街
+A	Koenji pure shopping street	高円寺純情商店街
+A	Asagaya Pearl Center	阿佐谷パールセンター
+A	Kichijoji Harmonica Yokocho	ハーモニカ横丁
+A	Kichijoji Sunroad	吉祥寺サンロード商店街
+A	Kichijoji Nakamichi Dori	中道通り商店街
+A	Jindaiji temple town	深大寺参道
+A	Fuchu zelkova avenue	馬場大門のケヤキ並木
+A	Jindaiji and Chofu Tenjin Dori	天神通り商店街
+A	Mt Takao hike	高尾山
+A	Mt Mitake pilgrims route	御岳山
+A	Ome Showa street	青梅街道|昭和レトロ商品博物館
+S	Sensoji	浅草寺|雷門|宝蔵門
+S	Asakusa Shrine	浅草神社
+S	Asakusa Culture Tourist Information Center	浅草文化観光センター
+S	Imado Shrine	今戸神社
+S	Matsuchiyama Shoden	待乳山聖天
+S	Tokyo Skytree	東京スカイツリー
+S	Sumida Aquarium	すみだ水族館
+S	Sumida Hokusai Museum	すみだ北斎美術館
+S	Edo Tokyo Museum	江戸東京博物館
+S	Kanto Earthquake Memorial	東京都慰霊堂|横網町公園
+S	Former Yasuda Garden	旧安田庭園
+S	Japanese Sword Museum	刀剣博物館
+S	Kameido Tenjin	亀戸天神社
+S	Katori Shrine	亀戸香取神社
+S	Shibamata Taishakuten	柴又帝釈天
+S	Katsushika Shibamata Tora-san Museum	葛飾柴又寅さん記念館
+S	Mizumoto Park	水元公園
+S	Ueno Park	上野恩賜公園
+S	Shinobazu Pond	不忍池
+S	Ueno Toshogu	上野東照宮
+S	Ueno Zoo	上野動物園
+S	Tokyo National Museum	東京国立博物館
+S	National Museum of Western Art	国立西洋美術館
+S	National Museum of Nature and Science	国立科学博物館
+S	Tokyo Metropolitan Art Museum	東京都美術館
+S	Ueno Royal Museum	上野の森美術館
+S	Kaneiji	寛永寺
+S	Kyu Iwasaki Garden	旧岩崎邸庭園
+S	Shitamachi Museum	下町風俗資料館|したまちミュージアム
+S	Nezu Shrine	根津神社|乙女稲荷神社
+S	Yanaka Cemetery	谷中霊園
+S	Asakura Museum of Sculpture	朝倉彫塑館
+S	Yushima Tenjin	湯島天満宮
+S	Yushima Seido	湯島聖堂
+S	Kanda Myojin	神田明神
+S	Holy Resurrection Cathedral	ニコライ堂
+S	Koishikawa Korakuen	小石川後楽園
+S	Rikugien	六義園
+S	Kyu Furukawa Gardens	旧古河庭園
+S	Koishikawa Botanical Garden	小石川植物園
+S	Hakusan Shrine	白山神社
+S	Higo Hosokawa Garden	肥後細川庭園
+S	Tokyo Camellia Garden Hotel Chinzanso	ホテル椿山荘東京庭園
+S	St Mary's Cathedral	東京カテドラル聖マリア大聖堂
+S	Bunkyo Civic Center	文京シビックセンター展望ラウンジ
+S	University of Tokyo Hongo	東京大学本郷キャンパス|三四郎池
+S	Kiyosumi Gardens	清澄庭園
+S	Fukagawa Edo Museum	深川江戸資料館
+S	Museum of Contemporary Art Tokyo	東京都現代美術館
+S	Fukagawa Fudodo	深川不動堂
+S	Tomioka Hachimangu	富岡八幡宮
+S	Kasai Rinkai Park	葛西臨海公園
+S	Tokyo Sea Life Park	葛西臨海水族園
+S	Yumenoshima Tropical Greenhouse	夢の島熱帯植物館
+S	Miraikan	日本科学未来館
+S	Unicorn Gundam	実物大ユニコーンガンダム立像
+S	Rainbow Bridge promenade	レインボープロムナード
+S	Hamarikyu Gardens	浜離宮恩賜庭園
+S	Kyu Shiba Rikyu Garden	旧芝離宮恩賜庭園
+S	Tsukiji Hongwanji	築地本願寺
+S	Hibiya Park	日比谷公園
+S	Imperial Palace East Gardens	皇居東御苑
+S	Imperial Palace guided tour	皇居参観|二重橋
+S	National Museum of Modern Art	東京国立近代美術館
+S	Mitsubishi Ichigokan Museum	三菱一号館美術館
+S	Tokyo Station Marunouchi building	東京駅丸の内駅舎
+S	Tokyo Station Gallery	東京ステーションギャラリー
+S	KITTE rooftop	KITTEガーデン
+S	Tokyo International Forum	東京国際フォーラム
+S	Idemitsu museum	出光美術館
+S	Artizon museum	アーティゾン美術館
+S	Mitsui Memorial Museum	三井記念美術館
+S	Bank of Japan Currency Museum	日本銀行金融研究所貨幣博物館
+S	Fukutoku Shrine	福徳神社
+S	Suitengu	水天宮
+S	Yasukuni	靖国神社
+S	Yushukan	遊就館
+S	Chidorigafuchi National Cemetery	千鳥ヶ淵戦没者墓苑
+S	Kitanomaru Park	北の丸公園
+S	Science Museum	科学技術館
+S	National Diet Building	国会議事堂
+S	Hie Shrine	日枝神社
+S	Toyokawa Inari Tokyo Betsuin	豊川稲荷東京別院
+S	Akasaka Hikawa Shrine	赤坂氷川神社
+S	State Guest House Akasaka	迎賓館赤坂離宮
+S	Tokyo Tower	東京タワー
+S	Zojoji	増上寺
+S	Shiba Park	芝公園
+S	Atago Shrine	愛宕神社
+S	Sengakuji	泉岳寺
+S	Happoen garden	八芳園
+S	Tokyo Metropolitan Teien Art Museum	東京都庭園美術館
+S	Institute for Nature Study	国立科学博物館附属自然教育園
+S	Meguro Parasitological Museum	目黒寄生虫館
+S	Meguro Fudoson	目黒不動尊
+S	Tokyo Photographic Art Museum	東京都写真美術館
+S	Yebisu Brewery Tokyo	ヱビスブルワリートウキョウ
+S	National Art Center	国立新美術館
+S	Tokyo City View	東京シティビュー|スカイデッキ
+S	Mori Art Museum	森美術館
+S	Mori Arts Center Gallery	森アーツセンターギャラリー
+S	21 21 Design Sight	21_21 DESIGN SIGHT
+S	Suntory Museum of Art	サントリー美術館
+S	Nezu Museum	根津美術館
+S	Okamoto Taro Memorial Museum	岡本太郎記念館
+S	Ota Memorial Museum of Art	太田記念美術館
+S	Togo Shrine	東郷神社
+S	Meiji Jingu	明治神宮
+S	Meiji Jingu Inner Garden	明治神宮御苑
+S	Yoyogi Park	代々木公園
+S	Hachiko	忠犬ハチ公像
+S	Shibuya Sky	渋谷スカイ
+S	Watari Museum	ワタリウム美術館
+S	Japan Olympic Museum	日本オリンピックミュージアム
+S	Shinjuku Gyoen	新宿御苑
+S	Shinjuku Central Park	新宿中央公園
+S	Tokyo Metropolitan Government observatories	東京都庁展望室|都庁南展望室|都庁北展望室
+S	Godzilla Head	ゴジラヘッド
+S	Hanazono Shrine	花園神社
+S	SOMPO Museum of Art	SOMPO美術館
+S	Samurai Museum	サムライミュージアム
+S	Fire Museum	消防博物館
+S	Tokyo Toy Museum	東京おもちゃ美術館
+S	Yayoi Kusama Museum	草間彌生美術館
+S	Soseki Sanbo Memorial Museum	漱石山房記念館
+S	Sunshine Aquarium	サンシャイン水族館
+S	Sunshine 60 Tenbou Park	サンシャイン60展望台てんぼうパーク
+S	Ancient Orient Museum	古代オリエント博物館
+S	Tokiwaso Manga Museum	トキワ荘マンガミュージアム
+S	Gotokuji	豪徳寺
+S	Setagaya Art Museum	世田谷美術館
+S	Kinuta Park	砧公園
+S	Hanegi Park	羽根木公園
+S	Setagaya Hachimangu	世田谷八幡宮
+S	Shoin Shrine	松陰神社
+S	Tokyo Camii Mosque	東京ジャーミイ
+S	Japan Folk Crafts Museum	日本民藝館
+S	Old Asakura House	旧朝倉家住宅
+S	Tokyo Garden Terrace Kioicho	東京ガーデンテラス紀尾井町
+S	Togoshi Park	戸越公園
+S	Shinagawa Aquarium	しながわ水族館
+S	Maxell Aqua Park	マクセルアクアパーク品川
+S	Hara Museum	原美術館
+S	Ikegami Honmonji	池上本門寺
+S	Haneda rooftop	羽田空港展望デッキ
+S	Haneda Edo Koji	江戸小路
+S	Anamori Inari	穴守稲荷神社
+S	Inokashira Park	井の頭恩賜公園
+S	Inokashira Zoo	井の頭自然文化園
+S	Ghibli Museum	三鷹の森ジブリ美術館
+S	Jindaiji Temple	深大寺
+S	Jindai Botanical Garden	神代植物公園
+S	Edo Tokyo Open Air Architectural Museum	江戸東京たてもの園
+S	Koganei Park	小金井公園
+S	Showa Kinen Park	昭和記念公園
+S	Okunitama Shrine	大國魂神社
+S	Gundam Inagi	いなぎ発信基地ペアテラス
+S	Tama Zoological Park	多摩動物公園
+S	Takahata Fudoson	高幡不動尊
+S	Taro Okamoto Museum	川崎市岡本太郎美術館
+S	Doraemon Museum	藤子・F・不二雄ミュージアム
+S	Takao Yakuoin	高尾山薬王院
+S	Musashi Mitake Shrine	武蔵御嶽神社
+S	Nippara Limestone Cave	日原鍾乳洞
+S	Lake Okutama	奥多摩湖
+S	Hossawa Falls	払沢の滝
+F	Sukiyabashi Jiro Honten	すきやばし次郎本店
+F	Sukiyabashi Jiro Roppongi	すきやばし次郎六本木
+F	Ginza Kyubey	銀座久兵衛
+F	Sushi Saito	鮨さいとう
+F	Sushi Yoshitake	鮨よしたけ
+F	Sushi Sugita	日本橋蛎殻町すぎた
+F	Sushi Arai	鮨あらい
+F	Sushi Dai Toyosu	寿司大
+F	Daiwa Sushi Toyosu	大和寿司
+F	Tsukiji Sushidai Honkan	築地すし大本館
+F	Tsukiji Sushi Zanmai Honten	すしざんまい本店
+F	Sushi no Midori Umegaoka	梅丘寿司の美登利総本店
+F	Mawashizushi Katsu	回し寿司活
+F	Nemuro Hanamaru KITTE	根室花まるKITTE
+F	Uobei Shibuya	魚べい渋谷道玄坂
+F	Maguro Donburi Tsukiji Itadori	築地虎杖
+F	Tsukiji Kitsuneya	きつねや
+F	Tsukiji Yamacho	築地山長
+F	Tsukiji Saito Suisan	斉藤水産
+F	Tsukiji Marutake	築地丸武
+F	Sashimi Taishu Sakaba Uokin	魚金
+F	Kanda Yabu Soba	かんだやぶそば
+F	Kanda Matsuya	神田まつや
+F	Azabu Nagasaka Sarashina Honten	永坂更科布屋太兵衛
+F	Sarashina Horii	総本家更科堀井
+F	Namiki Yabusoba	並木藪蕎麦
+F	Narutomi	銀座成富
+F	Tsuta	蔦
+F	Nakiryu	創作麺工房鳴龍
+F	Konjiki Hototogisu	金色不如帰
+F	Ginza Hachigo	銀座八五
+F	Ginza Kagari	銀座篝
+F	Fuunji	風雲児
+F	Afuri Ebisu	阿夫利恵比寿
+F	Rokurinsha Tokyo Station	六厘舎東京駅
+F	Tsukemen Enji	つけ麺えん寺
+F	Taishoken Higashi Ikebukuro	東池袋大勝軒
+F	Menya Musashi Shinjuku	麺屋武蔵新宿
+F	Kikanbo Kanda	鬼金棒神田
+F	Menya Itto	麺屋一燈
+F	Ramen Jiro Mita Honten	ラーメン二郎三田本店
+F	Ichiran Shibuya	一蘭渋谷
+F	Nagi Golden Gai	すごい煮干ラーメン凪
+F	Soranoiro	ソラノイロ
+F	Mutekiya	無敵家
+F	Ramen Hayashida	らぁ麺はやし田
+F	Mensho Tokyo	麺庄
+F	TsuruTonTan Roppongi	つるとんたん六本木
+F	Udon Shin	うどん慎
+F	Udon Maruka	うどん丸香
+F	Godaime Hanayama Udon	五代目花山うどん
+F	Tonkatsu Maisen Aoyama	とんかつまい泉青山本店
+F	Tonkatsu Tonki	とんき目黒
+F	Narikura	成蔵
+F	Marugo	丸五
+F	Ponta Honke	ぽん多本家
+F	Tonkatsu Aoki Kamata	とんかつ檍蒲田
+F	Tonkatsu Tonkatsuya Yutaka	とんかつゆたか
+F	Tonkatsu Hasegawa Ryogoku	とんかつはせ川
+F	Gyukatsu Motomura Shibuya	牛かつもと村渋谷
+F	Asakusa Gyukatsu	浅草牛かつ
+F	Tendon Kaneko Hannosuke	金子半之助日本橋
+F	Tempura Kondo	てんぷら近藤
+F	Tempura Fukamachi	てんぷら深町
+F	Tempura Mikawa Zezankyo	みかわ是山居
+F	Tsunahachi Shinjuku	天ぷら新宿つな八
+F	Daikokuya Tempura	大黒家天麩羅
+F	Tempura Akimitsu Asakusa	天麩羅秋光
+F	Dozeu Iidaya	どぜう飯田屋
+F	Komagata Dozeu	駒形どぜう
+F	Nodaiwa Azabu	野田岩麻布飯倉
+F	Obana unagi	うなぎ尾花
+F	Unagi Irokawa	うなぎ色川
+F	Kawachiya Shibamata	川千家
+F	Izuei	伊豆榮
+F	Ningyocho Imahan	人形町今半本店
+F	Asakusa Imahan	浅草今半
+F	Imahan Honten	今半本店
+F	Sukiyaki Chinya	ちんや
+F	Yoshihashi Akasaka	よしはし
+F	Seryna Roppongi	瀬里奈本店
+F	Ginza Ukai Tei	銀座うかい亭
+F	Tokyo Shiba Tofuya Ukai	東京芝とうふ屋うかい
+F	Yoroniku	よろにく
+F	Yakiniku Jumbo Hanare	焼肉ジャンボはなれ
+F	Sumibi Yakiniku Nakahara	炭火焼肉なかはら
+F	Yakiniku Jumbo Shirokane	焼肉ジャンボ白金
+F	Ushigoro S	うしごろS
+F	Jojoen Yugentei	叙々苑游玄亭
+F	Narisawa	ナリサワ
+F	Den	傳
+F	Ryugin	日本料理龍吟
+F	Kagurazaka Ishikawa	神楽坂石かわ
+F	Kohaku	虎白
+F	Kanda	かんだ
+F	L'Effervescence	レフェルヴェソンス
+F	Quintessence	カンテサンス
+F	Joel Robuchon Ebisu	ガストロノミージョエル・ロブション
+F	Sezanne	セザン
+F	Florilege	フロリレージュ
+F	Pizza Studio Tamaki	ピッツァスタジオタマキ
+F	Savoy Azabu	サヴォイ麻布十番
+F	Seirinkan	聖林館
+F	Taimeiken Nihonbashi	たいめいけん
+F	Rengatei	煉瓦亭
+F	Shiseido Parlour Ginza	資生堂パーラー銀座
+F	Ginza Lion Beer Hall	ビヤホールライオン銀座七丁目
+F	Kamiya Bar	神谷バー
+F	Asahi Sky Room	アサヒスカイルーム
+F	Yebisu Beer Museum	ヱビスビール記念館
+F	Gonpachi Nishi Azabu	権八西麻布
+F	Torishiki	鳥しき
+F	Bird Land Ginza	バードランド銀座
+F	Toriki	とり喜
+F	Isehiro Kyobashi	伊勢廣京橋
+F	Toriyoshi Nakameguro	鳥よし中目黒
+F	Shinjuku Tori-en	鳥園
+F	Omoide Yokocho Kappa	かっぱ
+F	Kishidaya Tsukishima	岸田屋
+F	Daikaya Shimokitazawa	大吉
+F	Shibuya Isari or Uoshin	魚真
+F	Ushitaro	牛太郎
+F	Niku no Oyama Ueno	肉の大山
+F	Horumon Aoki Kameido	ホルモン青木亀戸
+F	Kameido Gyoza	亀戸餃子
+F	Harajuku Gyozaro	原宿餃子樓
+F	Minmin Akasaka	赤坂珉珉
+F	Tsukishima Monja Kura	もんじゃ蔵
+F	Tsukishima Iroha	もんじゃいろは
+F	Monja Moheji	もへじ
+F	Tsukishima Kondo	近どう
+F	Sometaro okonomiyaki	染太郎
+F	Chanko Tomoegata	ちゃんこ巴潟
+F	Chanko Kirishima	ちゃんこ霧島
+F	Chanko Kawasaki	ちゃんこ川崎
+F	Fukagawa Meshi Fukagawajuku	深川宿
+F	Fukagawa Kamasho	深川釜匠
+F	Jinbocho Bondy	欧風カレーボンディ
+F	Kyoeido	共栄堂
+F	Sapporo Soup Curry Samurai	路地裏カリィ侍
+F	Rojiura Curry Shimo	マジックスパイス
+F	Onigiri Bongo	おにぎりぼんご
+F	Asakusa Onigiri Yadoroku	おにぎり浅草宿六
+F	Kichijoji Satou Menchi Katsu	吉祥寺さとう
+F	Yamamotoyama Fujie Sabo	山本山ふじヱ茶房
+F	Sakurai tea experience	櫻井焙茶研究所
+F	Higashiya Ginza	ヒガシヤギンザ
+F	Kosoan	古桑庵
+F	Toraya Akasaka	とらや赤坂
+F	Kanda Takemura	竹むら
+F	Usagiya Ueno	うさぎや上野
+F	Asakusa Kameju	亀十
+F	Asakusa Umemura	梅むら
+F	Asakusa Naniwaya	浅草浪花家
+F	Azabujuban Naniwaya	浪花家総本店
+F	Taiyaki Wakaba	たいやきわかば
+F	Ningyocho Yanagiya	柳屋
+F	Asakusa Suzukien	壽々喜園
+F	Asakusa Kagetsudo	浅草花月堂
+F	Ginza Akebono	銀座あけぼの
+F	Ginza Kimuraya	銀座木村家
+F	Ginza Wako Tea Salon	和光ティーサロン
+F	Ginza West	銀座ウエスト
+F	Ginza Sembikiya	銀座千疋屋
+F	Sembikiya Nihonbashi	千疋屋総本店
+F	Takano Fruit Parlour	タカノフルーツパーラー
+F	Shirohige cream puff	白髭のシュークリーム工房
+F	Hidemi Sugino	イデミスギノ
+F	Minimal chocolate	ミニマル
+F	Ameshin Asakusa	浅草飴細工アメシン
+F	Himitsudo	ひみつ堂
+F	Shimokita Chaen Oyama	しもきた茶苑大山
+F	Chatei Hatou	茶亭羽當
+F	Cafe de l'Ambre	カフェ・ド・ランブル
+F	Cafe Bach	カフェ・バッハ
+F	Kanda Sabouru	さぼうる
+F	Meikyoku Kissa Lion	名曲喫茶ライオン
+F	Glitch Coffee Jimbocho	グリッチコーヒー
+F	Fuglen Tokyo	フグレントウキョウ
+F	Koffee Mameya	コーヒーマメヤ
+F	Koffee Mameya Kakeru	コーヒーマメヤカケル
+F	Onibus Nakameguro	オニバスコーヒー
+F	Starbucks Reserve Roastery	スターバックスリザーブロースタリー東京
+F	Blue Bottle Kiyosumi	ブルーボトルコーヒー清澄白河
+F	Cafe Reissue	リシュー
+F	Bar Benfiddich	バーベンフィディック
+F	The SG Club	エスジークラブ
+F	Bar High Five	バーハイファイブ
+F	Bar Trench	バートレンチ
+F	Star Bar Ginza	スタアバーギンザ
+F	Gen Yamamoto	ゲンヤマモト
+F	Mixology Salon	ミクソロジーサロン
+F	Bar Lupin	銀座ルパン
+F	New York Bar Park Hyatt	ニューヨークバー
+F	Zoetrope whisky bar	ゾートロープ
+F	Golden Gai Albatross	アルバトロス
+F	Shinjuku Eagle Tokyo	イーグル東京
+F	Pokemon Cafe	ポケモンカフェ
+F	Kirby Cafe	カービィカフェ
+F	Dawn Avatar Robot Cafe	分身ロボットカフェ
+R	Itoya Ginza	銀座伊東屋
+R	Kakimori	カキモリ
+R	Traveler's Factory Nakameguro	トラベラーズファクトリー中目黒
+R	Gekkoso	月光荘
+R	Haibara Nihonbashi	榛原
+R	Ozu Washi	小津和紙
+R	Kyukyodo Ginza	銀座鳩居堂
+R	Sekaido Shinjuku Honten	世界堂新宿本店
+R	Bingoya	備後屋
+R	Tokyo Hands Shinjuku	ハンズ新宿
+R	Hands Shibuya	ハンズ渋谷
+R	Loft Shibuya	渋谷ロフト
+R	Loft Ginza	銀座ロフト
+R	Muji Ginza	無印良品銀座
+R	Uniqlo Ginza	ユニクロ銀座店
+R	Uniqlo Tokyo	ユニクロトーキョー
+R	GU Ginza	ジーユー銀座
+R	Isetan Shinjuku	伊勢丹新宿店
+R	Takashimaya Nihonbashi	日本橋高島屋
+R	Mitsukoshi Nihonbashi	日本橋三越本店
+R	Mitsukoshi Ginza	銀座三越
+R	Ginza Wako	銀座和光
+R	Ginza Six	ギンザシックス
+R	Ginza Tsutaya	銀座蔦屋書店
+R	Tokyu Plaza Omotesando Harajuku	東急プラザ表参道原宿|オモカド
+R	Omotesando Hills	表参道ヒルズ
+R	Laforet Harajuku	ラフォーレ原宿
+R	Tokyu Plaza Ginza	東急プラザ銀座
+R	Shibuya 109	渋谷109
+R	Shibuya Parco	渋谷パルコ
+R	Shibuya Hikarie	渋谷ヒカリエ
+R	Shibuya Scramble Square	渋谷スクランブルスクエア
+R	Shibuya Fukuras	渋谷フクラス
+R	Daikanyama T-Site	代官山蔦屋書店
+R	Books Kinokuniya Tokyo	紀伊國屋書店新宿本店
+R	Maruzen Marunouchi	丸善丸の内本店
+R	Junkudo Ikebukuro	ジュンク堂書店池袋本店
+R	Tsutaya Shibuya	渋谷ツタヤ
+R	Tsutaya Books Roppongi	六本木蔦屋書店
+R	Kitte Marunouchi	キッテ丸の内
+R	Nihonbashi Coredo Muromachi	コレド室町
+R	Asakusa Ekimise	浅草エキミセ
+R	Tokyo Solamachi	東京ソラマチ
+R	DiverCity Tokyo	ダイバーシティ東京プラザ
+R	Aqua City Odaiba	アクアシティお台場
+R	Venus Fort	ヴィーナスフォート
+R	Odaiba Daiba Itchome	台場一丁目商店街
+R	Sunshine City	サンシャインシティ
+R	Nakano Mandarake	まんだらけ中野店
+R	Mandarake Complex Akihabara	まんだらけコンプレックス
+R	Mandarake Shibuya	まんだらけ渋谷店
+R	Animate Ikebukuro	アニメイト池袋本店
+R	Animate Akihabara	アニメイト秋葉原
+R	Akihabara Radio Kaikan	秋葉原ラジオ会館
+R	Super Potato Akihabara	スーパーポテト秋葉原
+R	Retro Game Camp	レトロげーむキャンプ
+R	Surugaya Akihabara	駿河屋秋葉原
+R	Akihabara Kotobukiya	コトブキヤ秋葉原
+R	AmiAmi Akihabara	あみあみ秋葉原
+R	Gachapon Kaikan	秋葉原ガチャポン会館
+R	Gashapon Department Store Ikebukuro	ガシャポンのデパート池袋総本店
+R	Gashapon Bandai Official Shop	ガシャポンバンダイオフィシャルショップ
+R	Tamiya Plamodel Factory	タミヤプラモデルファクトリー新橋
+R	Gundam Base Tokyo	ガンダムベース東京
+R	Yamashiroya Ueno	ヤマシロヤ
+R	Hakuhinkan Toy Park	博品館トイパーク
+R	Kiddy Land Harajuku	キデイランド原宿
+R	Pokemon Center Mega Tokyo	ポケモンセンターメガトウキョー
+R	Pokemon Center Tokyo DX	ポケモンセンタートウキョーDX
+R	Pokemon Center Skytree Town	ポケモンセンタースカイツリータウン
+R	Pokemon Center Shibuya	ポケモンセンターシブヤ
+R	Nintendo Tokyo	ニンテンドートウキョウ
+R	Jump Shop Tokyo Dome	ジャンプショップ東京ドームシティ
+R	Donguri Republic Tokyo Station	どんぐり共和国東京駅
+R	Donguri Republic Skytree	どんぐり共和国東京スカイツリータウン
+R	Ghibli Donguri Closet	どんぐりクローゼット
+R	Sanrio World Ginza	サンリオワールドギンザ
+R	One Piece Mugiwara Store	麦わらストア渋谷本店
+R	Godzilla Store Tokyo	ゴジラストア東京
+R	Bic Camera Yurakucho	ビックカメラ有楽町
+R	Yodobashi Akiba	ヨドバシカメラマルチメディアAKIBA
+R	Yodobashi Shinjuku West	ヨドバシカメラ新宿西口
+R	Map Camera	マップカメラ
+R	Fujiya Camera	フジヤカメラ
+R	Kitamura Camera Shinjuku	カメラのキタムラ新宿北村写真機店
+R	Tower Records Shibuya	タワーレコード渋谷店
+R	Disk Union Shinjuku	ディスクユニオン新宿
+R	Fender Flagship Tokyo	フェンダーフラッグシップ東京
+R	Yamaha Ginza	ヤマハ銀座
+R	Ishibashi Music Ochanomizu	イシバシ楽器御茶ノ水
+R	Don Quijote Shibuya Mega	メガドンキ渋谷
+R	Don Quijote Akihabara	ドン・キホーテ秋葉原
+R	Don Quijote Asakusa	ドン・キホーテ浅草
+R	Matsumoto Kiyoshi Ginza	マツモトキヨシ銀座
+R	Cosme Tokyo	アットコスメトーキョー
+R	Shiseido Global Flagship	資生堂グローバルフラッグシップ
+R	Aoyama Sou Sou	ソウソウ青山店
+R	Comme des Garcons Aoyama	コムデギャルソン青山店
+R	Dover Street Market Ginza	ドーバーストリートマーケットギンザ
+R	Onitsuka Tiger Omotesando	オニツカタイガー表参道
+R	Issey Miyake Aoyama	イッセイミヤケ青山
+R	Prada Aoyama	プラダ青山
+R	Bape Harajuku	ベイプストア原宿
+R	Chicago Harajuku	原宿シカゴ
+R	Ragtag Harajuku	ラグタグ原宿
+R	New York Joe Exchange Shimokitazawa	ニューヨークジョーエクスチェンジ
+R	Village Vanguard Shimokita	ヴィレッジヴァンガード下北沢
+R	Tokyo Banana	東京ばな奈
+R	Nihonbashi Ninben	にんべん日本橋本店
+R	Nihonbashi Kiya	日本橋木屋
+R	Kamata Hakensha	かまた刃研社
+R	Kama-Asa Shoten	釜浅商店
+R	Tsubaya knife shop	つば屋
+R	Seisuke Knife	清助刃物
+R	Ganso Food Sample Kappabashi	元祖食品サンプル屋
+R	Tsukiji Masamoto	築地正本
+E	TeamLab Borderless	チームラボボーダレス
+E	TeamLab Planets	チームラボプラネッツ
+E	Art Aquarium Ginza	アートアクアリウム美術館
+E	Small Worlds	スモールワールズ
+E	Tokyo Joypolis	東京ジョイポリス
+E	Immersive Fort Tokyo	イマーシブフォート東京
+E	Tokyo Dome baseball	東京ドーム
+E	Tokyo Dome City Attractions	東京ドームシティアトラクションズ
+E	Meiji Jingu Stadium	明治神宮野球場
+E	Ryogoku Kokugikan	両国国技館
+E	Sumo stable practice Arashio	荒汐部屋
+E	Asakusa Sumo Club	浅草相撲部屋
+E	Muscle Girls bar	筋肉女子
+E	Kabukiza	歌舞伎座
+E	Shinbashi Enbujo	新橋演舞場
+E	National Noh Theatre	国立能楽堂
+E	National Theater	国立劇場
+E	Asakusa Engei Hall	浅草演芸ホール
+E	Shinjuku Suehirotei	新宿末廣亭
+E	Nippon Budokan	日本武道館
+E	Tokyo Takarazuka Theatre	東京宝塚劇場
+E	Shiki Theatre	四季劇場
+E	Suntory Hall	サントリーホール
+E	Tokyo Opera City	東京オペラシティコンサートホール
+E	New National Theatre	新国立劇場
+E	Tokyo Bunka Kaikan	東京文化会館
+E	Blue Note Tokyo	ブルーノート東京
+E	Billboard Live Tokyo	ビルボードライブ東京
+E	Cotton Club	コットンクラブ
+E	Shinjuku Pit Inn	新宿ピットイン
+E	Jazz Spot Intro	ジャズスポットイントロ
+E	Robot Restaurant	ロボットレストラン
+E	Samurai Restaurant	サムライレストラン
+E	Tokyo Comedy Bar	東京コメディバー
+E	Shinjuku Kadoza	新宿角座
+E	Theater Mixa	シアターミクサ
+E	Asakusa Kaguwa	浅草香和
+E	Kawaii Monster Cafe	カワイイモンスターカフェ
+E	Maidreamin Akihabara	めいどりーみん秋葉原
+E	At Home Cafe Akihabara	あっとほぉーむカフェ
+E	Akihabara Hirose Entertainment Yard	秋葉原Hey
+E	Takadanobaba Mikado	高田馬場ゲーセンミカド
+E	GiGO Akihabara	ギーゴ秋葉原
+E	Namja Town	ナンジャタウン
+E	Asakusa Hanayashiki	浅草花やしき
+E	Warner Bros Studio Tour Tokyo	ワーナーブラザーススタジオツアー東京
+E	Sanrio Puroland	サンリオピューロランド
+E	Yomiuriland	よみうりランド
+E	PokePark Kanto	ポケパークカントー
+E	Tokyo Disneyland	東京ディズニーランド
+E	Tokyo DisneySea	東京ディズニーシー
+E	Tokyo Summerland	東京サマーランド
+E	Legoland Odaiba	レゴランドディスカバリーセンター東京
+E	Tokyo Sea Bus Asakusa	東京都観光汽船浅草乗船場|水上バス浅草
+E	Yakatabune Harumiya	屋形船晴海屋
+E	Tokyo Bay Symphony Cruise	シンフォニークルーズ
+E	Sumida River Cruise Himiko	ヒミコ
+E	Chidorigafuchi boat hire	千鳥ヶ淵ボート場
+E	Inokashira paddle boats	井の頭公園ボート場
+E	Hato Bus	はとバス
+E	Tokyo Karts	ストリートカート
+E	Kanda Myojin EDOCCO	江戸文化複合施設
+E	Asakusa Samurai Ninja Museum	サムライ忍者ミュージアム
+E	Asakusa Tea Ceremony Maikoya	舞妓屋浅草
+E	Shinjuku Ninja Trick House	忍者からくり屋敷
+E	Tokyo Samurai Kembu	剣舞
+E	Tokyo Cooking Class Tsukiji	築地クッキング
+E	Asakusa Sushi Making	寿司づくり浅草
+E	Kappabashi sample workshop	食品サンプル体験
+E	Kagurazaka Geisha entertainment	神楽坂芸者
+E	Tokyo Daijingu	東京大神宮
+E	Koenji Awa Odori	高円寺阿波おどり
+E	Oedo Onsen Monogatari Odaiba	大江戸温泉物語
+E	Toyosu Manyo Club	東京豊洲万葉倶楽部
+E	Spa LaQua	スパラクーア
+E	Thermae Yu Shinjuku	テルマー湯
+E	Saya no Yudokoro	さやの湯処|前野原温泉
+E	Musashi Koyama Onsen Shimizuyu	武蔵小山温泉清水湯
+E	Daikokuyu Oshiage	大黒湯
+E	Koganeyu	黄金湯
+E	Jakotsuyu	蛇骨湯
+E	Niwa no Yu	庭の湯
+E	Takao San Onsen	京王高尾山温泉極楽湯

@@ -1,0 +1,1199 @@
+city	key	guide	units	verdict	reason
+sh	c11147086	G129	F136	Direct	Names Liyuan Road shop in dumpling feature.
+sh	c10562919	G449	F632	Direct	Longfeng dining section names the Peace Hotel and floor.
+sh	c98472	G079	E37	Direct	Classic cruise recommendation explicitly boards at Shiliupu.
+sh	t3803001	G494	F707	Direct	Waldorf restoration and cocktail choices identify the bar.
+sh	c20817937	G631	F836	Direct	Jinxian Road location and braised pork specified.
+sh	c28450634	G396	body	Direct	Disneytown section recommends play in the LEGO shop.
+sh	c91536	G289	S84	Direct	Jiading sights include garden flowers and a season to visit.
+sh	c91536	G405	S84	Direct	Garden entry singles out bamboo carving and patterns.
+sh	c76797	G319	S294	Direct	Qingpu feature describes the novel's landscape recreation.
+sh	t3465564	G631	F848	Direct	Lane house and vegetarian cooking identify Wu Guan Tang.
+sh	c10520110	G607	A65	Direct	Walking route heads west from Jing'an along Yuyuan Lu.
+sh	c10520110	G616	A65	Direct	Cycling guide recommends villa and café visits along the road.
+sh	c87854	G274	S259	Direct	Hongkou section highlights the post office tower and architecture.
+sh	c76792	G351	S307	Direct	Songjiang entry gives the garden and its carved hall.
+sh	d7290355	G079	S101	Direct	Recommended quieter endpoint for skyline views.
+sh	c90594	G830	S486	Related	Dawn birdwatching on the Chongming wetlands leaves the specific park unclear.
+sh	c131917111	G607	S358	Direct	Recommends new green space to start a Huangpu walk.
+sh	c10520462	G396	body	Direct	Thames Town section praises this bookshop by name.
+sh	c94637110	G620	E219	Direct	Skywalk activity has its own age and ticket advice.
+sh	c31659493	G640	A276	Direct	Recommends the restored western shikumen blocks.
+sh	t1396508	G289	E18	Related	Circuit named in the district attraction list. No race attendance recommended.
+sh	t1396508	G401	E18	Direct	Recommends attending the circuit's Grand Prix.
+sh	w126574	G455	R144	Direct	Dedicated Daimaru overview. The guide gives 288 where atlas gives 228.
+sh	c10520131	G045	A21	Direct	Café walking route pairs Anfu with Wukang Road.
+sh	c10520131	G245	A21	Direct	Named as a recommended street in the concession walk.
+sh	c10520131	G607	A254	Direct	Specifies Anfu Lu in a villa and café walking circuit.
+sh	c10520131	G644	A21	Direct	Recommends walking the paired Wukang and Anfu streets.
+sh	c10520131	G787	A309	Direct	Dedicated shopping and theatre street section.
+sh	w66191	G052	A5	Direct	Recommends wandering the quarter for its architecture.
+sh	d7290651	G688	S396	Direct	Suggests entering the adjacent martyrs memorial for history.
+sh	c43855154	G467	F23	Direct	Coffee stop specifies 789 West Nanjing Road.
+sh	t6222867	G644	A282	Direct	Identifies optical market for eye tests and new frames.
+sh	c76783	G078	E35	Direct	Dedicated old Shanghai film set entry.
+os	w410094	G436	F900	Direct	Dobutsuen-mae area okonomiyaki feature names Chitose.
+os	t6884802	G328	E131	Direct	Recommends playing pinball inside Big Step.
+os	w368257	G306	F605	Direct	Kyobashi stand-up seafood and exact address.
+os	w2071404	G494	F1067	Direct	Ota Road branch article includes a live performance.
+os	t32851247	G487	E211	Direct	Show comparison identifies Namba Parks on floor eight.
+os	w7991318	G531	E237	Direct	Dotonbori branch offers ninja training and costumes.
+os	w26968	G328	F645	Direct	Amerikamura roaster profiled for specialty coffee.
+os	t4430157	G322	E121	Related	The sole offer is bicycle rental in a transit section. The selected ride uses a guide.
+os	w126079	G436	F913	Direct	Specifies the Hozenji Yokocho grill branch.
+os	d18921845	G527	E224	Direct	Dedicated Namba digital art venue review.
+os	w388131	G438	F921	Direct	Names the speakeasy in Amerikamura nightlife tips.
+os	w2305260	G039	S76	Direct	Museum named in the Nakanoshima arts feature.
+os	w410064	G139	F254	Direct	Recommends the longstanding Honmachi vegetarian restaurant.
+os	d7367790	G149	F286	Direct	Skewers on the third floor of Nakaza Kuidaore.
+os	w126135	G367	S350	Direct	Walk stops at the Tamatsukuri cathedral for its murals.
+os	t6433646	G236	R124	Direct	Firsthand shopping stop at the Shinsekai knife retailer.
+os	w873043	G326	F641	Direct	Edobori roaster and wine shop at the same number.
+os	w474287	G464	S412	Direct	Shinsaibashi prints museum has a separate Hokusai entry.
+os	w3589110	G139	F257	Direct	Honmachi curry house selected for spicy rice.
+os	d1578771	G343	F701	Direct	Shinsaibashisuji location and Pakistani food specified.
+os	w895473	G431	F894	Direct	Second-floor tea service at the Minamisenba address.
+os	w895473	G454	F977	Direct	Same tea room and bowl selection at 4-9-3.
+os	w55975	G492	A196	Direct	Market featured separately with a link to its own site.
+os	w126168	G552	S447	Direct	Garden guide recommends both the art and museum grounds.
+os	w462629	G071	F131	Direct	Hozenji district restaurant featured for okonomiyaki.
+os	w462629	G393	F858	Direct	Local profile gives the Dotonbori building and floor.
+os	w462629	G549	F1122	Direct	Names Sanpei and the same Dotonbori specialty.
+os	w525401	G043	A62	Related	Brief arcade name change after the canal within the Shinsaibashi entry.
+os	w525401	G548	A211	Direct	Arcade entry recommends snack stops near Namba.
+os	w870	G115	A13	Direct	One of the author's two favorite covered arcades.
+os	w19838	G133	S133	Direct	Dedicated museum entry east of Umeda.
+os	d5888445	G543	F1102	Direct	Explicit Sennichimae main store for takoyaki.
+os	w126075	G479	R258	Direct	Umeda flagship profile covers the basement food hall.
+os	w1073673	G561	E266	Direct	Piccadilly named among Osaka nightlife suggestions.
+tw	w4128159	G012	F44	Direct	Qingdao East address and clam soup recommended.
+tw	w947	G077	S90	Direct	Itinerary suggests hiking in the named park.
+tw	w126730	G067	S84	Direct	Monastery section places it near Qiyan MRT.
+tw	w419968	G012	body	Related	Hotel and restaurant appear solely in a 2023 Michelin list.
+tw	w116926	G077	E36	Direct	Performance times and photos with costumed artists.
+tw	w126732	G533	S420	Direct	National museum section covers the victims of 228.
+tw	w6142712	G083	F511	Direct	Unmissable ice cream stop after Chen Q in the market.
+tw	w79274	G240	S221	Related	Suggests looking inside the hall. No concert recommendation.
+tw	w3996595	G454	E226	Direct	Fembooks ground floor venue discussed for local bands.
+tw	w1461749	G069	F397	Direct	Ximending venue recommended for Taiwan-inspired drinks.
+tw	w79273	G240	S222	Related	Suggests looking inside the theater. No performance recommendation.
+tw	w4936732	G055	F269	Direct	Beef noodle pick near City Hall MRT for large beef pieces.
+tw	d13386320	G300	S251	Direct	Encourages walking through the Xinsheng Park rose beds.
+tw	w126758	G191	S167	Direct	A numbered riverside cycling stop with Dazhi Bridge view.
+tw	t11879872	G225	E121	Direct	VR games described with Civic Boulevard third floor address.
+tw	w126706	G240	S225	Direct	Optional visit on designated Saturdays.
+tw	w3632287	G207	F663	Direct	Shaanxi restaurant pick near Sun Yat-sen Memorial Hall.
+tw	w126757	G421	E188	Direct	Route guide follows the historic pipe trail.
+tw	d13362734	G012	F93	Direct	Gives Qingcheng Street lane and number for chicken rice.
+tw	w4878032	G567	A199	Direct	Recommends the restored homes and shops for walking.
+tw	w126773	G426	S324	Related	Route ends on Fuyang Street. Title names the park.
+tw	w126773	G511	S381	Direct	Encourages exploring the park's military remnants.
+tw	w126813	G067	S75	Direct	Student prayers featured at the Shuanglian area temple.
+tw	d19124539	G065	F369	Direct	Recommends booking the 86th floor buffet.
+tw	d19124539	G077	F440	Direct	After-tour buffet option in Taipei 101.
+tw	w1278969	G075	F401	Direct	Firsthand 2F dim sum visit. Includes map link without a printed address.
+tw	w1278969	G207	F665	Unclear	Vegetarian alternative names Yang Shin without a street or branch.
+tw	w1864242	G524	R189	Direct	Recommends the converted house for art books.
+tw	w1864242	G552	R201	Direct	Dedicated bookshop entry with Zhongshan Road lane address.
+tw	w99001	G301	R118	Direct	Chocolatier profile gives the Renai Road address.
+tw	w466433	G451	S345	Direct	Profiles the Taipei gallery and its cypress exterior.
+tw	t623490	G545	body	Direct	Itinerary offers campus art museum and sunset.
+tw	w4540984	G351	S277	Direct	Named center with hours and Zhongxiao West Road address.
+tw	w126782	G212	E95	Direct	Trail behind Grand Hotel from Jiantan.
+tw	d1274742	G222	E115	Direct	Music profile gives 211 Anhe Road.
+tw	w445447	G234	F753	Direct	Roaster entry specifies 33 Yitong Street.
+tw	w437929	G093	F522	Direct	Breeze Nanshan terrace on floor 48.
+tw	w437929	G230	F719	Direct	Rooftop bar list starts at Nan Shan Plaza.
+tw	w398383	G074	E4	Direct	Recommends connecting the waterfall walk to Qingtiangang.
+tw	w398383	G081	E4	Direct	Directions downhill from Lengshuikeng to the bus.
+tw	w5743669	G067	S70	Direct	Dadaocheng temple linked to the tea trade.
+tw	d1276841	G430	S327	Direct	Dedicated hill walk explores historic defenses.
+tw	w3066525	G012	body	Related	Name only in a 2023 Michelin roll.
+tw	d19124611	G567	S485	Direct	Restored historic cultural site has a dedicated entry.
+tw	w126805	G330	S265	Direct	Names the Nanmen branch and describes both buildings.
+tw	w446718	G446	S335	Direct	Architecture museum entry at 178 Civic Boulevard.
+tw	w1461640	G452	E222	Direct	Venue profiled for music in a former water plant.
+tw	w126737	G236	S208	Direct	Garden on the recommended Shilin route after the museum.
+tw	w126737	G548	body	Direct	Encourages walking to fish ponds. Distinguishes Zhide.
+tw	w82849	G078	A55	Direct	Featured for a local night market experience.
+tw	w82849	G199	A111	Direct	Wenshan location and nearest station given.
+tw	w82849	G409	A171	Direct	Recommends the Wenshan market for day and night.
+tw	w419964	G199	A110	Direct	Night market section singles out food stalls.
+tw	w949	G238	S214	Direct	Temple section locates it next to Raohe's gate.
+tw	w471694	G232	F750	Direct	Garden teahouse near Maokong station.
+tw	w126735	G056	R36	Direct	Electronics mall beside Zhongxiao Xinsheng.
+tw	w126752	G229	E132	Direct	Describes making pineapple cakes at the Shilin site.
+hk	w397346	G087	F316	Direct	Cocktail profile on Hollywood Road at 56–58.
+hk	w171457	G216	F709	Direct	Cantonese restaurant list features the Four Seasons kitchen.
+hk	w171457	G351	F950	Direct	Dim sum guide highlights the same hotel for baked buns.
+hk	w415394	G140	body	Direct	Birdwatching recommendation links the WWF reserve.
+hk	d15868770	G102	F463	Direct	Pakistani menu at Mirador Mansion shop 51.
+hk	w1081148	G024	F124	Direct	Anglo-Indian kitchen at the Peak Galleria.
+hk	d1262280	G349	S357	Direct	Sha Tin temple visit for the pinwheel tradition.
+hk	d13435759	G080	F241	Direct	Tibetan momos at 2H Saigon match the shop listing at the junction.
+hk	d13435759	G081	F260	Direct	Same 2H Saigon Tibetan shop and contact number.
+hk	w480611	G332	F889	Direct	Recommends sunset dining on floor 102 at the Ritz.
+hk	w15857275	G093	F32	Direct	Dining guide names 8 On Wo Lane for Korean fare.
+hk	w15857275	G096	F32	Direct	Korean restaurant list identifies same site and phone.
+hk	w37329	G170	S51	Direct	Park profile specifies the Causeway Bay grounds.
+hk	w37329	G192	S51	Direct	Recommended for early morning tai chi viewing.
+hk	w382502	G073	F20	Direct	Chef Ekkebus at the Landmark Mandarin Oriental.
+hk	w382502	G093	F20	Direct	Same chef and hotel in 2026 dining picks.
+hk	w1715887	G208	R64	Direct	Tsuen Wan cotton factory conversion recommended for shopping.
+hk	w1715887	G326	S325	Direct	Mural feature names the same Tsuen Wan complex.
+hk	w443588	G479	S526	Direct	Former cargo promenade singled out for harbor views.
+hk	w37337	G063	F134	Direct	Bar recommendation specifies ICC floor 118.
+hk	w6165272	G204	F671	Direct	Causeway Bay shop F in Po Wing Building. Guide gives 73, directory 67.
+hk	w451359	G098	F430	Direct	Craft beer on the second floor of 29 Wyndham.
+hk	t25222671	G102	F457	Direct	Recommends the charcoal grill at the Regent.
+hk	w999382	G329	body	Direct	Dam named in Tai Mei Tuk stop for cycling and kites.
+hk	w1081127	G073	F21	Direct	French fine dining on level six of the Four Seasons.
+hk	w1081127	G093	F21	Direct	Chef Galliot featured at the same hotel restaurant.
+hk	w445415	G214	F705	Direct	Cocktails inspired by Hemingway distinguish this bar.
+hk	w455172	G300	S252	Direct	Country park guide recommends Tai Hang Tun.
+hk	w121642	G213	S157	Direct	Heritage shopping complex on a Canton Road route.
+hk	w861369	G300	S239	Direct	Radar mountain park is the first named hiking choice.
+hk	w121631	G008	S56	Direct	Schedules a visit to see the bridge. Viewing platform unspecified.
+hk	w369041	G312	S269	Direct	Visitor suggestion inside Kowloon Park.
+hk	d7801524	G178	E94	Direct	Explicit hike from Sai Wan Pavilion to the beach.
+hk	w416514	G339	F912	Direct	Elgin Street kitchen recommended within an overlapping number range.
+hk	w171466	G074	F188	Direct	Specifies Wan Chai for wagyu noodles.
+hk	w482718	G302	S256	Direct	Highlights the stone bridge and pavilions within the park.
+hk	w36972	G290	A175	Direct	Mong Kok street recommended for both named markets.
+hk	w420719	G074	F185	Direct	Thai kitchen at 206 Hollywood Road.
+hk	w6592223	G421	E324	Direct	Describes all sections of this hiking trail.
+hk	w420720	G083	F282	Direct	French-influenced dim sum at Hollywood Centre.
+hk	w4282136	G264	A145	Direct	Island feature recommends sailing to Grass Island.
+hk	w440208	G216	F715	Direct	The Wellington third floor is named for Cantonese dining.
+hk	d7802602	G424	S437	Direct	Tai O itinerary recommends this lookout for sunset.
+hk	d7802519	G416	S420	Direct	Park and its red bird tower featured together.
+hk	d20453527	G479	S524	Direct	Explicit hundred-metre breakwater at the Watson Road park.
+hk	w1725900	G300	S247	Direct	Park entry recommends the Pyramid Hill scenery.
+hk	w1739812	G304	S262	Direct	Recommends the marine park for its sheltered coral waters.
+hk	w1717877	G400	S396	Direct	Factory arts center in Shek Kip Mei given its own section.
+hk	w1081494	G073	F181	Direct	Ocean Centre level four for French dining.
+hk	w1081914	G015	F84	Related	Peninsula restaurant specified for seasonal mooncake preorders and pickup only.
+hk	w869978	G008	E8	Direct	Day three ride stop between the ferry and wax museum.
+hk	w869978	G016	E32	Direct	Central waterfront ride with trip length and views.
+hk	w869978	G063	E45	Direct	Describes the wheel on Central Harbourfront for night views.
+hk	w869978	G212	E8	Direct	Wheel ride featured for a bird's-eye view of Central.
+hk	w869978	G264	E8	Direct	Holiday spin recommended at the waterfront wheel.
+hk	t2050639	G329	A46	Direct	Coastal drive destination with market and heritage stops.
+hk	w5145506	G450	body	Direct	Route to the viewing stairs near markers M181–182.
+hk	w8441866	G409	F968	Direct	Cocktail stop in a Peel Street bar crawl.
+hk	w403619	G290	R112	Direct	Victoria Dockside design and shopping destination.
+hk	t2228870	G203	E2	Direct	Recommends the historic ferry ride for the experience.
+sg	p14017877	G473	body	Direct	Names the exact guided ride and neighborhoods. Meeting point unspecified.
+sg	w7595662	G516	F1514	Direct	Seafood recommendation identifies Wisma Geylang Serai and units.
+sg	w393402	G406	A121	Direct	Describes walking this promenade around the bay.
+sg	t23731383	G038	S145	Direct	Recommends the Ten Courts visit in Hell's Museum.
+sg	w429481	G515	F1505	Direct	Rib soup entry specifies 11 New Bridge unit 01-01.
+sg	w1869689	G176	F819	Direct	Nostalgia bar recommendation at 38 Prinsep.
+sg	w758735	G186	F848	Direct	Karnataka food at 438 Serangoon. Postal last digit differs.
+sg	w835154	G174	F770	Direct	Halal guide includes the Jalan Pisang outlet explicitly.
+sg	w5722404	G603	R295	Direct	Dedicated shopping section covers the mall and its architecture.
+sg	w75232	G518	F1529	Direct	Identifies the longstanding Jalan Besar dim sum restaurant.
+sg	w1727456	G177	body	Direct	Recommends a spa session after visiting the park.
+sg	t23613758	G066	E48	Direct	Sentosa article recommends scent creation at Siloso.
+sg	t23613758	G072	E63	Direct	Fragrance workshop at 36 Siloso unit 01-04.
+sg	w67907	G066	E43	Direct	Sentosa adventure list features the Siloso attraction.
+sg	w478583	G174	F771	Direct	Names North Bridge Road in the suggested outlet list.
+sg	w13161679	G093	F371	Direct	Mandarin Gallery unit 02-37 for ginseng chicken soup.
+sg	w410649	G523	F1558	Direct	Club Street dining in darkness with visually impaired hosts.
+sg	d6306339	G024	S131	Direct	Little India temple pick dedicated to Vishnu.
+sg	d6306937	G165	S197	Direct	Chinese temple feature specifies Waterloo Street.
+sg	w1869678	G523	F1561	Direct	Brazilian steakhouse pick at 92 Club.
+sg	w19190	G493	S399	Direct	Suggests the bridge for a skyline photograph.
+sg	d21364733	G132	F576	Direct	Redhill location separately listed as 63A Lengkok Bahru.
+sg	w548916	G149	F627	Direct	Hotel buffet restaurant in the Pickering building.
+sg	w5735480	G389	F1045	Direct	Hawker list page 8 gives Prestige Centre on Bukit Batok Crescent.
+sg	t386880	G188	S230	Direct	Guide recommends the same Prunus and Petai boardwalks.
+sg	t17806127	G154	F697	Direct	Japanese dining at The Shoppes unit B1-67.
+sg	w74614	G066	S148	Direct	Wax figure attraction in the Sentosa list.
+sg	w6253668	G175	F793	Direct	Joo Chiat Road restaurant singled out for pizza.
+sg	w1076658	G518	F1535	Direct	Dempsey site specified for Peruvian cooking.
+sg	t2349033	G529	E215	Incidental	Only a destination label opposite Stadium station in an MRT table.
+sg	w67905	G534	A143	Direct	Shopping and snack suggestions on Bugis Street itself.
+sg	d17494375	G432	F1370	Direct	Named evening bar at 109 Mount Faber.
+sg	w395844	G518	F1554	Direct	Everton estate coffee pick at block four.
+sg	w1076563	G174	F90	Direct	Indonesian cooking at 54 Zion Road.
+sg	w1076563	G180	F90	Direct	Same Zion Road branch for nasi tumpeng.
+sg	w495824	G206	F917	Direct	Vegan burger outlet at 44 Jalan Eunos.
+sg	w1076131	G048	F203	Direct	Dessert recommendation specifies 21A Lor Liput.
+sg	w1076612	G169	F752	Direct	Chef Yamashita's restaurant inside CHIJMES.
+sg	w212784	G177	body	Direct	Splash play recommended in the named children's garden.
+sg	c10570070	G515	E210	Direct	Hour-long amphibious tour at Suntec. Operator gives a newer desk number.
+sg	w212818	G234	S285	Direct	Park section recommends the waterfront promenade and jetty.
+sg	w212877	G533	S432	Direct	Naval history museum at 112 Tanah Merah Coast Road.
+sg	w74866	G015	body	Direct	Pre-dinner brewhouse stop at Dempsey.
+sg	w3553458	G530	F1589	Direct	Race Course Road restaurant identified by history and address.
+sg	t324771	G003	F102	Related	Teahouse suggested for its workshop. Retail counter unmentioned.
+sg	w1076198	G169	F753	Direct	Explicitly describes the move to STPI on Robertson Quay.
+sg	w7699403	G158	R94	Direct	Local lingerie store listing gives 134A Telok Ayer.
+sg	w393474	G234	S286	Direct	Nature trail inside the park. Mentions its large playground.
+sg	w393474	G247	S325	Direct	Same park and roller slides on the way to the mangrove trail.
+sg	d6306216	G192	S237	Direct	Beach Road mosque featured for architecture.
+sg	d16282092	G461	S380	Direct	Burmese temple identified by both names.
+sg	w4003365	G072	R73	Direct	Directed craft shopping at 730 North Bridge.
+sg	d9048756	G171	F761	Direct	Gillman grill and beer stop at 45 Malan Road.
+sg	w212837	G533	S436	Direct	Gem museum profiling includes 9 Perak Road.
+sg	w212837	G538	S439	Direct	Museum feature covers its mine-to-market exhibits.
+sg	t7218608	G160	R132	Direct	Names unit 02-73 inside Far East Plaza.
+sg	w89978	G146	S173	Direct	Church recommendation on Kampong Bahru Road.
+sg	w1076210	G452	F1418	Direct	Specifies entering the bar through the Ritz lobby.
+sg	w1948279	G180	F841	Direct	Family-run Javanese cooking at 30 Bali Lane.
+sg	w4080099	G095	F374	Direct	Prata restaurant at 709 North Bridge.
+sg	w14494468	G164	F733	Direct	Odeon 333 unit and dining views identified.
+sg	w212788	G186	S228	Direct	Mosque among the Little India sights.
+sg	w212788	G192	S233	Direct	Dunlop Street mosque singled out for color.
+sg	d6306939	G192	S235	Direct	Victoria Street mosque with domes described.
+sg	w3815125	G158	R105	Direct	Explicit Takashimaya option alongside Funan.
+sg	c30437900	G066	E46	Direct	Thrill attraction at 43 Siloso Beach Walk.
+sg	c139031000	G514	body	Direct	Recommends attending the Grand Prix.
+sg	w402468	G066	E18	Direct	December Sentosa guide gives jump height and opening hours.
+sg	w402468	G072	E18	Direct	Recommends jumping here with a March renovation caveat.
+sg	d3648203	G498	body	Direct	Orchard Road itinerary highlights this iconic department store.
+sg	w75219	G165	S206	Direct	CBD temple feature names Phillip Street.
+sg	w400986	G424	body	Direct	Prata recommendation singles out The Rail Mall.
+sg	d6306194	G201	S272	Direct	Separate section for this Botanic Gardens extension.
+sg	w1253841	G147	F620	Direct	Names Chander Road alongside Norris Road.
+sg	w6787227	G550	F1644	Direct	East Coast Park Italian restaurant featured at Area F.
+sg	w1253287	G149	F78	Direct	Specialty buffet address given as 131 East Coast Road.
+sg	w1253287	G175	F78	Direct	Neighborhood cafe feature identifies the same Katong branch.
+sg	w402156	G175	F801	Direct	Gelato selection at 63 East Coast Road.
+sg	w3757577	G389	F1162	Direct	Hawker list page 13 puts Tan Ser Seng at 29A Lorong Bachok.
+sg	w2515093	G174	F779	Direct	Halal grill at 27 Bali Lane.
+sg	w402940	G068	F234	Direct	Italian spread inside Conrad Singapore Orchard.
+sg	w1077068	G149	F639	Direct	Buffet guide names the Grand Hyatt on Scotts Road.
+sg	w1253501	G178	F822	Direct	Restaurant section gives 20 Craig Road unit 01-03.
+sg	w212912	G701	E268	Related	Suggests attending printmaking workshops only. Gallery visits unmentioned.
+sg	w3873681	G193	F893	Direct	Peranakan dining outlets explicitly include Owen Road.
+sg	w571767	G533	S431	Direct	Revamped aviation exhibits at 400 Airport Road.
+sg	w75222	G105	body	Direct	Whole guide recommends stalls at the selected food centre.
+sg	w2224743	G133	body	Direct	Specific raw crab order from this first-floor kitchen at 33 Tras.
+sg	d3649324	G087	body	Direct	Dedicated article covers ten stalls at this food centre.
+sg	w212817	G155	A88	Direct	Recommends the arts complex in former barracks.
+sg	w212817	G171	A96	Direct	Neighborhood guide on the galleries and cafes of the complex.
+sg	w2339495	G133	F604	Direct	Icon Village brunch cafe listed by unit.
+sg	w1833279	G234	S291	Direct	Mangrove boardwalk featured for wildlife.
+sg	w1075640	G514	body	Direct	Evening tapas suggestion at this shophouse.
+sg	w803758	G493	S405	Direct	Names Little Guilin as Bukit Batok Town Park.
+sg	w803758	G648	S534	Direct	Former Gammon Quarry section gives both park names.
+sg	w1076823	G207	F933	Direct	Vegetarian restaurant recommended inside Fortune Centre.
+sg	t796940	G164	F743	Direct	Cantonese dining pick at the Ritz.
+sg	t796940	G729	F101	Direct	Names Summer Pavilion at 7 Raffles Avenue.
+sg	t796940	G734	F101	Direct	Dim sum entry lists same hotel and address.
+sg	g22601	G184	F844	Direct	Recommends a coffee break within the gardens.
+sg	g22601	G226	F947	Direct	Explicit unit beside Cloud Pagoda.
+sg	g22601	G422	F1341	Direct	Lakeside cafe featured by name at Chinese Garden.
+sg	g22916	G229	S277	Direct	Sunrise and sunset stop on the jetty.
+sg	g22916	G469	S391	Direct	Suggests cycling out to watch fishers on the jetty.
+sg	d3650372	G582	A32	Related	Quay names frame the wider mural route. Individual directions point toward Boat Quay.
+sg	w418605	G469	S45	Direct	Cycle directions to the wetlands on Pulau Ubin.
+sg	w7582283	G089	F273	Direct	Explicit Craig Road recommendation for kaya toast and coconut coffee.
+sg	w387748	G514	R1	Direct	Recommends the airport retail complex and waterfall.
+sg	w773344	G072	E55	Direct	Ride recommendation at Mount Faber Peak.
+sz	c11318990	G177	F182	Direct	Roast goose recommendation names Fenghuang Road branch.
+sz	c258040	G473	F590	Direct	Huaqiang tea restaurant at 2012 Hongli Road.
+sz	c83246	G423	body	Direct	Mudflat birdwatching immediately south of this specific park.
+sz	c10561566	G324	F343	Direct	Chegongmiao hotpot branch given separately at 23 Tairan Seventh.
+sz	c260961	G016	F86	Direct	Futian Sichuan branch identified at Sangda building 405.
+sz	c13684585	G181	R111	Direct	Futian bookstore recommendation highlights books and tea.
+sz	c13684585	G355	R20	Direct	Fuzhong First Road number identifies the central branch.
+sz	c13684585	G526	R20	Direct	Central branch listed separately at number 2014.
+sz	c11318970	G177	F180	Direct	Luohu seafood porridge at number 99. Uses Leyuan cross street.
+sz	c18129236	G734	S638	Direct	Features the quiet old Dapeng temple on Longtou Mountain.
+sz	c81712654	G485	F615	Direct	Names the Futian Shangri-La restaurant on floor 40.
+sz	c94560231	G293	A82	Direct	Sightseeing bus guide also recommends the waterfront view.
+sz	c94560231	G325	A86	Direct	Recommends the sunset walk below the wheel.
+sz	c94560231	G329	A3	Direct	Dedicated stop eleven recommends waterside attractions.
+sz	c94560231	G398	A109	Direct	Qianhai Bay waterfront district featured separately.
+sz	c94560231	G492	A3	Direct	Route ends in the waterfront culture park for food and views.
+sz	c94560231	G583	A160	Direct	Specifies the waterfront park and performing arts centre.
+sz	c94560231	G616	A3	Related	Only a bike route start and shared bike location.
+sz	c94560231	G858	A240	Direct	District profile highlights art, promenade and birding.
+sz	c92626	G138	S126	Direct	One of five highlights with exact Hongling address.
+sz	c92626	G181	S169	Direct	Picnic in the park with lychee trees and lake.
+sz	c92626	G518	S492	Related	The recommended sight is Deng's portrait at the southeast gate.
+sz	c92626	G742	S644	Direct	Park feature recommends lakeside seating beneath lychees.
+sz	c10558972	G065	S98	Direct	Dedicated scenic mountain entry highlights waterfalls.
+sz	c10558972	G460	S361	Direct	Recommends Yangtai and the Longhua greenway.
+sz	c10558972	G494	S449	Direct	East station feature covers the forest park and greenway.
+sz	c10558972	G540	S518	Direct	Recommends the park overlook from line six exit A.
+sz	c10558972	G722	S635	Direct	Family guide covers reservoir views from the forest park.
+sz	c18126836	G686	A203	Direct	Historic Hakka village and printmaking community.
+sz	c76815	G110	S104	Direct	Beach section distinguishes Dameisha from its quieter neighbor.
+sz	c258103	G298	F290	Direct	Dongmen branch at 1 Xinyuan including floor six.
+sz	d10861617	G142	R85	Direct	Dedicated MixC World mall guide.
+sz	c151345745	G466	E139	Direct	Winter attraction article names this Bao'an snow complex.
+bj	c10562188	G364	F254	Direct	Pork liver at 311 Gulou East Street.
+bj	c11084844	G234	F184	Direct	Separate Xisi branch at number 60.
+bj	c11084505	G208	F124	Direct	Roast mutton recommended after a Houhai walk.
+bj	c11097909	G265	F223	Direct	Xianyukou restaurant singled out for roast duck.
+bj	c76672	G095	S227	Direct	Named in the district's short temple list only.
+bj	t2173843	G053	F21	Direct	Identifies the original hutong brewery in Gulou.
+bj	c90977	G949	S922	Direct	Ends a family route here to learn automotive history.
+bj	c86171	G869	E184	Direct	Theme park entry highlights rides in Beijing.
+bj	t12298905	G225	F147	Direct	French restaurant pick for CBD views.
+bj	c90850	G564	S637	Direct	Named as an autumn alternative with seasonal bus directions only.
+bj	c84619	G764	S785	Direct	Family guide suggests underwater exhibits at the aquarium.
+bj	c75604	G696	S130	Direct	Recommended as a filming location with palace gardens.
+bj	c10521079	G477	S564	Direct	Specific optional detour to this Forbidden City gallery.
+bj	c10521079	G634	S666	Direct	Suggests time for the separately ticketed collection.
+bj	t25356690	G875	E189	Direct	Heroes of Shu entry gives 44 Xingfu Street.
+bj	c10562259	G270	F230	Direct	Recommends the meal in historic palace grounds.
+bj	c10562160	G854	F369	Direct	Qualified praise for Nanxincang in particular despite price criticism.
+bj	c76636	G548	S603	Direct	Autumn feature recommends park chrysanthemum displays.
+bj	c76636	G764	S123	Direct	Named for summer family craft workshops.
+bj	c87223	G104	S257	Direct	Museum entry identifies the wood collection and building.
+bj	c84621	G764	S133	Direct	Summer family guide includes stargazing at the planetarium.
+bj	c11084843	G856	F384	Direct	Snack recommendation opposite Renmin Theater at number 93.
+bj	c83691	G189	S368	Direct	Included between Niujie and Lanman Hutong in the walking route.
+bj	c15160790	G634	S667	Direct	Suggests time for this separately ticketed gallery.
+bj	c11114120	G116	F93	Direct	Recommends Cantonese cooking at the Four Seasons.
+bj	c75605	G764	S790	Direct	Names the site museum for a prehistory program.
+bj	c90849	G087	S205	Direct	Named in the district's short temple list only.
+bj	c15161662	G227	F152	Direct	Niujie guide recommends this Uyghur restaurant.
+bj	c11087051	G395	F296	Direct	Rice cakes recommended for dessert in the Niujie section.
+bj	d10025921	G188	F107	Direct	Roast duck in a courtyard. Embedded map gives number 8.
+bj	c76628	G396	S531	Direct	Stone carving museum at the Ming temple.
+bj	w2162190	G224	S421	Direct	Highlighted as a modern architectural sight.
+bj	c11098720	G389	F281	Direct	Imperial cuisine recommendation at 2 Jiuxianqiao North.
+bj	c144307204	G560	S620	Related	Groups three cultural stops with bus directions. No museum details.
+bj	c88200	G764	S101	Related	Film museum cohosts an outdoor screening. Venue unconfirmed.
+bj	c11084447	G734	F333	Direct	Historic Russian restaurant at the Exhibition Centre.
+bj	c13509255	G519	S90	Related	Far bank destination on a river ferry. No park visit described.
+bj	c13509255	G746	S90	Related	Waterfront connection endpoint. Features the other park's amenities.
+bj	c13509255	G930	S95	Direct	Recommends three autumn routes within the park.
+bj	c13509255	G949	S95	Direct	Spring garden itinerary includes a walk inside the park.
+bj	c87890	G083	A3	Direct	Art exhibitions and lunch in the district.
+bj	c10559019	G224	S422	Direct	Standout Olympic stadium featured for architecture.
+bj	t2428737	G389	F278	Direct	European dining in the converted Shatan temple.
+bj	w2612131	G088	R46	Direct	Dedicated design and shopping mall entry.
+bj	t1937429	G105	E10	Direct	Specific cooking class at The Hutong.
+ky	t13846810	G271	E144	Direct	Recommends guided tastings with this Fushimi provider.
+ky	w432337	G423	F651	Direct	Yasaka restaurant features seasonal vegetables and fish.
+ky	j3030237582	G215	E11	Direct	Kiyomizu pottery wheel experience at Yasakakamicho 385-5.
+ky	j3030237582	G224	E11	Direct	Same branch and number in craft experience guide.
+ky	w116737	G486	F806	Direct	Places the tearoom west of Yasaka Shrine for kuzukiri.
+ky	w5844827	G060	R43	Direct	Historic fan shop profiled on Rokkaku.
+ky	t1172529	G551	F1063	Direct	Specifies the Kiyamachi beef restaurant.
+ky	w5742163	G364	E175	Direct	Arashiyama rickshaw rides around Togetsukyo and the grove.
+ky	w5742163	G455	E227	Direct	Same operator's Arashiyama tour.
+ky	w83851	G083	F182	Direct	Cocktail recommendation names this distinctive bar.
+ky	d5399188	G074	F178	Direct	Obanzai in a converted townhouse fits the shop. Street unspecified.
+ky	w746596	G206	F271	Direct	Station main branch at 607-12 for dashi shabu.
+ky	d2314306	G221	F309	Direct	Arashiyama lunch option specifically for steak.
+ky	w378387	G511	F887	Direct	Shichijo tea beer stop along Takase River.
+ky	d13528116	G634	F1142	Direct	Herbal breakfast course on floor two of number 272.
+ky	w1813617	G163	E76	Direct	Museum exhibits and hands-on dyeing featured.
+ky	w125614	G518	S907	Direct	Shrine featured for plum blossoms and kagura.
+ky	t34136115	G215	E96	Direct	Avanti ninth-floor drumming venue near Kyoto Station.
+ky	w1072905	G421	F21	Direct	Kyoto Ichijo branch for Uji shaved ice.
+ky	w1072905	G428	F21	Direct	Ichijo tea room recommended for seasonal sweets.
+ky	w114921	G343	F442	Direct	Main shop specified for the takeaway steak sandwich.
+ky	w857581	G532	F1013	Direct	Local favorite bakery for koppepan rolls.
+ky	d2314315	G597	F1094	Direct	Butcher's grill at the western end of the Sanjo arcade.
+ky	d2390164	G179	F203	Direct	Arashiyama sea bream chazuke lunch pick.
+ky	w398976	G221	F310	Direct	Grilled eel choice in the Arashiyama itinerary.
+ky	w401381	G307	F419	Direct	Dipping ramen shop near Gojo station.
+ky	w400027	G484	F785	Direct	Names the Takatsuji main shop for dumplings.
+ky	w2431296	G552	R390	Direct	Antique kimono recommendation with Bukkoji address.
+ky	w440334	G532	F974	Direct	Local pick for fruit sandwiches.
+ky	w409199	G532	F1009	Direct	Local recommendation for rich curry udon.
+ky	w857236	G370	R162	Related	Recommends a cutting board from the knife maker. Nishiki shop unspecified.
+ky	w125651	G254	S206	Direct	Highlights plant reflections in the eastern pond.
+ky	w125651	G519	S206	Direct	Garden visit recommended despite interior work in 2019.
+ky	d5645679	G283	A157	Direct	Covered produce arcade recommended across the bridge.
+ky	d5645679	G532	A263	Direct	Local shopkeeper includes the Masugata arcade.
+ky	d6383719	G242	body	Direct	Window view of autumn leaves singled out by Tofukuji.
+ky	d6383719	G245	S563	Direct	Recommends morning light in the Tofukuji subtemple.
+ky	d6383719	G412	S785	Direct	Identifies Shigemori's garden with moss and white sand.
+ky	d6383719	G540	S976	Direct	Specific garden within the Tofukuji complex.
+ky	w40208	G003	A32	Direct	Covered arcade north of Shijo in the shopping section.
+ky	w40208	G011	A32	Direct	Paired with the parallel Shinkyogoku arcade.
+ky	w40208	G062	A37	Direct	Names the shopping arcade between Oike and Shijo.
+ky	w40208	G424	A37	Direct	Paired arcades specifically between Sanjo and Shijo.
+ky	w40208	G535	A268	Direct	Shopping section pairs the arcades and suggests a cafe.
+ky	w1002609	G155	S455	Direct	Historic Arashiyama building featured for its views.
+ky	w1002609	G242	S536	Direct	Dyeing gallery recommended for autumn reflections.
+ky	w1002609	G364	S719	Direct	Reflection photography at this named venue.
+ky	w125618	G109	S400	Direct	Public subtemple within Nanzenji described separately.
+ky	w125618	G274	S593	Direct	Named alongside Tenjuan as a garden to enjoy sitting down.
+ky	d13529615	G312	S209	Direct	Temple gate cherry trees at Saga Shakado.
+ky	d13529615	G378	S740	Direct	Recommends the temple for its Shaka statue.
+ky	d13529615	G493	S142	Direct	Highlights the unusual contents of the temple statue.
+ky	d13529615	G518	S904	Direct	Saga Shakado listed as a plum blossom destination.
+ky	d13529615	G559	S209	Direct	Temple corridors recommended for autumn colors.
+ky	d13529615	G587	S1035	Direct	Connects the temple to the Tale of Genji.
+ky	d13529615	G648	S142	Direct	Included as a literary route stop at Minamoto's villa site.
+ky	t1386107	G512	A57	Direct	Cycling itinerary includes the preserved streets of Sagano.
+ky	w125592	G054	S317	Direct	Temple pick highlights the garden and paintings.
+ky	w114935	G067	F148	Direct	Ginkakuji branch at 74 Ishibashicho.
+ky	w114915	G532	R7	Direct	Local favorite for chopsticks.
+ky	j2331153838	G443	E218	Direct	Townhouse workshop for stencil dyeing.
+sh	c452020	G349	F326	Direct	Rooftop recommendation names the Pudong Ritz.
+sh	c452020	G395	F400	Direct	Same hotel and bar in the terrace guide.
+sh	c452020	G494	F709	Direct	Ritz rooftop overlooking the Pearl Tower.
+sh	c452020	G545	F818	Direct	Specifies the top of the Pudong Ritz.
+sh	c340902	G074	F77	Direct	Crab banquet link leads to the Jiujiang Road listing.
+sh	c340902	G352	F346	Direct	Original Jiujiang Road restaurant is praised explicitly.
+sh	c340902	G382	F382	Direct	Names the original Jiujiang branch and links it separately.
+sh	c340902	G768	F937	Direct	Crab dining profile gives 216 Jiujiang Road.
+sh	c11190234	G392	F398	Direct	Fine vegetarian dining with 1037 Yuyuan address.
+sh	c11190234	G631	F847	Direct	Vegetarian dining profile for Fu He Hui.
+sh	t33368286	G079	R47	Direct	Dedicated photo stop at the planted building.
+sh	t33368286	G616	body	Direct	Cycling detour offered alongside M50.
+sh	c149628236	G062	E17	Direct	Named alternative on a family itinerary.
+sh	c149628236	G079	E17	Direct	Park featured for a half-day family visit.
+sh	c149628236	G299	E95	Direct	Included under additional Jinshan attractions.
+sh	c11146833	G117	F120	Direct	Wine-cured seafood on Nanjing Road.
+sh	c11146833	G264	R88	Direct	Historic local foods shop on the Nanjing Road list.
+sh	c443543	G074	F10	Direct	Food recommendation links the Chongqing Road branch.
+sh	c443543	G112	F10	Direct	Scallion noodles linked to the Chongqing Road shop.
+sh	c443543	G631	F10	Unclear	Recommends the brand without a location. A Changning branch also exists.
+sh	t6222867	G039	A92	Direct	Glasses market section identifies the retail complex.
+sh	c10773080	G332	F284	Direct	Bund restaurant guide lists the Italian restaurant.
+sh	c10773080	G661	F862	Direct	Personal recommendation names the Shanghai restaurant.
+sh	c11142889	G203	F178	Direct	Old carriage restaurant in Xujiahui featured for history.
+sh	c11142889	G407	F446	Direct	Xujiahui address at 201 North Caoxi given separately.
+sh	c143174242	G285	E91	Direct	Yandang Road multi-floor nightclub building.
+sh	c143174242	G334	E129	Direct	Fuxing Park nightlife complex specifically described.
+sh	c11144643	G074	F31	Direct	Recommends Fu 1039 alongside its sister restaurant.
+sh	c11144643	G352	F31	Direct	Separate name within the group of Fu restaurants.
+sh	c11144643	G736	F898	Direct	Identifies the villa restaurant by house number.
+sh	t2293276	G332	F287	Direct	Names the Bund location for Yunnan cooking.
+sh	t2293276	G420	F536	Direct	Yunnan restaurant at 17A East Yanan Road.
+sh	c15768041	G074	F29	Direct	Links the Huangpu shop for crab dumplings.
+sh	c15768041	G129	F122	Direct	Links Tianjin Road as the original location.
+sh	c15768041	G281	F208	Direct	Tianjin Road shop listed at 504. Other records use 506.
+sh	c15768041	G382	F29	Direct	Crab guide links the Huangpu outlet.
+sh	w66667	G349	F327	Direct	Bund rooftop list includes the hostel bar.
+sh	w66667	G494	F708	Direct	Identifies the bar on its namesake hostel.
+sh	w66667	G519	F784	Direct	Hotel budget rooftop bar pick.
+sh	w66667	G545	F817	Direct	Bund drinking spot singled out for price.
+sh	w1254691	G074	F25	Direct	Crab noodles explicitly at the Bund shop.
+sh	w1254691	G112	F25	Direct	Noodle recommendation links the Bund location.
+sh	w1254691	G291	F226	Direct	Crab noodles at 59 Guangdong Road.
+sh	w1254691	G382	F385	Direct	Crab guide links the Bund restaurant.
+os	w387317	G083	E50	Direct	English standup under the club's former ROR name.
+os	w387317	G561	E265	Direct	Same club and former official ROR site.
+os	w126130	G059	E41	Direct	Umeda dinner venue recommended for jazz and soul.
+os	w126130	G083	E46	Direct	Umeda venue named for international bands.
+os	w36574	G068	F121	Direct	Slow-cooked pork ramen at Namba Hozenji.
+os	w36574	G458	F983	Direct	Same branch by Japanese name and directions.
+os	w117070	G289	R129	Direct	Thirteenth floor in the Umeda building before its rename.
+os	w117070	G299	R139	Direct	Umeda location specified for plush toys.
+os	w117070	G463	R239	Related	Only identifies the store as a tenant of Daimaru Umeda.
+tw	w126752	G221	E112	Direct	Shilin museum workshop near Wenlin Road.
+tw	w1497373	G011	F27	Direct	Ximending flagship at 101 Hanzhong.
+tw	w1497373	G393	F869	Direct	Same global flagship on Hanzhong.
+tw	w79400	G056	R37	Direct	Distinguishes its electronics options from Syntrend.
+tw	w79400	G324	R148	Direct	Civic Boulevard plaza covered in its own right.
+tw	w454355	G226	R3	Direct	Profiles the Songyan shopping and book complex.
+tw	w454355	G227	R114	Direct	Songyan flagship suggested as a 24-hour bookstore.
+tw	w454355	G311	R3	Direct	Recommends the store at the edge of Songshan park.
+tw	w2321241	G080	F444	Direct	Specific Xinsheng branch across Xinyi Road.
+tw	w2321241	G133	F552	Direct	Distinguishes the restaurant at 277 from takeaway at 194.
+tw	w462491	G055	F271	Direct	Ximending beef noodles named before other branches.
+tw	w462491	G094	F533	Direct	Kunming Street beef noodle shop in Wanhua.
+tw	w419948	G069	F10	Direct	Creative cocktail recommendation names this bistro.
+tw	w419948	G093	F517	Direct	Bistro profiled with Da'an location and MRT exit.
+tw	w419948	G175	F10	Direct	Award-winning bistro named for cocktails.
+tw	d2723510	G051	R9	Direct	Refinery shop featured by Chaoyang Tea Park.
+tw	d2723510	G058	R47	Direct	Recommended for Dadaocheng tea and roasting.
+tw	d2723510	G232	F749	Direct	Dadaocheng shop at Chongqing North Road.
+tw	d2723510	G311	R145	Direct	Same listed number 26 in lane 64.
+tw	w1461747	G069	F392	Direct	Ximending speakeasy on Hankou Street.
+tw	w1461747	G093	F528	Direct	Cinema facade bar at Ximen.
+tw	w3543000	G056	R26	Direct	Yongkang store recommended for souvenirs.
+tw	w3543000	G080	R2	Direct	Yongkang shopping route includes this souvenir shop.
+tw	w3543000	G311	R2	Direct	Taiwanese gifts stop in the Yongkang area.
+tw	w813530	G350	E177	Direct	Ride atop the Miramar mall.
+tw	w813530	G512	E239	Direct	Specific wheel ride in Zhongshan.
+tw	w1577630	G178	S158	Direct	Itinerary ends at the Music Center. Program unspecified.
+tw	w1577630	G557	S472	Direct	Dedicated section about the performance center in Nangang.
+tw	w83242	G056	R28	Unclear	Pineapple cake recommendation names brand only. G070 supplies Minsheng.
+tw	w83242	G070	R65	Direct	Author describes visiting the Minsheng shop.
+tw	w83242	G311	R141	Direct	Converted house at Minsheng Park.
+tw	w388937	G451	R171	Direct	Indie record shop located near NTNU.
+tw	w388937	G567	R218	Direct	Dedicated shop recommendation on Pucheng Street.
+tw	w126726	G056	R25	Direct	Y Mall recommended for clothing and games.
+tw	w126726	G178	R75	Direct	Mall included on a suggested route after the railway park.
+tw	w126726	G219	R99	Direct	Underground shopping below Civic Boulevard.
+tw	w1497305	G231	F729	Direct	Ximending beer stop with beach hut decor.
+tw	w1497305	G513	F1059	Direct	Ximen sports bar location and beers described.
+tw	w419955	G069	F394	Direct	Includes the Zhongxiao Road branch among three.
+tw	w419955	G093	F524	Direct	Da'an shop specified via Zhongxiao Dunhua.
+tw	w3996530	G223	E116	Direct	Concert room at the former Huashan liquor factory.
+tw	w3996530	G452	E221	Direct	Names Legacy Taipei at Huashan 1914.
+tw	w436870	G180	F607	Direct	Cafe guide gives Zhongxiao East Road number 27.
+tw	w436870	G234	F751	Direct	Photo caption identifies Huashan flagship. History mentions Da'an.
+tw	w1718151	G056	R29	Direct	Pineapple cake shop recommended in central Taipei.
+tw	w1718151	G070	R63	Direct	Bakery visit by Songjiang Nanjing station.
+tw	w1718151	G311	R142	Direct	Chang'an East Road cake shop at number 67.
+tw	w1552152	G493	body	Direct	Hotel and chef named in first-person date-night review.
+hk	c13467069	G264	E151	Direct	Suggests independent sightseeing by Hong Kong Island tram.
+hk	c13467069	G324	E251	Direct	Recommends a slow tram ride through Central.
+hk	w4401200	G120	E10	Direct	Weekly racing described at Happy Valley.
+hk	w4401200	G140	E10	Direct	Racegoing stop at Happy Valley specifically.
+hk	w4401200	G259	E150	Direct	Wednesday floodlit racing at Happy Valley.
+hk	w102512	G302	F839	Direct	Sham Shui Po dim sum pick on Fuk Wing Street.
+hk	w102512	G306	F847	Direct	Ordering suggestions for 9–11 Fuk Wing.
+hk	w102512	G339	F904	Direct	Singles out the same Sham Shui Po restaurant among branches.
+hk	w8441866	G087	F319	Direct	Cantonese drinking at 65 Peel.
+hk	d1722441	G024	F116	Direct	Signature dish at 34 Wyndham.
+hk	d1722441	G116	F582	Direct	Club named inside the World Wide Commercial Building.
+hk	w37464	G093	F394	Direct	Restaurant pick in Standard Chartered's basement.
+hk	w37464	G351	F952	Direct	Dim sum at the same Des Voeux Road bank building.
+hk	w1081425	G091	F344	Direct	Upper Lascar Row coffee stop in Sheung Wan.
+hk	w1081425	G249	F719	Direct	Cafe at number 26 among Cat Street vintage shops.
+hk	w7003486	G078	F217	Direct	Sheung Wan Vietnamese dining at 15–17 Mercer.
+hk	w7003486	G093	F393	Direct	Specific Shop A within the same address.
+hk	w7003486	G198	F659	Direct	Names Mercer Street for Vietnamese fare.
+hk	w1081825	G081	F247	Direct	Jordan neighborhood recommendation at 107 Temple.
+hk	w1081825	G099	F443	Direct	Same Temple Street restaurant for low-cost dining.
+hk	w1081825	G109	F537	Direct	Recommended for Nepalese food in Jordan.
+hk	w1081825	G451	F1018	Direct	Advises dining at Manakamana by the night market.
+sg	t3573947	G166	E88	Direct	Cooking class at 24A Sago Street.
+sg	t3573947	G441	E162	Direct	Chinatown shophouse cultural cooking class by name.
+sg	w78808	G044	E39	Direct	Ticketed Sentosa light show with night performance times.
+sg	w78808	G066	E47	Direct	Night show specified at 60 Siloso Beach.
+sg	w763665	G453	body	Direct	Evening light and water display at Marina Bay.
+sg	w763665	G603	body	Direct	Names the bay fountain and laser show.
+sg	w116888	G175	S104	Direct	Joo Chiat private home featured for Peranakan culture.
+sg	w116888	G198	S104	Direct	Cultural collection at 69 Joo Chiat Terrace.
+sg	w116888	G655	S536	Direct	First-person tea experience at the Intan.
+sg	w7582283	G048	F209	Direct	Names Craig Road shophouse in Tanjong Pagar.
+sg	w410532	G066	E49	Direct	Sentosa tall ship outing from 8 Sentosa Gateway.
+sg	w410532	G534	E216	Direct	Explicit recommendation for the ship's sunset sailing.
+sg	w6814901	G200	E106	Direct	Indoor water attraction at Bedok Reservoir.
+sg	w6814901	G442	E186	Direct	Family play guide recommends this same HomeTeamNS venue.
+sg	w475479	G164	F83	Direct	Level 35 at Hilton Singapore Orchard.
+sg	w475479	G191	F83	Direct	Chef and Orchard hotel location given together.
+sg	w475479	G419	F1335	Direct	Orchard restaurant profiled for its spicy noodles.
+sg	d15951084	G145	E69	Direct	Art activity on level two at 36A Arab Street.
+sg	d15951084	G607	E234	Direct	Recommends the named art activity among local classes.
+sg	w442250	G154	F711	Direct	Japanese dining at Customs House unit 02-02.
+sg	w442250	G432	F1365	Direct	Rooftop venue at the same Collyer Quay address.
+sg	t2234445	G003	F25	Direct	Tanjong Pagar tea workshop. Spelled Yixing Yuan.
+sg	t2234445	G641	F25	Direct	Neighborhood guide suggests a teahouse visit.
+sg	w536218	G035	R33	Direct	Renovated Civic District mall featured as an editor pick.
+sg	w536218	G072	R71	Direct	Rooftop farm visit at Funan.
+sg	w535269	G150	F657	Direct	Capitol Arcade unit 01-85 for crab.
+sg	w535269	G657	F1792	Direct	Crab specialist a minute from City Hall MRT.
+sg	w1020301	G089	F292	Direct	Joo Chiat cafe at 328 unit 01-05.
+sg	w1020301	G175	F792	Direct	Named alongside the evening oyster house at the same unit.
+sg	w1075893	G089	F287	Direct	Exact 139 Selegie Road coffee recommendation.
+sg	w1075893	G527	F1586	Incidental	Only a Jalan Besar landmark in the entry for Glacier.
+sg	w212915	G473	E11	Direct	Farm outing to taste goat milk.
+sg	w212915	G644	E11	Direct	Goat farm visit at 250 Neo Tiew Crescent.
+sg	w75245	G013	F28	Direct	Waterfront food village profiled individually.
+sg	w75245	G438	F28	Direct	Names the food village with ordering advice.
+sg	w410245	G174	F777	Direct	Pasta bar at Aliwal Street unit 01-07.
+sg	w410245	G576	F1670	Direct	Aliwal explicitly names this pasta location.
+sg	w853647	G048	F198	Direct	Chinese restaurant at Shangri-La on Orange Grove.
+sg	w853647	G734	F1858	Direct	Lobby restaurant with 22 Orange Grove address.
+sg	w783753	G388	F977	Direct	North and south Indian cooking at the named restaurant.
+sg	w783753	G530	F1588	Direct	Upper Dickson Road address at number 6.
+sz	c151345745	G845	E20	Direct	Holiday feature recommends indoor snow activities here.
+sz	c258103	G016	F79	Direct	Morning tea recommendation names the Zhonghai branch.
+bj	t2428737	G076	F43	Direct	French dining inside a historic Dongcheng temple.
+bj	c31677717	G008	E2	Direct	Theme park included on a short attractions list.
+bj	c31677717	G115	E2	Direct	Named as a Tongzhou attraction.
+bj	c31677717	G189	E2	Direct	Dedicated movie-themed park recommendation.
+bj	c11085893	G251	F203	Direct	Hot pot list specifies the Niujie address.
+bj	c11085893	G395	F295	Direct	Niujie section recommends traditional hotpot.
+bj	c10548443	G105	body	Direct	Recommends the Water Cube's separate indoor water park.
+bj	c10548443	G514	body	Direct	Identifies the indoor water park for a family activity.
+bj	w2612131	G100	S243	Direct	Dongdaqiao glass building featured for art.
+bj	w2612131	G694	R195	Direct	Dongdaqiao Road complex highlighted in the shopping guide.
+bj	c11084710	G265	F224	Direct	Liver restaurant inside the Xianyukou section.
+bj	c11084710	G364	F255	Direct	Names the Xianyukou branch explicitly.
+bj	c364421	G251	F198	Direct	Nancaiyuan Street halal restaurant at number 12.
+bj	c364421	G856	F386	Direct	Same restaurant named at 12 Nancaiyuan Street.
+bj	c25079814	G225	F142	Direct	Specifically recommends the Forbidden City branch.
+bj	c25079814	G237	F191	Direct	Recommends both Forbidden City and Dong'anmen.
+bj	c25079814	G845	F364	Direct	Explicit Forbidden City location for roast duck.
+bj	c25079814	G854	F376	Direct	Lists 11 Nanchizi Dajie south of the East Gate.
+ky	d16530439	G224	S516	Direct	Immersive museum recommendation near Kyoto Station.
+ky	d16530439	G435	S832	Direct	Named interactive digital art venue.
+ky	w470842	G428	F658	Direct	Mame mochi shop at Demachi.
+ky	w470842	G532	F1006	Direct	Local favorite identified for bean rice cakes.
+ky	j2331153838	G373	E178	Direct	Offers a dyeing class under the workshop's full name.
+ky	w114914	G424	R213	Direct	Kyoto bag maker at 602 Takabatakecho.
+ky	w114914	G532	R382	Direct	Named local pick for canvas bags.
+ky	d5405786	G350	F449	Direct	Arashiyama main cafe and its garden.
+ky	d5405786	G531	F935	Direct	Arashiyama main branch listed by the train stop.
+ky	t33042676	G304	E148	Direct	Sanjo at 87 Nakajimacho for the plum workshop.
+ky	t33042676	G518	E279	Unclear	Names a city-center workshop only. Rokkaku and Sanjo are distinct.
+ky	w1706070	G070	E60	Direct	Isozaki's concert venue identified by Shimogamo address.
+ky	w1706070	G072	E67	Direct	Symphony venue at the same Hangi-cho address.
+ky	t8261568	G060	R42	Direct	Main Teramachi shop. Ward caption differs from street address.
+ky	t8261568	G503	R283	Direct	Historic Kyoto shop identified by incense and stationery.
+ky	w410071	G186	F223	Direct	Plant-based cafe near the shopping arcades.
+ky	w410071	G250	F332	Direct	Downtown vegetarian restaurant specifically featured.
+ky	w2611493	G421	F640	Direct	Kitano shaved ice shop matches by phone despite 839-6.
+ky	w2611493	G428	F659	Direct	Same millet shop phone by Kitano gate despite 839-6.
+ky	w2611493	G651	F1178	Direct	Confirms 838-7 and the same phone number.
+ky	w114915	G483	R7	Direct	Historic specialist recommended for chopstick selection.
+ky	w377002	G491	F5	Direct	Founded 1932 with lunch upstairs at Smart Coffee.
+ky	w377002	G532	F5	Direct	Local pick for longstanding cafe traditions.
+ky	w468471	G202	F260	Direct	Traditional Gion house recommended for dessert.
+ky	w468471	G474	F752	Direct	Hanamikoji sweets shop singled out for shaved ice.
+sh	c75611	G616	body	Related	Bund route titles lead to Rockbund Art Museum or Zhapu Bridge.
+sh	c30745956	G062	body	Direct	Recommends riding the elevator to the 118th-floor deck.
+sh	c30745956	G241	body	Direct	Names the observation area on floors 118 and 119.
+sh	c30745956	G308	body	Direct	Specifies the 118th floor for the city view.
+sh	c10524091	G616	body	Direct	Lane district featured for galleries, shops and cafes.
+sh	c484369	G198	F5	Direct	French dining by chef Pairet.
+sh	c484369	G332	F280	Direct	Shortlist of restaurants on the Bund.
+sh	c484369	G368	F5	Direct	Listed for steak at the French restaurant.
+sh	c484369	G519	F783	Direct	Named under dining with a view.
+sh	c484369	G527	F796	Direct	Restaurant section identifies the award-winning kitchen.
+sh	c484369	G631	F5	Direct	Recommends it for old-world French dining.
+sh	c10559490	G762	body	Direct	Walking advice highlights historic homes on Wukang.
+sh	c11145209	G074	F56	Direct	Bun recommendation links the Sichuan Middle Road location.
+sh	c11145209	G291	F223	Direct	Explicit Middle Sichuan branch near the Bund.
+sh	c11145209	G631	F838	Direct	Branch specified by road for fried pork buns.
+sh	c10561787	G079	F17	Direct	Century-old original restaurant on a food walk.
+sh	c10561787	G281	F210	Direct	Gives 556 Fuzhou Road for Shanghai cuisine.
+sh	c10561787	G407	F440	Direct	Original branch listed separately from Xuhui.
+sh	c10561787	G631	F17	Direct	Identifies the original 1862 restaurant by history.
+sh	c10561787	G647	F855	Direct	Dining profile gives 556 Fuzhou near Zhejiang.
+sh	c10561787	G736	F899	Direct	Traditional dining list with Fuzhou Road address.
+sh	c11142955	G409	F472	Direct	Huaihai recommendation names the mooncake bakery.
+sh	c11142955	G462	F644	Direct	Mooncake shop at 588 Middle Huaihai.
+sh	c11142955	G631	F845	Unclear	Explicitly mentions multiple locations without identifying Huaihai.
+sh	c11142955	G679	F873	Direct	Specifies the full-service restaurant on Middle Huaihai.
+sh	c76144	G756	body	Direct	People's Square directions and 201 Renmin Avenue.
+sh	c10561290	G407	F438	Direct	Traditional restaurant entry specifies 242 Fuyou.
+sh	c10561290	G631	F835	Direct	Historic restaurant located in the Yuyuan Garden area.
+sh	c10561290	G647	F854	Direct	Fuyou Road number 242 in the full restaurant profile.
+sh	c99882	G762	body	Direct	Historic villa walk includes Sinan Road.
+sh	c43855154	G500	F23	Direct	Visit to the specialty roastery singled out by size.
+sh	c43855154	G609	F825	Direct	Starbucks branch explicitly at 789 West Nanjing.
+sh	c76151	G344	body	Direct	Specific suggestion to read in the park after the bookstore.
+sh	c76151	G756	body	Direct	Park profile includes Lu Xun's tomb.
+sh	c13460589	G039	R26	Direct	Retail guide identifies the Shanghai art mall.
+sh	c13460589	G301	R8	Direct	Visit the mall for art and its third floor.
+sh	c13460589	G455	R148	Direct	Huaihai Road mall featured by name.
+sh	c13460589	G644	R8	Direct	Shanghai retail guide includes this specific art mall.
+sh	c13460589	G790	R248	Direct	Basement museum and designer shops described.
+sh	c13460589	G806	R268	Direct	Shopping recommendation highlights contemporary art.
+sh	c11144335	G269	F198	Direct	Entrance around the hotel corner at 28 Huanghe.
+sh	c11144335	G305	F236	Direct	Highlights the queue for hotel butterfly pastries.
+sh	c11144335	G409	F463	Direct	Huanghe Road recommendation names the hotel bakery.
+sh	c11144335	G462	F642	Direct	Souvenir guide specifies the pastry shop by hotel name.
+sh	c11144335	G616	F834	Direct	Recommends the deli pastries along a cycle route.
+sh	c11144335	G736	F902	Direct	Butterfly pastries at number 28 Huanghe.
+sh	c28576182	G074	F7	Direct	Links the Zhaojiabang dining room.
+sh	c28576182	G112	F7	Direct	Recommendation links the Zhaojiabang restaurant.
+sh	c28576182	G291	F225	Direct	Names Zhaojiabang Road explicitly.
+sh	c28576182	G352	F340	Direct	Calls Zhaojiabang the original branch and links it.
+sh	c28576182	G382	F7	Direct	Crab rice section links the Zhaojiabang branch.
+sh	c28576182	G631	F7	Unclear	Mentions dining awards but no address. G352 distinguishes Jing'an.
+sh	t2367319	G146	F146	Direct	Liangpi feature links the Changshu location.
+sh	t2367319	G417	F528	Direct	Identifies the third floor of 83 Changshu.
+sh	t2367319	G750	F929	Direct	Xinjiang food profile lists number 83 and floor three.
+os	w126075	G035	R26	Direct	Hankyu department store on the editor's shopping shortlist.
+os	w126075	G133	R70	Direct	Department store over Hankyu Umeda station.
+os	w126075	G164	R5	Direct	Named shopping recommendation in Umeda.
+os	w126075	G230	R24	Direct	Umeda main store recommended for clothing.
+os	w126075	G296	R132	Direct	Kita flagship identified by address and fifteen floors.
+os	w126075	G463	R5	Direct	Station shopping tip for cosmetics and sweets.
+os	w55973	G267	body	Direct	Recommends the area for kushikatsu.
+os	d5888445	G267	F543	Direct	Japanese label identifies the Sennichimae main shop.
+os	d5888445	G369	F786	Direct	Sennichimae main shop with seating details.
+os	d5888445	G542	F1099	Direct	Specifies Wanaka's Sennichimae location.
+os	d5888445	G548	F1117	Direct	Number 11-19 and floors given at the main branch.
+os	w409198	G145	F264	Direct	Dotonbori noodle institution on Minami dining list.
+os	w409198	G155	F341	Direct	Dotonbori specified for kitsune udon.
+os	w409198	G488	F1054	Direct	Main shop identified for udon stock.
+os	w37116	G040	E30	Direct	Video game bar in Shinsaibashi.
+os	w37116	G322	E122	Direct	Amemura arcade bar recommended for old games.
+os	w37116	G438	F922	Direct	Recommends gaming in the local nightlife area.
+os	w37116	G443	F937	Direct	Retro games by Triangle Park.
+os	w1340588	G039	body	Direct	Shinsaibashi complex suggested as a shopping option.
+os	w1340588	G129	body	Direct	Explicit mall recommendation for character shops.
+os	w1340588	G479	body	Direct	Popular store highlighted alongside Shinsaibashi-suji.
+tw	w116931	G077	body	Direct	Pair the observatory with Elephant Mountain at sunset.
+tw	w116931	G218	body	Direct	Itinerary to the observatory for sunset.
+tw	w116931	G350	body	Direct	Specific elevator ride to the 89th-floor deck.
+tw	w471694	G053	F257	Direct	Named round-the-clock tea venue at Maokong.
+tw	w471694	G182	F621	Direct	Recommends walking from the gondola for tea and food.
+tw	w471694	G484	F976	Direct	Maokong guide names the tea venue and address.
+tw	w126735	G175	R73	Direct	Recommends buying gifts at Syntrend.
+tw	w126735	G219	R100	Direct	Specific complex at 2 Civic Boulevard section 3.
+tw	w126735	G223	R105	Direct	Recommends the nearby gaming and electronics center.
+tw	w837242	G196	body	Direct	Distinguishes southern flower stalls by Daan Forest Park.
+tw	w478512	G053	F245	Direct	Identifies shops across from the gondola station.
+tw	w478512	G225	F707	Direct	Teahouse identified by 16-8 Zhinan Road.
+tw	w478512	G529	F1092	Direct	Second stop after the gondola station.
+tw	w59588	G196	body	Direct	Separately features the jade section of the weekend market.
+hk	w403619	G208	R58	Direct	Mall feature names the Tsim Sha Tsui harborfront location.
+hk	w403619	G447	S504	Direct	Ten-floor complex featured for design.
+hk	w403619	G478	R190	Direct	Named location for luxury shops and food.
+hk	w1256002	G026	F6	Direct	Wan Chai canteen highlighted for halal dim sum.
+hk	w1256002	G061	F7	Direct	Fifth floor canteen with Oi Kwan Road address.
+hk	w1256002	G069	F136	Direct	Named canteen with opening year and floor.
+hk	w1256002	G083	F285	Direct	Dim sum recommendation identifies the Islamic Centre.
+hk	w1256002	G092	F6	Direct	Wan Chai mosque canteen singled out.
+hk	w1256002	G161	F7	Direct	Specifies 40 Oi Kwan Road and floor five.
+hk	w1256002	G339	F934	Direct	Halal dim sum at the mosque canteen.
+hk	w449305	G152	A19	Direct	Directs visitors to the former police quarters' studios.
+hk	w449305	G249	A135	Direct	PMQ section highlights its designers.
+hk	w449305	G264	A19	Direct	Recommends shopping for local brands here.
+hk	w449305	G295	A189	Direct	Night market at the former police compound.
+hk	w449305	G304	S265	Direct	Design shops suggested for gifts during a date.
+hk	w449305	G336	A19	Direct	Directions to the historic site for a visit.
+hk	w449305	G431	A244	Direct	Central design studios in the former police quarters.
+hk	w375232	G014	F59	Direct	Prince Edward original at 209A–209B Tung Choi.
+hk	w375232	G083	F276	Direct	Separates Prince Edward and Central locations.
+hk	w375232	G285	F776	Direct	Prince Edward branch explicitly named.
+hk	w375232	G351	F953	Direct	Branch entry includes photo and address.
+hk	t2296809	G008	R5	Direct	Example of a major Tsim Sha Tsui shopping stop.
+hk	t2296809	G016	R27	Direct	Shopping and free viewpoint recommended.
+hk	t2296809	G157	R32	Direct	Canton Road mall identified by address and opening hours.
+hk	t2296809	G188	R5	Direct	Shopping escape for hot days.
+hk	t2296809	G208	R12	Direct	Harbour City mall and Gateway Arcade featured.
+hk	t2296809	G213	R5	Direct	Shopping route begins at this complex.
+hk	t2296809	G289	R100	Direct	Designer shopping near the Star Ferry terminal.
+hk	t2296809	G290	R7	Direct	Tsim Sha Tsui mall highlighted for shoppers.
+hk	t2296809	G310	R7	Direct	Explicit mall visit recommendation.
+hk	t2296809	G326	S332	Direct	Recommends looking for artwork at the mall.
+hk	t2296809	G344	R7	Direct	Suggests taking in the neighborhood's major malls.
+hk	t2296809	G478	R12	Direct	Named mall for harbor views.
+hk	w5145506	G311	body	Direct	Trail signs lead to the high reservoir overlook.
+hk	w5145506	G446	body	Direct	Route to the platform for island photographs.
+sz	c46835160	G344	body	Direct	Futian recommendation names the observation level.
+sz	c18097342	G361	body	Direct	Design and art itinerary suggests the creative district.
+sz	d10861617	G066	R56	Direct	Nanshan shopping complex under Chinese name. Kefa Road address.
+sz	d10861617	G103	R64	Direct	Specifies 9668 Shennan Boulevard.
+sz	d10861617	G203	R8	Direct	Recommends this mall and Bay MixC separately.
+sz	d10861617	G293	R8	Direct	Bus itinerary highlights the contemporary installations.
+sz	d10861617	G361	R13	Direct	Shopping guide covers this complex at 9668 Shennan.
+sz	d10861617	G427	R261	Direct	Open street and mall design identifies the Nanshan site.
+sz	d10861617	G457	R273	Direct	Named Nanshan stop for flagship stores.
+sz	d10861617	G539	R13	Direct	Line one shopping guide gives a full section to the mall.
+bj	c13591885	G116	F91	Direct	Vegetarian dining by the Lama Temple.
+bj	c13591885	G225	F146	Direct	Restaurant recommendation in Wudaoying.
+bj	c13591885	G389	F279	Direct	Vegetarian dining at Wudaoying number two.
+bj	c13591885	G916	F393	Direct	Names the vegetarian restaurant near Lama Temple.
+bj	c10568581	G132	R61	Direct	Walking stop on the north side at number five.
+bj	c10568581	G283	R80	Direct	Silk shop specified on Dashilan Street.
+bj	c10568581	G375	R102	Direct	Recommends the Dashilan shop for silk.
+bj	c10568581	G692	R188	Direct	Historic silk shop facade and lanterns singled out.
+bj	c87193	G077	body	Direct	Specifies the submerged wall section.
+bj	c134063452	G046	body	Direct	Recommends descending Mutianyu by toboggan.
+bj	c134063452	G191	body	Direct	Toboggan among the Mutianyu outing options.
+bj	c134063452	G381	body	Direct	Mentions the ride as a facility of Mutianyu.
+bj	c134063452	G401	body	Direct	Suggests sliding 1.5 km from the wall.
+bj	c134063452	G477	body	Direct	Chairlift and toboggan explicitly located at tower six.
+bj	c10562151	G227	F149	Direct	Names the restaurant within the Qianmen Street section.
+bj	c10562151	G361	F238	Direct	Qianmen restaurant list includes Quanjude.
+bj	c10562151	G389	F276	Direct	Includes the original Qianmen outlet for roast duck.
+bj	c10562151	G477	F314	Direct	Qianmen duck dinner with hung oven identified.
+bj	c18175563	G008	R16	Direct	North section singled out for luxury flagships.
+bj	c18175563	G053	R12	Direct	Two-site complex with Adidas flagship.
+bj	c18175563	G070	R9	Direct	Listed shopping area in Sanlitun.
+bj	c18175563	G274	R6	Direct	Shopping recommendation names Taikoo Li.
+bj	c18175563	G375	R6	Direct	Sanlitun recommendation for fashion.
+bj	c18175563	G399	R132	Direct	Specifies 19 Sanlitun Road.
+bj	c18175563	G533	R9	Direct	Former Sanlitun Village and current name together.
+bj	c18175563	G694	R192	Direct	Sanlitun complex rated a fashion destination.
+bj	t325881	G508	body	Direct	Specifically named among the alley's nearby attractions.
+ky	w368965	G003	R17	Direct	Teramachi tea merchant founded in 1717.
+ky	w368965	G193	R72	Direct	Identifies the Kyoto tea shop by number 52.
+ky	w368965	G340	R136	Related	Recommends Kaboku tearoom inside the main shop. No retail guidance.
+ky	w368965	G446	R227	Direct	Main store highlighted for tea selection.
+ky	w367736	G272	F383	Direct	Distinguishes Ichiwa from the other shrine approach shop.
+ky	w367736	G508	F875	Direct	Imamiya shrine aburi mochi recommendation.
+ky	w367736	G651	F1177	Direct	Named confectioner at 69 Murasakino.
+ky	w367742	G088	F185	Direct	Gion dessert stop links the main shop.
+ky	w367742	G193	R70	Direct	Tea house entry gives Gion number 573-3.
+ky	w367742	G416	F589	Direct	Explicit Gion main branch for Uji parfait.
+ky	w114939	G047	F42	Direct	Names the restaurant inside Tenryuji at lunchtime.
+ky	w114939	G221	F308	Direct	Arashiyama lunch recommendation names temple and kitchen.
+ky	w114939	G250	F341	Direct	Buddhist dining at the temple restaurant.
+ky	w114939	G513	F919	Incidental	Name only in a tofu photo caption. Dining section highlights Seizansodo.
+ky	w422022	G047	F40	Direct	Higashiyama original at 459 Shimokawaracho.
+ky	w422022	G154	F192	Direct	Three-star hillside dining room with garden identifies the original.
+ky	w422022	G402	F550	Direct	Explicit Higashiyama three-star restaurant.
+ky	w905255	G418	F616	Direct	Cafe address at 140 Doyucho.
+ky	w905255	G471	F741	Direct	Main shop recommended for breakfast.
+ky	w905255	G491	F4	Direct	Main shop profile recommends its pasta.
+ky	w905255	G532	F4	Direct	Local account singles out visits to the main shop.
+ky	w905255	G628	F1123	Direct	Morning menu in the Doyucho main store.
+ky	w114935	G047	F66	Direct	Ginkakuji branch recommended for noodles.
+ky	w114935	G154	F194	Direct	Names the original shop near the Silver Pavilion.
+ky	w394941	G088	body	Direct	Explicit riverside walk after dining in Gion.
+ky	w394941	G242	body	Direct	Suggests an autumn walk by the Kamo.
+ky	w394941	G420	body	Direct	Evening river section recommends cooling off here.
+ky	w394941	G532	body	Direct	Separate river entries include cycling and leisure.
+ky	w114942	G386	F497	Direct	Named noodle stop in the itinerary.
+ky	w114942	G532	F1022	Direct	Local recommendation for oyakodon at this udon shop.
+ky	w114942	G666	F1212	Direct	Shrimp tempura noodles at the Okazaki address.
+ky	t1384155	G129	body	Direct	Highlights the stone lane and photography restrictions.
+ky	t1384155	G260	body	Direct	Flower route explicitly walks this lane.
+ky	t1384155	G313	body	Direct	Route to Kodaiji via the scenic lane.
+sg	w387748	G035	R36	Direct	Editor pick highlights the airport complex's stores.
+sg	w387748	G072	R8	Direct	Dedicated stop in island activity guide.
+sg	w387748	G173	R1	Direct	Guide entirely devoted to Jewel's mall.
+sg	w387748	G200	R8	Direct	Named attraction at 78 Airport Boulevard.
+sg	w387748	G237	R1	Direct	Guide lists 23 activities at Jewel during layovers.
+sg	w387748	G418	R1	Direct	Encourages visitors to linger at the airport mall.
+sg	w387748	G515	R1	Direct	Itinerary includes Jewel as an attraction.
+sg	w387748	G529	R1	Direct	The day-one itinerary starts at Jewel.
+sg	w387748	G548	R1	Related	Opening comparison only. Article offers activities away from Jewel.
+sg	w67911	G013	F1	Direct	Maxwell stop for Fuzhou oyster cakes.
+sg	w67911	G022	F1	Direct	Suggested breakfast at this hawker center.
+sg	w67911	G072	F1	Direct	Included in the writer's favorite hawker centers.
+sg	w67911	G091	F70	Direct	Hawker recommendations at 1 Kadayanallur.
+sg	w67911	G097	F70	Direct	CBD food centre guide specifies the same address.
+sg	w67911	G107	F70	Direct	Section six describes a school lunch visit here.
+sg	w67911	G438	F1	Direct	Named center with advice on choosing stalls.
+sg	w67911	G453	F1	Direct	Names the center and its chicken rice stall.
+sg	w67911	G462	F1	Direct	Lunch recommendation for Tian Tian within Maxwell.
+sg	w67911	G493	F1	Direct	Listed as a hawker food choice near Chinatown.
+sg	w67911	G641	F1763	Direct	Tanjong Pagar guide includes Maxwell for food stalls.
+sg	w67911	G657	F1	Direct	Chinese-language recommendation for Maxwell chicken rice.
+sg	w26560	G022	F8	Direct	Distinctive Victorian hawker center under spelling variant.
+sg	w26560	G024	F18	Direct	CBD market singled out for cast iron architecture.
+sg	w26560	G072	F8	Direct	Listed among personally visited favorite food centers.
+sg	w26560	G091	F18	Direct	Directory of recommended centers at 18 Raffles Quay.
+sg	w26560	G097	F18	Direct	CBD hawker guide confirms the Raffles Quay address.
+sg	w26560	G575	F8	Direct	Itinerary explicitly schedules dinner at Lau Pa Sat.
+sg	w26560	G657	F8	Direct	Specific food stall and late-night dining recommendations.
+sg	d6306918	G177	body	Direct	Garden sound and light show with two start times.
+sg	d6306918	G418	body	Direct	Free nightly performance identified by name.
+sg	d6306918	G498	body	Direct	Itinerary heads to Supertree Grove for the show.
+sg	d6306918	G603	body	Direct	Evening show name with two performance times.
+sg	d6306918	G635	body	Direct	Named grove light show among popular activities.
+sg	w121140	G013	F10	Direct	Dedicated hawker section on the Old Airport Road center.
+sg	w121140	G091	F307	Direct	Street number 51 with featured hawker dishes.
+sg	w121140	G438	F10	Direct	Profile highlights this long-established food center.
+sg	w121140	G548	F10	Direct	Food stop suggested before returning to airport.
+sg	w393499	G048	F208	Direct	Restaurant inside the National Gallery.
+sg	w393499	G169	F87	Direct	National Gallery fine dining at unit 01-04.
+sg	w393499	G191	F87	Direct	Chef Julien Royer's restaurant profiled.
+sg	w393499	G439	F1383	Direct	Restaurant recommended for bold design.
+sg	w393499	G448	F23	Direct	Describes the pastel dining room at Odette.
+sg	w393499	G462	F23	Direct	National Gallery French dining with advance booking.
+sg	w393499	G518	F1541	Direct	Specific recommendation to book chef Royer's restaurant.
+sg	w393499	G609	F1706	Direct	Gallery restaurant singled out among ranked restaurants.
+sg	w393499	G616	F23	Direct	Recommends French dining alongside Les Amis.
+sg	w393499	G729	F1814	Direct	National Gallery unit named in French dining feature.
+sg	w376546	G040	F171	Direct	Grand bar at 600 North Bridge.
+sg	w376546	G151	F38	Direct	Art Deco bar inside Parkview Square.
+sg	w376546	G430	F1347	Direct	Historic-style bar recommended for dates.
+sg	w376546	G452	F1424	Direct	Dedicated bar review describing its elaborate interior.
+sg	w376546	G731	F38	Direct	Champagne room and gin collection in Parkview Square.
+sg	w26558	G040	F179	Direct	Cocktail bar at 52A Amoy Street.
+sg	w26558	G151	F9	Direct	Firsthand bar visit at the Amoy Street address.
+sg	w26558	G176	F9	Direct	Same Amoy Street bar with directions.
+sg	w26558	G406	F12	Direct	Cocktail guide recommends Native's experimental drinks.
+sg	w26558	G430	F12	Direct	Intimate cocktail bar recommended before dinner.
+sg	w26558	G452	F12	Direct	Describes climbing stairs at Amoy Street.
+sg	w26558	G731	F9	Direct	Specific bar address at 52A Amoy.
+sg	w26558	G732	F9	Direct	Amoy bar singled out for local ingredients.
+sg	w1101331	G035	R39	Direct	Little India store with exact Syed Alwi address.
+sg	w1101331	G072	R9	Direct	Recommends late-night shopping at Mustafa.
+sg	w1101331	G186	R9	Direct	Identifies Mustafa for Little India shopping.
+sg	w1101331	G269	R228	Direct	Specific stop at 145 Syed Alwi.
+sg	w1101331	G473	R259	Direct	Midnight shopping recommendation in Little India.
+sg	w1101331	G575	R16	Direct	Named in a recommended Little India shopping route.
+sg	w417126	G013	F107	Direct	Dedicated profile of the Chinatown food market.
+sg	w417126	G097	F37	Direct	CBD hawker list includes the Upper Cross location.
+sg	w417126	G107	F450	Direct	Section four profiles Hong Lim.
+sg	w417126	G518	F37	Direct	Breakfast and brunch recommended at the center.
+sg	w398872	G516	F1507	Direct	Bukit Merah outlet among three recommendations.
+sg	w398872	G517	F1522	Direct	Alexandra Village identified as the final restaurant stop.
+sg	w398872	G518	F64	Direct	Third-generation kitchen at 124 Bukit Merah.
+sg	w398872	G525	F1576	Direct	Address specifies block 124 and unit 01-136.
+sg	w398872	G740	F64	Direct	Restaurant profile identifies the same block and unit.
+sg	w546222	G035	R34	Direct	Orchard mall highlighted for its facade.
+sg	w546222	G419	R233	Direct	Curved glass on Orchard Road singled out.
+sg	w546222	G514	R2	Related	Named only as a shopping option near a recommended hotel.
+sg	w546222	G529	R2	Incidental	Only a nearby sight in the MRT table for Orchard station.
+sg	w546222	G589	R2	Direct	Dedicated shopping section on ION at Orchard.
+sg	w376544	G040	F178	Direct	New York-inspired bar at 1 Cuscaden Road.
+sg	w376544	G068	F71	Direct	Conrad Singapore Orchard hotel bar.
+sg	w376544	G151	F71	Direct	Second floor of the Conrad at 1 Cuscaden.
+sg	w376544	G452	F1421	Direct	Hotel cocktail bar singled out for its interior.
+sg	w376544	G731	F1830	Direct	Cuscaden hotel bar recommended for barrel-aged classics.
+sg	w1076418	G116	F484	Direct	Bengali and Punjabi restaurant at 32 Race Course.
+sg	w1076418	G178	F824	Direct	Same culinary pair on Race Course Road.
+sg	w1076418	G388	F980	Direct	Specific restaurant named in Little India.
+sg	w444783	G040	F176	Direct	Address at 165 Tanjong Pagar Road.
+sg	w444783	G151	F677	Direct	Amara lobby bar with ranking and recommendations.
+sg	w444783	G406	F51	Former	Describes the former Amoy Street location. Current venue is at Amara.
+sg	w444783	G430	F1349	Direct	Bar recommendation at 165 Tanjong Pagar.
+sg	w444783	G452	F51	Direct	Named bar with advice to reserve online.
+sg	w444783	G731	F1827	Direct	Amara address explicitly given in the bar profile.
+sg	w388231	G446	F54	Direct	Food court recommendation in Changi Village.
+sg	w388231	G611	F54	Direct	Changi Village itinerary names this center for food.
+sg	w388231	G617	F1727	Direct	Specific center recommended as a necessary village stop.
+sg	w427912	G015	F156	Direct	French restaurant on Scotts Road.
+sg	w427912	G169	F86	Direct	French fine dining within Shaw Centre.
+sg	w427912	G191	F86	Direct	Classic French recommendation at Shaw Centre.
+sg	w427912	G514	F15	Direct	Chef Lepinoy identifies the French restaurant.
+sg	w427912	G518	F63	Direct	Scotts Road venue recommended for French fine dining.
+sg	w427912	G609	F15	Direct	Ranked French dining room with 1994 opening year.
+sg	w427912	G616	F15	Direct	French dinner and wine list singled out.
+sg	w427912	G729	F63	Direct	Named Shaw Centre French dining entry.
+sg	w3996447	G209	F48	Direct	Resident music collectives distinguish the bar.
+sg	w3996447	G430	F1352	Direct	Recommends the bar for vinyl DJ sets.
+sg	w3996447	G731	F48	Direct	North Canal Road bar for Asian music.
+sg	w3996447	G732	F1845	Direct	Names the drinks and music venue with its address.
+sg	w427951	G015	F162	Direct	Civic District recommendation by St Andrew's Road.
+sg	w427951	G467	F1482	Direct	Original article names the National Gallery restaurant for Peranakan dishes.
+sg	w427951	G517	F1521	Direct	National Gallery afternoon tea recommendation.
+sg	w212958	G072	R72	Direct	Historic retail center featured as a shopping stop.
+sg	w212958	G258	R3	Direct	Guide dedicated to sports and thrift shopping in this mall.
+sg	w212958	G640	R3	Direct	Recommends the center for inexpensive sports gear.
+sg	w19189	G529	S1	Direct	Named day-one destination and dedicated skyline gardens entry.
+sg	w19194	G529	S3	Related	Sightseeing bus and MRT stops only for the Botanic Gardens.
+sg	w30593	G529	S13	Incidental	Zoo appears in an MRT table. Day-four itinerary names the night safari.
+sg	w119275	G529	S40	Direct	Explicit Merlion Park stop on day one.
+sg	w19196	G529	S2	Incidental	National Gallery appears solely in the City Hall MRT row.
+sg	w19201	G529	S41	Related	Named in Bugis station and sightseeing bus lists only.
+sg	w19195	G529	S7	Incidental	Only an attraction label by Chinatown MRT.
+sg	w67877	G529	A3	Direct	Day-four itinerary explicitly includes Orchard Road.
+sg	c80615	G529	A2	Direct	Day-two itinerary includes Chinatown and its food.
+sg	t3512383	G529	A7	Related	Mentioned as a stop on MRT and sightseeing bus lists.
+sg	w67862	G529	A5	Direct	Day-two visit to Clarke Quay and separate evening section.
+sg	w19192	G529	A11	Direct	Day-three itinerary with island sights featured.
+sg	w19212	G529	A23	Incidental	CHIJMES only a label in the City Hall station row.
+sg	w67899	G529	A22	Related	MRT entry names the street. Itinerary suggests the broader Arab quarter.
+sg	w75222	G072	body	Direct	Favorite hawker centers named in the food section include Golden Mile.
+sg	w67911	G575	body	Direct	Recommends the hawker center and Lau Pa Sat to sample local dishes.
+tw	d10807200	G557	lead	Related	Recommends the larger music complex. The museum is named as one building among several.
+tw	d2723833	G546	lead	Incidental	Cherry blossom article links and neighborhood labels within a restaurant guide.
+tw	d10882290	G438	lead	Related	Mall identified for locating the ice rink.
+tw	w84175	G227	lead	Unclear	Late-night dining recommendation gives no branch location.
+hk	w2437598	G437	lead	Incidental	Promotional link to a Central feature in a Sha Tin article.
+hk	w2437598	G446	lead	Incidental	Linked Central feature within a Tuen Mun guide.
+hk	w30908	G008	lead	Incidental	Former name of the museum in an alphabetical navigation list.
+hk	w2437598	G212	lead	Related	Landmark on the bus tour, no visit described.
+bj	c11089911	G395	lead	Unclear	Pastry brand named without identifying the Dengshikou shop.
+bj	c10562163	G099	lead	Related	Mentougou dining advice unrelated to Wangfujing.
+bj	c10562163	G423	lead	Related	Guanganmen restaurant recommendations point to another district.
+bj	c11085326	G225	lead	Incidental	Tourist restaurant examples in guidance on avoiding conventional food.
+bj	t4467219	G682	lead	Incidental	Shop name containing the street name.
+sg	d3650372	G493	A32	Incidental	The sole mention concerns cheaper places to stay near the Civic District.
+sg	w7156270	G498	F6	Direct	Day-one route includes a timed lunch and community market section.
+os	w410094	G267	lead	Related	Different Chitose known for beef soup.
+os	w410094	G287	lead	Related	Namba restaurant for soup and udon.
+os	w410094	G303	lead	Incidental	Isolated name in transition between Sumiyoshi Taisha sections.
+os	t6884802	G144	lead	Direct	Recommends the arcade for its more than 100 pinball machines.
+os	t32851247	G512	lead	Direct	Names the hall and describes the former wrestlers' show.
+os	t32851247	G523	lead	Direct	Timed day-trip stop for the sumo performance.
+os	t4430157	G236	lead	Incidental	Chance encounter with a staff member in a street scene.
+os	t6433646	G479	lead	Direct	Chosen by name for traditional kitchenware in the shopping guide.
+os	w117070	G129	lead	Direct	Umeda 13F highlighted for three shops including this one, distinct from Shinsaibashi DX.
+os	w117070	G479	lead	Direct	Umeda shopping recommendation singles out this shop and Nintendo for limited goods.
+os	w126168	G077	lead	Unclear	Nearby calligraphy museum identified within a neighborhood overview.
+sh	c11147086	G048	lead	Related	Huanghe Road branch.
+sh	c11147086	G205	lead	Related	North of People's Square, a different branch.
+sh	c11147086	G263	lead	Related	North of People's Square, a different branch.
+sh	c11147086	G527	lead	Related	People's Square branch specified.
+sh	c11147086	G631	lead	Unclear	Soup dumpling brand given without a location.
+sh	c11147086	G647	lead	Unclear	Brand on a short list of dumpling suppliers.
+sh	c98472	G044	lead	Unclear	General cruise feature lacks an explicit landing.
+sh	c98472	G118	lead	Unclear	Evening cruise suggested without a pier.
+sh	c98472	G254	lead	Unclear	Shiliupu boarding, though the street number 531 differs from 551 at Area 2.
+sh	c98472	G281	lead	Unclear	Cruise from the Bund with no particular boarding area.
+sh	c98472	G285	lead	Direct	Recommends the 45–60 minute round trip from Shiliupu and gives the route.
+sh	c98472	G291	lead	Unclear	Bundled food tour and river cruise with no boarding pin.
+sh	c98472	G467	lead	Related	Shiliupu given as a ticket outlet alongside hotel desks.
+sh	c20817937	G647	lead	Unclear	Recommended restaurant for a seasonal dish with no location.
+sh	c91536	G120	lead	Unclear	Garden is a direction in Nanxiang. Text recommends local gardens in general.
+sh	c91536	G129	lead	Related	Restaurant carrying the garden's name.
+sh	c91536	G288	lead	Unclear	Garden described as a top classical garden in the Nanxiang Old Street entry.
+sh	c76792	G324	lead	Incidental	One name within the district heritage summary.
+sh	c31659493	G644	lead	Unclear	Collective recommendation for several cultural enclaves within the shopping district.
+tw	w947	G015	lead	Incidental	The river originates in the park.
+tw	w947	G140	body	Direct	Top destination in the ten picks, with a dedicated park day trip and several seasonal routes.
+tw	w947	G185	lead	Incidental	Describes the location of the districts covered by the food guide.
+tw	w947	G212	lead	Related	Qixing ascent named as an alternative to short hikes.
+tw	w947	G225	lead	Related	Mentions walking areas within the park.
+tw	w947	G237	lead	Related	Bathhouse recommendation within the park.
+tw	w947	G242	lead	Unclear	Onward bus directions from Beitou and related day trip link.
+tw	w947	G294	lead	Incidental	Hotel proximity to the park.
+tw	w947	G374	lead	Related	Seven Stars Peak viewpoint.
+tw	w947	G396	body	Direct	Route enters the park and recommends its quieter scenery before continuing to Neihu.
+tw	w947	G421	lead	Related	Recommendation for specific trails in the foothills.
+tw	w947	G497	lead	Related	Single walk in the western part of the park.
+tw	w947	G512	body	Direct	Full park day trip section near the end with flower and seasonal stops.
+tw	w947	G519	body	Direct	Park itinerary and transit, with particular attention to the silvergrass season.
+tw	w947	G530	lead	Related	Longfeng Valley hot spring district within the park.
+tw	w947	G537	body	Direct	Dedicated family outing entry for the park and volcanic scenery.
+tw	w947	G557	lead	Incidental	Repeated navigation links to an article about this park.
+tw	w79274	G016	lead	Related	Description of the two halls within the memorial square.
+tw	w79274	G140	lead	Related	Names the hall as part of the square.
+tw	w79274	G487	lead	Related	Refreshment option inside the hall.
+tw	w1461749	G227	lead	Incidental	Photo caption about enjoying a local drink.
+tw	w79273	G016	lead	Related	Description of the buildings that make up the square.
+tw	w79273	G077	lead	Related	Paired architecture on the grounds.
+tw	w79273	G140	lead	Related	Names the hall as part of the square.
+tw	d13386320	G537	lead	Related	One of several gardens within a larger park recommendation.
+tw	w126758	G015	body	Direct	Route with a dedicated section on park landscape and water play.
+tw	w126758	G199	lead	Related	Cycling connection via Lin An Ta gate.
+tw	w126758	G350	lead	Incidental	Seen from a viewpoint elsewhere.
+tw	w126758	G439	body	Direct	Recommends watersports at this park on the riverside ride.
+tw	w126706	G447	lead	Incidental	One of several examples in architectural history.
+tw	w126757	G442	body	Direct	Explicitly named on the list of other recommended attractions in Tianmu.
+tw	w4878032	G459	body	Direct	Recommends the wooden dormitory complex between Guting and Dongmen.
+tw	w4878032	G512	body	Direct	Dedicated entry on former prison residences with Jinhua Street address.
+tw	w126773	G074	lead	Related	Trailhead for Fuzhoushan, washrooms and wayfinding only.
+tw	w126813	G196	lead	Incidental	Temple identified as the midpoint of the market.
+tw	d19124539	G493	lead	Unclear	Embedded related food post in a dating guide lists the buffet.
+tw	w126782	G074	body	Direct	Trail name and route from Jiantan station are explicit.
+tw	w445447	G519	lead	Incidental	Related post link at the end of a mountain route.
+tw	w437929	G350	body	Direct	48th floor sky bar named in the nighttime dining recommendations.
+hk	d1262280	G219	lead	Incidental	Station access reference in a transit article.
+hk	d1262280	G437	body	Direct	Numbered temple recommendation with a street address in Sha Tin.
+hk	w37329	G008	lead	Incidental	Alphabetical links to attractions.
+hk	w37329	G141	lead	Incidental	Boundary of a commercial district.
+hk	w37329	G186	lead	Incidental	Tram stop for Tai Hang.
+hk	w37329	G337	lead	Incidental	Library opposite this park.
+hk	w1715887	G072	lead	Related	Bistro at The Mills.
+hk	w1715887	G150	lead	Related	Children's indoor play center within The Mills.
+hk	w1715887	G153	lead	Related	Tasting session inside the complex.
+hk	w1715887	G260	lead	Incidental	Address of a shop.
+hk	w37337	G168	body	Direct	Advises going to the Ritz-Carlton bar on floor 118.
+hk	w999382	G248	lead	Incidental	Village and buses at the end of a walk.
+hk	w999382	G283	lead	Related	Tai Mei Tuk waterfall.
+hk	w999382	G287	lead	Related	Tai Mei Tuk bike route and rental return point, no dam location.
+hk	w999382	G300	lead	Related	Different family walk.
+hk	w999382	G320	lead	Related	Beach between village and reservoir.
+hk	w445415	G087	lead	Incidental	Founders identified in a description of another bar.
+hk	w121642	G016	body	Direct	Kowloon itinerary between Mong Kok and the clock tower.
+hk	w861369	G329	lead	Incidental	Car park directions.
+hk	w121631	G150	lead	Related	View from the Noah's Ark theme park.
+hk	w121631	G283	lead	Related	Photographed from a different spot.
+hk	w121631	G288	lead	Related	Distant view from the Peak.
+hk	w121631	G292	lead	Related	Sunset alignment from Tsing Yan Shan.
+hk	w121631	G311	lead	Related	Views on a hiking route.
+hk	w121631	G320	lead	Related	Beach viewpoint.
+hk	w121631	G329	lead	Incidental	Related article title.
+hk	w121631	G410	body	Direct	Recommends the Tsing Ma span from Lantau Link Viewing Platform.
+hk	w369041	G152	body	Direct	Wet-weather option in Kowloon Park's old barracks.
+hk	w369041	G170	body	Direct	Free admission to the exhibits and restored barracks identified.
+hk	w369041	G213	lead	Related	Closure warning and a roll call of park amenities.
+hk	w36972	G016	body	Direct	Both halves of the street recommended in the Mong Kok feature.
+hk	w36972	G152	lead	Related	Southern stretch for the Ladies' Market only.
+hk	w36972	G170	lead	Incidental	Aquarium shops noted in passing beside the bird garden.
+hk	w36972	G262	body	Direct	Explicit itinerary connects the Ladies' Market and Goldfish Market along this street.
+hk	w36972	G264	lead	Related	Both markets appear but the Goldfish Market address is Bute Street.
+hk	w36972	G289	lead	Related	Ladies' Market only.
+hk	w36972	G454	lead	Related	Ladies' Market only.
+hk	w6592223	G300	lead	Related	Near mountain peaks outside the first section of the trail.
+hk	w6592223	G312	lead	Related	Stage four.
+hk	w6592223	G314	lead	Related	Stage four.
+hk	w6592223	G459	lead	Incidental	Connecting trail to nearby parks.
+hk	d7802602	G152	body	Direct	Directs visitors beyond the village on days with clear weather.
+hk	d7802602	G182	body	Direct	Recommends this viewing point for dolphins and advises binoculars.
+hk	d7802602	G288	body	Direct	Explicit Tai O walking route to Fu Shan for the panorama.
+sg	w393402	G429	lead	Incidental	Design museum location.
+sg	w393402	G449	lead	Related	Route to admire the Esplanade.
+sg	t23731383	G493	lead	Related	Park profile discusses the paid indoor museum for the Ten Courts of Hell.
+sg	t23731383	G594	lead	Related	Guide to free museums distinguishes the open paid section from the closed park.
+sg	w835154	G643	lead	Incidental	Nearby restaurant landmark.
+sg	w5722404	G024	lead	Related	Description of Marina Bay Sands components.
+sg	w5722404	G449	lead	Direct	Designer shopping at the mall explicitly recommended.
+sg	w5722404	G498	lead	Related	Suggested lunch spot inside the mall.
+sg	w5722404	G534	lead	Direct	Specifically chosen for shopping and entertainment.
+sg	w75232	G537	lead	Related	Swee Choon Express.
+sg	w67907	G445	lead	Direct	Names the Sentosa adventure park and treetop activities.
+sg	d6306339	G269	lead	Incidental	Walk time from the temple given alongside a festival reference.
+sg	d6306339	G603	lead	Direct	Recommends this temple to see Hindu rituals.
+sg	d6306937	G533	lead	Related	Different organization using the temple name for a gallery.
+sg	w19190	G464	lead	Incidental	Museum location.
+sg	w19190	G469	lead	Direct	Walking route ends on the bridge with advice for photos from the pods.
+sg	w19190	G498	lead	Related	Crossing for the next stop, described as scenic.
+sg	t17806127	G424	lead	Incidental	Related video in a hiking guide.
+sg	w74614	G262	lead	Incidental	Comparison with wax figures on a fort tour.
+sg	w67905	G040	lead	Incidental	Reference to the street's earlier nightlife.
+sg	w67905	G107	lead	Unclear	Clothes shopping aside in a food review.
+sg	w67905	G498	lead	Incidental	Getting there section labels the MRT stop.
+sg	w67905	G711	lead	Incidental	Link to a separate shopping guide.
+sg	w395844	G089	lead	Unclear	Everton Park profile gives unit 01-04, current listing 01-40.
+sg	w1076131	G470	lead	Direct	Recommends Janice Wong desserts and gives 21A Lorong Liput.
+sg	w212877	G560	lead	Direct	Recommends the naval museum galleries. Temporary renovation dates refer to 2022.
+sg	w4080099	G643	lead	Direct	One of three murtabak recommendations opposite Masjid Sultan.
+sg	w14494468	G609	lead	Incidental	Black Pearl guide awards headline.
+sg	w14494468	G616	lead	Incidental	Black Pearl restaurant awards.
+sg	c139031000	G004	lead	Direct	Suggests obtaining race seats and describes the circuit.
+sg	c139031000	G493	lead	Incidental	Peak prices during events.
+sg	c139031000	G498	lead	Incidental	Busy month in a weather table.
+sg	c139031000	G603	lead	Incidental	Related article from 2013 about winning tickets.
+sg	d6306194	G264	lead	Direct	Title highlights the extension, with activities at COMO and the discovery center.
+sg	d6306194	G533	lead	Related	Single center within the extension.
+sg	d6306194	G534	lead	Direct	Extension singled out for colonial houses and landscape.
+sg	d3649324	G389	lead	Incidental	Individual stall address.
+sg	d3649324	G411	lead	Incidental	Individual stall location.
+sg	d3649324	G525	lead	Incidental	Food stall address.
+sg	w212817	G241	lead	Incidental	Restaurant location.
+sg	w803758	G469	lead	Unclear	Links Little Guilin to the neighboring nature park and its separate quarry.
+sg	w803758	G473	lead	Direct	Identifies the exact town park and describes the granite outcrop.
+sz	c13684585	G066	lead	Incidental	Bus stop and onward walking directions.
+sz	c18129236	G117	lead	Unclear	One of three popular scenic spots identified in the district overview.
+bj	c75604	G219	lead	Related	Neighboring Grand View Garden Hotel.
+bj	c10521079	G370	lead	Incidental	Palace Museum navigation links.
+bj	c10521079	G381	lead	Incidental	Palace Museum navigation links.
+bj	c10521079	G391	lead	Incidental	Palace Museum navigation links.
+bj	c10562259	G225	lead	Incidental	Compares unfavorably with Palace Banquet.
+bj	c76636	G114	lead	Direct	Explicit recommendation for a picnic west of the zoo.
+bj	c87223	G008	lead	Incidental	Long museum index.
+bj	c83691	G423	lead	Incidental	Nearby attractions links after bus directions.
+bj	c15160790	G370	lead	Incidental	Palace Museum navigation links.
+bj	c15160790	G381	lead	Incidental	Palace Museum navigation links.
+bj	c15160790	G391	lead	Incidental	Palace Museum navigation links.
+ky	w432337	G351	lead	Incidental	Klook image in a group next to a dining recommendation for different venues.
+ky	w1072905	G399	lead	Incidental	Landmark to locate the miso supplier for station souvenirs.
+ky	w857581	G605	lead	Incidental	Link to previous food article.
+ky	w857581	G664	lead	Incidental	Link to next food article.
+ky	w125651	G129	lead	Related	Nearby temple noted on a walk between three other World Heritage sites.
+ky	w125651	G548	lead	Incidental	District within the address.
+ky	d5645679	G259	lead	Incidental	Sushi restaurant location.
+ky	d5645679	G404	lead	Related	Gallery tenant of the shopping arcade.
+bj	t1937429	G114	E74	Direct	Cooking classes recommended at 1 Jiudao Wan Zhong Xiang.
+bj	t1937429	G270	E99	Direct	Inclusive cooking lessons identified at the cultural center.
+bj	t1514832	G049	E15	Direct	Acrobatic show and address at 36 North East Third Ring Road.
+bj	t1514832	G090	E33	Direct	Specific performance type and theater given.
+bj	t1514832	G141	E85	Direct	Explicitly selected among evening performances.
+bj	t1514832	G189	E89	Direct	Acrobatic act with ticket advice.
+bj	t1514832	G270	E96	Direct	Named acrobatic theater visit.
+bj	t1514832	G286	E115	Related	Same theater, but the program is Millennium Drum.
+bj	t1514832	G338	E8	Direct	Dedicated entry on theater acrobatics.
+bj	t1514832	G408	E137	Direct	Theater selected specifically for acrobatics.
+bj	t1514832	G875	E187	Related	Although filed under acrobatics, the actual recommendation is for the Shanxi drum troupe.
+bj	c10758243	G124	E82	Direct	Listed as one of three recreation choices in Miyun.
+bj	c10758243	G410	E138	Direct	One of three local ski resort recommendations.
+bj	c10758243	G701	E165	Direct	Miyun ski resort selected for first lessons.
+ky	w125652	G003	E27	Direct	Year-end kabuki performance named.
+ky	w125652	G070	E61	Direct	Dedicated performing arts entry describes kabuki.
+ky	w125652	G129	E4	Direct	Kabuki highlighted alongside architectural value by Shijo bridge.
+ky	w125652	G215	E95	Direct	Recommended for experiencing theater on Shijo.
+ky	w125652	G330	E4	Direct	Dedicated year-end kabuki article.
+ky	t325722	G003	E22	Direct	Explicit venue of spring Miyako Odori.
+ky	t325722	G057	E50	Direct	Dance and venue given with ticket details.
+ky	t325722	G070	E57	Direct	Seasonal geiko and maiko performances at the main venue.
+ky	t325722	G338	E169	Direct	Advises visitors to follow Hanamikoji to see maiko perform.
+ky	t325722	G537	S969	Unclear	Spring dance and venue identified but the entry claims temporary closure for renovation.
+ky	c89516	G129	E5	Direct	Saga–Kameoka scenic railway and journey described.
+ky	c89516	G155	E75	Direct	Hozu valley route and distance distinguish the train.
+ky	c89516	G240	E5	Direct	Seasonal illuminated ride named between Saga and Kameoka.
+ky	c89516	G263	E138	Direct	Railway selected to enjoy seasonal scenery.
+ky	c89516	G319	E6	Direct	Explicit recommendation to board for the view.
+ky	c89516	G350	E170	Direct	Scenic railway through the gorge recommended.
+ky	c89516	G364	E6	Direct	Direct advice to ride through Hozu Gorge.
+ky	c89516	G398	E185	Direct	Train profiled for the scenery. Suggested itinerary uses the short Arashiyama to Saga stretch.
+ky	c89516	G455	E6	Direct	Family recommendation for nature viewing.
+ky	c89516	G559	E308	Direct	One of ten named fall foliage activities.
+ky	c89516	G575	E6	Direct	Autumn views with station and booking information.
+ky	w469644	G072	E66	Direct	Dance club recommendation with street number.
+ky	w469644	G088	E70	Direct	Explicit nightclub stop off Kiyamachi.
+ky	w469644	G212	F295	Direct	Named among three clubs for dancing.

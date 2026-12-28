@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/activity/194466-kyoto-traditional-japanese-knife-making-workshop/",
+  "title": "Experience traditional knife making in Kyoto - Klook",
+  "sha256": "d10d2059cd2ba658a38a668781c0ab78e8b6fd29ce4058fff96b3ffec9f8c7fd",
+  "city": "ky",
+  "category": "detail",
+  "related": {
+    "https://www.klook.com/destination/c30-kyoto/": "Kyoto"
+  },
+  "card_labels": {},
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "Experience traditional knife making in Kyoto - Klook",
+      "sku": "194466",
+      "url": "https://www.klook.com/activity/194466-kyoto-traditional-japanese-knife-making-workshop/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kyoto",
+        "addressCountry": "JP",
+        "streetAddress": "Takatsuji Mihara Building"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 35.0002841,
+        "longitude": 135.7586381
+      },
+      "rating": {
+        "ratingValue": 5,
+        "reviewCount": 275,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "description": "Klook Travel",
+      "brand": {
+        "name": "Klook"
+      },
+      "offer": {
+        "priceCurrency": "USD",
+        "price": 64.19,
+        "availability": "http://schema.org/InStock"
+      }
+    }
+  ],
+  "scores": [
+    "5.0 / 5 276 reviews 900+ booked Takatsuji Mihara Building",
+    "5.0 / 5 276 reviews 900+ booked",
+    "5.0 / 5 276 reviews",
+    "5.0 / 5",
+    "276 reviews"
+  ],
+  "listed_provider": [],
+  "visitor_facts": [
+    "Home Japan Kyoto Experience traditional knife making in Kyoto",
+    "Experience traditional knife making in Kyoto",
+    "In this experience, you will actually experience the finishing process of Japanese kitchen knives, which is one of Kyoto's manufacturing cultures.",
+    "In the workshop, we will explain the tools, materials, and processes of knife making in an easy-to-understand manner.",
+    "With the support of craftsmen, you will sharpen the blade and finish the knife to completion.",
+    "Small group size, no experience or specialized knowledge is required.",
+    "You can take the completed knife home with you.",
+    "This is an experience where you can feel the \"culture of making\" in Kyoto, which you cannot encounter just by sightseeing.",
+    "What to expect",
+    "Kyoto is a city that has poured its sense of beauty and craftsmanship into everyday tools.",
+    "In this experience, you will actually experience the finishing process of Japanese kitchen knives, which is one of Kyoto's manufacturing cultures, with the support of craftsmen.",
+    "It is a small group system and no experience or expertise is required.",
+    "Please feel the 'creating culture' of Kyoto, which you cannot encounter just by sightseeing."
+  ],
+  "summary": "Klook Travel",
+  "venue_labels": [
+    "streetAddress Takatsuji Mihara Building",
+    "street_address Takatsuji Mihara Building"
+  ],
+  "public_location_text": [],
+  "rating_attribution": []
+}

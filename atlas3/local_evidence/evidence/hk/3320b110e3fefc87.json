@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.kkday.com/zh-hk/category/hk-hong-kong/workshops/list",
+  "title": "Top 34 香港 工作坊 - 2026 更新 - KKday",
+  "sha256": "534bd1545f37636ed5755c9ddeb0cde01eaaa38cba96dec295eced06d27d2b9d",
+  "city": "hk",
+  "category": "directory",
+  "related": {
+    "https://www.kkday.com/zh-hk/destination/hk-hong-kong": "香港",
+    "https://www.kkday.com/zh-hk/product/287451": "PayMe高達$280折扣 【KKday獨家】Tiny Steam Factory 微影夢工場｜全新登場｜聖誕親子優惠：人手組裝模型巴士+100FUN樂滿紛入場套票｜啟德零售館 4.6 (160)・1K+ 個已訂購 立即確認 明日可用 近期爆紅 HK$ 150 起 HK$ 300 50% OFF",
+    "https://www.kkday.com/zh-hk/product/183689": "PayMe高達$280折扣 KKday獨家優惠｜聖誕限定｜多多美麵包西餅工場親子體驗｜聖誕造型麵包DIY製作＋即場享用｜參觀本地麵包工場｜獨家加送價值HK$98 聖誕禮物籃＋帶走作品＋證書｜此活動按人頭收費 4.7 (124)・900+ 個已訂購 明日可用 連續 80 則好評 HK$ 288 HK$ 346 17% OFF",
+    "https://www.kkday.com/zh-hk/product/105264": "【聖誕限定工作坊】聖誕花圈 / 聖誕花卡 / 迷你聖誕樹 4.8 (9)・50+ 個已訂購 信賴商家 HK$ 299 起",
+    "https://www.kkday.com/zh-hk/product/891387": "長洲文化館・叁三非遺館｜平安包＋漆扇手作工作坊｜送芒果糯米糍 立即確認 中文導覽 HK$ 198",
+    "https://www.kkday.com/zh-hk/product/594155": "【觀塘手作體驗】1.5小時毛線編織坐墊 / 寵物床工作坊｜Myosotis.flower 信賴商家 立即確認 明日可用 期間內隨時可用 HK$ 388 起",
+    "https://www.kkday.com/zh-hk/product/267307": "【親子室內好去處】 人氣簇絨地氈Tufting、Artjam自由繪、酒精墨水畫、 水晶滴膠小夜燈等特色工作坊｜適合四歲以上兒童｜銅鑼灣 4.5 (2) 立即確認 HK$ 250 起",
+    "https://www.kkday.com/zh-hk/product/38920-neon-light-diy-workshop": "【手作霓虹燈】觀塘｜Myosotis.flower 霓虹燈DIY工作坊 4.8 (38)・200+ 個已訂購 信賴商家 連續 25 則好評 HK$ 299 起 HK$ 399 25% OFF",
+    "https://www.kkday.com/zh-hk/product/375571": "【KKday獨家優惠】Out of Colours - 訂製個性化唇膏工作坊｜唇膏體驗｜唇彩體驗｜親子好去處｜閨蜜好去處｜銅鑼灣好去處 5.0 (2)・25+ 個已訂購 立即確認 明日可用 HK$ 320 起 HK$ 400 20% OFF",
+    "https://www.kkday.com/zh-hk/product/266430": "【KKday獨家】STEM - LEGO積木編程體驗工作坊｜適合4至8歲小朋友｜銅鑼灣 4.0 (1) 立即確認 HK$ 320 HK$ 360 11% OFF",
+    "https://www.kkday.com/zh-hk/product/589572": "香港紅磡｜Pinewood Wine 45 分鐘 8 款葡萄酒品酒體驗｜紅酒・白酒・氣泡酒入門品酒 立即確認 中文導覽 明日可用 HK$ 138",
+    "https://www.kkday.com/zh-hk/product/924434": "香港山頂｜霓虹燈工作坊｜親手製作特色發光擺設｜叁三非遺館 立即確認 中文導覽 HK$ 320",
+    "https://www.kkday.com/zh-hk/product/282478": "【KKday 獨家優惠】全港首創｜兒童職業體驗活動｜專業註冊護士教學｜小護士｜抽血實踐｜普通科小小醫生｜人體解剖生理學及X光概念｜頒發證書｜親子主題活動 75+ 個已訂購 HK$ 390 起 HK$ 430 9% OFF",
+    "https://www.kkday.com/zh-hk/product/576724": "灣仔｜VR閱讀空間｜沉浸式閱讀新體驗｜探索立體空間、多元場景｜香港首個設於書店的沉浸式VR閱讀空間 4.3 (3) 立即確認 明日可用 HK$ 68 起",
+    "https://www.kkday.com/zh-hk/product/891313": "【觀塘好去處】日式抹茶工作坊 ｜OFF.AT.5PM 信賴商家 立即確認 中文導覽 HK$ 436",
+    "https://www.kkday.com/zh-hk/product/835356": "陶藝彩繪工作坊 信賴商家 立即確認 今日可用 即買即用 HK$ 449",
+    "https://www.kkday.com/zh-hk/product/573779": "【KKday 親子好去處】大澳海豚石膏娃娃、十二生肖石膏娃娃彩繪工作坊｜送大澳觀光小艇遊船票追尋中華白海豚 4.0 (1) 立即確認 明日可用 HK$ 288",
+    "https://www.kkday.com/zh-hk/product/931880": "香港中環PMQ｜Obellery 銀戒指製作班 中文導覽 HK$ 1,100 起",
+    "https://www.kkday.com/zh-hk/product/38930-flower-box-diy-workshop": "【手作永生花】觀塘｜Myosotis.flower 永生花 DIY 工作坊 4.7 (3)・25+ 個已訂購 信賴商家 HK$ 348 起 HK$ 418 17% OFF",
+    "https://www.kkday.com/zh-hk/product/931879": "香港中環PMQ｜Obellery 銀手鐲製作班 中文導覽 HK$ 2,150",
+    "https://www.kkday.com/zh-hk/category/jp-japan/workshops/list": "日本·工作坊",
+    "https://www.kkday.com/zh-hk/category/kr-south-korea/workshops/list": "南韓·工作坊",
+    "https://www.kkday.com/zh-hk/category/tw-taiwan/workshops/list": "台灣·工作坊",
+    "https://www.kkday.com/zh-hk/category/mo-macau/workshops/list": "澳門·工作坊",
+    "https://www.kkday.com/zh-hk/category/vn-vietnam/workshops/list": "越南·工作坊",
+    "https://www.kkday.com/zh-hk/category/th-thailand/workshops/list": "泰國·工作坊",
+    "https://www.kkday.com/zh-hk/category/cn-china/workshops/list": "中國·工作坊",
+    "https://www.kkday.com/zh-hk/category/us-united-states/workshops/list": "美國·工作坊",
+    "https://www.kkday.com/zh-hk/category/de-germany/workshops/list": "德國·工作坊",
+    "https://www.kkday.com/zh-hk/category/ph-philippines/workshops/list": "菲律賓·工作坊",
+    "https://www.kkday.com/zh-hk/category/es-spain/workshops/list": "西班牙·工作坊",
+    "https://www.kkday.com/zh-hk/category/id-indonesia/workshops/list": "印尼·工作坊",
+    "https://www.kkday.com/zh-hk/category/sg-singapore/workshops/list": "新加坡·工作坊",
+    "https://www.kkday.com/zh-hk/category/ch-switzerland/workshops/list": "瑞士·工作坊",
+    "https://www.kkday.com/zh-hk/category/it-italy/workshops/list": "意大利·工作坊",
+    "https://www.kkday.com/zh-hk/category/my-malaysia/workshops/list": "馬來西亞·工作坊",
+    "https://www.kkday.com/zh-hk/category/fr-france/workshops/list": "法國·工作坊",
+    "https://www.kkday.com/zh-hk/category/au-australia/workshops/list": "澳洲·工作坊",
+    "https://www.kkday.com/zh-hk/category/global/workshops/list": "工作坊",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/restaurants/list": "香港·美食",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/transport/list": "香港·交通",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/attraction-tickets/list": "香港·景點門票",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/airport-transfers/list": "香港·機場交通",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/public-airport-transfers/list": "香港·機場鐵路與巴士",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/experiences/list": "香港·行程＆體驗",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/sightseeing-tours/list": "香港·觀光行程",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/day-tours/list": "香港·半/一日遊",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/amusement-parks/list": "香港·樂園",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/wifi-sim-cards/list": "香港·Wi-Fi & SIM 卡",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/esim/list": "香港·eSIM",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/ferries/list": "香港·渡輪",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/aquariums-zoos/list": "香港·水族館 & 動物園",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/exhibition-events/list": "香港·展演活動",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/exhibitions/list": "香港·展覽",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/indoor-playgrounds/list": "香港·室內遊戲",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/buses/list": "香港·巴士",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/shopping/list": "香港·購物",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/gift-certificates/list": "香港·禮券",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/natural-landscapes/list": "香港·自然風景",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/accommodation/list": "香港·住宿",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/festivals-carnivals/list": "香港·節慶 & 嘉年華",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/cultural-experiences/list": "香港·文化體驗",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/relaxation-beauty/list": "香港·身心放鬆",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/spa-massages/list": "香港·Spa & 按摩",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/souvenirs/list": "香港·伴手禮",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/museums-art-galleries/list": "香港·博物館 & 美術館",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/other-transportation-passes/list": "香港·其他交通通票",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/transport-cards-passes/list": "香港·交通卡＆通行證",
+    "https://www.kkday.com/zh-hk/category/hk-hong-kong/sim-cards/list": "香港·SIM卡"
+  },
+  "card_data": [
+    {
+      "name": "【KKday獨家】Tiny Steam Factory 微影夢工場｜全新登場｜聖誕親子優惠：人手組裝模型巴士+100FUN樂滿紛入場套票｜啟德零售館",
+      "prod_oid": 287451,
+      "rating_count": 160,
+      "rating_star": 4.61,
+      "sale_status": 1
+    },
+    {
+      "name": "KKday獨家優惠｜聖誕限定｜多多美麵包西餅工場親子體驗｜聖誕造型麵包DIY製作＋即場享用｜參觀本地麵包工場｜獨家加送價值HK$98 聖誕禮物籃＋帶走作品＋證書｜此活動按人頭收費",
+      "prod_oid": 183689,
+      "rating_count": 124,
+      "rating_star": 4.7,
+      "sale_status": 1
+    },
+    {
+      "name": "【聖誕限定工作坊】聖誕花圈 / 聖誕花卡 / 迷你聖誕樹",
+      "prod_oid": 105264,
+      "rating_count": 9,
+      "rating_star": 4.78,
+      "sale_status": 1
+    },
+    {
+      "name": "【KKday 獨家優惠】《恐龍移民計劃》沉浸式VR體驗",
+      "prod_oid": 604879,
+      "rating_count": 3,
+      "rating_star": 4.33,
+      "sale_status": 1
+    },
+    {
+      "name": "長洲文化館・叁三非遺館｜平安包＋漆扇手作工作坊｜送芒果糯米糍",
+      "prod_oid": 891387,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "裝修學院 Deco-Academy｜家居維修DIY班｜荔枝角好去處",
+      "prod_oid": 123806,
+      "rating_count": 3,
+      "rating_star": 4.33,
+      "sale_status": 1
+    },
+    {
+      "name": "【觀塘手作體驗】1.5小時毛線編織坐墊 / 寵物床工作坊｜Myosotis.flower",
+      "prod_oid": 594155,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "【親子室內好去處】 人氣簇絨地氈Tufting、Artjam自由繪、酒精墨水畫、 水晶滴膠小夜燈等特色工作坊｜適合四歲以上兒童｜銅鑼灣",
+      "prod_oid": 267307,
+      "rating_count": 2,
+      "rating_star": 4.5,
+      "sale_status": 1
+    },
+    {
+      "name": "【手作霓虹燈】觀塘｜Myosotis.flower 霓虹燈DIY工作坊",
+      "prod_oid": 38920,
+      "rating_count": 38,
+      "rating_star": 4.79,
+      "sale_status": 1
+    },
+    {
+      "name": "【KKday獨家優惠】Out of Colours - 訂製個性化唇膏工作坊｜唇膏體驗｜唇彩體驗｜親子好去處｜閨蜜好去處｜銅鑼灣好去處",
+      "prod_oid": 375571,
+      "rating_count": 2,
+      "rating_star": 5,
+      "sale_status": 1
+    },
+    {
+      "name": "【KKday獨家】STEM - LEGO積木編程體驗工作坊｜適合4至8歲小朋友｜銅鑼灣",
+      "prod_oid": 266430,
+      "rating_count": 1,
+      "rating_star": 4,
+      "sale_status": 1
+    },
+    {
+      "name": "香港紅磡｜Pinewood Wine 45 分鐘 8 款葡萄酒品酒體驗｜紅酒・白酒・氣泡酒入門品酒",
+      "prod_oid": 589572,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "香港山頂｜霓虹燈工作坊｜親手製作特色發光擺設｜叁三非遺館",
+      "prod_oid": 924434,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "【KKday 獨家優惠】全港首創｜兒童職業體驗活動｜專業註冊護士教學｜小護士｜抽血實踐｜普通科小小醫生｜人體解剖生理學及X光概念｜頒發證書｜親子主題活動",
+      "prod_oid": 282478,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "灣仔｜VR閱讀空間｜沉浸式閱讀新體驗｜探索立體空間、多元場景｜香港首個設於書店的沉浸式VR閱讀空間",
+      "prod_oid": 576724,
+      "rating_count": 3,
+      "rating_star": 4.33,
+      "sale_status": 1
+    },
+    {
+      "name": "【觀塘好去處】日式抹茶工作坊 ｜OFF.AT.5PM",
+      "prod_oid": 891313,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "陶藝彩繪工作坊",
+      "prod_oid": 835356,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "【KKday 親子好去處】大澳海豚石膏娃娃、十二生肖石膏娃娃彩繪工作坊｜送大澳觀光小艇遊船票追尋中華白海豚",
+      "prod_oid": 573779,
+      "rating_count": 1,
+      "rating_star": 4,
+      "sale_status": 1
+    },
+    {
+      "name": "香港中環PMQ｜Obellery 銀戒指製作班",
+      "prod_oid": 931880,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    },
+    {
+      "name": "【手作永生花】觀塘｜Myosotis.flower 永生花 DIY 工作坊",
+      "prod_oid": 38930,
+      "rating_count": 3,
+      "rating_star": 4.67,
+      "sale_status": 1
+    },
+    {
+      "name": "香港中環PMQ｜Obellery 銀手鐲製作班",
+      "prod_oid": 931879,
+      "rating_count": 0,
+      "rating_star": 0,
+      "sale_status": 1
+    }
+  ],
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "【KKday獨家】Tiny Steam Factory 微影夢工場｜全新登場｜聖誕親子優惠：人手組裝模型巴士+100FUN樂滿紛入場套票｜啟德零售館",
+      "url": "https://www.kkday.com/zh-hk/product/287451",
+      "rating": {
+        "ratingValue": "4.61",
+        "reviewCount": "160",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "KKday獨家優惠｜聖誕限定｜多多美麵包西餅工場親子體驗｜聖誕造型麵包DIY製作＋即場享用｜參觀本地麵包工場｜獨家加送價值HK$98 聖誕禮物籃＋帶走作品＋證書｜此活動按人頭收費",
+      "url": "https://www.kkday.com/zh-hk/product/183689",
+      "rating": {
+        "ratingValue": "4.7",
+        "reviewCount": "124",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【聖誕限定工作坊】聖誕花圈 / 聖誕花卡 / 迷你聖誕樹",
+      "url": "https://www.kkday.com/zh-hk/product/105264",
+      "rating": {
+        "ratingValue": "4.78",
+        "reviewCount": "9",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【KKday 獨家優惠】《恐龍移民計劃》沉浸式VR體驗",
+      "url": "https://www.kkday.com/zh-hk/product/604879",
+      "rating": {
+        "ratingValue": "4.33",
+        "reviewCount": "3",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "裝修學院 Deco-Academy｜家居維修DIY班｜荔枝角好去處",
+      "url": "https://www.kkday.com/zh-hk/product/123806",
+      "rating": {
+        "ratingValue": "4.33",
+        "reviewCount": "3",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【親子室內好去處】 人氣簇絨地氈Tufting、Artjam自由繪、酒精墨水畫、 水晶滴膠小夜燈等特色工作坊｜適合四歲以上兒童｜銅鑼灣",
+      "url": "https://www.kkday.com/zh-hk/product/267307",
+      "rating": {
+        "ratingValue": "4.5",
+        "reviewCount": "2",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【手作霓虹燈】觀塘｜Myosotis.flower 霓虹燈DIY工作坊",
+      "url": "https://www.kkday.com/zh-hk/product/38920-neon-light-diy-workshop",
+      "rating": {
+        "ratingValue": "4.79",
+        "reviewCount": "38",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【KKday獨家優惠】Out of Colours - 訂製個性化唇膏工作坊｜唇膏體驗｜唇彩體驗｜親子好去處｜閨蜜好去處｜銅鑼灣好去處",
+      "url": "https://www.kkday.com/zh-hk/product/375571",
+      "rating": {
+        "ratingValue": "5",
+        "reviewCount": "2",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【KKday獨家】STEM - LEGO積木編程體驗工作坊｜適合4至8歲小朋友｜銅鑼灣",
+      "url": "https://www.kkday.com/zh-hk/product/266430",
+      "rating": {
+        "ratingValue": "4",
+        "reviewCount": "1",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "灣仔｜VR閱讀空間｜沉浸式閱讀新體驗｜探索立體空間、多元場景｜香港首個設於書店的沉浸式VR閱讀空間",
+      "url": "https://www.kkday.com/zh-hk/product/576724",
+      "rating": {
+        "ratingValue": "4.33",
+        "reviewCount": "3",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【KKday 親子好去處】大澳海豚石膏娃娃、十二生肖石膏娃娃彩繪工作坊｜送大澳觀光小艇遊船票追尋中華白海豚",
+      "url": "https://www.kkday.com/zh-hk/product/573779",
+      "rating": {
+        "ratingValue": "4",
+        "reviewCount": "1",
+        "bestRating": 5
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "【手作永生花】觀塘｜Myosotis.flower 永生花 DIY 工作坊",
+      "url": "https://www.kkday.com/zh-hk/product/38930-flower-box-diy-workshop",
+      "rating": {
+        "ratingValue": "4.67",
+        "reviewCount": "3",
+        "bestRating": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Risk	c22950688	t3706524	AS	1596	Variant	Namba	Namba Shrine	4.7	304	3.7	98	-	4.3378
+Both	w2305260	w865	SS	1439	Variant	Nakanoshima Museum of Art	Nakanoshima Park	4.4	6880	4.2	6621	Standard	4.331
+Evidence	w376080	w469698	AF	3	Exact+Variant	Hozenji Yokocho	Hozenji-yokocho	4.4	614	4.1	764	Agreement	4.1
+Evidence	w19834	w495253	SS	4	Variant	Osaka Castle	Osaka Castle Museum	4.4	101883	4.5	5918	Standard	4.3536
+Evidence	w126075	t11920231	RS	5	Variant	Hankyu Umeda Main Store	Hankyu Umeda Gallery	4.2	38253	4.3	12	Wide	4.2175
+Evidence	w1302579	t6715613	FF	10	Crosslink	Tori Soba Zagin Edobori	Torisoba Zagin Honten	4.5	2697	4.5	61	Standard	4.5
+Evidence	w115127	w866	SS	64	Exact+Variant	Umeda Sky Building observatory	Umeda Sky Building	4.4	14334	4.4	45193	Standard	4.3518
+Evidence	d19123679	t34586999	FF	138	Exact+Variant	Kitashinchi Hakko	Kitashinchi Hakko	4.8	362	5.0	14	Exceptional	4.8329
+Evidence	w852	t33317911	AA	237	Variant	Dotonbori	Dotonbori Street	4.4	88210	4.9	8	Standard	4.3551
+Evidence	w55973	w55975	AA	546	Variant	Shinsekai	Shinsekai Market	4.2	11263	4.2	1654	Standard	4.1134
+Evidence	w1304134	t27364248	FF	650	Exact+Variant	OKO Fun Okonomiyaki Bar	Oko - Fun Okonomiyaki Bar	4.7	2872	4.6	32	Standard	4.6905
+Evidence	w37106	w785778	AS	1060	Exact+Variant	Tenjinbashisuji	Tenjin-bashi-suji	4.2	3215	4.6	48	Standard	4.1782
+Evidence	w6976676	d13563408	FF	3492	Exact+Variant	Onigiri Gori-chan Nakazaki	Onigiri Gorichan	4.9	14081	4.9	14000	Standard	4.9
+Other	t320978	w6695892	AA	315	Variant	Minami (Namba)	Minami	4.2	2052	5.0	1	Standard	4.2173

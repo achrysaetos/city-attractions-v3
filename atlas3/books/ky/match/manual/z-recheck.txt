@@ -1,0 +1,33 @@
+A95 =w125745
+A107 ~t7892149 The shrine is separate from the larger district.
+A92 ~*20 The suggestion takes in the foothills beyond the river walk.
+S569 =w125698
+S877 =t8150781 The Daruma temple is separate from the one across the river at Arashiyama.
+S493 =w1789008
+S911 =t1372953
+S521 =t1386153
+F107 =t3170571 The Nishigawa address matches Shijo Karasuma.
+F153 =w1073212
+F89 =w1072915
+R206 =w1642675
+R92 ~w367762 Counter inside the department store, separate from the main shop.
+E178 *57 This guide names the same workshop in English.
+E236 ~w125669 The summer book fair runs in the woods at Shimogamo.
+E58 =t8874754
+E191 =w536899
+S536 =w1002609
+S1043 =t7707056
+S563,785 =d6383719 The garden is explicitly at Komyo-in, within the Tofukuji precincts.
+S740,1035 =d13529615 Saga Shakado.
+S400 =w125618
+A61,63 =t8041175 The market on the 25th is a separate attraction from the shrine.
+A97 =w2211829
+A155 =t3747679
+A195 =w6120054 A walking route from Tenryuji toward Jojakkoji.
+A207 =w4147322
+A280 =t1386116
+A215 ~w4809115 A stretch along Shirakawa without a precise circuit.
+A272 ~*9 A shopping street on Shijo in the wider Gion district.
+A179 ?w6341493 Confirm which of the many markets is being described.
+A40 $ The first slope is beyond the two streets covered by the paired walk.
+A48,51 =w6120054 Arashiyama in each article, on the bamboo path between Nonomiya and Okochi Sanso.

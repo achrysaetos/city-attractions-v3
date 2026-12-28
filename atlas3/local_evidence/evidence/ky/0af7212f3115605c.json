@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/activity/198807-kyoto-teramachi-tea-ceremony-experience-with-kimono/",
+  "title": "Kyoto Traditional Kimono & Matcha Tea Ceremony - Klook",
+  "sha256": "8edcd525193ddc9b8744ef6b0f0bf4a91282bd21152ff1fa56ccfe2e51b98a73",
+  "city": "ky",
+  "category": "detail",
+  "related": {
+    "https://www.klook.com/destination/c30-kyoto/": "Kyoto"
+  },
+  "card_labels": {},
+  "schema": [
+    {
+      "@type": "Product",
+      "name": "Kyoto Traditional Kimono & Matcha Tea Ceremony - Klook",
+      "sku": "198807",
+      "url": "https://www.klook.com/activity/198807-kyoto-teramachi-tea-ceremony-experience-with-kimono/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kyoto",
+        "addressCountry": "JP",
+        "streetAddress": "Tea Kimono Ceremony CHITOSEYA Kyoto"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 35.0094174,
+        "longitude": 135.7670093
+      },
+      "rating": {
+        "ratingValue": 5,
+        "reviewCount": 713,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "description": "Kyoto, Teramachi: Tea Ceremony Experience with Kimono",
+      "brand": {
+        "name": "Klook"
+      },
+      "offer": {
+        "priceCurrency": "USD",
+        "price": 47.55,
+        "availability": "http://schema.org/InStock"
+      }
+    }
+  ],
+  "scores": [
+    "5.0 / 5 719 reviews 3K+ booked Tea Kimono Ceremony CHITOSEYA Kyoto",
+    "5.0 / 5 719 reviews 3K+ booked",
+    "5.0 / 5 719 reviews",
+    "5.0 / 5",
+    "719 reviews"
+  ],
+  "listed_provider": [],
+  "visitor_facts": [
+    "Home Japan Kyoto Kyoto Traditional Kimono & Matcha Tea Ceremony",
+    "Kyoto Traditional Kimono & Matcha Tea Ceremony",
+    "Klook's choice English Join in group 1hr 30min Duration",
+    "English",
+    "Join in group",
+    "1hr 30min Duration",
+    "Dress in a traditional kimono and step into the refined atmosphere of Kyoto",
+    "Take part in a traditional tea ceremony and learn the meaning behind its rituals",
+    "Learn how to whisk and prepare your own bowl of matcha with guidance",
+    "Enjoy freshly prepared matcha paired with seasonal wagashi sweets",
+    "Capture memorable photos in your kimono as part of your Kyoto experience",
+    "What to expect",
+    "Step into the traditions of Kyoto with an immersive kimono and matcha tea ceremony experience.",
+    "Dress in a traditional kimono before taking part in one of Japan’s most treasured cultural practices.",
+    "Your host will introduce the customs, etiquette, and meaning behind the tea ceremony while demonstrating how matcha is traditionally prepared.",
+    "Learn about the principles of harmony, respect, purity, and tranquility, then whisk and prepare your own bowl of matcha using traditional utensils.",
+    "Enjoy your freshly prepared matcha with seasonal wagashi sweets and take memorable photos in your kimono.",
+    "This hands-on experience offers an approachable way to discover Kyoto’s tea culture and traditions.",
+    "Dress in a traditional Kimono and join our English speaking host for tea ceremony.",
+    "Go back in time in a traditional machiya (Japanese Tea House)",
+    "Learn the etiquettes of Japanese tea ceremony.",
+    "Enjoy a traditional Japanese dessert with a freshly whisked Matcha tea.",
+    "Learn tea etiquettes from the host.",
+    "Whisk your own cup of fresh matcha tea.",
+    "Slowly sip and enjoy the taste of matcha, be part of the tea ceremony.",
+    "Enjoy the peace of Japanese traditional tea ceremony with your friends and family.",
+    "Whisk away and make the perfect matcha for yourself.",
+    "Watch your host use these traditional tools and utensils to perform the tea ceremony.",
+    "Learn how to hold the traditional \"Chawan\" (茶碗), which literally translates to \"tea bowl\" in Japanese",
+    "Watch your host perform the tea ceremony right in front of you.",
+    "Learn from your host about the rich culture and history of the Japanese Tea Ceremony.",
+    "Good to know",
+    "Children under 5 can join for free. However, please note that yukata sizes are not available for very young children, and preparing matcha independently is difficult for them.",
+    "Payment Please note that this workshop is cashless only . We accept Visa, Mastercard, American Express, JCB, Diners Club, Unionpay, and Discover ."
+  ],
+  "summary": "Kyoto, Teramachi: Tea Ceremony Experience with Kimono",
+  "venue_labels": [
+    "streetAddress Tea Kimono Ceremony CHITOSEYA Kyoto",
+    "street_address Tea Kimono Ceremony CHITOSEYA Kyoto"
+  ],
+  "public_location_text": [],
+  "rating_attribution": []
+}

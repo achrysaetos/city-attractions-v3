@@ -1,0 +1,50 @@
+{
+  "city": "Beijing",
+  "firstRequest": "2026-12-27T06:18:16+00:00",
+  "started": "2026-12-27T06:23:13+00:00",
+  "sealed": "2026-12-27T09:33:43+00:00",
+  "baseline": "01ab26314de7e665bd7effd5ce40cfe6248342dc3f326a5bec5ad98caf36c868",
+  "policy": "a036f4c7627e2bf7d6801e652525a30f92f26ee11b4fe5bc77214d3ada0dfd90",
+  "attempts": 973,
+  "reused": 0,
+  "usablePublicPages": 838,
+  "articles": 209,
+  "mentions": 2539,
+  "publisherLabels": 36,
+  "families": 38,
+  "roles": {
+    "Operator": 107,
+    "Travel editorial": 56,
+    "Local reporting": 36,
+    "Government or institution": 9,
+    "Specialist": 1
+  },
+  "language": {
+    "en": 149,
+    "zh-Hans": 49,
+    "zh-Hant": 7,
+    "ja": 4
+  },
+  "topic": {
+    "S": 1211,
+    "A": 435,
+    "F": 417,
+    "R": 257,
+    "E": 219
+  },
+  "vintage": {
+    "2024–26": 117,
+    "Undated": 34,
+    "2020–23": 30,
+    "Before 2020": 28
+  },
+  "ageEvidence": {
+    "First publication": 102,
+    "Update only": 73,
+    "Undated": 34
+  },
+  "otherSources": 219,
+  "otherMentions": 1376,
+  "flags": 224,
+  "pagesUsed": 449
+}

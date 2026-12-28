@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-27",
+  "url": "https://www.klook.com/zh-HK/activity/145935-donggang-city-gourmet-spa/",
+  "title": "東港城美食水療會 | 羅湖口岸 - Klook",
+  "sha256": "df53abd1eb99d4c3fd7d0af595a4bb5aea91c4891922ff228a925e4f7ea33753",
+  "links": {
+    "https://www.klook.com/zh-HK/destination/c23301-shenzhen/": "深圳"
+  },
+  "visible_characters": 820,
+  "structured": [
+    {
+      "@type": "Product",
+      "name": "東港城美食水療會 | 羅湖口岸 - Klook",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "深圳",
+        "addressCountry": "CN",
+        "streetAddress": "東港城美食水療會(羅湖口岸)"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 22.531132,
+        "longitude": 114.117585
+      },
+      "sku": "145935",
+      "rating": {
+        "ratingValue": 4.6,
+        "reviewCount": 382,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    }
+  ],
+  "facts": [
+    "首頁 中國內地 廣東省 深圳 羅湖區 東港城美食水療會 | 羅湖口岸",
+    "中國內地",
+    "東港城美食水療會 | 羅湖口岸",
+    "4.6 / 5 382則評價 7K+ 人參加過 東港城美食水療會(羅湖口岸)加入我的最愛",
+    "4.6 / 5 382則評價 7K+ 人參加過 東港城美食水療會(羅湖口岸)",
+    "4.6 / 5 382則評價 7K+ 人參加過",
+    "4.6 / 5 382則評價",
+    "4.6 / 5",
+    "382則評價",
+    "活動介紹",
+    "地點"
+  ],
+  "summary": "東港城美食水療會",
+  "cards": {},
+  "single_card_notes": {},
+  "displayed_scores": [
+    {
+      "label": "experience-section-item score_participants",
+      "text": "4.6 / 5 382則評價 7K+ 人參加過 東港城美食水療會(羅湖口岸)加入我的最愛"
+    },
+    {
+      "label": "k-section score_participants auto-width-section-class experiences-activity-dto score_participants",
+      "text": "4.6 / 5 382則評價 7K+ 人參加過 東港城美食水療會(羅湖口岸)加入我的最愛"
+    },
+    {
+      "label": "common-score-wrap common-score normal desktop",
+      "text": "4.6 / 5 382則評價 7K+ 人參加過"
+    },
+    {
+      "label": "common-score__item-box",
+      "text": "4.6 / 5 382則評價"
+    },
+    {
+      "label": "review-rating review-rating__light",
+      "text": "4.6 / 5"
+    },
+    {
+      "label": "review-rating__avg",
+      "text": "4.6"
+    },
+    {
+      "label": "review-count review-count__clickable",
+      "text": "382則評價"
+    },
+    {
+      "label": "common-score__item-box",
+      "text": "7K+ 人參加過"
+    }
+  ],
+  "page_marks": [
+    "4.6 / 5 382則評價"
+  ],
+  "coordinates": [
+    "latitude\":22.531132",
+    "longitude\":114.117585"
+  ],
+  "place_notes": [
+    "首頁 中國內地 廣東省 深圳 羅湖區 東港城美食水療會 | 羅湖口岸",
+    "東港城美食水療會 | 羅湖口岸",
+    "4.6 / 5 382則評價 7K+ 人參加過 東港城美食水療會(羅湖口岸)",
+    "4.6 / 5 382則評價 7K+ 人參加過",
+    "4.6 / 5 382則評價",
+    "4.6 / 5",
+    "382則評價",
+    "東港城美食水療會(羅湖口岸)",
+    "店鋪地址：深圳市羅湖口岸深圳火車站大酒店3-5樓",
+    "都市一隅，休閒聖地——東港城美食·水療會，它座落於深圳羅湖火車站，距羅湖口岸100米，毗臨璀璨的魅力之都香港",
+    "東港城是一家集粵港美食、保健按摩、影視足道、美容SPA、中醫養生、湯泉生活、棋牌K歌、休閒娛樂為一體的一站式多元化的大型水療會",
+    "活動介紹",
+    "地點"
+  ],
+  "listed_addresses": [
+    "東港城美食水療會(羅湖口岸)"
+  ]
+}

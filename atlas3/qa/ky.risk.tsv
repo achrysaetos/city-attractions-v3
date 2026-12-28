@@ -1,0 +1,132 @@
+alias	2	w401386	F	Review	t3789237 Matsuzakagyu What’s Kyoto Muromachi 4.8/763	w401386 What’s Matsusaka Beef 4.6/708 Yakiniku restaurant Offal barbecue
+alias	6	w1616941	F	Review	w1616941 Ayam Ya Halal Ramen and Rice Bowl Kyoto 4.7/1519 Ramen restaurant Donburi restauran	t12881572 Ayam Ya, Karasuma 4.7/44
+alias	6	w2611538	F	Review	w2611538 enen 4.8/3059 Yakiniku restaurant Creative cuisi	t20813536 Kyoto Yakiniku Enen Pontocho Main Branch 4.9/58
+alias	8	d12575314	F	Review	d12575314 Kyoto Yakiniku Restaurant Gyurakutei 4.7/1200 Yakiniku restaurant	t3790430 Gyuurakutei 4.8/268
+apart	543	d5646619	F	Review	d5646619 MABRUR HALAL DINING Kyoto 4.9/2700 Indian restaurant	t19041704 Mabrur Halal Dining Kyoto 4.9/79
+apart	584	w817244	S	Review	w817244 Philosophers Path 4.6/3703 Scenic spot Garden Hiking area His	t545965 Philosopher's Walk 4.2/3265 Scenic Walking Areas	j2309854489 哲学の道 4.1/721 自然歩道・自然研究路	c10558880 哲学之道 4.5/313 城市漫步 夜游观景
+apart	597	w776	S	Review	w776 Fushimi Inari Taisha 4.6/94889 Shinto shrine Sights & Landmarks S	t321456 Fushimi Inari-taisha Shrine 4.6/25256 Historic Sites Religious Sites	j1824640557 伏見稲荷大社 4.3/4959 その他神社・神宮・寺院	c92001 伏见稻荷大社 4.7/2251 历史建筑 夜游观景
+apart	823	w1072957	F	Review	w1072957 VINAINO kyoto 4.5/788 Tuscan restaurant	t13202134 Vinaino Kyoto 4.6/116
+apart	1401	d15324970	F	Review	d15324970 Hikiniku to Come (Kyoto) 4.5/2400 Syokudo and Teishoku restaurant	t25243217 Hikiniku To Come Kyoto 4.5/17
+apart	2655	d18169064	F	Review	d18169064 Kyoto Tempura Ten no Meshi Gionhonten 4.9/6800 Tempura restaurant	t28101270 Kyoto Tempura Ten No Meshi Gionhonten 4.8/58
+apart	3014	w394941	S	Review	w394941 Kamo River 4.6/884 River Nature & Parks Bodies of Wat	t1386100 Kamogawa River 4.2/789 Bodies of Water	c10533308 鸭川 4.5/471 自然山水 夜游观景
+apart,different	861	w125591	S	Review	t1424607 Mt. Kurama 4.5/537 Mountains Points of Interest & Lan	w125591 Mount Kurama 4.8/328 Mountain peak Nature & Parks Histo	c22950452 鞍马山 3.6/34 登高爬山
+different	0	d6362563	S	Review	d6362563 Kegonji (Suzumushidera) Temple 4.4/4800 Buddhist temple	j1614516552 華厳寺（鈴虫寺） 4.2/1108 その他神社・神宮・寺院	c92010 华严寺（铃虫寺） 3.6/29 历史建筑
+different	0	w125620	S	Review	w125620 Konkai Kōmyō-ji Temple 4.3/2190 Buddhist temple Sights & Landmarks	j3710902504 金戒光明寺 4.2/129 その他神社・神宮・寺院	c10521827 金戒光明寺 3.7/35 历史建筑
+different	0	w19795	S	Below	w19795 Kyoto Aquarium 4.2/15270 Aquarium Nature & Parks	j2235222219 京都水族館 4.0/1779 水族館	t2627943 Kyoto Aquarium 3.8/566 Aquariums	c25319250 京都水族馆 4.6/260 动物园&水族馆
+different	0	w5254	S	Review	w5254 Yasaka Shrine 4.4/34709 Shinto shrine Sights & Landmarks S	j1863447182 八坂神社 4.2/1811 その他神社・神宮・寺院	t1174912 Yasaka Shrine 4.1/1709 Historic Sites Religious Sites	c92000 八坂神社 4.7/804 历史建筑 夜游观景
+different	0	w795	S	Review	w795 Hosen-in 4.6/1251 Buddhist temple Sights & Landmarks	j4220768173 宝泉院 4.4/240 その他神社・神宮・寺院	c92013 宝泉院 4.0/29 历史建筑
+different	1	w125628	S	Review	w125628 Seimei Shrine 4.4/8377 Shinto shrine Sights & Landmarks S	j1009836405 晴明神社 4.0/822 神社・神宮巡り	t1568228 Seimei Shrine 4.0/342 Religious Sites	c91994 晴明神社 3.8/113 历史建筑
+different	6	d16530439	E	Review	d16530439 teamLab Biovortex Kyoto 4.6/7100 Modern art museum	c152859295 teamLab Biovortex 京都 4.8/167 博物馆&展馆 美术馆&艺术馆	t33968157 teamLab Biovortex Kyoto 4.2/43 Specialty Museums
+different	6	w125610	S	Review	w125610 Shisendo Jozan-ji 4.4/1843 Buddhist temple Nature & Parks Fun	t591808 Shisendo Temple 4.3/254 Gardens Religious Sites	j3898408157 詩仙堂丈山寺 4.3/171 その他神社・神宮・寺院	c13539438 诗仙堂（丈山寺） 3.4/24 历史建筑 公园&植物园
+different	6	w125637	S	Review	w125637 Chōhō-ji (Rokkaku-dō) Temple 4.3/4134 Buddhist temple Sights & Landmarks	j2327343221 紫雲山 頂法寺（六角堂） 3.9/262 その他神社・神宮・寺院	t9582851 Rokkakudo 4.0/243 Architectural Buildings Religious	c13539459 顶法寺 4.5/17 历史建筑
+different	6	w125660	S	Review	w125660 Kyoto City KYOCERA Museum of Art 4.4/7566 Art museum Museums	t1188671 Kyoto City Kyocera Museum of Art 3.9/224 LocalBusiness	c92841 京都市京瓷美术馆 4.5/70 博物馆&展馆 美术馆&艺术馆
+different	7	w125614	S	Review	w125614 Jōnangū Shrine 4.3/4972 Shinto shrine Sights & Landmarks S	j2560124245 城南宮 4.1/344 その他神社・神宮・寺院	t1380296 Jonangu Shrine 4.3/178 Religious Sites	c20905518 城南宫 5.0/11 历史建筑
+different	10	w125644	S	Review	w125644 Taizō-in Temple 4.5/1071 Buddhist temple Nature & Parks Pla	t1386145 Taizo-in 4.4/115 LocalBusiness	j3175427558 退蔵院 4.3/92 その他神社・神宮・寺院	c22950468 妙心寺 退蔵院 3.6/17 园林花园 历史建筑
+different	11	c89516	S	Review	c89516 岚山嵯峨野观光小火车 4.5/2088	j743740917 嵯峨野トロッコ列車 4.2/1260 その他乗り物	t1497824 Sagano Romantic Train 3.9/976 Scenic Railroads
+different	17	w115685	S	Review	w115685 Hōkan-ji Temple (Yasaka Pagoda) 4.6/6420 Buddhist temple Archaeological sit	t1386172 Yasaka Pagoda 4.1/395 Historic Sites Points of Interest	j844707387 法観寺（八坂の塔） 4.1/114 その他神社・神宮・寺院	c22950552 法观寺（八坂之塔） 4.0/71 历史建筑
+different	17	w125600	S	Review	w125600 Genko-an 4.5/1307 Buddhist temple Sights & Landmarks	t1594880 Genkoan 4.4/178 Historic Sites Religious Sites	j3062146954 源光庵 4.4/28 その他神社・神宮・寺院	c22950612 源光庵 3.4/21 历史建筑
+different	18	w125662	S	Below	w125662 Jakkō-in Temple 4.4/1639 Buddhist temple Sights & Landmarks	j1994379603 清香山 玉泉寺 寂光院 4.1/272 その他神社・神宮・寺院	t1386164 Jakkoin 4.0/143 Religious Sites	c13551540 寂光院 3.4/21 历史建筑
+different	18	w6120054	S	Review	w6120054 Arashiyama Bamboo Forest 4.3/27324 Scenic spot Sights & Landmarks Par	t1497822 Bamboo Forest Street 4.0/4121 Points of Interest & Landmarks	c13539425 岚山 竹林小径 4.6/287 夜游观景	j2708868452 竹林の道 4.1/281 観光コース
+different	20	w125604	S	Review	w125604 Jingo-ji Temple 4.4/1686 Buddhist temple Sights & Landmarks	t1386111 Jingoji Temple 4.3/195 Religious Sites	j1761828032 神護寺 4.3/136 その他神社・神宮・寺院	c92008 神护寺 3.6/41 历史建筑
+different	25	w2611512	F	Below	t7894249 Hamburg & Steak Pound, Umekoji 4.7/670	w2611512 Hamburg & Steak Pound - Umekoji 3.9/481 Restaurant Hamburger restaurant Ja
+different	28	w1384599	S	Review	w1384599 Togetsukyō Bridge 4.5/5833 Bridge	j2811612423 渡月橋 4.2/2314 その他名所	t1633241 Togetsukyo Bridge 3.9/888 Bridges Scenic Walking Areas	c92016 渡月桥 4.6/409 地标观景 夜游观景
+different	30	w115750	S	Review	w115750 Tenjuan 4.6/1306 Buddhist temple Nature & Parks Gar	t1386159 Tenjuan Garden 4.5/122 Gardens	c22950426 天授庵 3.9/20 园林花园 公园&植物园
+different	34	w784	S	Review	w784 Otagi Nenbutsuji 4.6/4743 Buddhist temple Sights & Landmarks	t1386143 Otagi Nenbutsu-ji Temple 4.6/322 Religious Sites	j2114097123 愛宕念仏寺 4.4/24 その他神社・神宮・寺院	c20905497 爱宕念佛寺 3.5/15 历史建筑
+different	39	w31912	S	Review	w31912 Okochi Sanso Garden 4.7/2091 Garden Nature & Parks	t1386137 Okochi Sanso Garden 4.5/656 Gardens	c92024 大河内山庄 4.1/110 城市漫步 公园&植物园
+different	46	d13529615	S	Review	d13529615 Seiryōji (Saga Shakadō) Temple 4.3/2100 Buddhist temple	t1657312 Seiryoji Temple 4.1/142 Religious Sites	j567022182 清凉寺 4.2/79 その他神社・神宮・寺院	c10354752 清凉寺 3.5/35 历史建筑
+different	60	w28259	S	Review	w28259 Saihōji (Kokedera) Temple 4.5/2274 Buddhist temple Sights & Landmarks	t548223 Saihoji Temple 4.3/285 Points of Interest & Landmarks Rel	j1329782941 西芳寺 4.1/281 その他神社・神宮・寺院	c78829 西芳寺 4.8/168 历史建筑
+different	61	w125636	S	Review	w125636 Sennyū-ji Temple 4.3/1462 Buddhist temple Sights & Landmarks	t1232974 Sennyuji Temple 4.1/184 Points of Interest & Landmarks Rel	j2617157804 泉涌寺 4.3/108 その他神社・神宮・寺院	c13539392 泉涌寺 3.7/23 历史建筑
+different	68	w786	S	Review	w786 Shugakuin Imperial Villa 4.5/1540 Historical landmark Nature & Parks	t591813 Shugakuin Imperial Villa 4.6/410 Historic Sites Gardens	c92020 修学院离宫 3.5/34 园林花园 历史建筑
+different	72	w125652	E	Review	w125652 Minamiza Theater 4.4/3365 Performing arts theater Concerts &	t1759601 Minamiza Theater 4.3/168 Theaters	j2415758339 南座 4.1/149 テーマパーク・遊園地・レジャーランド、劇場	c31981262 京都南座 5.0/1
+different	86	w28256	S	Review	w28256 Adashino Nenbutsuji Temple 4.4/2289 Buddhist temple Sights & Landmarks	t1386142 Adashino Nembetsu-ji Temple 4.2/227 Religious Sites	j2930672945 あだし野念仏寺 4.2/203 その他神社・神宮・寺院	c92019 化野念佛寺 3.6/32 历史建筑
+different	89	w125645	S	Review	w125645 Kyoto Sento Imperial Palace 4.4/1791 Historical landmark Sights & Landm	t1386077 Kyoto Sento Imperial Palace (Sento Gosho) 4.2/177 Historic Sites Points of Interest	c13539346 仙洞御所 3.8/31 历史建筑 自然山水
+different	108	w125608	S	Below	w125608 Shōseien Garden 4.2/3057 Garden Nature & Parks	t545958 Shosei-en Garden 4.2/261 Gardens	c22864768 涉成园 3.4/25 园林花园 公园&植物园
+different	116	d8680607	S	Review	d8680607 Kōryū-ji Temple 4.3/1600 Buddhist temple	t523357 Koryu-ji Temple 4.4/196 Historic Sites Religious Sites	j691444222 広隆寺 4.3/178 その他神社・神宮・寺院	c22950528 广隆寺 5.0/6 历史建筑
+different	180	w125629	S	Review	w125629 Nisonin Temple 4.4/1967 Buddhist temple Sights & Landmarks	t1386134 Nisonin 4.2/174 Religious Sites	j3224557987 二尊院 4.2/101 その他神社・神宮・寺院	c94869 二尊院 3.8/58 历史建筑
+different	249	w125611	S	Review	w125611 Keage Incline 4.4/3202 Historical place Sights & Landmark	t1975187 Keage Incline 4.2/208 Historic Sites	c92039 蹴上倾斜铁道 3.8/71 历史建筑 夜游观景
+different	448	w15090007	A	Review	c92647 花见小路 4.6/781 历史建筑 城市漫步	w15090007 Hanamikoji Street 4.5/652 Cultural landmark Sights & Landmar	t1956593 Hanamikoji Street 4.0/408 Points of Interest & Landmarks
+no source point	0	t17431341	S	Unlocated	t17431341 City Unscripted Kyoto Walking Tours 4.8/1288 Walking Tours
+no source point	0	t17621831	S	Unlocated	t17621831 Kyoto Photographer (Coo and Yurika) 5.0/400 City Tours Cultural Tours
+no source point	0	t25808501	E	Unlocated	t25808501 Japanese cooking class & walking tour 5.0/193 Cooking Classes
+no source point	0	t26102420	S	Unlocated	t26102420 TripGuru Japan 4.8/1005 Historical & Heritage Tours Walkin
+no source point	0	t31386253	E	Unlocated	t31386253 結 Musubu - Exclusive Sushi Lesson with Professional Sus 5.0/192 Cooking Classes
+no source point	0	t32720361	S	Unlocated	t32720361 LIMON Tours Kyoto 4.8/966 Taxis & Shuttles
+no source point	0	t32807758	S	Unlocated	t32807758 Kyoto Must-see Spots & Nara Park Sightseeing Day Tour f 4.9/858 Bus Tours
+no source point	0	t33042676	E	Review	t33042676 CHOYA UME STUDIO -Kyoto Sanjo 梅体験専門店 蝶矢 京都三条店 5.0/305 Cooking Classes
+no source point	0	t34045482	S	Unlocated	t34045482 Kyoto Sumo Club 4.9/178 Sports Camps & Clinics
+no source point	0	t34260803	E	Review	t34260803 京都建築センター | KYOTO ARCHITECTURE CENTER 4.8/185 City Tours Historical & Heritage T
+no source point	0	t34406202	S	Unlocated	t34406202 SORA Kyoto Experiences 5.0/252 Paint & Pottery Studios
+no source point	0	t9722032	S	Unlocated	t9722032 KSK-Tour 5.0/433 City Tours Cultural Tours
+perfect	0	d13528613	F	Review	d13528613 MUSIC BAR universe -GION- 5.0/593 Bar
+perfect	0	d13528915	F	Review	d13528915 Bar Tasogare 5.0/683 Bar
+perfect	0	d14723759	F	Review	d14723759 Cafe Neighborsカフェネイバーズ 5.0/665 Cafe
+perfect	0	d14723857	F	Review	d14723857 Breakfast "the kind" 5.0/812 Breakfast restaurant
+perfect	0	d15327704	F	Review	d15327704 OAGE 5.0/880 Bar
+perfect	0	d19123289	F	Review	d19123289 Sana 5.0/947 Bar
+perfect	0	d8680541	S	Review	t15231613 Kyoto Bike Tour - The Bamboo Forest & Arashiyama 5.0/1630 City Tours Cultural Tours	d8680541 Kyoto Bike Tour - The Bamboo Forest & Arashiyama 5.0/1600 Sightseeing tour agency
+perfect	0	t12519208	E	Review	t12519208 Ninja Food Tours 5.0/762 City Tours Cultural Tours
+perfect	0	t16661045	E	Review	t16661045 atelier Sushi 5.0/579 Lessons & Workshops Cooking Classe
+perfect	0	t6863430	E	Review	t6863430 Ami Kyoto 5.0/577 Lessons & Workshops
+perfect	0	t8642741	E	Review	t8642741 Calligraphy Kyoto 5.0/622 Lessons & Workshops
+perfect	0	t9727445	S	Review	t9727445 Kyoto Daily Tours 5.0/521 City Tours Historical & Heritage T
+perfect	4	w5691456	E	Review	w5691456 Kyoto Kimono Rental Aiwafuku Fushimiinari Shop 5.0/1680 Costume rental service Clothing st	t12922825 Kimono Rental Kyoto Aiwafuku Fushimi Inari 4.9/348 Gear Rentals
+perfect	6	t2015791	E	Review	t2015791 Haru Cooking Class 5.0/557 Lessons & Workshops Cooking Classe	w2547849 Haru Cooking Class Kyoto 4.9/149 Cooking school Adult education sch
+perfect	7	w6551933	F	Review	t25376252 Wagyu Restaurant Bungo Gion 5.0/2283 Japanese Asian	w6551933 Wagyu Ryotei Bungo Gion 4.7/956 Yakiniku restaurant French steakho
+perfect	8	w424206	E	Review	t12967627 Ramen Factory Kyoto 5.0/3152 Lessons & Workshops Cooking Classe	w424206 Ramen Factory Kyoto 4.9/812 Cooking class Cultural landmark Pa
+perfect,no source point	0	t27931661	S	Unlocated	t27931661 Tomodachi Tours LLC 5.0/683 Historical & Heritage Tours
+perfect,no source point	0	t34045272	S	Unlocated	t34045272 KYOTO SAMURAI WALK 5.0/661 Paint & Pottery Studios Cultural T
+perfect,no source point	0	t34300803	F	Unlocated	t34300803 Ninja Sanctuary 5.0/901 Bar, Club & Pub Tours Cultural Tou
+perfect,unconfirmed	0	d13528241	F	Review	d13528241 Pound Sanjo-Kiyamachi 5.0/1100 Yakiniku restaurant
+perfect,unconfirmed	0	d18169073	F	Review	d18169073 KAZ-RYU 5.0/1200 Seafood donburi restaurant
+perfect,unconfirmed	0	p33986333	E	Review	p33986333 Kyoto : Chopsticks Making Workshop with Engraving Optio 5.0/4925 Chopstick-making workshop
+perfect,unconfirmed	0	t11727379	E	Review	t11727379 Kyoto Samurai Experience 5.0/1539 Lessons & Workshops
+perfect,unconfirmed	0	t13846810	S	Review	t13846810 Kyoto Insider Sake Experience 5.0/1533 Beer Tastings & Tours Wine Tours &
+perfect,unconfirmed	0	t32996330	E	Review	t32996330 Sushi Master Kyoto Kawaramachi 5.0/1207 Lessons & Workshops Cooking Classe
+perfect,unconfirmed	0	t4765281	S	Review	t4765281 Private English Tour in Kyoto 5.0/1017 Private Tours
+perfect,unconfirmed	0	t7372438	S	Review	t7372438 Ebisuya, Kyoto Higashiyama 5.0/1325 City Tours Private Tours
+perfect,unconfirmed	0	t8359149	S	Review	t8359149 Noru 5.0/1699 City Tours Cultural Tours
+perfect,unconfirmed	0	w3765984	E	Review	w3765984 Kimono Tea Ceremony MAIKOYA Gion Kiyomizu 5.0/5445 Tea house
+perfect,unconfirmed	0	w4905699	E	Review	w4905699 Aiwafuku Kyoto Kimono Rental Gion Shijo 5.0/1490 Costume rental service Beautician
+perfect,unconfirmed,no source point	0	t25389274	S	Unlocated	t25389274 JAPANIFY TOURS 5.0/3897 City Tours Cultural Tours
+perfect,unconfirmed,no source point	0	t33053973	F	Unlocated	t33053973 Japan Guide Star_Kyoto 5.0/7722 Bar, Club & Pub Tours Walking Tour
+perfect,unconfirmed,no source point	0	t8380300	E	Review	t8380300 NINJA DOJO and STORE 5.0/1176 Specialty shop Ninja lessons
+scope,perfect	10	w5742163	E	Review	t3420508 Ebisuya, Kyoto Arashiyama 5.0/2389 City Tours Private Tours	w5742163 Ebisuya Arashiyama Rickshaw 5.0/2366 Tour agency Tour operator Tourist
+type	0	j3986648755	R	Review	j3986648755 itoaware-いとあはれ-京都店 4.9/3034 アクセサリー作り	d10310568 Itoaware Kyoto 5.0/2400 Jewelry store Store
+type	0	w470054	F	Review	w470054 Gion Tsujiri Main Store 4.4/1086 Tea store	t4453734 Gion Tsujiri Gion Honten 4.3/103 FoodEstablishment
+type	2	j2874735364	R	Review	d14700725 Akanece Kyoto 4.9/10300 Jewelry store Store	j2874735364 アカネス 京都 4.9/4966 アクセサリー作り
+type	2	w1073099	F	Review	w1073099 Mezopotamia Kebab House 4.8/1245 Kebab shop	t13115279 Mezopotamia Kebab House 4.9/244
+type	2	w368965	R	Review	w368965 Ippodo Tea Kyoto Main Store 4.6/2712 Traditional teahouse Cafe Tea hous	j2900121383 一保堂茶舗 4.3/363 特産物（味覚）	t3322059 Ippodo Tea Kyoto 4.6/222 Specialty & Gift Shops
+type	6	w1072958	F	Review	w1072958 Pizzeria Da Naghino 4.6/795 Pizza restaurant Italian restauran	t12981152 PIZZERIA da NAGHINO 4.5/103
+type	28	w83851	F	Review	w83851 L'Escamoteur 4.7/1850 Cocktail bar	t8293322 L'Escamoteur Bar 4.8/256 Bars & Clubs
+type	48	w125596	R	Below	w125596 Kyoto Station Building 4.1/20015 Business park Business center Shop	t5220110 Kyoto Station Building 4.4/4334 Architectural Buildings Shopping M	j60564609 京都駅ビル 4.1/3539 近代建築
+type,alias	0	d14723697	E	Review	d14723697 Sushi Kizaemon 4.6/2300 Sushi restaurant	t34078612 Kizaemon Sushi Making Experience 5.0/742 Cooking Classes
+type,different	7	w43353	R	Below	w43353 Nidec Kyoto Tower 4.2/18694 Observation deck Sights & Landmark	j4081934515 ニデック京都タワー 3.9/2784 バイキング・ビュッフェ・ホテルレストラン	t548249 Kyoto Tower 3.8/1264 Observation Decks & Towers	c10558700 京都塔 4.5/793 地标观景 夜游观景
+unconfirmed	0	d14723805	F	Review	d14723805 Go‐En KYOTO WAGYU YAKINIKU STEAK 4.9/1000 Yakiniku restaurant
+unconfirmed	0	d15073548	F	Review	d15073548 Takara Sushi 4.9/1100 Sushi restaurant
+unconfirmed	0	d16425219	F	Review	d16425219 Hako no Sushi IROAKARI 4.9/1000 Sushi restaurant
+unconfirmed	0	d18169065	F	Review	d18169065 Kyoto Wagyu Sukiyaki Shabushabu Tominojo Takumi Gion Sh 4.9/2200 Sukiyaki and Shabu Shabu restauran
+unconfirmed	0	d18169066	F	Review	d18169066 Kyoto Tempura Tententen Pontocho 4.9/3400 Restaurant
+unconfirmed	0	d18169142	F	Review	d18169142 京都和牛とんかつ 天のめし 祇園白川店 4.9/3500 Tonkatsu restaurant
+unconfirmed	0	d18169143	F	Review	d18169143 Halal Wagyu PANGA Kyoto Gion-Shijo 4.9/2500 Japanese restaurant
+unconfirmed	0	d18169147	F	Review	d18169147 Kyoto Gyukatsu Motomura Sanjo Kawaramachi Branch 4.9/4500 Meat dish restaurant
+unconfirmed	0	d18169148	F	Review	d18169148 Kobe Beef Kisshokichi - Sanjo Kawaramachi 4.9/2000 Teppanyaki restaurant
+unconfirmed	0	d19002845	F	Review	d19002845 Kyoto Tempura Ten no Meshi Sanjo kawaramachiten 4.9/1400 Tempura restaurant
+unconfirmed	0	d19123332	F	Review	d19123332 TONKATSU KATSUDA kyoto station store 4.9/6900 Tonkatsu restaurant
+unconfirmed	0	d19123342	F	Review	d19123342 WAGYU SUKIYAKI 極〜GOKU〜 京都祇園四条 kyoto gion shijo 4.9/1900 Sukiyaki restaurant
+unconfirmed	0	d19398188	F	Review	d19398188 GYUMON 4.9/5000 Halal restaurant
+unconfirmed	0	d21334248	F	Review	d21334248 TOWERLAND –ROOFTOP BAR & BBQ– 4.9/1300 Restaurant
+unconfirmed	0	j1119249604	S	Review	j1119249604 アカネス 清水 4.9/3777 シルバーアクセサリー作り、アクセサリー作り、彫金教室・彫金体験
+unconfirmed	0	t14203033	F	Review	t14203033 Magical Trip 4.9/8719 Bar, Club & Pub Tours Cultural Tou
+unconfirmed	0	t15816491	S	Review	t15816491 Kyoto Localized 4.9/2603 City Tours Walking Tours
+unconfirmed	0	t25054746	F	Review	t25054746 mipig cafe Kyoto 4.9/1232 Game & Entertainment Centers
+unconfirmed	0	t8155460	S	Review	t8155460 Cycle Kyoto 4.9/2132 City Tours Bike Tours
+unconfirmed	0	t8747123	S	Review	t8747123 Kyoto Free Walking Tour 4.9/1046 City Tours Cultural Tours
+unconfirmed	0	t9978778	S	Review	t9978778 Japan Wonder Travel 4.9/2620 City Tours Walking Tours
+unconfirmed	0	w1058581	F	Review	w1058581 Kyoto Geisha Show & Experience Gion MAIKOYA 4.9/1757 Tea house
+unconfirmed	0	w17261661	F	Review	w17261661 GYUKATSU Kyoto Katsukyu 4.9/3022 Japanese restaurant
+unconfirmed	0	w8145538	F	Review	w8145538 Kyoto Tonkatsu Katsuda Shijo Kawaramachi 4.9/7696 Restaurant Breakfast restaurant Sy
+unconfirmed,no source point	0	t25276920	F	Unlocated	t25276920 Travel Japan Together 4.9/3217 Multi-day Tours Bar, Club & Pub To
+unconfirmed,no source point	0	t26674617	S	Unlocated	t26674617 Japan Panoramic Tours 4.9/20650 Bus Tours Day Trips
+unconfirmed,no source point	0	t26816803	S	Unlocated	t26816803 GuideMe Japan 4.9/4254 Walking Tours
+unconfirmed,no source point	0	t33217726	S	Unlocated	t33217726 Traveling Kyoto 4.9/17242 Historical & Heritage Tours Walkin
+unconfirmed,no source point	0	t33317138	S	Unlocated	t33317138 With Japan Kyoto 4.9/7632 Paint & Pottery Studios Food Tours

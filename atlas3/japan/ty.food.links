@@ -1,0 +1,243 @@
+Tabelog-13294162 Sushi Dokoro Isseki Sanchou > .1=w7283790 Sushi / Shibuya 60 .2=w12735487 Sushi Dokoro Matsuraku / Suginami 50 .3=w7961045 Sushidokoro Toshi / Adachi 48 .4=w406221 Sushidokoro Unitora / Chuo 45
+Tabelog-13302257 Seafood Buffet Dining Ginza Happo Shinjuku ten > +1=d13857620 Ginza Happo - Shinjuku / Shinjuku 96 .2=t27444043 Seafood Buffet Dining Ginza Happo / Chuo 89
+Tabelog-13042979 Yoroniku > .1=w367677 Yoroniku / Minato 105
+Tabelog-13323643 Ginza Yotsumi Gokujou Seafood Buffet Dining > .1=t27444043 Seafood Buffet Dining Ginza Happo / Chuo 61 +2=t320511 Ginza / Chuo 57 x3=w83800 Ginza Station / Chuo 57 +4=d13857620 Ginza Happo - Shinjuku / Shinjuku 56
+Tabelog-13292459 Seafood Buffet Dining Ginza Happo > .1=t27444043 Seafood Buffet Dining Ginza Happo / Chuo 105
+Tabelog-13277198 GINZA SUSHI BANYA KAI > +1=t320511 Ginza / Chuo 63 .2=w7283790 Sushi / Shibuya 63 x3=w83800 Ginza Station / Chuo 63 .4=w907535 Ginza Sushi Ko Honten / Chuo 62
+Tabelog-13292246 Sushi Hana > .1=w7283790 Sushi / Shibuya 74 !2=w2973019 Sushi Hisa / Outside 59 .3=w127509 Ishihama Shrine / Arakawa 53 .4=w4704689 Sushi m / Minato 51
+Tabelog-13096429 Manten Sushi Marunouchi > .1=w381117 Manten Sushi Marunouchi / Chiyoda 105
+Tabelog-13275802 Shibuya Sushi Sen > x1=w36737 Shibuya Station / Shibuya 70 .2=w8883629 Shibuya Sushi Labo / Shibuya 67 .3=w7283790 Sushi / Shibuya 65 +4=w420891 Shibuya Sky / Shibuya 52
+Tabelog-13299980 Sushi Yatagarasu > .1=t7810356 Sushi Ya / Chuo 72 .2=w381126 Sushi Ya / Chuo 72 .3=w7283790 Sushi / Shibuya 65
+Tabelog-13310859 Sushi Yoshikawa Kaido Shinjuku > x1=w55972 Shinjuku Station / Shinjuku 63 +2=t561722 Akasaka Hikawa Shrine / Minato 60 +3=w459307 Sekaido Shinjuku / Shinjuku 60 .4=w2972665 Sushi Yoshino / Nakano 58
+Tabelog-13293501 Sushi Ebisu Hana Ebisu honten > x1=w83814 Ebisu Station / Shibuya 62 .2=w13475312 Jin Din Rou Ebisu Honten / Shibuya 54 .3=w4436575 Ebisu-higashi Park / Shibuya 47 +4=w115575 AFURI Ebisu / Shibuya 46
+Tabelog-13262522 Yaki Uo Ishikawa Roppongi Rinkaro > .1=t1373795 六本木 / Minato 63 +2=t561722 Akasaka Hikawa Shrine / Minato 60 .3=w3451203 Tsukiji Yaki Uo Ishikawa / Chuo 55 +4=w115579 Warayakiya Roppongi / Minato 41
+Tabelog-13291436 Sushi Yuu > +1=w395057 Sushi Yuu / Minato 105
+Tabelog-13211927 Ebisu Yoroniku > .1=w367677 Yoroniku / Minato 76 +2=w381318 Yoroniku Ebisu / Shibuya 69 x3=w83814 Ebisu Station / Shibuya 67 .4=w27206 Ebisu Yokocho / Shibuya 56
+Tabelog-13311755 Yakiniku Rikimaru Ikebukuro higashiguchi ten > x1=w368441 Ikebukuro Station / Toshima 61 .2=w16241788 Yakiniku / Hachioji 60 .3=w793542 Sushi Zanmai Ikebukuro Higashiguchi / Toshima 56 .4=w1637449 Don Quijote Ikebukuro Higashiguchi Ekimae / Toshima 54
+Tabelog-13263391 Ushigoro Ginza > .1=w861120 USHIGORO S. GINZA / Chuo 78 +2=t320511 Ginza / Chuo 67 x3=w83800 Ginza Station / Chuo 67 .4=w4600949 USHIGORO S. SHINJUKU / Shinjuku 57
+Tabelog-13319616 Sushi Sho Issekisanchou > .1=w7283790 Sushi / Shibuya 61 .2=w381079 Sushi Sho Yotsuya / Shinjuku 37 .3=w381825 Sushisho Masa / Minato 37
+Tabelog-13295650 Ebisu Sushi Hatsume > .1=t30222868 Ebisu Sushi Hatsume / Shibuya 105
+Tabelog-13225919 Sushi Tokyo Ten、 Shibuya ten > .1=w985335 Sushi Tokyo Ten Shibuya / Shibuya 92 .2=t10818184 Sushi Tokyo Ten / Shibuya 75 x3=w36737 Shibuya Station / Shibuya 67
+Tabelog-13136847 Shimbashi Hoshino > x1=w43208 Shimbashi Station / Minato 74 .2=t2037554 Old Shimbashi Station / Minato 53 .3=t2471823 New Shimbashi Building / Minato 51 .4=w127038 Shinbashi Enbujo Theatre / Chuo 49
+Tabelog-13249117 aca > #1=w3037564 Vacanza / Closure flag 69 .2=w10215128 Kura Cafe / Fuchu 67 .3=w3377895 Anea cafe / Nakano 67 .4=w1698758 LES CACAOS / Shinagawa 65
+Tabelog-13018162 Nihonbashi Kakigaracho Sugita > .1=w381080 Nihonbashi Kakigaracho Sugita / Chuo 105
+Tabelog-13243463 Ao > x1=w5134822 Aoto Station / Katsushika 41 x2=w1345629 Takao Station / Hachioji 39 .3=w2672844 Yaoki / Chofu 33 .4=w1698741 naoto.K / Chiyoda 28
+Tabelog-13300481 Sushi Ikkou > .1=w7283790 Sushi / Shibuya 72 .2=w3608176 Ikkouen / Toshima 57 .3=t6069493 Sushi Iwa / Chuo 47
+Tabelog-13196420 Higashiazabu Amamoto > .1=w381094 Higashiazabu Amamoto / Minato 105
+Tabelog-13200949 Ginza Shinohara > .1=w381100 Ginza Shinohara / Chuo 105
+Tabelog-13188186 Sushi Arai > .1=w381095 Sushi Arai / Chuo 105
+Tabelog-13015251 Sushi Saitou > .1=w370813 Saito / Minato 92 .2=w7283790 Sushi / Shibuya 70
+Tabelog-13205298 Sazenka > +1=w1251945 Sazenka / Minato 105
+Tabelog-13124391 Matsukawa > .1=w381098 Matsukawa / Minato 105
+Tabelog-13266251 Kasahara > .1=w5164950 Kasahara / Minato 105
+Tabelog-13224635 Akasaka Raimon > .1=w3543321 Akasaka Rikyu / Minato 54 .2=w3502906 Daimon / Tama 45 .3=t1896785 赤坂サカス / Minato 45 .4=w10907989 Akasaka Toriko / Chiyoda 43
+Tabelog-13252991 Shimazu > .1=w370846 Shima / Chuo 80
+Tabelog-13219857 Sushi Nanba Hibiya > x1=w986138 Hibiya Station / Chiyoda 67 .2=w7283790 Sushi / Shibuya 64
+Tabelog-13001043 Sawada > .1=w413124 Sawada / Chuo 105
+Tabelog-13246316 Trace > .1=w8154034 Old Ryōgoku Bridge - Hirokoji trace / Sumida 58 .2=w1072208 The Terrace / Meguro 51 x3=w4889920 Central Terrace TOKYO / Shibuya 40 +4=w4720165 Bonus Track / Setagaya 36
+Tabelog-13159567 Quintessence > +1=w381096 Quintessence / Shinagawa 105
+Tabelog-13241432 Sushi Akira > .1=w3456039 Tachiguisushi Akira / Minato 75 .2=w7283790 Sushi / Shibuya 72 .3=w7847829 Akira / Bunkyo 72 .4=w381095 Sushi Arai / Chuo 54
+Tabelog-13225413 Hayato > .1=w2564473 Hayatochiri / Suginami 73 .2=w3433408 AYATORI / Koto 68
+Tabelog-13196404 Nogizaka Shin > .1=w861078 Nogizaka Shin / Minato 105
+Tabelog-13302758 TACUBO Shirokanedai > .1=w481301 Tacubo / Shibuya 65 .2=w4996818 Shiro / Shibuya 63 .3=w4443749 Shirokane Park / Minato 46 .4=w381283 Yakiniku Jumbo Shirokane / Minato 46
+Tabelog-13204358 BOTTEGA > .1=w1251920 Bottega / Shibuya 105
+Tabelog-13004802 Ishi no Hana > .1=w470070 Ishi no hana / Shibuya 105
+Tabelog-13289348 KEI Collection PARIS > #1=w10726133 TOKYO GIRLS COLLECTION / Closure flag 51 .2=w1579998 XYZ collective / Toshima 45 +3=t28137303 BRAND COLLECT SHIBUYA / Shibuya 40 .4=w223721 Musée Hamaguchi Yozo: Yamasa Collection / Chuo 36
+Tabelog-13283765 The Bvlgari Bar > .1=w8343169 Bvlgari Bar, Bvlgari Hotel Tokyo / Chuo 79 .2=w3436565 Bar / Itabashi 64 .3=w9098855 Bar / Shibuya 64
+Tabelog-13193012 Yakitori shira > .1=w5481432 Yakitori Shira / Setagaya 105
+Tabelog-13243643 Pepe Rosso > .1=w3059366 Coffee Rosse / Machida 47 .2=w565691 Kopepe Beach / Ogasawara 42 +3=w4578864 Theatre G-Rosso / Bunkyo 41 .4=w119198 Cafe ROSTRO / Shibuya 36
+Tabelog-13112228 Sanlucar BAR > .1=w3436565 Bar / Itabashi 62 .2=w9098855 Bar / Shibuya 62 .3=w1138876 Bar Base / Toshima 40
+Tabelog-13259123 Ginza Tender > +1=t320511 Ginza / Chuo 70 x2=w83800 Ginza Station / Chuo 70 .3=w443302 Ginza Tenryu / Chuo 61 .4=w912784 Ginza Tenichi Main Store / Chuo 59
+Tabelog-13244397 Akanezaka Onuma > .1=w874893 Akaoni / Setagaya 45 .2=w3632887 Takane / Chuo 38 x3=w1345629 Takao Station / Hachioji 34 .4=w373175 Kanesaka / Chuo 30
+Tabelog-13249791 Sake to Spice Matsuko > .1=w1507164 SPiCE Cafe / Sumida 39 .2=w120276 Magic Spice / Setagaya 35 .3=w2669539 Spice Magic Calcutta Main Shop / Edogawa 33 .4=w1072424 SPICE LAB TOKYO / Chuo 33
+Tabelog-13224188 Restaurant Raryumu > .1=t34016206 Restaurant O / Minato 61 #2=w1137522 Restaurant Azuma / Closure flag 52 !3=w2685700 Karyu / Outside 51 .4=w1072708 T's Restaurant / Meguro 51
+Tabelog-13001207 Radio > .1=w1072309 ADI / Meguro 76 .2=d10290270 Tokyo Radio Department Store Shops / Chiyoda 62 +3=w115247 Akihabara Radio Kaikan / Chiyoda 62
+Tabelog-13046781 Hongoku Tei > .1=w3612115 Nangokutei / Machida 75 .2=w2604441 Goku / Chuo 68
+Tabelog-13099717 REQUINQUER > .1=w2670617 Boquerona / Adachi 30 #2=w2958330 Patisserie Quinsonnaise / Closure flag 29 #3=w1071547 Le Pain Quotidien / Closure flag 26 .4=w2314994 Le Pain Quotidien / Minato 26
+Tabelog-13156948 à table > .1=w3612252 Jiro's Table / Itabashi 72 .2=w2666328 Flyer's Table / Ota 70 .3=w473232 ufotable Cafe / Nakano 68 .4=w1980274 Butcher's Table / Nerima 67
+Tabelog-13005012 SAMBOA BAR Ginza ten > .1=w3432076 Samboa Bar / Taito 73 +2=t320511 Ginza / Chuo 63 x3=w83800 Ginza Station / Chuo 63 .4=w468015 Star Bar Ginza / Chuo 51
+Tabelog-13002248 BAR Opa Ginza > +1=t320511 Ginza / Chuo 70 x2=w83800 Ginza Station / Chuo 70 .3=w3433439 Bar OPA Monzennakacho / Koto 52 .4=w3375400 Bar OPK / Suginami 51
+Tabelog-13007819 BAR Hoshi > #1=w3435840 Bar Hoya / Closure flag 65
+Tabelog-13005198 patisserie Paris S'eveille > .1=w836152 Paris S'eveille / Meguro 78
+Tabelog-13043904 VIRON Marunouchi ten > .1=t2152057 Marunouchi Building / Chiyoda 74 .2=w416402 Brasserie Viron Marunouchi / Chiyoda 68 .3=w79984 Shin-Marunouchi Building / Chiyoda 63 +4=d4435295 MARUZEN Marunouchi / Chiyoda 56
+Tabelog-13038473 CHOCOLATIER PALET D’OR Tokyo > .1=w2558740 Chocolatier Palet D'or Tokyo / Chiyoda 105
+Tabelog-13242556 L'Atelier à Ma Façon > .1=w836148 L'atelier de Plaisir / Setagaya 48 .2=w1864318 ATELIER MUJI GINZA / Chuo 46 .3=w2958848 Atelier Dasha / Katsushika 45 .4=w377580 L'Atelier de Joël Robuchon / Minato 45
+Tabelog-13181654 Au Bon Vieux Temps Oyamadai ten > x1=w11159121 Yamada Station / Hachioji 61
+Tabelog-13098861 Boulangerie Sudo > .1=w2093460 Boulangerie Sudo / Setagaya 105
+Tabelog-13014306 AMANOYA > .1=w2672735 Tamanoya / Chofu 92 .2=w2635268 Main Mano / Shibuya 74 x3=w367654 Aman Tokyo / Chiyoda 74 .4=w911857 Kanoya / Taito 70
+Tabelog-13000036 La Maison du Chocolat Marunouchi ten > .1=w3530368 La Maison du Chocolat - Roppongi Hills / Minato 65 .2=t2152057 Marunouchi Building / Chiyoda 64 .3=w1698853 Echiré Maison du Beurre Marunouchi Store / Chiyoda 52 .4=w1648024 Musée du Chocolat Théobroma / Shibuya 42
+Tabelog-13118933 L'AUTOMNE Nakano ten > x1=w488687 Nakano Station / Nakano 66
+Tabelog-13310761 Tiffany Blue Box Cafe > #1=w3383117 Cafe / Closure flag 60 #2=w3387444 Cafe / Closure flag 60 #3=w474053 Blue Bottle Coffee / Closure flag 37 .4=w750977 Blue Bottle Coffee / Minato 37
+Tabelog-13189509 PATISSERIE ASAKO IWAYANAGI > .1=w1072196 PÂTISSERIE ASAKO IWAYANAGI / Setagaya 92
+Tabelog-13147493 TORAYA TOKYO > .1=w1902015 Toraya / Katsushika 100
+Tabelog-13110008 Materiel > #1=w2635056 Boulangerie La Terre Tokyo Station (Keiyo Str / Closure flag 35 .2=w2958437 Boulangerie Lapin / Hachioji 34 .3=w2958180 Boulangerie LUCHIA / Edogawa 34 .4=w3427434 Boulangerie le Pont / Kokubunji 33
+Tabelog-13108556 Gelateria Sincerita > .1=w1072214 Gelateria SINCERITA / Suginami 105
+Tabelog-13208305 FRUITS SUGI > #1=w1072193 fruits and season / Closure flag 60 .2=w3037289 Repos Sugi / Setagaya 44 .3=w419734 Shinjuku Takano Fruits Parlor / Shinjuku 37
+Tabelog-13009081 Wako Tea Salon > .1=w2635061 WAKO Ginza Annex Tea Salon / Chuo 61 .2=w1071569 Il Teatrino da Salone / Minato 42 .3=w3434741 Daikaiju Salon / Nakano 36
+Tabelog-13185945 Parlor Ekoda > .1=w1072123 Parlour Ekoda / Nerima 78
+Tabelog-13175834 Minimal Tomigaya honten > .1=w387486 Minimal Tomigaya / Shibuya 100
+Tabelog-13038468 POINT ET LIGNE > .1=w2957749 SAINT ETOILE / Suginami 41 .2=w3427233 Saint Etoile / Suginami 41 .3=w3577956 PIGNETO / Chiyoda 36 .4=w3497763 Vert et Blanc / Ota 31
+Tabelog-13002850 SIROTAE > .1=w126935 Suehirotei / Shinjuku 37 .2=w419297 Bistro Tatsumi / Meguro 31 .3=w4996818 Shiro / Shibuya 27
+Tabelog-13285811 Toritanaka > .1=w2416945 Tanaka / Toshima 76 .2=w1163013 Toritake / Shibuya 62 .3=w4970427 Toritama / Taito 61
+Tabelog-13304051 Shutei Yuzawa > .1=w2671837 Shu / Itabashi 62 .2=w3608122 Ryuzan / Koto 37
+Tabelog-13000377 Topca Kanda honten > +1=w119623 Kanda Shrine (Kanda Myojin) / Chiyoda 72 x2=w469710 Kanda Station / Chiyoda 72 .3=w5830102 The Top. / Minato 64
+Tabelog-13187669 Shokudo Todaka > .1=w3052942 Shokudō Todaka / Shinagawa 105
+Tabelog-13024328 Hot Spoon Gotanda ten > .1=w3037284 SPOON / Suginami 63
+Tabelog-13036906 Budouya > #1=w1698704 Gin no Budo / Closure flag 34 .2=w481751 Ramen Zundouya Shinjuku Kabukicho / Shinjuku 29 +3=w126897 Nippon Budokan / Chiyoda 29 .4=w3434413 Tofu Shokudou / Shibuya 27
+Tabelog-13248473 torisawa > .1=w1185935 Torisawa / Koto 105
+Tabelog-13253473 Yakitori Uu. > #1=w1071539 Yakitori / Closure flag 84 .2=w7262398 Yakitori Shin / Minato 67 .3=w6564803 Yakitori Sei / Shinjuku 65 .4=w5481432 Yakitori Shira / Setagaya 62
+Tabelog-13026377 Yakiniku Jumbo Shirokane > .1=w381283 Yakiniku Jumbo Shirokane / Minato 105
+Tabelog-13254583 have more curry > +1=w4870238 Joto Curry / Shibuya 40 .2=w115588 Moyan Curry / Shibuya 39 +3=d21254205 Steak Rice & Curry Restaurant / Shibuya 37 .4=w381054 Yoshida Curry / Suginami 37
+Tabelog-13123615 Shunsai Ogura Ya > .1=w462075 Shunsai Oguraya / Setagaya 105
+Tabelog-13245356 Curry Ya Banbi > .1=w1760127 Curry Up / Shibuya 38 +2=d3317200 Curry Bondy / Chiyoda 38 .3=w7630664 Banban / Itabashi 35 .4=w2850804 Curry Shop C&C / Tama 35
+Tabelog-13047594 Osoba no Koga > .1=w471358 Osoba no Kouga / Minato 77
+Tabelog-13193868 Alayashiki > .1=w115225 Asakusa Hanayashiki / Taito 45 .2=w8290603 Hattori Yashiki / Hachijo 41 .3=w1071499 K'shiki / Chuo 41 .4=w2669516 restaurant kobayashi / Edogawa 40
+Tabelog-13008327 Sanchokuya Taka > .1=w4832843 Nikuya Tanaka Ginza / Chuo 41 .2=w401164 Daikokuya Tempura / Taito 39 +3=w6329909 Daikokuya / Nakano 35 .4=w5945367 Yoshokuya Sandaime Taimeiken Takashimaya Shin / Shibuya 34
+Tabelog-13114433 Yakitori Tokoshima > .1=w2957702 Tokoshima / Setagaya 73 #2=w1071539 Yakitori / Closure flag 70 .3=w9138321 Okoshi / Ota 66 .4=w1256738 Yakitori Torinao / Taito 61
+Tabelog-13299388 Yakitori um > #1=w1071539 Yakitori / Closure flag 84 .2=w7262398 Yakitori Shin / Minato 62 .3=w6564803 Yakitori Sei / Shinjuku 60
+Tabelog-13220723 Shiki no Aji Fujiyoshi > .1=t28029122 Horumonyakino Ajito / Taito 39 .2=w9041420 Kiyoshi / Shinjuku 38 .3=w117972 Nakano Shiki no Mori Park / Nakano 35 .4=w2972665 Sushi Yoshino / Nakano 34
+Tabelog-13204861 Washokuya Taichi > .1=w401164 Daikokuya Tempura / Taito 39 .2=w8574222 Hashida Taikichi / Minato 38 .3=w4832843 Nikuya Tanaka Ginza / Chuo 36 +4=w6329909 Daikokuya / Nakano 35
+Tabelog-13178986 Tsukishima Monja Moheji Honten > +1=w4999875 Tsukishima Monja Moheji Honten / Chuo 105 +2=d21691224 Tsukishima Monja Moheji Flagship / Chuo 100
+Tabelog-13206439 Osouzai to Senbei Monja Satou > .1=w3052171 Kikumi Senbei / Bunkyo 33 .2=w2670593 Saito's / Kita 31 +3=d15268957 Monja Katō / Taito 31 +4=w126916 Tsukishima Monja Street / Chuo 30
+Tabelog-13282895 Monja Shinano Ya > .1=w3028593 Shinanoya / Shinagawa 77
+Tabelog-13016869 Shichi Go San > #1=w10091783 Shichi-cho / Closure flag 50 #2=w3636104 Echigo Soba / Closure flag 50 .3=w1072094 Ichi-San-Go / Suginami 47 .4=w2969470 Sushi Ichigo / Setagaya 46
+Tabelog-13307993 Seafood Monja Sakaba Chikaratei > +1=d13836095 Seafood Monja Mosuke / Taito 58 .2=w7130910 Monja Sakaba Dashiya / Toshima 48
+Tabelog-13029520 Monja Kura > .1=w2657769 Kura / Koto 69 #2=w3434990 Kura / Closure flag 69 +3=d15268957 Monja Katō / Taito 68 +4=w127253 Sakura Jingū Shrine / Setagaya 47
+Tabelog-13012771 Monja Kondo Honten > +1=d15268957 Monja Katō / Taito 55 +2=w368565 Tempura Kondo / Chuo 47 .3=w762387 Menya Sho Honten / Shinjuku 41 +4=w381254 Kagetsudō Melon Bread / Taito 39
+Tabelog-13007576 Monja Maguroya Honten > .1=w5340986 Maguro / Shibuya 70
+Tabelog-13273147 Tsukishima Monja Koboreya Sohonten > +1=d15269012 Tsukishima Monja Koboreya Asakusa / Taito 80 +2=w126916 Tsukishima Monja Street / Chuo 71 +3=w4999875 Tsukishima Monja Moheji Honten / Chuo 58 +4=d15715247 Tsukishima Monja Kuuya Shibuya / Shibuya 56
+Tabelog-13189642 Koboreya Honten > .1=w7549320 Eya / Machida 67 +2=d15269012 Tsukishima Monja Koboreya Asakusa / Taito 62 .3=w2969634 Harukiya Honten / Suginami 46 .4=w3008443 Fukagawa Iseya Honten / Koto 46
+Tabelog-13166269 Thai Yatai Lao Lao > .1=w3497690 Heitai-ya / Ota 35 .2=w1945271 Taiyaki / Toshima 32 .3=w2625376 Gyoza-no-Yatai / Ota 29 .4=w20623173 TAKI LABO / Nerima 29
+Tabelog-13219260 Rojiura Monja Koboreya Yui > .1=w2657768 Rojiura / Minato 64 +2=d15269012 Tsukishima Monja Koboreya Asakusa / Taito 60
+Tabelog-13253307 Tsukishima Monja Monrou Honten > +1=w126916 Tsukishima Monja Street / Chuo 80 .2=t26906630 Tsukisima Monja Monroe / Chuo 80 +3=d21691224 Tsukishima Monja Moheji Flagship / Chuo 72 +4=w4999875 Tsukishima Monja Moheji Honten / Chuo 72
+Tabelog-13010498 Tsukushi > .1=w473660 Utsukushi-no-yu / Suginami 76 .2=w3605648 Tsukushirou Ginza / Chuo 72 .3=w861079 Fukushin / Taito 62
+Tabelog-13012758 Monkichi > .1=w6405421 Mon / Setagaya 67 #2=w2668430 Tonki / Closure flag 53 .3=w2670583 Tonki / Kita 53 .4=w387417 Tonki / Meguro 53
+Tabelog-13213825 Asakusa Monja Kanoya > +1=d15268941 Asakusa Monja Kanoya Hanare / Taito 84 +2=t321129 Asakusa / Taito 67 +3=w19910 Asakusa Shrine / Taito 67 x4=w4911102 Asakusa Station / Taito 67
+Tabelog-13241004 MOHEJI Shibuya sukuranburu sukuea > x1=w36737 Shibuya Station / Shibuya 61 +2=d18561263 Moheji Shibuya Scramble Square / Shibuya 47 +3=d18258139 MOHEJI Shinmaru Build / Chiyoda 40
+Tabelog-13284379 MOHEJI Shinmaru biru > +1=d18258139 MOHEJI Shinmaru Build / Chiyoda 81
+Tabelog-13012757 Iroha Honten > +1=d21696286 Gyukatsu Iroha / Toshima 67 .2=w4888057 Iroha-tei Unagi Restaurant / Nakano 67 .3=w7549332 Hirohakama Park / Machida 66 .4=w2670070 Ramen Jiro Hachioji Yaenkaido 2 / Hachioji 59
+Tabelog-13241793 Tsukishima Monja Kuya Shibuya > +1=d15715247 Tsukishima Monja Kuuya Shibuya / Shibuya 89 +2=w126916 Tsukishima Monja Street / Chuo 75 +3=d15715237 Tsukishima Monja Okoge Shibuya / Shibuya 71
+Tabelog-13247487 Raa Menya Shima > .1=w1103909 Ramenya Shima / Shibuya 82 .2=w370846 Shima / Chuo 67 #3=w3057444 Enya / Closure flag 64 .4=w762387 Menya Sho Honten / Shinjuku 63
+Tabelog-13300645 Chuka Soba Shibata > .1=w3447652 Chuka Soba Mitaka / Mitaka 66 .2=w2668594 Chūkasoba Tagano / Shinagawa 65 .3=w470175 Chuka Soba SAKURAZAKA / Shibuya 65 .4=w5130418 Chuka Soba Waka Tokyo / Shinagawa 61
+Tabelog-13228602 Ginza Hachigo > .1=w476748 Ginza Hachigou / Chuo 91 +2=t320511 Ginza / Chuo 68 x3=w83800 Ginza Station / Chuo 68
+Tabelog-13264260 Iruka Tokyo Roppongi > .1=t1373795 六本木 / Minato 76 .2=w4152720 Iruca Tokyo Roppongi / Minato 75 .3=t34320795 J roppongi / Minato 55 +4=w832506 Hard Rock Cafe Tokyo Roppongi / Minato 53
+Tabelog-13194812 Homemade Ramen Muginawa > .1=w423421 Homemade Ramen Muginae / Shinagawa 90
+Tabelog-13234195 Shinjiko Shijimi Chuka Soba Kohaku Tokyo honten > .1=w4805554 Shinjiko Shijimi Chuka Soba Kohaku Honten / Ota 100
+Tabelog-13290780 Motenashi Kuroki > .1=w381019 Motenashi Kuroki / Taito 105
+Tabelog-13284009 Japanese Ramen Gokan > .1=w6592404 Japanese Ramen Gokan / Toshima 105
+Tabelog-13272366 Medika Soba Kingyo > +1=w5288679 KING TOKYO / Shinjuku 62 .2=w3447652 Chuka Soba Mitaka / Mitaka 39 .3=w5130418 Chuka Soba Waka Tokyo / Shinagawa 38 #4=w3433923 Okina Soba / Closure flag 38
+Tabelog-13234223 Iruka Tokyo > +1=d7643679 Torinoirukafe Yanaka Honten / Taito 62 +2=w381037 Udon Maruka / Chiyoda 56 #3=w6029531 Maruka / Closure flag 56 .4=w5130418 Chuka Soba Waka Tokyo / Shinagawa 45
+Tabelog-13003421 Chuka Soba Tagano > .1=w2668594 Chūkasoba Tagano / Shinagawa 105
+Tabelog-13280086 Tokyo Style Noodle Hotate Biyori > #1=w3059360 noodles / Closure flag 40 #2=w487134 Noodle Stand Tokyo / Closure flag 40 .3=w3685703 Yakisoba noodle HIT / Toshima 40 #4=w6798351 TreFac Style Style Koenji 2 / Closure flag 33
+Tabelog-13141302 NAKIRYU > +1=w367687 Sosakumen Kobo Nakiryu / Toshima 105
+Tabelog-13278390 Teuchi Ren > .1=w367708 Teuchi Udon Sumita / Kita 44 .2=w3635191 Teuchi Udon Shikokuya / Nakano 41 .3=w7987439 Teuchi Soba Kurumaya / Hachioji 41 .4=w4037737 Junteuchi Men to Mirai / Setagaya 40
+Tabelog-13242508 SOBA-Shiro Kuro > .1=w4996818 Shiro / Shibuya 67 .2=t17376297 Roku / Minato 64 .3=t33441706 Soba Shin / Taito 60 .4=w495392 Soba Sen / Chiyoda 45
+Tabelog-13293385 Natsuya no Chuka Soba > .1=w3554194 Nakano Chūka Sai / Nakano 61 .2=w5130418 Chuka Soba Waka Tokyo / Shinagawa 50 .3=w4830631 Chuka Sobaya Ito / Kita 50 .4=w3447652 Chuka Soba Mitaka / Mitaka 50
+Tabelog-13218425 Ramen MAIKAGURA > .1=w381128 Tokyo Ramen Street / Chiyoda 66 .2=w409271 Ramen Manrai / Shinjuku 50 +3=t1058190 Kagurazaka / Shinjuku 41
+Tabelog-13213036 Chuka Soba Nishikawa > +1=t561722 Akasaka Hikawa Shrine / Minato 65 .2=w3447652 Chuka Soba Mitaka / Mitaka 62 .3=w5130418 Chuka Soba Waka Tokyo / Shinagawa 59 .4=w470175 Chuka Soba SAKURAZAKA / Shibuya 57
+Tabelog-13226777 Misokko Fuku > .1=t3640527 Fuku / Shibuya 66
+Tabelog-13267329 Ramen Break Beats > .1=w2575338 Ramen Break Beats / Meguro 105
+Tabelog-13267945 Kanjou > .1=w271277 Jōkanji Temple / Arakawa 42 .2=w7515335 Jokan-ji / Kita 42 .3=w3061652 Tio Danjo / Chofu 41 !4=w188251 Ganjojuin / Outside 40
+Tabelog-13247076 Sharikimon Onozawa > #1=w4936008 Sharikimon Chawanbu / Closure flag 55 .2=w1071445 Yamariki / Koto 31 .3=t6558171 Inari Kio Shrine / Shinjuku 30
+Tabelog-13318911 Toyoda > .1=w3596627 Restaurant Toyo Tokyo / Chiyoda 78
+Tabelog-13025978 Teuchi Soba Jiyu San > .1=w7987439 Teuchi Soba Kurumaya / Hachioji 54 .2=w3028565 Teuchi Soba Shinagawa Okina / Shinagawa 49 .3=w1251749 Teuchi Soba Narutomi Ginzaten / Chuo 44 .4=w5038905 Yoshi Soba (Ginza) / Chuo 39
+Tabelog-13283508 Soba Osame > .1=w5074937 Soba Osame / Shinjuku 105
+Tabelog-13129390 Tamawarai > .1=w470133 Tamawarai / Shibuya 105
+Tabelog-13061606 Tsuchi-ya > +1=d6907539 Matsuchiyama Shoden / Taito 69 .2=t7810356 Sushi Ya / Chuo 59 .3=w381126 Sushi Ya / Chuo 59 .4=w4968239 Chiyaba / Meguro 48
+Tabelog-13185027 Asakusa Juroku > +1=t321129 Asakusa / Taito 73 +2=w19910 Asakusa Shrine / Taito 73 x3=w4911102 Asakusa Station / Taito 73 .4=t17376297 Roku / Minato 64
+Tabelog-13000479 Ishiusuhiki Teuchi Kyorakutei > .1=w893314 Tempura Kyorakutei / Shinjuku 48 #2=w2670010 Ukai Chikutei / Closure flag 31 .3=w3635191 Teuchi Udon Shikokuya / Nakano 30 .4=w367708 Teuchi Udon Sumita / Kita 28
+Tabelog-13196314 green glass > .1=w419296 L'AS / Minato 64 .2=w3383181 Green Cafe / Itabashi 45 .3=w467127 WHITE GLASS COFFEE / Shibuya 42
+Tabelog-13183623 Shiomi > .1=w4953756 Shiomi / Shinjuku 105
+Tabelog-13197727 Kagurazaka Okawaya > +1=t1058190 Kagurazaka / Shinjuku 75 .2=w378493 Kagurazaka Ishikawa / Shinjuku 63 .3=w4574564 Kagurazaka Saryo / Shibuya 59 #4=w3605955 Kagurazaka-Hanten / Closure flag 58
+Tabelog-13003083 Ginpachi Tei Yazawa > .1=w1071893 Miyazawa Shoten / Koto 41 .2=w5655018 Gonpachi / Shinjuku 39 .3=w409860 Gonpachi Shibuya / Shibuya 37 .4=w115408 Gonpachi Nishi-Azabu / Minato 36
+Tabelog-13003773 Senju Takeyabu > .1=w3029147 Takeyabu / Adachi 76 .2=t12273267 Takeya / Taito 70 .3=w4900597 Takeya / Bunkyo 70 .4=w7549320 Eya / Machida 61
+Tabelog-13141774 La Strada > .1=w419296 L'AS / Minato 67 +2=w909881 Pizza Strada / Minato 66 .3=w9100639 Prada / Shinjuku 42
+Tabelog-13023064 Teuchi Soba Narutomi > .1=w1251749 Teuchi Soba Narutomi Ginzaten / Chuo 82
+Tabelog-13019925 Teuchi Soba Ginnan > .1=w5038905 Yoshi Soba (Ginza) / Chuo 62 .2=w7987439 Teuchi Soba Kurumaya / Hachioji 56 .3=w1251749 Teuchi Soba Narutomi Ginzaten / Chuo 56 .4=w3028565 Teuchi Soba Shinagawa Okina / Shinagawa 55
+Tabelog-13096494 Soba Ya Tsukigokoro > .1=w3052747 Soba Sakedokoro Tsukijitei / Ota 40 .2=w3611194 Tsukuba-ya / Adachi 36 .3=w2669516 restaurant kobayashi / Edogawa 36 .4=w7517638 Tsukigaoka Shrine / Ogasawara 36
+Tabelog-13296654 Soba Kappou Nagano > .1=w13868186 Soba Kappo Tatsu / Minato 54 .2=w2668594 Chūkasoba Tagano / Shinagawa 40 .3=w5498911 Sobamae Nagae / Setagaya 33 .4=t32973877 Sushi Kappo 3 / Minato 33
+Tabelog-13238306 Sushi Hashimoto > .1=w381295 Unagi Hashimoto / Bunkyo 71 .2=w7283790 Sushi / Shibuya 66 !3=w387992 Chimoto / Outside 52 .4=w862222 Chimoto / Meguro 52
+Tabelog-13292357 Sushi Meino > .1=w4704689 Sushi m / Minato 77 .2=w7283790 Sushi / Shibuya 72
+Tabelog-13042204 Mitani > .1=w381093 Mitani / Shinjuku 105
+Tabelog-13000852 Sushi Sho Yotsuya > .1=w381079 Sushi Sho Yotsuya / Shinjuku 105
+Tabelog-13240787 Sushi Ryujiro > .1=w7283790 Sushi / Shibuya 68 .2=w1455117 Yuji / Shibuya 65 .3=w474294 Sushi Ryusuke / Chuo 59 .4=w1640502 Sushiro / Chiyoda 54
+Tabelog-13282687 Sushi Shunji > .1=w7229737 Shunji / Minato 76 .2=w7283790 Sushi / Shibuya 70 .3=w1690833 Shun / Koto 66 .4=w2671837 Shu / Itabashi 62
+Tabelog-13268824 Kurosaki > .1=w5109788 Kurosaki / Minato 105
+Tabelog-13032283 Harutaka > .1=w460524 Ginza Harutaka / Chuo 105
+Tabelog-13239788 Sushi Matsuura > .1=w4346570 Ushimatsu / Minato 79 .2=w4704689 Sushi m / Minato 72 .3=w370846 Shima / Chuo 67 .4=w7283790 Sushi / Shibuya 67
+Tabelog-13265370 Sushi Fujinaga > .1=w7283790 Sushi / Shibuya 67 +2=d15241306 Sushi Restaurant FUJIYAMA TOKYO Shinjuku East / Shinjuku 49 +3=d19049979 Yakiniku Ushifuji Nishishinjuku / Shinjuku 46 .4=w433918 Sushi Fukumoto / Setagaya 46
+Tabelog-13270984 Sushi Nishizaki > .1=w7107116 Sushi Nishizaki / Setagaya 105
+Tabelog-13184186 Bon.nu > .1=w3377977 Restaurant Tokyo Bon.nu / Shibuya 100 .2=w1251876 Bon / Setagaya 76 .3=w389167 Bon / Taito 76
+Tabelog-13279936 Yama > .1=w6336254 Yama / Minato 105
+Tabelog-13238644 Okashiya Ucchi > .1=t1717878 Izakaya Uchida / Katsushika 44 .2=w907533 Ginza Uchiyama / Chuo 43 +3=w8055405 Dashiya Machida / Machida 40 .4=w3632413 Musashiya / Minato 40
+Tabelog-13296199 ESPRIT C. KEI GINZA > +1=t320511 Ginza / Chuo 65 x2=w83800 Ginza Station / Chuo 65 .3=w3427415 ESPRIT DEUX / Edogawa 44
+Tabelog-13295424 Haruka Murooka > +1=w381037 Udon Maruka / Chiyoda 45 #2=w6029531 Maruka / Closure flag 45 .3=w2969634 Harukiya Honten / Suginami 38 .4=w3612196 Marukame Hanten / Itabashi 36
+Tabelog-13297330 souka > .1=w259701 Oukatei / Adachi 55 .2=w12050981 Touka Chinese Restaurant / Koto 41 .3=w8087835 Zouk Tokyo / Chuo 37 .4=w4628484 Taishio Soba Touka / Shinjuku 35
+Tabelog-13005853 a tes souhaits! > .1=w381071 A Tes Souhaits / Musashino 105
+Tabelog-13005641 AIGRE DOUCE > .1=t1687533 Aigre Douce / Shinjuku 105
+Tabelog-13116839 Frederic Cassel Ginza mitsukoshi ten > .1=t605050 Ginza Mitsukoshi / Chuo 70 .2=w79994 Mitsukoshi Ginza / Chuo 47
+Tabelog-13141364 ACQUOLINA > .1=w381074 Gelateria Acquolina / Meguro 72
+Tabelog-13137010 Patisserie Ryoko > .1=w1072290 Patisserie SATSUKI / Chiyoda 63 .2=w2635885 Patisserie Couleur / Toshima 57 .3=w2957827 La Patisserie by Aman Tokyo / Chiyoda 54 #4=w2958330 Patisserie Quinsonnaise / Closure flag 49
+Tabelog-13155662 Patisserie Yu Sasage > .1=w2957710 Pâtisserie Yu Sasage / Setagaya 90
+Tabelog-13186450 Avranches Guesnay > .1=w1072158 Marche of the Sun / Chuo 28 +2=w433098 The SG Club / Shibuya 27 +3=w2440237 Mlesna Tea Tokyo / Musashino 26
+Tabelog-13188208 Ryoura > .1=w2924580 Ryo / Musashino 72
+Tabelog-13283557 Think > .1=w7290778 Think / Taito 105
+Tabelog-13004626 VIRON Shibuya ten > x1=w36737 Shibuya Station / Shibuya 70 .2=w477570 Brasserie Viron Shibuya / Shibuya 59
+Tabelog-13185763 Takiya Tempura > .1=w4568969 Takiya Tempura / Minato 105
+Tabelog-13275655 Tempura Asanuma > +1=d14781852 Tempura Asakusa SAKURA / Taito 63 #2=w3543619 Tempura Arai / Closure flag 60 .3=w833722 Tempura Abe Honten / Chuo 55 .4=w5120466 Tempura Ono / Chuo 49
+Tabelog-13201969 Nihonbashi Sonoji > .1=w4251690 Nihombashi Sonoji / Chuo 78 .2=w4939684 Sono / Minato 62 +3=w409286 Tamai Nihonbashi Main Branch / Chuo 54
+Tabelog-13275790 Kitagawa > .1=w10220297 Kitagawara Park / Hino 74
+Tabelog-13223239 Kusunoki Honten > .1=w912771 Ginza Sushi Aoki Honten / Chuo 48 .2=w461682 Ichounoki / Shinagawa 45 .3=w467122 Mominoki House / Shibuya 44 .4=t1678608 Izuei Honten / Taito 42
+Tabelog-13090866 Mikawa Zezankyo > .1=w399445 Mikawa Zezankyo / Koto 105
+Tabelog-13258792 Ten Yokota > .1=w3452101 Ten Yokota / Minato 105
+Tabelog-13304124 tenpura kusunoki Nakameguro ten > x1=w116358 Meguro Station / Shinagawa 60 .2=t25101074 T nakameguro / Meguro 45 +3=d1499019 Afuri Nakameguro / Meguro 45 x4=w474050 Naka-meguro Sta. / Meguro 42
+Tabelog-13270939 Tempura Motoyoshi > .1=w5807231 Tempura Motoyoshi / Shibuya 105
+Tabelog-13004993 Tempura Kondo > +1=w368565 Tempura Kondo / Chuo 105
+Tabelog-13270572 Edo Mae Shinsaku > +1=d11488559 Edo-mae Yakiniku Okamoto / Taito 42 x2=w844377 Edo Sakura / Taito 37 x3=w5301929 Arakawashako-Mae Station / Arakawa 35 .4=t26698298 Sushi Edomaru Asakusa Honten / Taito 34
+Tabelog-13004105 Tempura Fukamachi > .1=w120393 Tempura Fukamachi / Chuo 105
+Tabelog-13299995 Tempura Aratamikawa > #1=w3543619 Tempura Arai / Closure flag 70 .2=w833722 Tempura Abe Honten / Chuo 49 .3=w912769 Tempura Kurokawa / Chuo 48 .4=w2673705 Tempura Wakayama Tachikawa Honten / Tachikawa 47
+Tabelog-13303769 Tempura Kitagawa > .1=w912769 Tempura Kurokawa / Chuo 58 +2=w368565 Tempura Kondo / Chuo 56 .3=w1137519 Tempura hasegawa / Sumida 53 #4=w3543619 Tempura Arai / Closure flag 51
+Tabelog-13293838 Tempura Taku > .1=w381027 Tempura Takashichi / Shinjuku 75 #2=w3543619 Tempura Arai / Closure flag 59 .3=w5120466 Tempura Ono / Chuo 58 .4=w4568956 Tempura Ginya / Minato 55
+Tabelog-13213663 Tempura Shimomura > #1=w3543619 Tempura Arai / Closure flag 52 .2=w5120466 Tempura Ono / Chuo 51 .3=w7501359 Tempura Shokudo Manten / Shinjuku 49 .4=w4568956 Tempura Ginya / Minato 48
+Tabelog-13201863 KAMAYOSHI > .1=w3632330 Sobayoshi Honten / Chuo 51 .2=w10727290 Tamaya / Musashino 41 .3=w3340009 tamaya / Itabashi 41 .4=w3778174 Tamaya / Tama 41
+Tabelog-13280028 CHIKAMINE > .1=w3437019 Tachikawa-Minami Station / Tachikawa 48 .2=w565751 LUMINE Tachikawa / Tachikawa 39 .3=w877759 Tachikawa Station / Tachikawa 38 .4=w3052251 Moriichi - Kameido Station / Koto 38
+Tabelog-13141129 Tatsumi > #1=w3635704 Tatsumian / Closure flag 83 .2=w3029160 Natsumi / Kita 73 .3=w419297 Bistro Tatsumi / Meguro 73 .4=w127192 Tatsumi-no-Mori Seaside Park / Koto 63
+Tabelog-13220479 Tempura Miyashiro > .1=w1251932 Tempura Miyashiro / Meguro 105
+Tabelog-13236380 Tonkatsu Narikura > .1=w1072757 Tonkatsu Narikura / Suginami 105
+Tabelog-13229075 Tonkatsu Nanaido > .1=w4768364 Tonkatsu Nanaido / Shibuya 105
+Tabelog-13264309 Katsu Pulipo > .1=w1071954 Beer Lupulin / Chuo 40 .2=w7409306 Akamatsu Park / Setagaya 40 .3=w272143 Saneatsu Park / Chofu 35 .4=w1050340 Tokyo Tulip Rose Tokyo Station Store / Chiyoda 32
+Tabelog-13017765 Maru Ichi > .1=w18750371 Maruichi / Adachi 105 .2=w3435912 Maruichi / Adachi 105
+Tabelog-13003587 Ponta Honke > .1=w476759 Ponta Honke / Taito 105
+Tabelog-13003984 Tonkatsu Tonta > .1=w381030 Tonkatsu Tonta / Toshima 105
+Tabelog-13178494 Tonkatsu Aoki no Curry Ya Ippekoppe Kamata honten > .1=w471873 Tonkatsu Aoki Daimon / Minato 44 .2=w4043928 Tonkatsu Aoki Ginza 8-chome branch / Chuo 42 .3=w6612404 Tonkatsu-ya Sato / Meguro 32 .4=w2667867 Tonkatsu Ginza Bairin Honten / Chuo 30
+Tabelog-13170377 Tonkatsu Iwai > .1=w4992941 Tonkatsu Iwai / Minato 105
+Tabelog-13294363 Tonkatsu Koko Made Yaru Ka. > .1=w13050184 TONKATSU KEITA / Suginami 42 +2=w401521 Tonkatsu Marugo / Chiyoda 40 .3=w381199 Tonkatsu Katsukura Marui Kita-Senju / Adachi 40 +4=w381031 Tonkatsu Maruichi / Ota 38
+Tabelog-13295369 Pretty Pork Factory & Katsu Puripo > .1=w1649335 FACTORY / Chiyoda 62
+Tabelog-13258841 Kurobuta Tonkatsu Hori Ichi > .1=w5844021 Horiichi / Minato 65 .2=w3028572 Mochi Buta Tonkatsu Taiyo / Shinagawa 50 +3=w430987 Ichikatsu / Sumida 47 .4=w418874 Tonkatsu Hinata / Shinjuku 42
+Tabelog-13304076 TONKATSU KEITA > .1=w13050184 TONKATSU KEITA / Suginami 105
+Tabelog-13000379 Tonkatsu Marugo > +1=w401521 Tonkatsu Marugo / Chiyoda 105
+Tabelog-13034183 Tonkatsu Enraku > .1=w3052750 Tonkatsu Enraku / Ota 105 #2=w456534 Tonkatsu Enraku / Closure flag 105
+Tabelog-13204633 Katsu Yoshi > +1=t25255693 Sushi Mitsuyoshi / Shinjuku 65 .2=w3632732 Katsuya / Minato 58 #3=w3633029 Katsuya / Closure flag 58 .4=w3455820 Yoshikatsu / Sumida 54
+Tabelog-13114843 Tonkatsu Aoki Kamata honten > .1=w471873 Tonkatsu Aoki Daimon / Minato 65 .2=w4043928 Tonkatsu Aoki Ginza 8-chome branch / Chuo 63 +3=w430987 Ichikatsu / Sumida 45 .4=w912771 Ginza Sushi Aoki Honten / Chuo 44
+Tabelog-13019126 Hasegawa > .1=w1137519 Tempura hasegawa / Sumida 73 +2=w399963 Tonkatsu Hasegawa / Sumida 72 !3=w7549573 Berry's Farm Hasegawa / Outside 69 !4=w7573363 Hasegawa hairworks(ハセガワヘアーワークス) / Outside 63
+Tabelog-13116024 Oshokuji Maruyama > .1=w3532255 Maruyama / Nerima 72
+Tabelog-13282484 Tonkatsu Kenshin > .1=w13050184 TONKATSU KEITA / Suginami 70 .2=w2669521 Tonkatsu Den / Edogawa 55 .3=w418874 Tonkatsu Hinata / Shinjuku 52 .4=w381030 Tonkatsu Tonta / Toshima 51
+Tabelog-13204289 Tonkatsu Hinata > .1=w418874 Tonkatsu Hinata / Shinjuku 105
+Tabelog-13041029 Tori Shiki > .1=w381053 Torishiki / Shinagawa 105
+Tabelog-13291292 Maki Tori Shin Kobe > .1=w7262398 Yakitori Shin / Minato 68 .2=w5481432 Yakitori Shira / Setagaya 58 #3=w1071539 Yakitori / Closure flag 50 .4=w6564803 Yakitori Sei / Shinjuku 50
+Tabelog-13157208 Tori Chataro > .1=w4633921 Tori Chataro / Shibuya 105
+Tabelog-13240980 OHKUSA > +1=t321129 Asakusa / Taito 43 +2=w19910 Asakusa Shrine / Taito 43 x3=w4911102 Asakusa Station / Taito 43 .4=w127048 Hakusan Shrine / Bunkyo 40
+Tabelog-13259508 YAKITORI Moe es > #1=w1071539 Yakitori / Closure flag 76 .2=w7262398 Yakitori Shin / Minato 57 .3=w6564803 Yakitori Sei / Shinjuku 56 .4=w3632880 Yakitori Miyagawa / Chuo 53
+Tabelog-13080463 Ikewanagi no Mise Tsugumi An > #1=w3635704 Tatsumian / Closure flag 34 .2=w418902 Fukuro No Mise / Chuo 33 .3=w4067292 Suna-no-Misaki / Setagaya 30 .4=w3058990 Setsugekka Ginza / Chuo 29
+Tabelog-13230923 Eiki > .1=t1987339 Kensei Kinenkan / Chiyoda 63 .2=w3610069 Sushi Eiki Kanda / Chiyoda 63 .3=w3611199 SEIKI GINZA Chinese restaurant / Chuo 61 #4=w10868018 Gyountei Kitasenju Marui / Closure flag 59
+Tabelog-13322934 Hikita > .1=w3029165 Tempura Shinjuku Tsunahachi Kitasenju / Adachi 59 .2=w1071499 K'shiki / Chuo 46 .3=w4941309 Kamikitadai Station / Higashiyamato 46 .4=w5769117 KiKi Kita-Senju / Adachi 44
+Tabelog-13200559 Minami Aoyama Nana Chome > .1=w3605474 Minami Aoyama essence / Minato 63 x2=w367654 Aman Tokyo / Chiyoda 62 .3=w381644 SunnyHills Minami Aoyama / Minato 54 .4=w7578312 azu Kimono Remake (Minami-Aoyama) / Minato 51
+Tabelog-13304401 Toribayashi > !1=w36763 Tokyo Bay / Outside 62 .2=w2669516 restaurant kobayashi / Edogawa 57 .3=w10217446 Maruike Zokibayashi Park / Mitaka 40 .4=w5860584 Oribe / Taito 37
+Tabelog-13317981 SORA > .1=w1409845 Sora To Mugi To / Shibuya 65 .2=w3052271 DO・MISO Ramen / Koto 65 .3=w445112 Soranoiro - Nippon / Chiyoda 62 .4=w2144626 Asakusa Soratsuki / Taito 62
+Tabelog-13303865 Mizuki > .1=w6136538 Kizuki Shrine / Musashino 72 .2=w3610696 Mizukaze / Nishitokyo 59 .3=w4956973 Mochizuki / Sumida 58
+Tabelog-13293712 Sumiyaki TORI8 > #1=w1071539 Yakitori / Closure flag 76 .2=w7262398 Yakitori Shin / Minato 54 .3=w6564803 Yakitori Sei / Shinjuku 52
+Tabelog-13310446 Tokusen Takasaka Dori Katsu Dori > .1=w3744467 KADO / Shinjuku 57 .2=w7361639 Dogenzaka-dori / Shibuya 41 .3=w10907989 Akasaka Toriko / Chiyoda 40 +4=w381254 Kagetsudō Melon Bread / Taito 35
+Tabelog-13271040 Torisho Ishii Hina > .1=w2673006 Ishii / Chofu 64 .2=w381053 Torishiki / Shinagawa 44 .3=w6670445 Seijo Ishii / Ota 43 .4=w2669522 Torishige / Edogawa 41
+Tabelog-13206654 Yakitori Omino > .1=w1225270 Yakitori Omino / Sumida 105
+Tabelog-13303122 Chidori > +1=w1318131 Chidorigafuchi / Chiyoda 72 +2=w968 Chidorigafuchi Park / Chiyoda 67 .3=w6638019 Midori / Setagaya 65 +4=w13558044 Chidorigafuchi Green Way / Chiyoda 64
+Tabelog-13281891 Hicho Kurata > .1=w1760043 Okura / Shibuya 70 .2=w2657769 Kura / Koto 66 #3=w3434990 Kura / Closure flag 66 #4=w439826 Jimbōchō Kurosu / Closure flag 46

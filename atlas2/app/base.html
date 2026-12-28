@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover">
+<meta name="theme-color" content="#fbfaf6">
+<title>City Atlas · Nine destinations</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<header id="mast">
+ <div class="brand"><svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18 0v5M18 31v5M0 18h5M31 18h5" stroke="currentColor" stroke-width="1.5"/><g transform="rotate(32 18 18)"><path fill="#bc492d" d="M18 4.5 23.5 18 18 15.6 12.5 18Z"/><path fill="currentColor" d="M18 31.5 12.5 18.8 18 21 23.5 18.8Z"/></g></svg>City Atlas</div>
+ <nav id="citytabs" aria-label="Choose a destination"></nav>
+ <button id="cityPicker" data-do="cityDialog"></button>
+ <div class="mastTools">
+   <button class="ghost" data-do="method" aria-label="How the atlas works" id="aboutButton"></button>
+   <button class="savedTop" data-do="saved" id="savedTop"></button>
+ </div>
+</header>
+<main>
+ <section id="rail" aria-label="Place list">
+ <div id="finder">
+  <div id="heading">
+   <div class="cityWrap"><h1 id="hCity">Shanghai</h1><span id="native" lang="zh"></span></div>
+   <button data-do="walks" class="walks" id="walkButton"></button>
+  </div>
+  <div id="context"></div>
+  <div class="searchgroup">
+   <div class="searchBox"><label for="search" aria-label="Search places" id="glass"></label><input type="text" inputmode="search" id="search" autocomplete="off" placeholder="Search names, areas or food" aria-label="Search by name, area, food or station"><button id="clearSearch" aria-label="Clear search" data-do="clearSearch" hidden>×</button></div>
+   <button data-do="filters" class="filterButton" id="filterButton"></button>
+  </div>
+  <nav id="quick" aria-label="Quick filters"></nav>
+  <div id="applied" hidden></div>
+ </div>
+ <div class="resultTools" id="resultTools">
+  <span id="summary" aria-live="polite"></span>
+  <div class="sortTools"><label class="sortBox" for="sorting"><span id="sortIcon"></span><span id="sortMatch">Rank</span><select id="sorting" aria-label="Sort results">
+    <option value="rank">Overall rank</option>
+    <option value="reviews">Most reviewed</option>
+    <option value="rating">Highest leading rating</option>
+    <option value="avg">Combined rating</option>
+    <option value="score">Custom balance</option>
+    <option value="station">Near a station…</option>
+    <option value="near" disabled hidden>Nearest first</option>
+    <option value="az">A to Z</option>
+  </select></label>
+  <button data-do="export" class="ghost iconOnly" id="export" title="Download this list as a CSV file" aria-label="Download this list as a CSV file"></button></div>
+ </div>
+ <div id="scroll" tabindex="-1"><div id="special"></div><ol id="items"></ol><div id="listfoot"></div></div>
+ </section>
+ <section id="map" aria-label="Interactive map">
+  <canvas id="canvas" tabindex="0" aria-label="Map. Use arrow keys to pan, plus and minus to zoom. Choose a place in the list to see its details."></canvas>
+  <div class="mapTop">
+   <label id="viewOnlyLabel"><input type="checkbox" id="viewOnly"><span>Only in this map area</span></label>
+   <span class="mapCount" id="mapCount"></span>
+  </div>
+  <div id="mapTools">
+   <button data-do="fit" title="Fit all results" aria-label="Fit all results"></button>
+   <button data-do="homeMap" title="Return to city view" aria-label="Return to city view"></button>
+   <div class="zoom"><button data-do="zoomIn" title="Zoom in" aria-label="Zoom in">+</button><button data-do="zoomOut" title="Zoom out" aria-label="Zoom out">−</button></div>
+  </div>
+  <button id="legend" data-do="legend"></button>
+  <div id="scalebar"></div>
+  <div id="credit">Map © <a target="_blank" rel="noopener noreferrer" href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <button data-do="credits">Credits</button></div>
+  <div id="tip" hidden></div>
+  <div id="cluster" hidden></div>
+ </section>
+ <div id="detailShade" hidden data-do="close"></div>
+ <aside id="details" hidden aria-label="Selected place"></aside>
+ <button id="switchView" data-do="mobileView"></button>
+</main>
+<dialog id="panel" aria-labelledby="panelTitle"><div id="panelHeader"><h2 id="panelTitle"></h2><button class="ghost" data-do="dismiss" aria-label="Close dialog">×</button></div><div id="panelBody"></div></dialog>
+<div id="toast" class="toast" role="status"></div>
+<input type="file" id="readSaved" hidden accept=".csv,text/csv">
+<template id="licenseFonts"><details><summary>Newsreader typeface license</summary><pre>__NEWSREADER_LICENSE__</pre></details><details><summary>DM Sans typeface license</summary><pre>__DMSANS_LICENSE__</pre></details></template>
+<noscript>Open this file in a browser with JavaScript enabled. The companion spreadsheet contains the full list without scripts.</noscript>
+<script id="data" type="application/json">__DATA__</script>
+<script>__SCRIPTS__</script>
+</body>
+</html>

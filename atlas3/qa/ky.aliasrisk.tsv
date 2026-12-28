@@ -1,0 +1,19 @@
+Risk	w477660	w367765	FF	42	Crosslink	Wabiya Korekido Gion	Gion Uokeya U	4.3	708	4.1	1013	-	4.1632
+Risk	w125645	w11788311	SS	335	Crosslink	Kyoto Sento Imperial Palace	Kyoto Imperial Palace	4.4	1791	4.1	2509	-	4.3257
+Both	w43164	w19787	SS	4347	Variant	Kyoto Gyoen National Garden	Kyoto National Museum	4.5	10264	4.2	8491	Standard	4.3843
+Evidence	w4823861	w1642896	AF	48	Crosslink	Pontocho	Ponto	4.2	1461	4.0	229	Standard	4.3353
+Evidence	w785	w125687	SS	52	Variant	Shorenin	Shorenin Garden	4.5	2827	4.6	95	Standard	4.4771
+Evidence	w36789	t6586069	AS	141	Variant	Sannenzaka	Sannenzaka Museum	4.4	17295	4.2	42	Standard	4.3782
+Evidence	w125592	t9564079	SS	183	Variant	Chishakuin	Chishakuin Temple Garden	4.4	2522	4.5	268	Standard	4.3857
+Evidence	w4823861	w399987	AS	278	Variant	Pontocho	Pontocho Park	4.2	1461	4.4	1295	Standard	4.2974
+Evidence	w36789	w406241	AF	299	Crosslink	Sannenzaka	Ninenzaka KAMANZA	4.4	17295	4.5	509	Standard	4.3782
+Evidence	c10559113	w378832	AF	399	Variant	Gion	Gion, Kyoto Boloniya	4.8	8761	4.3	494	Standard	4.5319
+Evidence	w4823861	w12912719	AF	409	Exact+Variant	Pontocho	pontocho alley	4.2	1461	4.3	26	Standard	4.3353
+Evidence	w19782	w409659	AS	675	Variant	Arashiyama	Arashiyama Park Kameyama Area	4.5	7831	4.5	1396	Standard	4.4891
+Evidence	d5399188	t13250179	FF	1827	Exact+Variant	Ouchigohan Nakashimaya	Nakashimaya	4.7	1700	4.9	15	Standard	4.7224
+Evidence	t1386107	w409167	AE	1951	Crosslink	Sagano	Tenzan no Yu	4.3	757	4.2	2874	Standard	4.2528
+Evidence	w28259	w4853006	SS	4857	Exact+Variant	Saihoji	Saihō-ji Temple	4.5	2274	4.0	34	Standard	4.4343
+Evidence	w36862	t7691975	SA	8128	Exact+Variant	Kifune Shrine	Kifune Shrine	4.5	12529	4.2	62	Standard	4.417
+Evidence	t1386107	w43317	AF	8285	Exact+Variant	Sagano	Sagano	4.3	757	4.3	108	Standard	4.3215
+Other	w125670	t4089692	AA	1127	Crosslink	Takase River	Takasegawa	4.5	139	4.1	103	-	4.315
+Other	w40208	w474189	AA	1797	Crosslink+Variant	Teramachi Shopping Street	Teramachi-dori	4.2	1806	3.5	93	Standard	4.1699

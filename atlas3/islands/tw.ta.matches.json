@@ -1,0 +1,2377 @@
+{
+ "t4367880": {
+  "n": "Sunnyhills",
+  "g": "t4367880",
+  "a": "",
+  "matches": [
+   [
+    "w83242",
+    95.2,
+    "Sunny Hills Taipei Minsheng Park Store",
+    "Songshan"
+   ],
+   [
+    "w1745931",
+    63.6,
+    "sunny hostel",
+    "Zhongzheng"
+   ],
+   [
+    "w79595",
+    62.1,
+    "SUNWAY",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t34078720": {
+  "n": "FoodaQuest Taipei",
+  "g": "t34078720",
+  "a": "",
+  "matches": [
+   [
+    "t10459142",
+    86.4,
+    "Que",
+    "Nangang"
+   ],
+   [
+    "t22978931",
+    81.9,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "w1464742",
+    57.9,
+    "Hai Jiu Penghu Seafood Restaurant",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t19268124": {
+  "n": "Taiwan TST",
+  "g": "t19268124",
+  "a": "",
+  "matches": [
+   [
+    "w761579",
+    68.3,
+    "1001 Nights Taipei",
+    "Songshan"
+   ],
+   [
+    "w6656482",
+    67.3,
+    "Lee Chi Oyster Omelets",
+    "Songshan"
+   ],
+   [
+    "w1750987",
+    67.2,
+    "St Christopher‘s Church,Taipei",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t7302886": {
+  "n": "Chia Te Bakery",
+  "g": "t7302886",
+  "a": "",
+  "matches": [
+   [
+    "w82893",
+    100.0,
+    "Chia Te Bakery",
+    "Songshan"
+   ],
+   [
+    "w1319122",
+    81.6,
+    "Oma Ursel's German Bakery",
+    "Da’an"
+   ],
+   [
+    "w1483499",
+    81.0,
+    "綠帶純植物烘焙 GREEN BAKERY｜內用時間到18:00｜",
+    "Songshan"
+   ]
+  ]
+ },
+ "t17731973": {
+  "n": "Routor Travel Service",
+  "g": "t17731973",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    80.9,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "t15068764",
+    80.7,
+    "Travel Service Centre Taiwan Tourism Bureau MOTC",
+    "Songshan"
+   ],
+   [
+    "t3706399",
+    80.5,
+    "Topology Travel- Travel in Real Taiwan (Private Tour)",
+    "Zhongzheng"
+   ]
+  ]
+ },
+ "t19686320": {
+  "n": "Taiwan Charlie Chartered Tour",
+  "g": "t19686320",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    80.8,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "t3706399",
+    80.6,
+    "Topology Travel- Travel in Real Taiwan (Private Tour)",
+    "Zhongzheng"
+   ],
+   [
+    "d1276671",
+    77.1,
+    "Taipei Food Tour / Taipei's Origin & Longshan Temple - Walking Tour Meeting Point - TourMeAway",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t23731402": {
+  "n": "Voyager In Taiwan",
+  "g": "t23731402",
+  "a": "",
+  "matches": [
+   [
+    "t6183986",
+    79.8,
+    "Chen Dong Ribs Stewed in Medicinal Herbs",
+    "Songshan"
+   ],
+   [
+    "t3706399",
+    79.5,
+    "Topology Travel- Travel in Real Taiwan (Private Tour)",
+    "Zhongzheng"
+   ],
+   [
+    "t19835679",
+    78.8,
+    "Phyllis private tour (MERCEDES VAN) in Taipei, around Taiwan as well",
+    "Beitou"
+   ]
+  ]
+ },
+ "t2168650": {
+  "n": "BarCode",
+  "g": "t2168650",
+  "a": "",
+  "matches": [
+   [
+    "w419957",
+    100.0,
+    "BARCODE Taipei",
+    "Xinyi"
+   ],
+   [
+    "t10199144",
+    76.9,
+    "The Arcade",
+    "Songshan"
+   ],
+   [
+    "w419943",
+    66.7,
+    "Bar Mood Taipei",
+    "Da’an"
+   ]
+  ]
+ },
+ "t11766525": {
+  "n": "AirPoPo Shuttle Taipei",
+  "g": "t11766525",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    81.4,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "w5002477",
+    68.1,
+    "POPOP Taipei",
+    "Nangang"
+   ],
+   [
+    "w84425",
+    63.5,
+    "Hunt Taipei",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t10104151": {
+  "n": "Ciyou Temple",
+  "g": "t10104151",
+  "a": "",
+  "matches": [
+   [
+    "w723202",
+    86.5,
+    "Taipei Taiwan Temple",
+    "Da’an"
+   ],
+   [
+    "w949",
+    86.2,
+    "Songshan Ciyou Temple 松山慈佑宫",
+    "Songshan"
+   ],
+   [
+    "w126742",
+    81.8,
+    "Shilin Cixian Temple 士林慈諴宫",
+    "Shilin"
+   ]
+  ]
+ },
+ "t8815627": {
+  "n": "Zhongqiang Park",
+  "g": "t8815627",
+  "a": "",
+  "matches": [
+   [
+    "w126774",
+    82.8,
+    "Zhongshan Park",
+    "Xinyi"
+   ],
+   [
+    "d2723833",
+    82.0,
+    "LOHAS Park",
+    "Neihu"
+   ],
+   [
+    "w2505360",
+    81.8,
+    "Shuangxi Riverside Park",
+    "Shilin"
+   ]
+  ]
+ },
+ "t10238247": {
+  "n": "Vieshow Cinemas",
+  "g": "t10238247",
+  "a": "",
+  "matches": [
+   [
+    "w3333862",
+    91.5,
+    "Vieshow Cinemas Xinyi",
+    "Xinyi"
+   ],
+   [
+    "w3332916",
+    85.9,
+    "Burger King Vieshow Cinemas",
+    "Xinyi"
+   ],
+   [
+    "t6963248",
+    77.4,
+    "Showtime Cinemas",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t12192535": {
+  "n": "CitiAir Bus",
+  "g": "t12192535",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    81.8,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "w5083353",
+    81.6,
+    "Taipei City Hall Bus Station",
+    "Xinyi"
+   ],
+   [
+    "w67756",
+    60.6,
+    "Fairy Taipei",
+    "Da’an"
+   ]
+  ]
+ },
+ "t5582264": {
+  "n": "Party World",
+  "g": "t5582264",
+  "a": "",
+  "matches": [
+   [
+    "w5144609",
+    81.8,
+    "PARTYWORLD Sogo Store",
+    "Da’an"
+   ],
+   [
+    "t8423172",
+    81.7,
+    "Janfusun Fancy World",
+    ""
+   ],
+   [
+    "t7690256",
+    80.7,
+    "Kuomintang Party History Museum",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t8127361": {
+  "n": "Puji Temple",
+  "g": "t8127361",
+  "a": "",
+  "matches": [
+   [
+    "w126832",
+    100.0,
+    "Puji Temple",
+    "Beitou"
+   ],
+   [
+    "w723202",
+    86.5,
+    "Taipei Taiwan Temple",
+    "Da’an"
+   ],
+   [
+    "w126742",
+    81.7,
+    "Shilin Cixian Temple 士林慈諴宫",
+    "Shilin"
+   ]
+  ]
+ },
+ "t33678151": {
+  "n": "JiuFeng Tour",
+  "g": "t33678151",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    81.7,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "t3706399",
+    79.7,
+    "Topology Travel- Travel in Real Taiwan (Private Tour)",
+    "Zhongzheng"
+   ],
+   [
+    "d1276671",
+    76.2,
+    "Taipei Food Tour / Taipei's Origin & Longshan Temple - Walking Tour Meeting Point - TourMeAway",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t5970658": {
+  "n": "Sappho Live",
+  "g": "t5970658",
+  "a": "",
+  "matches": [
+   [
+    "d1274742",
+    81.8,
+    "EZ5 Live House 音樂餐廳",
+    "Da’an"
+   ],
+   [
+    "t15041710",
+    81.2,
+    "Wildwood Live Fire Cuisine",
+    "Xinyi"
+   ],
+   [
+    "t6940422",
+    80.8,
+    "China Pa Dining & Live Music",
+    "Songshan"
+   ]
+  ]
+ },
+ "t2276244": {
+  "n": "Bobwundaye",
+  "g": "t2276244",
+  "a": "",
+  "matches": [
+   [
+    "w79595",
+    56.6,
+    "SUNWAY",
+    "Wanhua"
+   ],
+   [
+    "w2158322",
+    56.6,
+    "KKday",
+    "Neihu"
+   ],
+   [
+    "w800544",
+    56.4,
+    "PUN",
+    "Da’an"
+   ]
+  ]
+ },
+ "t552543": {
+  "n": "Lion's Head Mountain",
+  "g": "t552543",
+  "a": "",
+  "matches": [
+   [
+    "t6144055",
+    81.4,
+    "Popcorn Chicken King - Head Store",
+    "Zhongshan"
+   ],
+   [
+    "w437583",
+    80.7,
+    "MKCR / Mountain Kids Coffee Roaster 山小孩咖啡",
+    "Zhongzheng"
+   ],
+   [
+    "w9439955",
+    79.8,
+    "Pacific SOGO Department Stores Co., Ltd Taipei Head Office",
+    "Da’an"
+   ]
+  ]
+ },
+ "t8756178": {
+  "n": "Huaining Street",
+  "g": "t8756178",
+  "a": "",
+  "matches": [
+   [
+    "t1383145",
+    85.7,
+    "Huayin Street",
+    "Datong"
+   ],
+   [
+    "t11836155",
+    81.7,
+    "Ximen Underground Street",
+    "Wanhua"
+   ],
+   [
+    "t1383178",
+    79.9,
+    "Xin Guang San Yue Nan Bei Dian(Meishi Street)",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t12011548": {
+  "n": "Taipei Bus",
+  "g": "t12011548",
+  "a": "",
+  "matches": [
+   [
+    "w126750",
+    85.9,
+    "Jimmy’s Moon Bus",
+    "Xinyi"
+   ],
+   [
+    "w7297579",
+    85.8,
+    "Busan Restaurant",
+    "Wanhua"
+   ],
+   [
+    "w5083353",
+    85.4,
+    "Taipei City Hall Bus Station",
+    "Xinyi"
+   ]
+  ]
+ },
+ "t10257657": {
+  "n": "Syntrend",
+  "g": "t10257657",
+  "a": "",
+  "matches": [
+   [
+    "w126735",
+    100.0,
+    "Syntrend",
+    "Zhongzheng"
+   ],
+   [
+    "w3530582",
+    85.6,
+    "Meet Fresh Taipei Syntrend Shop",
+    "Zhongzheng"
+   ],
+   [
+    "w84164",
+    62.5,
+    "EAST END",
+    "Da’an"
+   ]
+  ]
+ },
+ "t9712831": {
+  "n": "1001 Nights Taipei",
+  "g": "t9712831",
+  "a": "",
+  "matches": [
+   [
+    "w761579",
+    100.0,
+    "1001 Nights Taipei",
+    "Songshan"
+   ],
+   [
+    "w9143405",
+    86.5,
+    "Night",
+    "Zhongshan"
+   ],
+   [
+    "w4104645",
+    86.3,
+    "1001 Nights Kitchen Taipei",
+    "Songshan"
+   ]
+  ]
+ },
+ "t13355085": {
+  "n": "Taiwan Governor and Government Department of Transportation Railway",
+  "g": "t13355085",
+  "a": "",
+  "matches": [
+   [
+    "w126752",
+    80.4,
+    "Kuo Yuan Ye Museum of Cake and Pastry 郭元益糕饼博物馆 台北士林馆",
+    "Shilin"
+   ],
+   [
+    "d16194374",
+    79.9,
+    "ONCE Cafe&Bar - Xining Branch",
+    "Wanhua"
+   ],
+   [
+    "w9727233",
+    79.9,
+    "Thaiorchid Thai massage &spa",
+    "Da’an"
+   ]
+  ]
+ },
+ "t12869040": {
+  "n": "Wet Bar",
+  "g": "t12869040",
+  "a": "",
+  "matches": [
+   [
+    "w800558",
+    81.9,
+    "無向 Bar Without",
+    "Da’an"
+   ],
+   [
+    "w3050120",
+    81.7,
+    "Hestia Tapas Bar",
+    "Songshan"
+   ],
+   [
+    "d16194374",
+    80.3,
+    "ONCE Cafe&Bar - Xining Branch",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t14125172": {
+  "n": "Draft Land",
+  "g": "t14125172",
+  "a": "",
+  "matches": [
+   [
+    "w419955",
+    100.0,
+    "Draft Land",
+    "Da’an"
+   ],
+   [
+    "t22978931",
+    81.9,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "t14011361",
+    78.4,
+    "Gui Zi Keng Water & Land Substainable Educational Area",
+    "Beitou"
+   ]
+  ]
+ },
+ "t23886834": {
+  "n": "Tripool",
+  "g": "t23886834",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    82.1,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "w5201456",
+    71.6,
+    "Tripod King",
+    "Wanhua"
+   ],
+   [
+    "w451741",
+    71.0,
+    "Tripodking Guangfu",
+    "Songshan"
+   ]
+  ]
+ },
+ "t2425528": {
+  "n": "Yanping Hebin Park",
+  "g": "t2425528",
+  "a": "",
+  "matches": [
+   [
+    "t6955986",
+    82.0,
+    "Mei Lun Park",
+    "Shilin"
+   ],
+   [
+    "t6956585",
+    81.9,
+    "Zhi De Park",
+    "Shilin"
+   ],
+   [
+    "d2723833",
+    81.8,
+    "LOHAS Park",
+    "Neihu"
+   ]
+  ]
+ },
+ "t11667326": {
+  "n": "James Joyce Irish Bar-Gongguan",
+  "g": "t11667326",
+  "a": "",
+  "matches": [
+   [
+    "w9360719",
+    85.7,
+    "James Joyce Irish Bar-Anhe 安和酒吧",
+    "Da’an"
+   ],
+   [
+    "w3050120",
+    81.2,
+    "Hestia Tapas Bar",
+    "Songshan"
+   ],
+   [
+    "w7757756",
+    80.7,
+    "Needle Bar",
+    "Da’an"
+   ]
+  ]
+ },
+ "t16707075": {
+  "n": "OMNI Nightclub",
+  "g": "t16707075",
+  "a": "",
+  "matches": [
+   [
+    "w9143405",
+    86.2,
+    "Night",
+    "Zhongshan"
+   ],
+   [
+    "t22978931",
+    81.5,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "w4926860",
+    71.4,
+    "BBC night club Taipei ｜台北夜店",
+    "Xinyi"
+   ]
+  ]
+ },
+ "t7204768": {
+  "n": "Alpha Photo",
+  "g": "t7204768",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    81.8,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "t7180022",
+    72.7,
+    "Mala Hotpot",
+    "Xinyi"
+   ],
+   [
+    "w4939720",
+    69.6,
+    "Mala Hot Pot",
+    "Datong"
+   ]
+  ]
+ },
+ "t14192220": {
+  "n": "Dan Shui Fu You Gong 3D Cai Hui Yi Xiang Jie Ti",
+  "g": "t14192220",
+  "a": "",
+  "matches": [
+   [
+    "w468408",
+    80.2,
+    "Dian Shui Lou",
+    "Zhongzheng"
+   ],
+   [
+    "w126742",
+    80.2,
+    "Shilin Cixian Temple 士林慈諴宫",
+    "Shilin"
+   ],
+   [
+    "w3251041",
+    79.4,
+    "Dian Shui Lou",
+    "Da’an"
+   ]
+  ]
+ },
+ "t10813527": {
+  "n": "Road Castle",
+  "g": "t10813527",
+  "a": "",
+  "matches": [
+   [
+    "w465401",
+    82.1,
+    "On The Road",
+    "Shilin"
+   ],
+   [
+    "t1759863",
+    80.9,
+    "Hot spring Street Xingyi Road",
+    "Beitou"
+   ],
+   [
+    "t1769002",
+    80.6,
+    "Tiansian Restaurant (Nanjing Road)",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t12318660": {
+  "n": "Heritage And Culture Education Center Of Taipei",
+  "g": "t12318660",
+  "a": "",
+  "matches": [
+   [
+    "w2842633",
+    80.8,
+    "J&G Fried Chicken",
+    "Wanhua"
+   ],
+   [
+    "d2441094",
+    80.8,
+    "GUMGUM Beer & Wings",
+    "Xinyi"
+   ],
+   [
+    "w440216",
+    80.3,
+    "SOMA 特調飲品 敦化創始店 Tea & Mocktail",
+    "Da’an"
+   ]
+  ]
+ },
+ "t9601039": {
+  "n": "Fuxing Temple",
+  "g": "t9601039",
+  "a": "",
+  "matches": [
+   [
+    "w723202",
+    86.4,
+    "Taipei Taiwan Temple",
+    "Da’an"
+   ],
+   [
+    "w126742",
+    81.9,
+    "Shilin Cixian Temple 士林慈諴宫",
+    "Shilin"
+   ],
+   [
+    "w5332375",
+    81.7,
+    "Guiji Zhongxiao Fuxing",
+    "Da’an"
+   ]
+  ]
+ },
+ "t15327287": {
+  "n": "Ximen Beer Bar",
+  "g": "t15327287",
+  "a": "",
+  "matches": [
+   [
+    "w1461748",
+    100.0,
+    "Ximen Beer Bar",
+    "Wanhua"
+   ],
+   [
+    "w79235",
+    86.2,
+    "Ximen",
+    "Wanhua"
+   ],
+   [
+    "d16194374",
+    81.0,
+    "ONCE Cafe&Bar - Xining Branch",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t14916710": {
+  "n": "Songjiang Park",
+  "g": "t14916710",
+  "a": "",
+  "matches": [
+   [
+    "t9738372",
+    86.5,
+    "Songjiang",
+    "Zhongshan"
+   ],
+   [
+    "w2505360",
+    81.7,
+    "Shuangxi Riverside Park",
+    "Shilin"
+   ],
+   [
+    "w126833",
+    81.5,
+    "Yongkang Park",
+    "Da’an"
+   ]
+  ]
+ },
+ "t16731835": {
+  "n": "Song Jin 2 Park",
+  "g": "t16731835",
+  "a": "",
+  "matches": [
+   [
+    "d2723833",
+    82.0,
+    "LOHAS Park",
+    "Neihu"
+   ],
+   [
+    "w7787877",
+    81.9,
+    "JIN Cafe(錦咖啡)",
+    "Zhongshan"
+   ],
+   [
+    "w3837083",
+    81.5,
+    "Miramar 美丽华百乐园",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t12726928": {
+  "n": "Bar NiNE",
+  "g": "t12726928",
+  "a": "",
+  "matches": [
+   [
+    "w3543253",
+    86.6,
+    "The Nine 烘焙坊",
+    "Zhongshan"
+   ],
+   [
+    "w3050120",
+    81.8,
+    "Hestia Tapas Bar",
+    "Songshan"
+   ],
+   [
+    "d16194374",
+    80.4,
+    "ONCE Cafe&Bar - Xining Branch",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t28150507": {
+  "n": "Intox",
+  "g": "t28150507",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    82.3,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "w11861914",
+    68.6,
+    "Chinatown Taipei",
+    "Songshan"
+   ],
+   [
+    "w6417478",
+    68.0,
+    "Ginto Soup Curry",
+    "Da’an"
+   ]
+  ]
+ },
+ "t2709796": {
+  "n": "The Wall Live House",
+  "g": "t2709796",
+  "a": "",
+  "matches": [
+   [
+    "w419822",
+    82.0,
+    "THE WALL MUSIC",
+    "Wenshan"
+   ],
+   [
+    "t6147803",
+    81.6,
+    "Dragon Inn Dumpling House",
+    "Zhongzheng"
+   ],
+   [
+    "t6940422",
+    81.2,
+    "China Pa Dining & Live Music",
+    "Songshan"
+   ]
+  ]
+ },
+ "t8838822": {
+  "n": "RON Cafe + Bar",
+  "g": "t8838822",
+  "a": "",
+  "matches": [
+   [
+    "w2922292",
+    81.9,
+    "CAFÉ at Far Eastern",
+    "Da’an"
+   ],
+   [
+    "d18132812",
+    81.5,
+    "SECOND FLOOR CAFE Renai",
+    "Zhongzheng"
+   ],
+   [
+    "d16194374",
+    80.8,
+    "ONCE Cafe&Bar - Xining Branch",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t19972072": {
+  "n": "Xiangshan Liu Ju Shi Guan Jing Tai",
+  "g": "t19972072",
+  "a": "",
+  "matches": [
+   [
+    "w126742",
+    81.3,
+    "Shilin Cixian Temple 士林慈諴宫",
+    "Shilin"
+   ],
+   [
+    "w126785",
+    81.2,
+    "Guandu Nature Park",
+    "Beitou"
+   ],
+   [
+    "w79093",
+    80.5,
+    "Din Tai Fung",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t10661106": {
+  "n": "Crafted Beer & Co.",
+  "g": "t10661106",
+  "a": "",
+  "matches": [
+   [
+    "w1479510",
+    100.0,
+    "Crafted - Beer & Co.",
+    "Zhongshan"
+   ],
+   [
+    "d16194374",
+    81.4,
+    "ONCE Cafe&Bar - Xining Branch",
+    "Wanhua"
+   ],
+   [
+    "w9727233",
+    81.4,
+    "Thaiorchid Thai massage &spa",
+    "Da’an"
+   ]
+  ]
+ },
+ "t3237277": {
+  "n": "Playing Hookah Bar",
+  "g": "t3237277",
+  "a": "",
+  "matches": [
+   [
+    "w800558",
+    81.9,
+    "無向 Bar Without",
+    "Da’an"
+   ],
+   [
+    "w7757756",
+    81.8,
+    "Needle Bar",
+    "Da’an"
+   ],
+   [
+    "d16194374",
+    81.3,
+    "ONCE Cafe&Bar - Xining Branch",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t12130481": {
+  "n": "Enterspace Escape Room",
+  "g": "t12130481",
+  "a": "",
+  "matches": [
+   [
+    "w6035769",
+    85.3,
+    "心知足SPA養生館(米黎時尚會館)Heartful Relaxing massage center",
+    "Xinyi"
+   ],
+   [
+    "t12226032",
+    81.4,
+    "Plum Blossom Room At Brother Hotel Taipei",
+    "Songshan"
+   ],
+   [
+    "w3754637",
+    81.4,
+    "The Green Room 泰式蔬食",
+    "Da’an"
+   ]
+  ]
+ },
+ "t10791698": {
+  "n": "Taiyuan Five Hundred Martyrs Tombs",
+  "g": "t10791698",
+  "a": "",
+  "matches": [
+   [
+    "t12868903",
+    81.4,
+    "Hualien Martyrs Shrine",
+    ""
+   ],
+   [
+    "w461470",
+    66.1,
+    "燈燈庵 Tou Tou An",
+    "Da’an"
+   ],
+   [
+    "t6414978",
+    63.9,
+    "Takinoyu",
+    "Beitou"
+   ]
+  ]
+ },
+ "t12800107": {
+  "n": "Zhi Nan Gong Mao Kong Qin Shan You Dao",
+  "g": "t12800107",
+  "a": "",
+  "matches": [
+   [
+    "w126742",
+    81.0,
+    "Shilin Cixian Temple 士林慈諴宫",
+    "Shilin"
+   ],
+   [
+    "t15512096",
+    80.5,
+    "Nan Hai Xue Yuan",
+    "Zhongzheng"
+   ],
+   [
+    "t6974455",
+    80.3,
+    "Zhi Cheng Park",
+    "Shilin"
+   ]
+  ]
+ },
+ "t33008487": {
+  "n": "One Taiwan Trip - Car rental with private driver/ airport transfer",
+  "g": "t33008487",
+  "a": "",
+  "matches": [
+   [
+    "w903568",
+    79.6,
+    "M One Cafe SKM Xinyi A11",
+    "Xinyi"
+   ],
+   [
+    "t7160590",
+    79.3,
+    "Prime One Steak House",
+    "Zhongzheng"
+   ],
+   [
+    "d19346942",
+    78.9,
+    "First One Bistro",
+    "Datong"
+   ]
+  ]
+ },
+ "t16711381": {
+  "n": "Aging Room Cigar & Spirits",
+  "g": "t16711381",
+  "a": "",
+  "matches": [
+   [
+    "w440216",
+    81.4,
+    "SOMA 特調飲品 敦化創始店 Tea & Mocktail",
+    "Da’an"
+   ],
+   [
+    "w4365584",
+    81.4,
+    "SOMA特調飲品 中山概念店 Tea & Mocktail",
+    "Zhongshan"
+   ],
+   [
+    "t5207554",
+    80.5,
+    "Bai Jia Ban Prawn & Delicacies (Keelung Rd branch)",
+    "Xinyi"
+   ]
+  ]
+ },
+ "t11879739": {
+  "n": "Tipsy House Beer Boutique",
+  "g": "t11879739",
+  "a": "",
+  "matches": [
+   [
+    "t12643592",
+    81.7,
+    "Maple Tree House",
+    "Xinyi"
+   ],
+   [
+    "w2537726",
+    81.5,
+    "Redwood Tea House",
+    "Wenshan"
+   ],
+   [
+    "w532678",
+    81.2,
+    "The Guest House",
+    "Zhongzheng"
+   ]
+  ]
+ },
+ "t16859311": {
+  "n": "Tianmu Historic Trail",
+  "g": "t16859311",
+  "a": "",
+  "matches": [
+   [
+    "w126757",
+    100.0,
+    "Tianmu Historic Trail",
+    "Shilin"
+   ],
+   [
+    "t6146616",
+    81.0,
+    "Very Thai Restaurant - Tianmu Sogo Store",
+    "Shilin"
+   ],
+   [
+    "t10784686",
+    80.8,
+    "Neigou River Scenic and Ecological Trail",
+    "Neihu"
+   ]
+  ]
+ },
+ "t12453919": {
+  "n": "Leo's Playland",
+  "g": "t12453919",
+  "a": "",
+  "matches": [
+   [
+    "t8668889",
+    63.7,
+    "Yuan",
+    "Da’an"
+   ],
+   [
+    "w419968",
+    63.6,
+    "Le Palais",
+    "Datong"
+   ],
+   [
+    "t13355139",
+    60.9,
+    "Lotus Pond",
+    "Zhongzheng"
+   ]
+  ]
+ },
+ "t23477420": {
+  "n": "Jian Tan Station",
+  "g": "t23477420",
+  "a": "",
+  "matches": [
+   [
+    "t11765470",
+    86.2,
+    "Taipei Station",
+    "Zhongzheng"
+   ],
+   [
+    "w3253388",
+    81.2,
+    "STARBUCKS MRT Taipei Main Station Shop",
+    "Zhongzheng"
+   ],
+   [
+    "w1483488",
+    80.0,
+    "BaganHood (Vegan Restaurant) -Taipei City Hall Station",
+    "Xinyi"
+   ]
+  ]
+ },
+ "t15068878": {
+  "n": "Jingmei MRT station",
+  "g": "t15068878",
+  "a": "",
+  "matches": [
+   [
+    "t11765470",
+    85.9,
+    "Taipei Station",
+    "Zhongzheng"
+   ],
+   [
+    "w3426247",
+    85.9,
+    "Jingmei",
+    "Wenshan"
+   ],
+   [
+    "w3253388",
+    81.4,
+    "STARBUCKS MRT Taipei Main Station Shop",
+    "Zhongzheng"
+   ]
+  ]
+ },
+ "t25222572": {
+  "n": "Hamaki Cigar Bar",
+  "g": "t25222572",
+  "a": "",
+  "matches": [
+   [
+    "w7757756",
+    82.0,
+    "Needle Bar",
+    "Da’an"
+   ],
+   [
+    "t6940412",
+    81.6,
+    "Le Bar",
+    "Datong"
+   ],
+   [
+    "d16194374",
+    81.2,
+    "ONCE Cafe&Bar - Xining Branch",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t33034354": {
+  "n": "ONYX Jazz Club",
+  "g": "t33034354",
+  "a": "",
+  "matches": [
+   [
+    "w402255",
+    82.0,
+    "WAVE CLUB Taipei",
+    "Xinyi"
+   ],
+   [
+    "w5116548",
+    81.9,
+    "AI Club",
+    "Xinyi"
+   ],
+   [
+    "w9868617",
+    81.3,
+    "Taiwan - The P&L Club - Cigar Emporium, Taipei",
+    "Da’an"
+   ]
+  ]
+ },
+ "t14176647": {
+  "n": "IKON Taipei",
+  "g": "t14176647",
+  "a": "",
+  "matches": [
+   [
+    "w126703",
+    73.4,
+    "Taipei Main Station",
+    "Zhongzheng"
+   ],
+   [
+    "w470197",
+    73.4,
+    "Taipei Main Station",
+    "Zhongzheng"
+   ],
+   [
+    "t12269052",
+    73.4,
+    "Taipei Main Station",
+    "Zhongzheng"
+   ]
+  ]
+ },
+ "t13215004": {
+  "n": "Tian Xi Yuan",
+  "g": "t13215004",
+  "a": "",
+  "matches": [
+   [
+    "t8668889",
+    86.3,
+    "Yuan",
+    "Da’an"
+   ],
+   [
+    "w126752",
+    80.2,
+    "Kuo Yuan Ye Museum of Cake and Pastry 郭元益糕饼博物馆 台北士林馆",
+    "Shilin"
+   ],
+   [
+    "t6140201",
+    69.6,
+    "San Xi Tang",
+    "Shilin"
+   ]
+  ]
+ },
+ "t19684154": {
+  "n": "Hua Hui Shi Yan Zhong Xin",
+  "g": "t19684154",
+  "a": "",
+  "matches": [
+   [
+    "w419602",
+    81.4,
+    "Breeze Xinyi",
+    "Xinyi"
+   ],
+   [
+    "w3577301",
+    81.3,
+    "Ootoya Xinbeitou Restaurant",
+    "Beitou"
+   ],
+   [
+    "t1383178",
+    80.8,
+    "Xin Guang San Yue Nan Bei Dian(Meishi Street)",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t10664882": {
+  "n": "Legend Fun - Shilin",
+  "g": "t10664882",
+  "a": "",
+  "matches": [
+   [
+    "d8619835",
+    81.5,
+    "Rose Garden - Shilin Residence",
+    "Shilin"
+   ],
+   [
+    "t4845019",
+    81.2,
+    "Haodada Jipai Shilin Main Store",
+    "Shilin"
+   ],
+   [
+    "w126752",
+    79.4,
+    "Kuo Yuan Ye Museum of Cake and Pastry 郭元益糕饼博物馆 台北士林馆",
+    "Shilin"
+   ]
+  ]
+ },
+ "t16736683": {
+  "n": "Jinzhou Street",
+  "g": "t16736683",
+  "a": "",
+  "matches": [
+   [
+    "t11836155",
+    81.6,
+    "Ximen Underground Street",
+    "Wanhua"
+   ],
+   [
+    "w1136836",
+    81.2,
+    "Wenzhou Street Radish Pancake",
+    "Da’an"
+   ],
+   [
+    "t1383178",
+    79.8,
+    "Xin Guang San Yue Nan Bei Dian(Meishi Street)",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t16725603": {
+  "n": "Jiuquan Street",
+  "g": "t16725603",
+  "a": "",
+  "matches": [
+   [
+    "t11836155",
+    81.6,
+    "Ximen Underground Street",
+    "Wanhua"
+   ],
+   [
+    "w1136836",
+    81.2,
+    "Wenzhou Street Radish Pancake",
+    "Da’an"
+   ],
+   [
+    "t1383178",
+    79.8,
+    "Xin Guang San Yue Nan Bei Dian(Meishi Street)",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t16731701": {
+  "n": "Liangzhou Street",
+  "g": "t16731701",
+  "a": "",
+  "matches": [
+   [
+    "t11836155",
+    81.8,
+    "Ximen Underground Street",
+    "Wanhua"
+   ],
+   [
+    "w1136836",
+    81.3,
+    "Wenzhou Street Radish Pancake",
+    "Da’an"
+   ],
+   [
+    "t1383178",
+    80.0,
+    "Xin Guang San Yue Nan Bei Dian(Meishi Street)",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t10671386": {
+  "n": "Exhibition Hall Of The Lord's Recovery",
+  "g": "t10671386",
+  "a": "",
+  "matches": [
+   [
+    "w79274",
+    81.4,
+    "National Concert Hall",
+    "Zhongzheng"
+   ],
+   [
+    "w5064838",
+    81.3,
+    "Expo Hall Playground",
+    "Zhongshan"
+   ],
+   [
+    "w126752",
+    80.9,
+    "Kuo Yuan Ye Museum of Cake and Pastry 郭元益糕饼博物馆 台北士林馆",
+    "Shilin"
+   ]
+  ]
+ },
+ "t8815629": {
+  "n": "Daitiandian Lingyungonf",
+  "g": "t8815629",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    80.7,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "t7286372",
+    62.8,
+    "Bing",
+    "Xinyi"
+   ],
+   [
+    "t8668889",
+    62.8,
+    "Yuan",
+    "Da’an"
+   ]
+  ]
+ },
+ "t8635050": {
+  "n": "Wufu Chashenye Temple",
+  "g": "t8635050",
+  "a": "",
+  "matches": [
+   [
+    "w723202",
+    85.7,
+    "Taipei Taiwan Temple",
+    "Da’an"
+   ],
+   [
+    "w79101",
+    81.9,
+    "Taipei Tianhou Temple 台北天后宫",
+    "Wanhua"
+   ],
+   [
+    "w410341",
+    81.8,
+    "Zhinan Temple",
+    "Wenshan"
+   ]
+  ]
+ },
+ "t20324360": {
+  "n": "Taipei Zoo South Station",
+  "g": "t20324360",
+  "a": "",
+  "matches": [
+   [
+    "w5202272",
+    100.0,
+    "Taipei Zoo South Station",
+    "Wenshan"
+   ],
+   [
+    "t11765470",
+    86.1,
+    "Taipei Station",
+    "Zhongzheng"
+   ],
+   [
+    "w5332302",
+    85.7,
+    "Taipei Zoo",
+    "Wenshan"
+   ]
+  ]
+ },
+ "t19773283": {
+  "n": "Two Three Comedy",
+  "g": "t19773283",
+  "a": "",
+  "matches": [
+   [
+    "w10118329",
+    81.9,
+    "TWO SHOTS",
+    "Da’an"
+   ],
+   [
+    "t22978931",
+    81.3,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "w4580720",
+    81.2,
+    "Three To Vegetarian Restaurant",
+    "Zhongzheng"
+   ]
+  ]
+ },
+ "t28122182": {
+  "n": "Drunk Shelter Hanko",
+  "g": "t28122182",
+  "a": "",
+  "matches": [
+   [
+    "w435798",
+    81.7,
+    "Drunk cafe",
+    "Da’an"
+   ],
+   [
+    "w1461747",
+    81.5,
+    "HANKO 60 如醉如夢",
+    "Wanhua"
+   ],
+   [
+    "t22978931",
+    81.1,
+    "T+T",
+    "Songshan"
+   ]
+  ]
+ },
+ "t33287893": {
+  "n": "To Infinity & Beyond",
+  "g": "t33287893",
+  "a": "",
+  "matches": [
+   [
+    "w800559",
+    100.0,
+    "To Infinity & Beyond",
+    "Da’an"
+   ],
+   [
+    "w126752",
+    81.2,
+    "Kuo Yuan Ye Museum of Cake and Pastry 郭元益糕饼博物馆 台北士林馆",
+    "Shilin"
+   ],
+   [
+    "w3371559",
+    53.3,
+    "Astoria Cafe & Bakery",
+    "Zhongzheng"
+   ]
+  ]
+ },
+ "t16707035": {
+  "n": "Ez5 Livehouse",
+  "g": "t16707035",
+  "a": "",
+  "matches": [
+   [
+    "d1274742",
+    100.0,
+    "EZ5 Live House 音樂餐廳",
+    "Da’an"
+   ],
+   [
+    "d1274815",
+    66.7,
+    "Super 346 Live House",
+    "Da’an"
+   ],
+   [
+    "w19898",
+    63.6,
+    "The Red House 西门红楼",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t13084529": {
+  "n": "Cafe&Bar Kiseki",
+  "g": "t13084529",
+  "a": "",
+  "matches": [
+   [
+    "w1418373",
+    81.9,
+    "CAT.jpg cafe",
+    "Da’an"
+   ],
+   [
+    "w7757756",
+    81.7,
+    "Needle Bar",
+    "Da’an"
+   ],
+   [
+    "d16194374",
+    81.4,
+    "ONCE Cafe&Bar - Xining Branch",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t18894112": {
+  "n": "Ginza Sakoh (Taipei)",
+  "g": "t18894112",
+  "a": "",
+  "matches": [
+   [
+    "w441657",
+    63.9,
+    "笹鮨 SASA",
+    "Zhongshan"
+   ],
+   [
+    "w9755387",
+    60.0,
+    "GinoPasco",
+    "Zhongshan"
+   ],
+   [
+    "w18884511",
+    56.4,
+    "敦南SOHO 大廈",
+    "Da’an"
+   ]
+  ]
+ },
+ "t9761915": {
+  "n": "NOX Taipei",
+  "g": "t9761915",
+  "a": "",
+  "matches": [
+   [
+    "t561796",
+    68.4,
+    "North Gate",
+    "Zhongzheng"
+   ],
+   [
+    "t12411543",
+    67.9,
+    "Nook Restaurant",
+    "Beitou"
+   ],
+   [
+    "w4942746",
+    67.8,
+    "Not Just Library",
+    "Xinyi"
+   ]
+  ]
+ },
+ "t26228760": {
+  "n": "Shung Ye Museum of Formosan Fine Arts",
+  "g": "t26228760",
+  "a": "",
+  "matches": [
+   [
+    "w79236",
+    85.3,
+    "Shung Ye Museum of Formosan Aborigines",
+    "Shilin"
+   ],
+   [
+    "w8235900",
+    80.6,
+    "Fubon Art Museum 富邦美术馆",
+    "Xinyi"
+   ],
+   [
+    "w1577824",
+    80.5,
+    "NTNU Art Museum",
+    "Da’an"
+   ]
+  ]
+ },
+ "t24954862": {
+  "n": "Ching-Kuo Chi-Hai Cultural Park",
+  "g": "t24954862",
+  "a": "",
+  "matches": [
+   [
+    "w5332219",
+    81.2,
+    "Wu Wang Tsai Chi",
+    "Zhongzheng"
+   ],
+   [
+    "t15512096",
+    81.2,
+    "Nan Hai Xue Yuan",
+    "Zhongzheng"
+   ],
+   [
+    "d2723833",
+    80.6,
+    "LOHAS Park",
+    "Neihu"
+   ]
+  ]
+ },
+ "t8615911": {
+  "n": "Xuantiangong",
+  "g": "t8615911",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    81.7,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "w471708",
+    66.7,
+    "Qingtiangang",
+    "Shilin"
+   ],
+   [
+    "w126723",
+    65.8,
+    "Nangang",
+    "Nangang"
+   ]
+  ]
+ },
+ "t16851890": {
+  "n": "行李先生 Mr.Luggage",
+  "g": "t16851890",
+  "a": "",
+  "matches": [
+   [
+    "w528132",
+    82.0,
+    "Mr. Brown Coffee",
+    "Zhongshan"
+   ],
+   [
+    "d2725969",
+    82.0,
+    "Mr. Chee Kopitiam",
+    "Zhongzheng"
+   ],
+   [
+    "d2725410",
+    82.0,
+    "Mr. Chee Kopitiam",
+    "Da’an"
+   ]
+  ]
+ },
+ "t32909707": {
+  "n": "Xiangti Avenue Plaza",
+  "g": "t32909707",
+  "a": "",
+  "matches": [
+   [
+    "t6956500",
+    81.9,
+    "Tian Mu Plaza",
+    "Shilin"
+   ],
+   [
+    "w11736799",
+    81.7,
+    "DREAM PLAZA",
+    "Xinyi"
+   ],
+   [
+    "w6713637",
+    80.7,
+    "Tokyo Milk Cheese Factory Nan Shan Plaza",
+    "Xinyi"
+   ]
+  ]
+ },
+ "t20911939": {
+  "n": "Yongchun Market",
+  "g": "t20911939",
+  "a": "",
+  "matches": [
+   [
+    "t10110979",
+    83.9,
+    "Changchun Market",
+    "Zhongshan"
+   ],
+   [
+    "t1999782",
+    81.3,
+    "Liaoning Street Night Market",
+    "Datong"
+   ],
+   [
+    "w85227",
+    81.3,
+    "Liaoning Street Night Market",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t17348410": {
+  "n": "American Street",
+  "g": "t17348410",
+  "a": "",
+  "matches": [
+   [
+    "t1776249",
+    85.7,
+    "Camera Street",
+    "Zhongzheng"
+   ],
+   [
+    "t11836155",
+    81.7,
+    "Ximen Underground Street",
+    "Wanhua"
+   ],
+   [
+    "t1383178",
+    79.9,
+    "Xin Guang San Yue Nan Bei Dian(Meishi Street)",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t11765505": {
+  "n": "Changan West Road Gift Street",
+  "g": "t11765505",
+  "a": "",
+  "matches": [
+   [
+    "t1383178",
+    81.2,
+    "Xin Guang San Yue Nan Bei Dian(Meishi Street)",
+    "Zhongshan"
+   ],
+   [
+    "t1776249",
+    81.1,
+    "Camera Street",
+    "Zhongzheng"
+   ],
+   [
+    "w465401",
+    80.5,
+    "On The Road",
+    "Shilin"
+   ]
+  ]
+ },
+ "t25174769": {
+  "n": "Tiki Taipei",
+  "g": "t25174769",
+  "a": "",
+  "matches": [
+   [
+    "w8670908",
+    75.0,
+    "KiKi食品雜貨",
+    "Da’an"
+   ],
+   [
+    "t3326998",
+    69.0,
+    "Kiki FuXing Branch",
+    "Da’an"
+   ],
+   [
+    "w5011066",
+    66.7,
+    "ibuki 日本料理餐廳 -台北遠東香格里拉",
+    "Da’an"
+   ]
+  ]
+ },
+ "t14176627": {
+  "n": "PIPE Live Music",
+  "g": "t14176627",
+  "a": "",
+  "matches": [
+   [
+    "w1461640",
+    100.0,
+    "Pipe Live Music",
+    "Zhongzheng"
+   ],
+   [
+    "w419822",
+    82.0,
+    "THE WALL MUSIC",
+    "Wenshan"
+   ],
+   [
+    "t6940422",
+    81.2,
+    "China Pa Dining & Live Music",
+    "Songshan"
+   ]
+  ]
+ },
+ "t32683949": {
+  "n": "Xiangti Avenue",
+  "g": "t32683949",
+  "a": "",
+  "matches": [
+   [
+    "t22978931",
+    81.5,
+    "T+T",
+    "Songshan"
+   ],
+   [
+    "w443361",
+    71.3,
+    "Xiang Se",
+    "Zhongzheng"
+   ],
+   [
+    "t10459142",
+    68.0,
+    "Que",
+    "Nangang"
+   ]
+  ]
+ },
+ "t12387465": {
+  "n": "Baishi Lake",
+  "g": "t12387465",
+  "a": "",
+  "matches": [
+   [
+    "w1833350",
+    82.0,
+    "Drunken Moon Lake",
+    "Da’an"
+   ],
+   [
+    "t552563",
+    82.0,
+    "Niunai (Milky) Lake",
+    "Shilin"
+   ],
+   [
+    "w126746",
+    81.7,
+    "Baishihu Suspension Bridge",
+    "Neihu"
+   ]
+  ]
+ },
+ "t14937038": {
+  "n": "Zhishan Cultural and Ecological Garden",
+  "g": "t14937038",
+  "a": "",
+  "matches": [
+   [
+    "t6554043",
+    91.9,
+    "Zhi Shan Cultural and Ecology Garden",
+    "Shilin"
+   ],
+   [
+    "w551231",
+    85.1,
+    "Ecological Garden",
+    "Shilin"
+   ],
+   [
+    "w2842633",
+    81.0,
+    "J&G Fried Chicken",
+    "Wanhua"
+   ]
+  ]
+ },
+ "t16131277": {
+  "n": "Febo",
+  "g": "t16131277",
+  "a": "",
+  "matches": [
+   [
+    "w419322",
+    73.9,
+    "Placebo 安慰劑小酒館",
+    "Xinyi"
+   ],
+   [
+    "w8235900",
+    63.4,
+    "Fubon Art Museum 富邦美术馆",
+    "Xinyi"
+   ],
+   [
+    "w1760211",
+    62.8,
+    "Secret Service Taipei Boutique",
+    "Datong"
+   ]
+  ]
+ },
+ "t12416089": {
+  "n": "Futian Village Eco-Educational Farm",
+  "g": "t12416089",
+  "a": "",
+  "matches": [
+   [
+    "w5045711",
+    80.7,
+    "村之閣 The Village Spa",
+    "Zhongshan"
+   ],
+   [
+    "w1701366",
+    80.2,
+    "FARM TABLE",
+    "Zhongzheng"
+   ],
+   [
+    "w79330",
+    59.4,
+    "Sulfur Valley Recreation Area 硫磺谷游憩区",
+    "Beitou"
+   ]
+  ]
+ },
+ "t13002162": {
+  "n": "Hushan No.6 Park",
+  "g": "t13002162",
+  "a": "",
+  "matches": [
+   [
+    "w7141185",
+    92.0,
+    "Hushan Park No 6",
+    "Neihu"
+   ],
+   [
+    "d2723833",
+    82.0,
+    "LOHAS Park",
+    "Neihu"
+   ],
+   [
+    "w3837083",
+    81.6,
+    "Miramar 美丽华百乐园",
+    "Zhongshan"
+   ]
+  ]
+ },
+ "t7598708": {
+  "n": "Magic Star Boardgame Cafe",
+  "g": "t7598708",
+  "a": "",
+  "matches": [
+   [
+    "w3425738",
+    81.4,
+    "Cafe Kuroshio",
+    "Da’an"
+   ],
+   [
+    "w1418373",
+    81.3,
+    "CAT.jpg cafe",
+    "Da’an"
+   ],
+   [
+    "w4788110",
+    81.0,
+    "Hot-Star",
+    "Shilin"
+   ]
+  ]
+ },
+ "t26352293": {
+  "n": "Barcade Taiwan",
+  "g": "t26352293",
+  "a": "",
+  "matches": [
+   [
+    "t10199144",
+    92.3,
+    "The Arcade",
+    "Songshan"
+   ],
+   [
+    "w419957",
+    85.7,
+    "BARCODE Taipei",
+    "Xinyi"
+   ],
+   [
+    "t10794760",
+    71.0,
+    "Academia Historica",
+    "Zhongzheng"
+   ]
+  ]
+ },
+ "t12902040": {
+  "n": "147 Gun - Living Mall Store",
+  "g": "t12902040",
+  "a": "",
+  "matches": [
+   [
+    "w5104421",
+    81.4,
+    "生活域所 A Living Labb",
+    "Xinyi"
+   ],
+   [
+    "t6146616",
+    81.3,
+    "Very Thai Restaurant - Tianmu Sogo Store",
+    "Shilin"
+   ],
+   [
+    "t7656625",
+    80.5,
+    "Thai Town Cuisine- Taipei Main Station Mitsukoshi Store",
+    "Zhongzheng"
+   ]
+  ]
+ },
+ "t19217135": {
+  "n": "T-UP Climbing Gym - Wanhua",
+  "g": "t19217135",
+  "a": "",
+  "matches": [
+   [
+    "t7286372",
+    85.2,
+    "Bing",
+    "Xinyi"
+   ],
+   [
+    "w3045089",
+    81.7,
+    "肉 RÒU BY T-HAM (2F餐廳)",
+    "Da’an"
+   ],
+   [
+    "d19405469",
+    81.0,
+    "Meat Up",
+    "Wanhua"
+   ]
+  ]
+ }
+}
