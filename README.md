@@ -2,9 +2,20 @@
 
 **Nine cities · 1,679 ranked visits · 435 signature picks · 252 outings**
 
-[Download the complete atlas](outputs/five-category-atlas/City-Atlas-complete.zip) using GitHub’s **Download raw file** button. Extract the ZIP and open `City-Atlas/START.html` in a browser. You can search places, districts and dishes, explore the map and save a shortlist offline. External links need an internet connection.
+## Which file do I need?
 
-For just the map, download [City-Atlas.html](outputs/five-category-atlas/City-Atlas.html) and open it locally.
+Choose one file for your goal. Click **Download raw file** on its GitHub page. You can skip cloning the repository.
+
+| I want to | Download |
+|---|---|
+| Explore all nine cities on an offline map | [City-Atlas.html](outputs/five-category-atlas/City-Atlas.html) |
+| Use the final ranked dataset, including coordinates, ratings, review counts and guide matches | [Places.csv](outputs/five-category-atlas/Places.csv) |
+| Filter and compare places in Excel | [City-Atlas.xlsx](outputs/five-category-atlas/City-Atlas.xlsx) |
+| Get the map, planning tools, published evidence and method together | [City-Atlas-complete.zip](outputs/five-category-atlas/City-Atlas-complete.zip) |
+
+Open the standalone HTML in a browser. If you chose the ZIP, extract it and open `City-Atlas/START.html`. External links need an internet connection.
+
+For the finished map or list you can skip `atlas2/`, `atlas3/`, `archive/` and [discovery/](discovery). These folders support research, rebuilding and version history.
 
 ## Shanghai second look
 
