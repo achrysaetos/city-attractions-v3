@@ -1,0 +1,992 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>City Atlas · Beijing</name>
+<description>Selected map data © OpenStreetMap contributors, ODbL 1.0. See the included credit file.</description>
+<Style id="styleA"><IconStyle><color>ff687308</color><scale>1</scale></IconStyle></Style>
+<Style id="styleS"><IconStyle><color>ff9c5a3f</color><scale>1</scale></IconStyle></Style>
+<Style id="styleF"><IconStyle><color>ff2845b3</color><scale>1</scale></IconStyle></Style>
+<Style id="styleR"><IconStyle><color>ff185d87</color><scale>1</scale></IconStyle></Style>
+<Style id="styleE"><IconStyle><color>ff904384</color><scale>1</scale></IconStyle></Style>
+<Folder><name>Areas</name>
+<Placemark id="bj-c100947"><name>12. Shichahai lake district</name><description>什刹海
+Xicheng
+Signature visit
+Willows and old courtyard walls frame a chain of lakes where boat landings, teahouses and small neighbourhood temples share the shore.
+Walk north from the Lotus Market beside Qianhai, cross Silver Ingot Bridge and follow the Houhai bank past the bars to the quieter back lanes.
+https://uri.amap.com/marker?position=116.391989,39.933929&amp;name=%E4%BB%80%E5%88%B9%E6%B5%B7&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.385748,39.93253,0</coordinates></Point></Placemark>
+<Placemark id="bj-c87890"><name>18. 798 Art District</name><description>798艺术区
+Chaoyang
+Signature visit
+Sawtooth factory roofs and exposed pipes frame one of Beijing’s densest concentrations of contemporary art spaces.
+Turn east off Jiuxianqiao Road onto 798 Road. Look for UCCA and follow the sculptures to smaller galleries. Many close on Mondays.
+https://uri.amap.com/marker?position=116.489771,39.984212&amp;name=798%E8%89%BA%E6%9C%AF%E5%8C%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.4836932,39.9829393,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10524170"><name>20. Dashilar</name><description>大栅栏
+Xicheng
+Signature visit
+Silk merchants, cloth-shoe makers and pharmacies still trade under elaborate signs on this old commercial lane west of Qianmen.
+Start at the Qianmen Street end, compare the silk displays at Ruifuxiang and the handmade soles at Neiliansheng, then explore the narrow lanes beyond.
+https://uri.amap.com/marker?position=116.396411,39.895898&amp;name=%E5%A4%A7%E6%A0%85%E6%A0%8F&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.390172,39.894498,0</coordinates></Point></Placemark>
+<Placemark id="bj-w19706"><name>27. Olympic Green</name><description>北京奥林匹克公园
+Chaoyang
+Signature visit
+An open ceremonial axis sets the woven steel of the Bird’s Nest opposite the cellular blue shell of the Water Cube.
+From Olympic Sports Center station walk north between the two venues, then continue to the Linglong broadcast tower and the central plaza.
+https://uri.amap.com/marker?position=116.393832,39.985535&amp;name=%E5%8C%97%E4%BA%AC%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.387583,39.984133,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10530007"><name>32. Niujie</name><description>牛街
+Xicheng
+Signature visit
+Halal butchers, rice-cake counters and beef hot pot houses cluster along a street centred on one of Beijing’s oldest mosques.
+From Niujie station browse the snack stalls by the halal supermarket and walk south to see the mosque’s traditional tiled gateway.
+https://uri.amap.com/marker?position=116.363510,39.890687&amp;name=%E7%89%9B%E8%A1%97&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.357315,39.889323,0</coordinates></Point></Placemark>
+<Placemark id="bj-c22865051"><name>34. Shougang Park</name><description>首钢园
+Shijingshan
+Signature visit
+Blast furnaces and cooling towers survive beside the ski jump built for the Winter Olympics in a former iron and steel complex.
+From Jin’anqiao station head for the public paths by Blast Furnace No. 3 and follow the lakeside signs towards the Big Air ramp.
+https://uri.amap.com/marker?position=116.155852,39.921073&amp;name=%E9%A6%96%E9%92%A2%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.149612,39.919724,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10524276"><name>35. Panjiayuan Flea Market</name><description>潘家园旧货市场
+Chaoyang
+Signature visit
+Carved seals, calligraphy, old books and household objects lie side by side in a market built for comparing finds across dozens of sellers.
+Start at 18 Huaweili on a weekend morning, browse the covered stalls before the permanent shops and treat claims of antiquity with caution.
+https://uri.amap.com/marker?position=116.458333,39.876029&amp;name=%E6%BD%98%E5%AE%B6%E5%9B%AD%E6%97%A7%E8%B4%A7%E5%B8%82%E5%9C%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.4521658,39.8746808,0</coordinates></Point></Placemark>
+<Placemark id="bj-c13378901"><name>44. Gubei Water Town</name><description>古北水镇
+Miyun
+For enthusiasts
+Canals and footbridges wind through a purpose-built town of craft workshops and teahouses below the Simatai ridge.
+Use the western visitor entrance, then go on to the kite and print shops. Cross to Sun Moon Island and look back at the wall around dusk.
+https://uri.amap.com/marker?position=117.265701,40.645752&amp;name=%E5%8F%A4%E5%8C%97%E6%B0%B4%E9%95%87&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>117.2592235,40.6443201,0</coordinates></Point></Placemark>
+<Placemark id="bj-c87891"><name>55. Nanluoguxiang</name><description>南锣鼓巷
+Dongcheng
+Strong all-round visit
+A busy north–south shopping lane still follows a regular grid of older hutongs, with courtyard gates just a turn away from the souvenir shops.
+Head north from Nanluoguxiang station, turn west into Mao’er Hutong and admire the gateways without entering private courtyards.
+https://uri.amap.com/marker?position=116.403076,39.933553&amp;name=%E5%8D%97%E9%94%A3%E9%BC%93%E5%B7%B7&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.39683,39.932149,0</coordinates></Point></Placemark>
+<Placemark id="bj-c90794"><name>71. Qianmen Street</name><description>前门大街
+Dongcheng
+Strong all-round visit
+Restored shopfronts, tram tracks and ceremonial arches trace the old southern approach to Beijing’s city gates.
+Start below the archery tower, pass through the tall painted arch and follow the tracks south towards Zhushikou for bakeries and teahouses.
+https://uri.amap.com/marker?position=116.397980,39.897648&amp;name=%E5%89%8D%E9%97%A8%E5%A4%A7%E8%A1%97&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.39174,39.896247,0</coordinates></Point></Placemark>
+<Placemark id="bj-c100974"><name>75. Sanlitun</name><description>三里屯
+Chaoyang
+Strong all-round visit
+The old embassy quarter drew restaurants from around the world to Sanlitun. Their multilingual menus spill into the streets around the Workers’ Stadium.
+Walk north on Sanlitun Road from Gongti North Road, turn into the quieter restaurant lanes and head back toward the stadium for dinner.
+https://uri.amap.com/marker?position=116.455393,39.933786&amp;name=%E4%B8%89%E9%87%8C%E5%B1%AF&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.4492104,39.9324291,0</coordinates></Point></Placemark>
+<Placemark id="bj-c88035"><name>86. Yandai Xiejie</name><description>烟袋斜街
+Xicheng
+For enthusiasts
+The former pipe sellers’ street cuts diagonally from the Drum Tower neighbourhood down towards the lakes, squeezed between rows of grey-tiled shops.
+Begin at 48 Di’anmen Outer Street, look for the entrance to Guangfu Temple and follow the bend towards Silver Ingot Bridge.
+https://uri.amap.com/marker?position=116.396004,39.939284&amp;name=%E7%83%9F%E8%A2%8B%E6%96%9C%E8%A1%97&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.3897594,39.9378822,0</coordinates></Point></Placemark>
+<Placemark id="bj-c90957"><name>102. Dongjiaominxiang</name><description>东交民巷
+Dongcheng
+For enthusiasts
+Old embassy walls, arched bank façades and the pointed windows of St Michael’s Church recall the foreign legations once concentrated here.
+Begin where Zhengyi Road crosses the lane and head east to the church near Taijichang Street, observing signs around guarded buildings.
+https://uri.amap.com/marker?position=116.406988,39.902457&amp;name=%E4%B8%9C%E4%BA%A4%E6%B0%91%E5%B7%B7&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.4007451,39.9010532,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10533253"><name>104. Wudaoying Hutong</name><description>五道营胡同
+Dongcheng
+Strong all-round visit
+Small cafés, studios and design shops fit behind traditional doorways along this long alley near the Lama Temple.
+Enter from Yonghegong Street, work west past the courtyard cafés and turn south towards the red walls of Guozijian Street.
+https://uri.amap.com/marker?position=116.416519,39.948351&amp;name=%E4%BA%94%E9%81%93%E8%90%A5%E8%83%A1%E5%90%8C&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.4102729,39.9469462,0</coordinates></Point></Placemark>
+<Placemark id="bj-c133872637"><name>140. Liangma River waterfront</name><description>亮马河国际风情水岸
+Chaoyang
+Strong all-round visit
+Low pedestrian bridges and quayside terraces catch the evening lights along a landscaped river through the embassy district.
+From Solana pier follow the free public bank west towards Liangmaqiao. Pause on the footbridges to look back. The listing also covers ticketed boats with seasonal hours.
+https://uri.amap.com/marker?position=116.478981,39.949174&amp;name=%E4%BA%AE%E9%A9%AC%E6%B2%B3%E5%9B%BD%E9%99%85%E9%A3%8E%E6%83%85%E6%B0%B4%E5%B2%B8&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.472869,39.9478723,0</coordinates></Point></Placemark>
+<Placemark id="bj-w6737995"><name>151. Liulichang Cultural Street</name><description>琉璃厂文化街
+Xicheng
+For enthusiasts
+Art dealers and specialist stationers display brushes, inkstones, seals and traditional book bindings under painted wooden eaves.
+Start at the crossing with Nanxinhua Street, browse the western book and painting shops and double back for the stationery dealers to the east.
+https://uri.amap.com/marker?position=116.384484,39.895490&amp;name=%E7%90%89%E7%92%83%E5%8E%82%E6%96%87%E5%8C%96%E8%A1%97&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.3782554,39.8940987,0</coordinates></Point></Placemark>
+<Placemark id="bj-c88911"><name>152. Cuandixia Village</name><description>爨底下村
+Mentougou
+For enthusiasts
+Stone lanes climb in tiers among Ming and Qing courtyard houses, small temples and the former inns of a mule caravan route.
+Start in the lower village, follow the stepped lanes up past the Guandi Temple and cross to the opposite hillside for a view of the rooflines.
+https://uri.amap.com/marker?position=115.646070,39.995657&amp;name=%E7%88%A8%E5%BA%95%E4%B8%8B%E6%9D%91&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>115.63997,39.994602,0</coordinates></Point></Placemark>
+<Placemark id="bj-t4467219"><name>161. Shijia Hutong</name><description>史家胡同
+Dongcheng
+For enthusiasts
+Traditional gateways of different sizes mark the houses of a quieter residential hutong with a museum devoted to the lane itself.
+Enter from Dongsi South Street, compare the lintels and stone door supports as you walk east and look for the museum courtyard at No. 24.
+https://uri.amap.com/marker?position=116.417694,39.918375&amp;name=%E5%8F%B2%E5%AE%B6%E8%83%A1%E5%90%8C&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleA</styleUrl><Point><coordinates>116.4114524,39.9169724,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Sights</name>
+<Placemark id="bj-c75609"><name>1. Mutianyu Great Wall</name><description>慕田峪长城
+Huairou
+Signature visit
+Watchtowers crowd a wooded ridge here, including a striking row of three connected towers at Zhengguantai.
+Choose the eastern chairlift for the linked towers or the western cable car for a higher starting point and check the return ticket carefully.
+https://uri.amap.com/marker?position=116.565199,40.431769&amp;name=%E6%85%95%E7%94%B0%E5%B3%AA%E9%95%BF%E5%9F%8E&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.559316,40.430618,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75595"><name>2. Forbidden City and Palace Museum</name><description>故宫博物院
+Dongcheng
+Signature visit
+Courtyard after courtyard takes you from the terraces of the Hall of Supreme Harmony to the intimate living quarters of the Ming and Qing courts.
+Enter at Meridian Gate with the passport used for booking. If arriving without a square reservation, check the signed route alongside the moat. Follow the palace axis north.
+https://uri.amap.com/marker?position=116.397229,39.913681&amp;name=%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.390987,39.91228,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76613"><name>3. Prince Gong’s Mansion</name><description>恭王府
+Xicheng
+Signature visit
+A long screen of rooms separates the formal courts from a garden of rockeries, a private theatre and an inscribed stone hidden in a grotto.
+Reserve a time in advance, then walk through the principal halls to the white marble Western Gate into the garden.
+https://uri.amap.com/marker?position=116.385510,39.935715&amp;name=%E6%81%AD%E7%8E%8B%E5%BA%9C&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.3792753,39.9343217,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75596"><name>4. Badaling Great Wall</name><description>八达岭长城
+Yanqing
+Signature visit
+From the eighth northern tower the restored battlements rise and fall in a long sweep over the mountain passes.
+Use Badaling Great Wall railway station for the high-speed train and try the southern towers first to avoid the busiest climb.
+https://uri.amap.com/marker?position=116.012816,40.355374&amp;name=%E5%85%AB%E8%BE%BE%E5%B2%AD%E9%95%BF%E5%9F%8E&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.006607,40.354091,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75599"><name>5. Temple of Heaven</name><description>天坛公园
+Dongcheng
+Signature visit
+A raised processional path connects the blue-tiled Hall of Prayer for Good Harvests to the marble terraces of the Circular Mound Altar.
+Choose admission that includes the ritual sites and arrive well before their earlier closing time inside the larger park.
+https://uri.amap.com/marker?position=116.419845,39.883883&amp;name=%E5%A4%A9%E5%9D%9B%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.413609,39.882483,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75597"><name>6. Summer Palace</name><description>颐和园
+Haidian
+Signature visit
+The painted Long Corridor traces Kunming Lake below the temples of Longevity Hill, with the Seventeen-Arch Bridge spanning the water beyond.
+Follow the lakeshore west from the East Palace Gate and check the separate ticket and closing time for the climb to the Tower of Buddhist Incense.
+https://uri.amap.com/marker?position=116.281848,39.997951&amp;name=%E9%A2%90%E5%92%8C%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.275798,39.996719,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75598"><name>7. Beihai Park</name><description>北海公园
+Xicheng
+Signature visit
+A white Tibetan-style stupa crowns Jade Flower Island, across the lake from painted waterside pavilions and a glazed Nine Dragon Screen.
+Enter from the south for the island, then follow the eastern shore to the gardens and screen on the north bank.
+https://uri.amap.com/marker?position=116.389681,39.922900&amp;name=%E5%8C%97%E6%B5%B7%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.3834438,39.9215027,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76599"><name>9. Lama Temple</name><description>雍和宫
+Dongcheng
+Signature visit
+Incense-filled courtyards lead to a towering figure of Maitreya carved from a single sandalwood trunk in the last pavilion.
+Go early, allow space for worshippers and observe the photography restrictions inside the halls.
+https://uri.amap.com/marker?position=116.417295,39.947165&amp;name=%E9%9B%8D%E5%92%8C%E5%AE%AB&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.411049,39.945761,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76610"><name>11. Jingshan Park</name><description>景山公园
+Xicheng
+Signature visit
+From Wanchun Pavilion you can trace the full axis of the Forbidden City across hundreds of ochre roofs and look north to the Drum Tower.
+Cross from the palace’s north exit to the south gate of the park and climb to the central pavilion before sunset.
+https://uri.amap.com/marker?position=116.396761,39.923435&amp;name=%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.3905185,39.9220337,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75601"><name>15. Fragrant Hills Park</name><description>香山公园
+Haidian
+Signature visit
+Stone paths pass temple roofs and old garden terraces on the climb through hills that turn deep red in autumn.
+Take the Western Suburban Line to Xiangshan, reserve ahead during the leaf season and allow time for a steep descent.
+https://uri.amap.com/marker?position=116.196564,39.991065&amp;name=%E9%A6%99%E5%B1%B1%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.190428,39.989788,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10558681"><name>16. Simatai Great Wall</name><description>司马台长城
+Miyun
+Signature visit
+Old masonry follows the jagged eastern ridge above Gubei Water Town, with towers perched on sharp changes in slope.
+Reserve the wall separately from the town, confirm the day or night time slot and stick to the towers open for that session.
+https://uri.amap.com/marker?position=117.290733,40.658253&amp;name=%E5%8F%B8%E9%A9%AC%E5%8F%B0%E9%95%BF%E5%9F%8E&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>117.284217,40.656793,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75600"><name>17. Ming Tombs</name><description>明十三陵
+Changping
+Signature visit
+Stone elephants, camels and officials line the Sacred Way into a valley of imperial burial sites, including the towering timber halls of Changling.
+Start with the Sacred Way, arrange transport on to the open tombs and allow for separate admission and changes during repairs.
+https://uri.amap.com/marker?position=116.223531,40.255175&amp;name=%E6%98%8E%E5%8D%81%E4%B8%89%E9%99%B5&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.217423,40.253912,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76603"><name>19. Capital Museum</name><description>首都博物馆
+Xicheng
+Signature visit
+Excavated relics, models and household objects tell how Beijing grew into a capital and how families lived in its lanes.
+Bring ID to the North Gate, check the Tuesday closure and start with the galleries on how the city developed.
+https://uri.amap.com/marker?position=116.342060,39.906441&amp;name=%E9%A6%96%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.335908,39.905115,0</coordinates></Point></Placemark>
+<Placemark id="bj-c15151613"><name>23. Confucius Temple and Imperial College</name><description>孔庙和国子监博物馆
+Dongcheng
+Signature visit
+Stone tablets record the names of successful examination candidates beside the college where emperors lectured from a hall surrounded by water.
+Enter on Guozijian Street, explore the carved texts on the temple side and cross into the college for the glazed arch and Biyong Hall.
+https://uri.amap.com/marker?position=116.413869,39.946622&amp;name=%E5%AD%94%E5%BA%99%E5%92%8C%E5%9B%BD%E5%AD%90%E7%9B%91%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.407622,39.945217,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76609"><name>25. Drum Tower</name><description>鼓楼
+Dongcheng
+Signature visit
+Climb above the hutong rooflines to see the huge drums that once sounded the hours along Beijing’s central axis.
+Check the day’s drumming times at the base and allow for a very steep indoor staircase.
+https://uri.amap.com/marker?position=116.395931,39.940793&amp;name=%E9%BC%93%E6%A5%BC&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.389687,39.939391,0</coordinates></Point></Placemark>
+<Placemark id="bj-w19699"><name>28. Tiananmen Gate</name><description>天安门城楼
+Dongcheng
+Signature visit
+The red gateway, Mao portrait and bridges over the Golden Water River mark the formal approach to the imperial city and the site of the 1949 proclamation.
+Bring your passport and check access arrangements before approaching the gate, as the tower and square have separate reservation rules.
+https://uri.amap.com/marker?position=116.397480,39.908720&amp;name=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%9F%8E%E6%A5%BC&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.391239,39.907319,0</coordinates></Point></Placemark>
+<Placemark id="bj-w19708"><name>31. Old Summer Palace</name><description>圆明园遗址公园
+Haidian
+Signature visit
+Broken stone arches and fountain surrounds stand in the remains of the European palaces destroyed in 1860, beyond a landscape of islands and lakes.
+From the south gate by Yuanmingyuan Park station, follow the signs north through the gardens for Xiyanglou and the Great Fountain. Allow over 2 km each way and check that your ticket covers the ruins.
+https://uri.amap.com/marker?position=116.309587,39.999852&amp;name=%E5%9C%86%E6%98%8E%E5%9B%AD%E9%81%97%E5%9D%80%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.303495,39.998582,0</coordinates></Point></Placemark>
+<Placemark id="bj-w19710"><name>37. National Museum of China</name><description>中国国家博物馆
+Dongcheng
+Signature visit
+Bronze ritual vessels, tomb objects and imperial treasures anchor a long sweep through Chinese history, with specialist galleries for jade and porcelain.
+Reserve a time, take the original ID to the North Gate and choose one period of the Ancient China exhibition before branching out.
+https://uri.amap.com/marker?position=116.401583,39.905095&amp;name=%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.395341,39.903692,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76617"><name>38. White Cloud Temple</name><description>白云观
+Xicheng
+Signature visit
+The headquarters of the Quanzhen Daoist tradition has a warren of courtyards devoted to immortals, deities and the master Qiu Chuji.
+Start at Wofeng Bridge and follow the central halls towards the shrine of Qiu Chuji, giving rituals and residents space.
+https://uri.amap.com/marker?position=116.343732,39.901024&amp;name=%E7%99%BD%E4%BA%91%E8%A7%82&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.337577,39.899695,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76672"><name>41. Fahai Temple</name><description>法海寺
+Shijingshan
+Signature visit
+Fine gold lines trace the jewellery, robes and translucent veil of the Water-Moon Guanyin in a remarkable group of Ming wall paintings.
+Book a timed viewing of the original murals in the main hall and confirm the uphill approach from Moshikou before setting out.
+https://uri.amap.com/marker?position=116.159611,39.941304&amp;name=%E6%B3%95%E6%B5%B7%E5%AF%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.153378,39.939961,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76670"><name>43. Badachu Park</name><description>八大处公园
+Shijingshan
+For enthusiasts
+Paths through the Western Hills link Buddhist temples of very different scales, from quiet courtyards to the relic pagoda at Lingguang Temple.
+Start at Lingguang and allow for a climb on foot if the cable car is under maintenance.
+https://uri.amap.com/marker?position=116.184254,39.962796&amp;name=%E5%85%AB%E5%A4%A7%E5%A4%84%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.178088,39.961497,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10559348"><name>45. Beijing Wildlife Park</name><description>北京野生动物园
+Daxing
+Strong all-round visit
+A safari train crosses large woodland enclosures and a separate walking circuit brings families close to gibbons and lemurs.
+Check the train and walking routes before setting out for Daxing, as the similarly named city zoo is on the opposite side of Beijing.
+https://uri.amap.com/marker?position=116.334439,39.496892&amp;name=%E5%8C%97%E4%BA%AC%E9%87%8E%E7%94%9F%E5%8A%A8%E7%89%A9%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.328356,39.495646,0</coordinates></Point></Placemark>
+<Placemark id="bj-c87211"><name>46. Geological Museum of China</name><description>中国地质博物馆
+Xicheng
+For enthusiasts
+Chinese mineral specimens, colourful gemstones and vertebrate fossils share a historic geology collection in a lane off Xisi.
+Begin with the mineral cases to compare crystal shapes and colours, then head for the prehistoric life displays.
+https://uri.amap.com/marker?position=116.372724,39.923449&amp;name=%E4%B8%AD%E5%9B%BD%E5%9C%B0%E8%B4%A8%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.366508,39.92207,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76604"><name>47. Tanzhe Temple</name><description>潭柘寺
+Mentougou
+For enthusiasts
+Ancient ginkgos shade the halls of a secluded monastery with two groves of monks’ funerary pagodas below its main gate.
+Look for the pagoda paths before entering the central courtyards and arrange a ride back from Mentougou in advance.
+https://uri.amap.com/marker?position=116.031203,39.904824&amp;name=%E6%BD%AD%E6%9F%98%E5%AF%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.024991,39.90354,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76605"><name>48. Hongluo Temple</name><description>红螺寺
+Huairou
+For enthusiasts
+Bamboo, old ginkgos and a grove of hundreds of arhat figures surround a temple below the Guanyin shrine on the mountain.
+Begin in the lower courtyards and leave time for the forest path before deciding whether to climb to the upper shrine.
+https://uri.amap.com/marker?position=116.624875,40.383240&amp;name=%E7%BA%A2%E8%9E%BA%E5%AF%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.619013,40.382129,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76681"><name>49. Juyong Pass Great Wall</name><description>居庸关长城
+Changping
+For enthusiasts
+Two steep arms of the wall enclose a valley fortress with Buddhist reliefs and inscriptions in six scripts on the marble Cloud Platform.
+See the carvings at valley level before picking a side to climb and expect steep, uneven flights of steps.
+https://uri.amap.com/marker?position=116.072571,40.290812&amp;name=%E5%B1%85%E5%BA%B8%E5%85%B3%E9%95%BF%E5%9F%8E&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.066212,40.289402,0</coordinates></Point></Placemark>
+<Placemark id="bj-c87193"><name>50. Huanghuacheng Lakeside Great Wall</name><description>黄花城水长城
+Huairou
+For enthusiasts
+Sections of the wall drop straight into a reservoir and reappear on the wooded slopes opposite.
+Use the signed Lakeside Great Wall entrance and follow the shore paths for views across the flooded sections.
+https://uri.amap.com/marker?position=116.300763,40.412989&amp;name=%E9%BB%84%E8%8A%B1%E5%9F%8E%E6%B0%B4%E9%95%BF%E5%9F%8E&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.294635,40.411664,0</coordinates></Point></Placemark>
+<Placemark id="bj-c90977"><name>51. Beijing Auto Museum</name><description>北京汽车博物馆
+Fengtai
+For enthusiasts
+Historic Chinese cars share the galleries with early automobile designs and cutaways showing how engines and transmissions work.
+Work down from the upper history galleries and check age or ticket requirements for any driving simulators.
+https://uri.amap.com/marker?position=116.301702,39.828875&amp;name=%E5%8C%97%E4%BA%AC%E6%B1%BD%E8%BD%A6%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.295646,39.827626,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10559038"><name>53. National Centre for the Performing Arts</name><description>国家大剧院
+Xicheng
+For enthusiasts
+A submerged approach takes you under a reflecting pool and into a vast interior enclosed by a titanium and glass dome.
+Use the north entrance for a daytime visit to the building and galleries. Check session times in advance. Performances need a separate ticket.
+https://uri.amap.com/marker?position=116.389814,39.904910&amp;name=%E5%9B%BD%E5%AE%B6%E5%A4%A7%E5%89%A7%E9%99%A2&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.383579,39.903514,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10559019"><name>54. Bird’s Nest National Stadium</name><description>国家体育场（鸟巢）
+Chaoyang
+For enthusiasts
+Looking through the crisscrossing steelwork from inside the Olympic stadium reveals how the seating bowl and outer shell fit together.
+Check the day’s public tour route and whether upper-level views are included before buying admission on the Olympic Green.
+https://uri.amap.com/marker?position=116.396537,39.992807&amp;name=%E5%9B%BD%E5%AE%B6%E4%BD%93%E8%82%B2%E5%9C%BA%EF%BC%88%E9%B8%9F%E5%B7%A2%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.390286,39.991403,0</coordinates></Point></Placemark>
+<Placemark id="bj-c90785"><name>56. China Science and Technology Museum</name><description>中国科学技术馆
+Chaoyang
+Strong all-round visit
+Working models of early Chinese inventions sit alongside large experiments that children can set in motion themselves.
+Choose the main exhibition ticket for the technology displays and check separate booking rules for the children’s area and special cinemas.
+https://uri.amap.com/marker?position=116.398647,40.006032&amp;name=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.392393,40.004626,0</coordinates></Point></Placemark>
+<Placemark id="bj-c13509255"><name>57. Beijing Garden Expo Park</name><description>北京园博园
+Fengtai
+For enthusiasts
+An avenue of ginkgo trees leads into a sequence of gardens from different parts of China. Compare how the Beijing, Jiangsu, Fujian and Lingnan gardens frame their views with walls, water and trees.
+Follow signs for 银杏大道 and 北京园. Go in late October for a chance of yellow foliage. The Garden Museum has separate hours and closes its indoor displays earlier.
+https://uri.amap.com/marker?position=116.190638,39.876559&amp;name=%E5%8C%97%E4%BA%AC%E5%9B%AD%E5%8D%9A%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.1845,39.875276,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75608"><name>58. Longqing Gorge</name><description>龙庆峡
+Yanqing
+For enthusiasts
+High cliffs close in over a narrow reservoir reached by an escalator inside a giant dragon, with ice lanterns transforming the gorge in winter.
+Check the seasonal calendar before leaving for Yanqing, since the boat season and winter light festival run at different times.
+https://uri.amap.com/marker?position=116.002202,40.551837&amp;name=%E9%BE%99%E5%BA%86%E5%B3%A1&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>115.996005,40.550504,0</coordinates></Point></Placemark>
+<Placemark id="bj-c90836"><name>61. Guanfu Museum</name><description>观复博物馆
+Chaoyang
+For enthusiasts
+Ceramics, furniture and carved wooden doors reveal how objects were made and used in traditional Chinese homes.
+Allow for the trip beyond the 798 district and leave time for the door and window collection after the porcelain galleries.
+https://uri.amap.com/marker?position=116.534330,40.006949&amp;name=%E8%A7%82%E5%A4%8D%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.528415,40.005806,0</coordinates></Point></Placemark>
+<Placemark id="bj-c90784"><name>62. Wild Duck Lake National Wetland Park</name><description>野鸭湖国家湿地公园
+Yanqing
+For enthusiasts
+Reed beds and shallow water draw migrating waterfowl to the wetlands on the Yanqing plain.
+Start at the wetland museum, take binoculars onto the lakeside paths and time the trip for spring or autumn migration.
+https://uri.amap.com/marker?position=115.845733,40.413960&amp;name=%E9%87%8E%E9%B8%AD%E6%B9%96%E5%9B%BD%E5%AE%B6%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>115.839613,40.412797,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76632"><name>64. China National Botanical Garden, North Garden</name><description>国家植物园北园
+Haidian
+For enthusiasts
+Peach blossom collections and wooded ravines share the former Beijing Botanical Garden with a temple housing a monumental reclining Buddha.
+Use the North Garden entrance near the Western Suburban Line and check the additional admission for Wofo Temple and the glasshouse.
+https://uri.amap.com/marker?position=116.215842,39.993510&amp;name=%E5%9B%BD%E5%AE%B6%E6%A4%8D%E7%89%A9%E5%9B%AD%E5%8C%97%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.209752,39.992263,0</coordinates></Point></Placemark>
+<Placemark id="bj-c84758"><name>65. Yuyuantan Park</name><description>玉渊潭公园
+Haidian
+For enthusiasts
+A broad collection of flowering cherries frames lake views towards the needle of the Central Radio and TV Tower.
+Check the spring bloom reports and arrive early on a weekday for the cherry garden on the north side of the lake.
+https://uri.amap.com/marker?position=116.319240,39.919981&amp;name=%E7%8E%89%E6%B8%8A%E6%BD%AD%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.313138,39.918697,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76633"><name>67. Taoranting Park</name><description>陶然亭公园
+Xicheng
+For enthusiasts
+A historic gathering place for poets shares a lake with replicas of famous pavilions from gardens across China.
+Visit Taoran Pavilion on the central island, then walk towards the southwest collection to compare roof shapes and settings.
+https://uri.amap.com/marker?position=116.381994,39.874450&amp;name=%E9%99%B6%E7%84%B6%E4%BA%AD%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.375771,39.873062,0</coordinates></Point></Placemark>
+<Placemark id="bj-c90850"><name>68. Labagou Forest Park</name><description>北京喇叭沟原始森林公园
+Huairou
+For enthusiasts
+Pale birch trunks stand out against the dark forests of northern Huairou, especially as the leaves turn gold in early autumn.
+Arrange transport to Sunzhazi village, confirm trail access and allow a full day for the mountain roads and forest walk.
+https://uri.amap.com/marker?position=116.474106,40.957051&amp;name=%E5%8C%97%E4%BA%AC%E5%96%87%E5%8F%AD%E6%B2%9F%E5%8E%9F%E5%A7%8B%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.467847,40.955306,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76631"><name>72. Temple of Earth Park</name><description>地坛公园
+Dongcheng
+For enthusiasts
+A square altar dedicated to the earth stands among old cypresses, a geometric counterpart to the round altar at the Temple of Heaven.
+Enter from the south for the ritual buildings and follow the paths north to the ginkgo avenue, especially striking in autumn.
+https://uri.amap.com/marker?position=116.414781,39.953949&amp;name=%E5%9C%B0%E5%9D%9B%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.408533,39.952544,0</coordinates></Point></Placemark>
+<Placemark id="bj-c84619"><name>73. Beijing Aquarium</name><description>北京海洋馆
+Haidian
+For enthusiasts
+A hall devoted to the Chinese sturgeon gives this aquarium a distinctive freshwater collection alongside its sharks and tropical fish.
+Look for the aquarium by the north side of Beijing Zoo and check which parts of the complex your ticket covers.
+https://uri.amap.com/marker?position=116.340935,39.944506&amp;name=%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B4%8B%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.334781,39.94318,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75604"><name>74. Grand View Garden</name><description>北京大观园
+Xicheng
+For enthusiasts
+Courtyards built for a screen adaptation of Dream of the Red Chamber turn the novel’s fictional garden into a walkable set.
+Read a little about the Jia household first and compare the residences created for Daiyu and Baoyu on your walk.
+https://uri.amap.com/marker?position=116.356137,39.871434&amp;name=%E5%8C%97%E4%BA%AC%E5%A4%A7%E8%A7%82%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.349959,39.870084,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10521079"><name>76. Palace Museum Treasure Gallery</name><description>故宫珍宝馆
+Dongcheng
+For enthusiasts
+The retirement palace built for the Qianlong Emperor houses intricate gold vessels, carved jade and court ornaments beyond the Nine Dragon Screen.
+Add the Treasure Gallery ticket to your Palace Museum booking and allow time for a loop through the Tranquil Longevity precinct in the east.
+https://uri.amap.com/marker?position=116.400412,39.920354&amp;name=%E6%95%85%E5%AE%AB%E7%8F%8D%E5%AE%9D%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.394168,39.918951,0</coordinates></Point></Placemark>
+<Placemark id="bj-c78096"><name>78. Jietai Temple</name><description>戒台寺
+Mentougou
+For enthusiasts
+A monumental stone ordination platform and ancient pines with twisting trunks give this hillside monastery an unusual combination of sculpture and garden art.
+Start at the ordination hall and follow the winding side courtyards towards the peony garden.
+https://uri.amap.com/marker?position=116.086504,39.870669&amp;name=%E6%88%92%E5%8F%B0%E5%AF%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.080186,39.869281,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76636"><name>83. Purple Bamboo Park</name><description>紫竹院公园
+Haidian
+Strong all-round visit
+Dense groves, bamboo structures and a covered Dong-style bridge line the shores of a chain of urban lakes.
+Enter from the National Library side and loop across the small bridges before following the water back through the groves.
+https://uri.amap.com/marker?position=116.318983,39.942333&amp;name=%E7%B4%AB%E7%AB%B9%E9%99%A2%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.312879,39.941049,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76668"><name>84. Phoenix Ridge</name><description>凤凰岭自然风景区
+Haidian
+For enthusiasts
+Weathered granite outcrops frame narrow mountain steps and views over the Haidian plain, with temple courtyards at the foot of the slopes.
+Check which of the three marked routes are open and allow for steep rock steps on the northern climb.
+https://uri.amap.com/marker?position=116.097448,40.104835&amp;name=%E5%87%A4%E5%87%B0%E5%B2%AD%E8%87%AA%E7%84%B6%E9%A3%8E%E6%99%AF%E5%8C%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.091096,40.103429,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10548122"><name>87. Badaling Ancient Great Wall</name><description>八达岭古长城
+Yanqing
+For enthusiasts
+Partly ruined walls and traces of the works used to build them tell the story of the labour behind Badaling’s defences.
+Book the Ancient Great Wall site west of the main Badaling entrance and keep to the marked paths on rough ground.
+https://uri.amap.com/marker?position=115.972791,40.350874&amp;name=%E5%85%AB%E8%BE%BE%E5%B2%AD%E5%8F%A4%E9%95%BF%E5%9F%8E&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>115.966714,40.349708,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75603"><name>89. Imperial Ancestral Temple</name><description>太庙（北京市劳动人民文化宫）
+Dongcheng
+For enthusiasts
+Ranks of old cypresses lead to a great hall where Ming and Qing emperors conducted rites for their ancestors.
+Look for the Working People’s Cultural Palace east of Tiananmen and check access to the halls, which can change for events.
+https://uri.amap.com/marker?position=116.400150,39.910907&amp;name=%E5%A4%AA%E5%BA%99%EF%BC%88%E5%8C%97%E4%BA%AC%E5%B8%82%E5%8A%B3%E5%8A%A8%E4%BA%BA%E6%B0%91%E6%96%87%E5%8C%96%E5%AE%AB%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.393907,39.909505,0</coordinates></Point></Placemark>
+<Placemark id="bj-c87223"><name>91. China Red Sandalwood Museum</name><description>中国紫檀博物馆
+Chaoyang
+For enthusiasts
+Intricate furniture and architectural models recreate palace gates, towers and garden pavilions in dense dark hardwood.
+Visit the architectural models as well as the furniture rooms and look closely at the carved brackets under the eaves.
+https://uri.amap.com/marker?position=116.526107,39.910643&amp;name=%E4%B8%AD%E5%9B%BD%E7%B4%AB%E6%AA%80%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.520175,39.909481,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76620"><name>92. National Natural History Museum of China</name><description>国家自然博物馆
+Dongcheng
+For enthusiasts
+A long-necked Mamenchisaurus skeleton anchors galleries that follow the evolution of life through fossils from China.
+Reserve admission ahead and go straight to the ancient reptiles if you are combining a family visit with the Temple of Heaven.
+https://uri.amap.com/marker?position=116.399721,39.883171&amp;name=%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.393482,39.88177,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76635"><name>93. Zhongshan Park</name><description>中山公园
+Dongcheng
+For enthusiasts
+Five colours of earth fill the square altar where emperors sacrificed to the gods of soil and grain, surrounded by old cypresses.
+Make for the altar and Zhongshan Hall from the west side of the Tiananmen precinct, allowing time for local security controls.
+https://uri.amap.com/marker?position=116.394390,39.910695&amp;name=%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.38815,39.909295,0</coordinates></Point></Placemark>
+<Placemark id="bj-c82454"><name>94. Zhengyangmen Gate</name><description>正阳门城楼
+Dongcheng
+For enthusiasts
+The former southern gateway to the inner city still stands opposite its separate archery tower, revealing the scale of the old fortifications.
+From Qianmen station compare the two rooflines. Check for the 巍巍正阳 exhibition in the gate tower, where a model shows how the two buildings fitted together.
+https://uri.amap.com/marker?position=116.397818,39.900578&amp;name=%E6%AD%A3%E9%98%B3%E9%97%A8%E5%9F%8E%E6%A5%BC&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.391578,39.899177,0</coordinates></Point></Placemark>
+<Placemark id="bj-c87218"><name>100. National Art Museum of China</name><description>中国美术馆
+Dongcheng
+For enthusiasts
+A tiled pavilion roof crowns galleries showing changing selections of modern ink painting, prints, sculpture and other Chinese art.
+Check what is on display and reserve a visit around an exhibition that interests you, as works from the collection rotate.
+https://uri.amap.com/marker?position=116.408980,39.925260&amp;name=%E4%B8%AD%E5%9B%BD%E7%BE%8E%E6%9C%AF%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.402734,39.923855,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76651"><name>101. Yinshan Pagoda Forest</name><description>银山塔林
+Changping
+For enthusiasts
+A cluster of five brick funerary pagodas rises from the ruins of a monastery in a mountain valley north of the city.
+Arrange a return ride in Changping and climb the marked slope above the main group to compare their stepped roofs against the ridge.
+https://uri.amap.com/marker?position=116.325446,40.319422&amp;name=%E9%93%B6%E5%B1%B1%E5%A1%94%E6%9E%97&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.31928,40.318084,0</coordinates></Point></Placemark>
+<Placemark id="bj-c84621"><name>105. Beijing Planetarium</name><description>北京天文馆
+Xicheng
+For enthusiasts
+Compare real meteorites with a model of the Moon, then see how the Yutu rover explored the lunar surface. The permanent galleries work as a visit even between shows.
+Start in Hall B at 138 Xizhimenwai Avenue and ask about English audio. If you add a film, check its language and seat reservation separately.
+https://uri.amap.com/marker?position=116.336720,39.937363&amp;name=%E5%8C%97%E4%BA%AC%E5%A4%A9%E6%96%87%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.330577,39.936046,0</coordinates></Point></Placemark>
+<Placemark id="bj-c83691"><name>108. Fayuan Temple</name><description>法源寺
+Xicheng
+For enthusiasts
+Lilacs grow between the courtyards of this old monastery, still a centre of Buddhist teaching in the lanes east of Niujie.
+Approach from Fayuan Temple Front Street in spring for the flowers, and keep clear of the areas used for study and worship.
+https://uri.amap.com/marker?position=116.369891,39.885425&amp;name=%E6%B3%95%E6%BA%90%E5%AF%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.363685,39.884052,0</coordinates></Point></Placemark>
+<Placemark id="bj-c31658276"><name>109. Miaoying Temple and White Stupa</name><description>妙应寺白塔
+Xicheng
+For enthusiasts
+A vast white stupa designed by the Nepalese artist Anige rises over low hutong roofs, a surviving landmark of the Yuan capital.
+Approach along Fuchengmen Inner Street for the temple courtyards, then step into the lanes for a view of the golden finial above the houses.
+https://uri.amap.com/marker?position=116.363306,39.925664&amp;name=%E5%A6%99%E5%BA%94%E5%AF%BA%E7%99%BD%E5%A1%94&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.357107,39.924299,0</coordinates></Point></Placemark>
+<Placemark id="bj-c100595"><name>111. CCTV Headquarters</name><description>中央电视台总部大楼
+Chaoyang
+For enthusiasts
+Two leaning towers meet in an enormous overhang, making the headquarters appear to change shape as you walk past it.
+Use the public pavements around Jintaixizhao station for exterior views and keep clear of the guarded entrances.
+https://uri.amap.com/marker?position=116.464132,39.915277&amp;name=%E4%B8%AD%E5%A4%AE%E7%94%B5%E8%A7%86%E5%8F%B0%E6%80%BB%E9%83%A8%E5%A4%A7%E6%A5%BC&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.457976,39.91394,0</coordinates></Point></Placemark>
+<Placemark id="bj-c15271466"><name>113. China National Arts and Crafts Museum</name><description>中国工美馆 中国非遗馆
+Chaoyang
+For enthusiasts
+One museum links finished works of carving, embroidery and lacquer to the regional craft traditions that produced them.
+Use the entrance on Hujing East Road and check the exhibition list under both the craft and intangible heritage museum names.
+https://uri.amap.com/marker?position=116.397504,40.003748&amp;name=%E4%B8%AD%E5%9B%BD%E5%B7%A5%E7%BE%8E%E9%A6%86%20%E4%B8%AD%E5%9B%BD%E9%9D%9E%E9%81%97%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.391251,40.002343,0</coordinates></Point></Placemark>
+<Placemark id="bj-c87175"><name>114. Lao She Memorial Hall</name><description>老舍纪念馆
+Dongcheng
+For enthusiasts
+The author of Teahouse wrote in this courtyard house, where family furnishings and his workroom bring the Beijing of his stories into focus.
+Look for No. 19 Fengfu Hutong and check the small museum’s reservation arrangements before entering the residential lane.
+https://uri.amap.com/marker?position=116.408439,39.918636&amp;name=%E8%80%81%E8%88%8D%E7%BA%AA%E5%BF%B5%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.402194,39.917232,0</coordinates></Point></Placemark>
+<Placemark id="bj-c15160790"><name>115. Palace Museum Gallery of Clocks</name><description>故宫钟表馆
+Dongcheng
+For enthusiasts
+Elaborate clocks made for the Qing court hide moving figures, miniature landscapes and mechanical birds inside gilt cases.
+Book the extra Gallery of Clocks ticket and head to the Hall for Ancestral Worship on the east side of the Forbidden City.
+https://uri.amap.com/marker?position=116.399157,39.919375&amp;name=%E6%95%85%E5%AE%AB%E9%92%9F%E8%A1%A8%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.392914,39.917973,0</coordinates></Point></Placemark>
+<Placemark id="bj-c99184"><name>117. Dingling Underground Palace</name><description>定陵
+Changping
+For enthusiasts
+Stone doors lead to the vaulted burial chambers of the Wanli Emperor and two empresses, an unusual chance to go below ground in the Ming necropolis.
+Choose a separate Dingling ticket and check access to the chambers and exhibitions during the current works.
+https://uri.amap.com/marker?position=116.227325,40.293769&amp;name=%E5%AE%9A%E9%99%B5&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.221219,40.292501,0</coordinates></Point></Placemark>
+<Placemark id="bj-c15138998"><name>121. Museum of Chinese Gardens and Landscape Architecture</name><description>中国园林博物馆
+Fengtai
+For enthusiasts
+Full-scale gardens built inside the museum show how a narrow doorway, a rockery or a framed window can change the apparent size of a courtyard.
+Start in the enclosed Jiangnan gardens, then move outside to compare the buildings and plantings in the northern landscape.
+https://uri.amap.com/marker?position=116.176802,39.879248&amp;name=%E4%B8%AD%E5%9B%BD%E5%9B%AD%E6%9E%97%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.170625,39.877939,0</coordinates></Point></Placemark>
+<Placemark id="bj-c75605"><name>122. Zhoukoudian Site Museum</name><description>周口店北京人遗址博物馆
+Fangshan
+For enthusiasts
+Fossil material, skull casts and stone tools explain the discoveries of Homo erectus at the nearby Peking Man caves.
+Visit the museum first and check the separate access arrangements for the archaeological park before travelling out to Fangshan.
+https://uri.amap.com/marker?position=115.936837,39.687373&amp;name=%E5%91%A8%E5%8F%A3%E5%BA%97%E5%8C%97%E4%BA%AC%E4%BA%BA%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>115.930917,39.68635,0</coordinates></Point></Placemark>
+<Placemark id="bj-c69342270"><name>123. Olympic Forest Park</name><description>奥林匹克森林公园
+Chaoyang
+Strong all-round visit
+A planted bridge carries the forest over the Fifth Ring Road between a landscaped southern lake and quieter woodland paths to the north.
+Start at Forest Park South Gate station and choose between a short lakeside circuit and a longer walk across the bridge.
+https://uri.amap.com/marker?position=116.392651,40.010598&amp;name=%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.3864,40.009195,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76630"><name>125. Dajue Temple</name><description>大觉寺
+Haidian
+For enthusiasts
+Two old ginkgo trees, one male and one female, stand before the Hall of Infinite Life. Above them, look under the eaves for the Qianlong emperor’s calligraphy.
+Make time for the trip into western Haidian. Aim for the magnolias in spring or the yellow ginkgo leaves in late autumn. Check the bloom or colour report first.
+https://uri.amap.com/marker?position=116.106184,40.052794&amp;name=%E5%A4%A7%E8%A7%89%E5%AF%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.099842,40.051391,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76657"><name>126. Stone Scripture Mountain</name><description>石经山
+Fangshan
+For enthusiasts
+Caves above Yunju Temple preserve Buddhist texts carved into stone over centuries to protect the scriptures from destruction.
+Ask which caves can be viewed before climbing and use the Fangshan address to distinguish this hill from the western district called Shijingshan.
+https://uri.amap.com/marker?position=115.784544,39.618106&amp;name=%E7%9F%B3%E7%BB%8F%E5%B1%B1&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>115.778366,39.616948,0</coordinates></Point></Placemark>
+<Placemark id="bj-t1856069"><name>130. Gubeikou Great Wall</name><description>古北口长城
+Miyun
+For enthusiasts
+Worn brickwork and open watchtower shells trace the Panlongshan ridge all the way up towards the many windows of the 24-Eyes Tower.
+Arrange a local guide and return transport, use only the open Panlongshan paths and turn back at any military boundary.
+https://uri.amap.com/marker?position=117.164380,40.684810&amp;name=%E5%8F%A4%E5%8C%97%E5%8F%A3%E9%95%BF%E5%9F%8E&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>117.157794,40.683236,0</coordinates></Point></Placemark>
+<Placemark id="bj-c13822452"><name>131. Beijing Museum of Ancient Architecture</name><description>北京古代建筑博物馆
+Xicheng
+For enthusiasts
+Building models and an elaborate starry caisson ceiling explain the joinery and decoration of traditional Chinese halls inside the former Altar of Agriculture.
+Reserve ahead and look up inside the halls after studying the bracket models at eye level.
+https://uri.amap.com/marker?position=116.392207,39.877690&amp;name=%E5%8C%97%E4%BA%AC%E5%8F%A4%E4%BB%A3%E5%BB%BA%E7%AD%91%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.385973,39.876293,0</coordinates></Point></Placemark>
+<Placemark id="bj-c90804"><name>135. Wanshou Temple and Beijing Art Museum</name><description>万寿寺（北京艺术博物馆）
+Haidian
+For enthusiasts
+A former imperial temple combines decorative arts displays with an elaborate rock garden and a gateway mixing Chinese and European details.
+Take the central hall route first and continue to the rear garden before doubling back for the changing displays.
+https://uri.amap.com/marker?position=116.311934,39.947366&amp;name=%E4%B8%87%E5%AF%BF%E5%AF%BA%EF%BC%88%E5%8C%97%E4%BA%AC%E8%89%BA%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.305844,39.946094,0</coordinates></Point></Placemark>
+<Placemark id="bj-c88203"><name>136. Temple of Emperors of Past Dynasties</name><description>历代帝王庙
+Xicheng
+For enthusiasts
+A vast yellow-roofed hall commemorates rulers from successive dynasties alongside officials and generals honoured in the side halls.
+Visit the main hall first and use the displays in the former ritual storerooms to see how the court chose whom to honour.
+https://uri.amap.com/marker?position=116.367305,39.924410&amp;name=%E5%8E%86%E4%BB%A3%E5%B8%9D%E7%8E%8B%E5%BA%99&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.361098,39.923039,0</coordinates></Point></Placemark>
+<Placemark id="bj-t325881"><name>137. St Joseph’s Church, Wangfujing</name><description>天主教北京教区东堂
+Dongcheng
+Strong all-round visit
+Three domed towers and round Romanesque arches rise above a broad public forecourt on one of Beijing’s busiest shopping streets.
+Approach from Wangfujing Avenue to see the complete façade, keeping the doors clear and respecting services inside.
+https://uri.amap.com/marker?position=116.412119,39.917427&amp;name=%E5%A4%A9%E4%B8%BB%E6%95%99%E5%8C%97%E4%BA%AC%E6%95%99%E5%8C%BA%E4%B8%9C%E5%A0%82&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.4058748,39.9160229,0</coordinates></Point></Placemark>
+<Placemark id="bj-c90849"><name>138. Zhihua Temple</name><description>智化寺
+Dongcheng
+For enthusiasts
+Black-glazed roofs and dark timber halls shelter a Buddhist temple with a living tradition of ritual wind and percussion music.
+Check the museum’s music schedule before going and leave time to study the carved wooden scripture cabinet.
+https://uri.amap.com/marker?position=116.432375,39.917648&amp;name=%E6%99%BA%E5%8C%96%E5%AF%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.426148,39.916256,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76601"><name>141. Beijing Ancient Observatory</name><description>北京古观象台
+Dongcheng
+For enthusiasts
+Dragon-shaped bronze supports carry astronomical instruments built for the imperial court, several reflecting the work of Jesuit astronomers.
+Read the explanatory displays below before taking the stairs to the rooftop instruments beside Jianguomen.
+https://uri.amap.com/marker?position=116.434576,39.907569&amp;name=%E5%8C%97%E4%BA%AC%E5%8F%A4%E8%A7%82%E8%B1%A1%E5%8F%B0&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.428353,39.90618,0</coordinates></Point></Placemark>
+<Placemark id="bj-c15415592"><name>145. Red Brick Art Museum</name><description>红砖美术馆
+Chaoyang
+For enthusiasts
+Circular openings, brick screens and sunken courtyards turn the transition between contemporary art galleries and garden into part of the visit.
+Check the exhibition calendar before travelling to Hegezhuang and leave enough daylight for the garden.
+https://uri.amap.com/marker?position=116.499875,40.042400&amp;name=%E7%BA%A2%E7%A0%96%E7%BE%8E%E6%9C%AF%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.493828,40.041154,0</coordinates></Point></Placemark>
+<Placemark id="bj-c76628"><name>149. Five Pagoda Temple</name><description>五塔寺（金刚宝座塔）
+Haidian
+For enthusiasts
+Five small pagodas crown a stone platform covered in rows of carved Buddhas, with steles and sculpted animals in the grounds below.
+Look for the Beijing Stone Carving Art Museum entrance at 24 Wutasi Village and walk around all four sides of the platform.
+https://uri.amap.com/marker?position=116.330545,39.944518&amp;name=%E4%BA%94%E5%A1%94%E5%AF%BA%EF%BC%88%E9%87%91%E5%88%9A%E5%AE%9D%E5%BA%A7%E5%A1%94%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.324415,39.943212,0</coordinates></Point></Placemark>
+<Placemark id="bj-w2162190"><name>154. Galaxy SOHO</name><description>银河SOHO
+Dongcheng
+For enthusiasts
+White ribbons wrap around several rounded buildings and rise into bridges over the open courtyards of this Zaha Hadid complex.
+Start on the Chaoyangmen side and wind through the public ground-level passages for shifting views of the bridges overhead.
+https://uri.amap.com/marker?position=116.433162,39.920829&amp;name=%E9%93%B6%E6%B2%B3SOHO&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.426935,39.919438,0</coordinates></Point></Placemark>
+<Placemark id="bj-c38548540"><name>157. National Museum of Classic Books</name><description>国家典籍博物馆
+Haidian
+For enthusiasts
+Changing selections from the National Library collection tell the story of Chinese writing, book production and preservation.
+Look up the current manuscript or printing exhibition before going to the Zhongguancun South Street campus.
+https://uri.amap.com/marker?position=116.323947,39.943112&amp;name=%E5%9B%BD%E5%AE%B6%E5%85%B8%E7%B1%8D%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.317832,39.941819,0</coordinates></Point></Placemark>
+<Placemark id="bj-c144307204"><name>158. Grand Canal Museum of Beijing</name><description>北京大运河博物馆
+Tongzhou
+For enthusiasts
+Boats, cargo and waterside settlements tell the story of how grain and goods reached the capital through Tongzhou.
+Bring ID for entry at the Tongzhou branch and continue to Water Street for the canal bookshop and themed post office.
+https://uri.amap.com/marker?position=116.716715,39.881084&amp;name=%E5%8C%97%E4%BA%AC%E5%A4%A7%E8%BF%90%E6%B2%B3%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.710689,39.879887,0</coordinates></Point></Placemark>
+<Placemark id="bj-c88200"><name>159. China National Film Museum</name><description>中国电影博物馆
+Chaoyang
+For enthusiasts
+Movie posters, sets and production equipment carry the history of Chinese filmmaking from the silent era to modern studios.
+Allow for the trip to the northeast and check the exhibition schedule separately from cinema tickets.
+https://uri.amap.com/marker?position=116.520576,39.996373&amp;name=%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%BD%B1%E5%8D%9A%E7%89%A9%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.514613,39.995191,0</coordinates></Point></Placemark>
+<Placemark id="bj-c90796"><name>162. China Railway Museum, Dongjiao</name><description>中国铁道博物馆东郊馆
+Chaoyang
+For enthusiasts
+Full-size steam, diesel and electric locomotives line parallel tracks in an enormous exhibition shed on Beijing’s eastern outskirts.
+Use the Dongjiao address at 4 Nanchun Road, as the railway museum’s central and Badaling branches have different collections.
+https://uri.amap.com/marker?position=116.516406,39.997695&amp;name=%E4%B8%AD%E5%9B%BD%E9%93%81%E9%81%93%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%9C%E9%83%8A%E9%A6%86&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleS</styleUrl><Point><coordinates>116.510428,39.996501,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Food &amp; Drink</name>
+<Placemark id="bj-t2428737"><name>8. TRB Hutong</name><description>TRB Hutong（嵩祝寺店）
+Dongcheng
+Signature visit
+A sequence of contemporary European plates, often including delicate shellfish, is served in a former temple compound hidden off Shatan North Street.
+Reserve the Hutong dining room at No. 23, confirm the current tasting menu and leave time to find the courtyard entrance.
+https://uri.amap.com/marker?position=116.403489,39.927560&amp;name=TRB%20Hutong%EF%BC%88%E5%B5%A9%E7%A5%9D%E5%AF%BA%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.397243,39.926156,0</coordinates></Point></Placemark>
+<Placemark id="bj-c13591885"><name>13. King’s Joy</name><description>京兆尹（雍和宫店）
+Dongcheng
+Signature visit
+Seasonal vegetables, grains and mushrooms take centre stage in a formal courtyard meal, with preparations such as sweet-and-sour lotus root ribs.
+Reserve at 2 Wudaoying Hutong near the Lama Temple and mention vegan or other dietary needs when choosing the menu.
+https://uri.amap.com/marker?position=116.416134,39.948325&amp;name=%E4%BA%AC%E5%85%86%E5%B0%B9%EF%BC%88%E9%9B%8D%E5%92%8C%E5%AE%AB%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.409887,39.946921,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10775835"><name>26. Haiwanju, Zengguang Road</name><description>海碗居（增光路店）
+Haidian
+Signature visit
+A broad bowl of wheat noodles arrives with dark fried soybean sauce and colourful vegetable garnishes to mix to taste.
+Start with a little sauce, toss the noodles thoroughly and share a plate of fried starch slices with garlic dip.
+https://uri.amap.com/marker?position=116.330811,39.927931&amp;name=%E6%B5%B7%E7%A2%97%E5%B1%85%EF%BC%88%E5%A2%9E%E5%85%89%E8%B7%AF%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.324682,39.926625,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11085893"><name>29. Jubaoyuan, Niujie</name><description>聚宝源（牛街创始店）
+Xicheng
+Signature visit
+Hand-cut fresh mutton and beef tripe go briefly into a charcoal-fired copper pot at the original restaurant in the Muslim food district.
+Get a queue number early at 5-2 Niujie and try a warm sesame flatbread with the dipping sauce while the pot heats.
+https://uri.amap.com/marker?position=116.363296,39.886754&amp;name=%E8%81%9A%E5%AE%9D%E6%BA%90%EF%BC%88%E7%89%9B%E8%A1%97%E5%88%9B%E5%A7%8B%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.357102,39.885391,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10562188"><name>30. Yaoji Chaogan, Drum Tower</name><description>姚记炒肝店（鼓楼店）
+Dongcheng
+Signature visit
+Pork liver and intestine simmer in a glossy, garlic-heavy sauce that Beijing diners pair with steamed pork and scallion buns.
+Order a small bowl of chaogan and a few buns first, then try the fermented mung-bean paste called madoufu.
+https://uri.amap.com/marker?position=116.396753,39.940883&amp;name=%E5%A7%9A%E8%AE%B0%E7%82%92%E8%82%9D%E5%BA%97%EF%BC%88%E9%BC%93%E6%A5%BC%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.390508,39.939481,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11084844"><name>33. Shaguoju, Xisi</name><description>砂锅居（西四店）
+Xicheng
+Signature visit
+Pale slices of pork simmer in a clay pot with pickled cabbage, a warming northern dish closely associated with this historic Xisi restaurant.
+At 60 Xisi South Street ask for the white pork casserole and see if the kitchen is making the silky egg-yolk sweet sanbuzhan.
+https://uri.amap.com/marker?position=116.373830,39.920405&amp;name=%E7%A0%82%E9%94%85%E5%B1%85%EF%BC%88%E8%A5%BF%E5%9B%9B%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.367613,39.919025,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11084505"><name>36. Kaorou Ji</name><description>烤肉季饭庄
+Xicheng
+Signature visit
+Sliced mutton sears on a hot iron griddle at this traditional Muslim grill beside the Shichahai lakes.
+Order the signature grilled lamb and finish with sweet fried fruit rolls, looking for the lakeside entrance at 14 Qianhai East Bank.
+https://uri.amap.com/marker?position=116.394028,39.939125&amp;name=%E7%83%A4%E8%82%89%E5%AD%A3%E9%A5%AD%E5%BA%84&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.387785,39.937724,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11097909"><name>39. Bianyifang, Xianyukou</name><description>便宜坊烤鸭（鲜鱼口店）
+Dongcheng
+Signature visit
+Bianyifang cooks duck with the stored heat of a sealed oven, keeping the meat juicy beneath the crisp skin.
+Look for the flower-scented roast duck on the menu and try the mustard-dressed duck webs alongside if you like a sharp bite.
+https://uri.amap.com/marker?position=116.400494,39.896277&amp;name=%E4%BE%BF%E5%AE%9C%E5%9D%8A%E7%83%A4%E9%B8%AD%EF%BC%88%E9%B2%9C%E9%B1%BC%E5%8F%A3%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.394253,39.894875,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11085238"><name>40. Huda, Guijie main restaurant</name><description>胡大饭馆（簋街总店）
+Dongcheng
+Signature visit
+Gloves, trays of bright-red crayfish and a long late-night queue are part of the Guijie ritual at this busy original restaurant.
+Get a number at 233 Dongzhimen Inner Street and choose between the garlic and numbing chilli versions before ordering by quantity.
+https://uri.amap.com/marker?position=116.419197,39.941186&amp;name=%E8%83%A1%E5%A4%A7%E9%A5%AD%E9%A6%86%EF%BC%88%E7%B0%8B%E8%A1%97%E6%80%BB%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.412953,39.939783,0</coordinates></Point></Placemark>
+<Placemark id="bj-t2173843"><name>42. Great Leap Brewing, Original No. 6</name><description>大跃啤酒（豆角胡同店）
+Dongcheng
+Signature visit
+A small courtyard on Doujiao Hutong is the original home of a brewery known for using Chinese honey, tea and spices in its beers.
+Approach No. 6 via Fangzhuanchang Hutong and ask whether Honey Ma Gold, made with Sichuan peppercorn, is on tap.
+https://uri.amap.com/marker?position=116.399310,39.937344&amp;name=%E5%A4%A7%E8%B7%83%E5%95%A4%E9%85%92%EF%BC%88%E8%B1%86%E8%A7%92%E8%83%A1%E5%90%8C%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.393064,39.935941,0</coordinates></Point></Placemark>
+<Placemark id="bj-t12298905"><name>59. F Bistronome</name><description>福楼毕斯罗（国贸商城店）
+Chaoyang
+Strong all-round visit
+Beef Wellington and a signature orange soufflé are the dishes to linger over at this French bistro high above Beijing’s business district.
+Book ahead for a window table on level seven of the north wing of China World Mall and ask when to order the soufflé.
+https://uri.amap.com/marker?position=116.461815,39.911760&amp;name=%E7%A6%8F%E6%A5%BC%E6%AF%95%E6%96%AF%E7%BD%97%EF%BC%88%E5%9B%BD%E8%B4%B8%E5%95%86%E5%9F%8E%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.455653,39.910417,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11089911"><name>63. Beijing Daoxiangcun, Dengshikou No. 2</name><description>北京稻香村（灯市口第2营业部）
+Dongcheng
+For enthusiasts
+Rows of Beijing pastries include savoury ox-tongue-shaped cakes and thick rounds filled with tart hawthorn at this long-established counter.
+Choose a few pieces by weight at 10-2 Dengshikou Street and ask for separate wrapping if mixing sweet and savoury pastries.
+https://uri.amap.com/marker?position=116.417158,39.918608&amp;name=%E5%8C%97%E4%BA%AC%E7%A8%BB%E9%A6%99%E6%9D%91%EF%BC%88%E7%81%AF%E5%B8%82%E5%8F%A3%E7%AC%AC2%E8%90%A5%E4%B8%9A%E9%83%A8%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.410916,39.917205,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10562259"><name>79. Baijia Dayuan</name><description>白家大院（苏州街店）
+Haidian
+For enthusiasts
+Costumed service in a garden of painted pavilions makes a theatrical setting for court-inspired dishes such as elaborate seafood stews and sweet pea cakes.
+Reserve the Suzhou Street branch in daylight if you want to see the garden, and check set-menu prices for the table.
+https://uri.amap.com/marker?position=116.304704,39.979800&amp;name=%E7%99%BD%E5%AE%B6%E5%A4%A7%E9%99%A2%EF%BC%88%E8%8B%8F%E5%B7%9E%E8%A1%97%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.298624,39.978539,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10562160"><name>80. Da Dong, Nanxincang</name><description>美·大董海参店（南新仓店）
+Dongcheng
+For enthusiasts
+A leaner style of carved roast duck shares the table with Da Dong’s signature braised sea cucumber at this contemporary Beijing restaurant.
+Reserve the Nanxincang dining room on Dongsi Shitiao and ask about sea cucumber portions and prices before ordering for the table.
+https://uri.amap.com/marker?position=116.431048,39.932389&amp;name=%E7%BE%8E%C2%B7%E5%A4%A7%E8%91%A3%E6%B5%B7%E5%8F%82%E5%BA%97%EF%BC%88%E5%8D%97%E6%96%B0%E4%BB%93%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.424817,39.930995,0</coordinates></Point></Placemark>
+<Placemark id="bj-c31558690"><name>82. Ye Ye Pu Ti</name><description>叶叶菩提（总店）
+Chaoyang
+For enthusiasts
+A vegetarian take on the elaborate banquet soup called Buddha Jumps Over the Wall sits alongside shiitake and quinoa rice.
+Look for Block F of Building 6 in the Sunshine 100 complex at 2 Guanghua Road and confirm the ingredients of the day’s broth when ordering.
+https://uri.amap.com/marker?position=116.475752,39.913235&amp;name=%E5%8F%B6%E5%8F%B6%E8%8F%A9%E6%8F%90%EF%BC%88%E6%80%BB%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.469633,39.911926,0</coordinates></Point></Placemark>
+<Placemark id="bj-c30464987"><name>85. Ya’er Liji, Houhai</name><description>鸦儿李记小馆（后海店）
+Xicheng
+For enthusiasts
+A snack counter near the lakes pairs sesame flatbreads with mutton offal soup and baodu, tripe briefly dipped in boiling water.
+At Jia 2 Ya’er Hutong, eat the tripe while it has a springy bite. Only one source rates this shop, with few written comments.
+https://uri.amap.com/marker?position=116.393098,39.939499&amp;name=%E9%B8%A6%E5%84%BF%E6%9D%8E%E8%AE%B0%E5%B0%8F%E9%A6%86%EF%BC%88%E5%90%8E%E6%B5%B7%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.386856,39.938099,0</coordinates></Point></Placemark>
+<Placemark id="bj-c31467969"><name>95. The Beijing Kitchen, SKP</name><description>北京厨房（SKP店）
+Chaoyang
+For enthusiasts
+A signature roast squab with a paper-thin, glossy skin anchors a Cantonese menu that also includes honey-glazed char siu and mushroom dumplings.
+Use the sixth floor of Beijing SKP at 87 Jianguo Road and ask whether the squab needs to be ordered when reserving.
+https://uri.amap.com/marker?position=116.478609,39.910510&amp;name=%E5%8C%97%E4%BA%AC%E5%8E%A8%E6%88%BF%EF%BC%88SKP%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.472501,39.909209,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11102701"><name>96. Huaiyang Fu, Andingmen</name><description>淮扬府（安定门店）
+Dongcheng
+For enthusiasts
+Threads of tofu skin in chicken broth and delicate crab roe meatballs bring the fine knife work and gentle flavours of Jiangsu to Beijing.
+Look for 198 Andingmen Outer Street north of Ditan’s west gate and share the tofu dish while the broth is hot.
+https://uri.amap.com/marker?position=116.408597,39.953893&amp;name=%E6%B7%AE%E6%89%AC%E5%BA%9C%EF%BC%88%E5%AE%89%E5%AE%9A%E9%97%A8%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.402348,39.952487,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11089721"><name>97. Lao Cheng Yi, Niujie</name><description>老诚伊羊蝎子火锅（牛街店）
+Xicheng
+For enthusiasts
+A pot of yangxiezi brings meaty lamb vertebrae simmered in spiced broth, a hands-on winter meal quite different from quick-cooked slices.
+Go with friends to 22 Niujie, choose the heat level together and add scallion pancakes for soaking up the broth.
+https://uri.amap.com/marker?position=116.363993,39.883719&amp;name=%E8%80%81%E8%AF%9A%E4%BC%8A%E7%BE%8A%E8%9D%8E%E5%AD%90%E7%81%AB%E9%94%85%EF%BC%88%E7%89%9B%E8%A1%97%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.357798,39.882355,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10562151"><name>99. Quanjude, Qianmen</name><description>全聚德（前门店）
+Dongcheng
+For enthusiasts
+The Qianmen branch is the home of Quanjude’s hanging-oven tradition, with carved roast duck and a full menu of dishes made from the bird.
+Go to No. 30 on the pedestrian street, agree on the duck size and accompaniments when ordering and ask about soup from the carcass.
+https://uri.amap.com/marker?position=116.398365,39.896630&amp;name=%E5%85%A8%E8%81%9A%E5%BE%B7%EF%BC%88%E5%89%8D%E9%97%A8%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.392125,39.895229,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10562163"><name>103. Dong Lai Shun, Beijing APM</name><description>东来顺饭庄（北京apm总店）
+Dongcheng
+For enthusiasts
+Delicately sliced lamb cooks in patterned copper pots at the Wangfujing branch of this long-established Beijing Muslim restaurant.
+Find the fifth-floor dining room in APM at 138 Wangfujing and order hand-cut lamb with sesame flatbread and pickled garlic.
+https://uri.amap.com/marker?position=116.411661,39.914532&amp;name=%E4%B8%9C%E6%9D%A5%E9%A1%BA%E9%A5%AD%E5%BA%84%EF%BC%88%E5%8C%97%E4%BA%ACapm%E6%80%BB%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.405417,39.913128,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11084843"><name>106. Huguosi Snacks, original shop</name><description>护国寺小吃（护国寺总店）
+Xicheng
+For enthusiasts
+Sour, fermented mung-bean douzhi and crisp, sweet tang’erduo make an unlikely breakfast pair. Small portions let you try other Beijing snacks at the same counter.
+Look for the main shop at 93 Huguosi Street, opposite the People’s Theatre. Try a little douzhi first. Its sourness divides even local diners.
+https://uri.amap.com/marker?position=116.374876,39.935071&amp;name=%E6%8A%A4%E5%9B%BD%E5%AF%BA%E5%B0%8F%E5%90%83%EF%BC%88%E6%8A%A4%E5%9B%BD%E5%AF%BA%E6%80%BB%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.368655,39.933689,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11084496"><name>107. Huajia Yiyuan, Guijie</name><description>花家怡园（四合院总店）
+Dongcheng
+For enthusiasts
+A series of connected courtyards sets the scene for Beijing sharing dishes such as the house chicken and dressed cabbage.
+Book the courtyard branch at 235 Dongzhimen Inner Street and ask which rooms are available for the size of your group.
+https://uri.amap.com/marker?position=116.419115,39.941207&amp;name=%E8%8A%B1%E5%AE%B6%E6%80%A1%E5%9B%AD%EF%BC%88%E5%9B%9B%E5%90%88%E9%99%A2%E6%80%BB%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.412871,39.939804,0</coordinates></Point></Placemark>
+<Placemark id="bj-c15176752"><name>110. Xiaodiao Litang, Olympic Green</name><description>小吊梨汤（鸟巢店）
+Chaoyang
+Strong all-round visit
+A little kettle of sweet pear soup accompanies Beijing dishes and desserts such as fish-shaped milk pudding and yellow pea cake.
+Find the branch in the lower level of Xin’ao Shopping Centre at 9 Hujing East Road and share the soup around the table.
+https://uri.amap.com/marker?position=116.394384,39.999924&amp;name=%E5%B0%8F%E5%90%8A%E6%A2%A8%E6%B1%A4%EF%BC%88%E9%B8%9F%E5%B7%A2%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.388133,39.998521,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11085326"><name>112. Nanmen Hot Pot, Temple of Heaven</name><description>南门涮肉（天坛南门店）
+Dongcheng
+Strong all-round visit
+Fresh lamb shoulder, house-baked shaobing and sweet pickled garlic anchor the meal at the original south-gate location.
+Look for Building 13 in Yongdingmen Dongjie Dongli and order thin slices for a quick swish in the clear broth.
+https://uri.amap.com/marker?position=116.413570,39.873795&amp;name=%E5%8D%97%E9%97%A8%E6%B6%AE%E8%82%89%EF%BC%88%E5%A4%A9%E5%9D%9B%E5%8D%97%E9%97%A8%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.407332,39.872393,0</coordinates></Point></Placemark>
+<Placemark id="bj-t15662448"><name>116. Furongji</name><description>福荣记
+Dongcheng
+Strong all-round visit
+Freshly shaped Cantonese dumplings arrive in small steamer baskets in a hutong dining room decorated with carved fish.
+Use the restaurant entrance at 63 Baochao Hutong and ask which baskets the kitchen is making that day.
+https://uri.amap.com/marker?position=116.399298,39.943355&amp;name=%E7%A6%8F%E8%8D%A3%E8%AE%B0&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.393052,39.941952,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11114120"><name>118. Cai Yi Xuan</name><description>采逸轩
+Chaoyang
+Strong all-round visit
+The kitchen pairs exacting Cantonese preparations such as crisp-skinned Wenchang chicken with beef wok-fried with aged tangerine peel and lily bulbs.
+Reserve a table on the second floor of the Four Seasons on Liangmaqiao Road and ask about advance orders for whole birds.
+https://uri.amap.com/marker?position=116.466574,39.950233&amp;name=%E9%87%87%E9%80%B8%E8%BD%A9&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.460421,39.9489,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11084710"><name>120. Tianxingju, Xianyukou</name><description>天兴居（鲜鱼口街店）
+Dongcheng
+For enthusiasts
+The house that helped popularise chaogan pairs its thick garlic and liver stew with steamed buns, fried starch rounds and a second classic offal dish, luzhu.
+Find Nos. 81–83 on Xianyukou Street and order the luzhu with pieces of flatbread soaked in the braising broth.
+https://uri.amap.com/marker?position=116.399891,39.896211&amp;name=%E5%A4%A9%E5%85%B4%E5%B1%85%EF%BC%88%E9%B2%9C%E9%B1%BC%E5%8F%A3%E8%A1%97%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.39365,39.894809,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11085820"><name>128. Kaorou Wan, Nanlishi Road</name><description>烤肉宛饭庄（南礼士路店）
+Xicheng
+For enthusiasts
+This western Beijing restaurant specialises in the beef side of the city’s iron-griddle barbecue tradition, with thin slices cooked quickly over high heat.
+Ask for the signature grilled beef and a small portion of coriander-fried tripe at the Nanlishi Road branch.
+https://uri.amap.com/marker?position=116.352852,39.910924&amp;name=%E7%83%A4%E8%82%89%E5%AE%9B%E9%A5%AD%E5%BA%84%EF%BC%88%E5%8D%97%E7%A4%BC%E5%A3%AB%E8%B7%AF%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.346676,39.909578,0</coordinates></Point></Placemark>
+<Placemark id="bj-c16953993"><name>129. Huatian Yanji, Xisi</name><description>华天延吉餐厅（西四总店）
+Xicheng
+For enthusiasts
+Cool, springy noodles in a tangy chilled broth have made the Xisi shop a summer fixture for generations of Beijing diners.
+Order the cold noodles with spicy beef or dressed bellflower root at 181 Xisi North Street. Recent written feedback is sparse.
+https://uri.amap.com/marker?position=116.373161,39.926610&amp;name=%E5%8D%8E%E5%A4%A9%E5%BB%B6%E5%90%89%E9%A4%90%E5%8E%85%EF%BC%88%E8%A5%BF%E5%9B%9B%E6%80%BB%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.366944,39.925231,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11087224"><name>132. In &amp; Out, Sanlitun</name><description>一坐一忘云南菜（三里屯店）
+Chaoyang
+Strong all-round visit
+Jasmine blossoms stir-fried with eggs and sweet Dai pineapple rice give this long-running Sanlitun kitchen a distinctive range of Yunnan flavours.
+At 1 Xingfu Sancun North Street, add a savoury dish such as hei sanduo, minced pork with preserved vegetables and peppers.
+https://uri.amap.com/marker?position=116.452565,39.943526&amp;name=%E4%B8%80%E5%9D%90%E4%B8%80%E5%BF%98%E4%BA%91%E5%8D%97%E8%8F%9C%EF%BC%88%E4%B8%89%E9%87%8C%E5%B1%AF%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.446374,39.942163,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10562189"><name>142. Lao Ciqikou Douzhi, Temple of Heaven</name><description>老磁器口豆汁店（天坛店）
+Dongcheng
+For enthusiasts
+Tart, pungent douzhi comes with crisp rings of fried dough in one of Beijing’s most distinctive breakfast pairings.
+Look opposite the north gate of the Temple of Heaven and share a small bowl with jiaoquan and pickled vegetables on your first try.
+https://uri.amap.com/marker?position=116.412813,39.888760&amp;name=%E8%80%81%E7%A3%81%E5%99%A8%E5%8F%A3%E8%B1%86%E6%B1%81%E5%BA%97%EF%BC%88%E5%A4%A9%E5%9D%9B%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.406573,39.887357,0</coordinates></Point></Placemark>
+<Placemark id="bj-c364421"><name>143. Nanlaishun, Nancaiyuan</name><description>南来顺饭庄（南菜园店）
+Xicheng
+For enthusiasts
+Beijing’s Muslim snack tradition fills the counter with savoury soft tofu, cream fritters and aiwowo, glutinous rice balls with sweet fillings.
+Find No. 12 Nancaiyuan Street just south of Grand View Garden’s west gate and ask at the snack counter for small portions.
+https://uri.amap.com/marker?position=116.354338,39.870673&amp;name=%E5%8D%97%E6%9D%A5%E9%A1%BA%E9%A5%AD%E5%BA%84%EF%BC%88%E5%8D%97%E8%8F%9C%E5%9B%AD%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.348164,39.869326,0</coordinates></Point></Placemark>
+<Placemark id="bj-c15161662"><name>144. Turpan Restaurant, Niujie</name><description>清真吐鲁番餐厅（牛街店）
+Xicheng
+For enthusiasts
+A shared roast leg of lamb and baked meat buns bring Xinjiang cooking to a Niujie kitchen that also serves local Muslim sweets.
+At Building 6 on Niujie, check the lamb leg’s size and how long it takes to roast. Published written comments are limited.
+https://uri.amap.com/marker?position=116.363912,39.887790&amp;name=%E6%B8%85%E7%9C%9F%E5%90%90%E9%B2%81%E7%95%AA%E9%A4%90%E5%8E%85%EF%BC%88%E7%89%9B%E8%A1%97%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.357716,39.886426,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11087051"><name>146. Baiji Rice Cakes, Niujie</name><description>白记年糕（牛街北口店）
+Xicheng
+For enthusiasts
+Sticky purple rice cakes sit beside smooth yellow pea squares and red-bean rolls dusted with toasted soybean flour.
+Look for the Baiji sign inside the halal supermarket at 5 Niujie and order small pieces of several sweets by weight.
+https://uri.amap.com/marker?position=116.363296,39.886894&amp;name=%E7%99%BD%E8%AE%B0%E5%B9%B4%E7%B3%95%EF%BC%88%E7%89%9B%E8%A1%97%E5%8C%97%E5%8F%A3%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.357102,39.885531,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10562168"><name>147. Hongbinlou</name><description>鸿宾楼（展览馆路店）
+Xicheng
+For enthusiasts
+Slow-braised oxtail and a casserole of lamb’s head show the range of classic Hui banquet cooking beyond lamb skewers and hot pot.
+Go with a group to share the oxtail and a lighter dish such as slivers of tripe flash-fried with coriander.
+https://uri.amap.com/marker?position=116.343483,39.927853&amp;name=%E9%B8%BF%E5%AE%BE%E6%A5%BC%EF%BC%88%E5%B1%95%E8%A7%88%E9%A6%86%E8%B7%AF%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.337325,39.926523,0</coordinates></Point></Placemark>
+<Placemark id="bj-d10025921"><name>148. Family Liu’s Home Cuisine</name><description>美术馆东街（Jiangjia Dayuan Hutong 8）
+Dongcheng
+For enthusiasts
+Under a glass roof in a family courtyard, the duck comes with a lesson in assembly. Roll just the meat, sauce and fine shreds of scallion in the pancake, then taste the cucumber and hawthorn jelly separately.
+Look for number 8 in Jiangjia Dayuan Hutong off Meishuguan East Street. The pin marks the block. For a second dish ask about the crispy rice crust topped with three delicacies.
+https://uri.amap.com/marker?position=116.410051,39.926221&amp;name=%E7%BE%8E%E6%9C%AF%E9%A6%86%E4%B8%9C%E8%A1%97%EF%BC%88Jiangjia%20Dayuan%20Hutong%208%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.403805,39.924816,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11086469"><name>150. Jingtianhong, Hufang Road</name><description>京天红酒家（虎坊路店）
+Xicheng
+For enthusiasts
+The counter is known for hot zhagao, a Tianjin-style fritter with a crisp shell around chewy rice dough and sweet red bean paste.
+Look for the takeaway queue at 17 Hufang Road and let the filling cool briefly before biting through the crust.
+https://uri.amap.com/marker?position=116.383173,39.885142&amp;name=%E4%BA%AC%E5%A4%A9%E7%BA%A2%E9%85%92%E5%AE%B6%EF%BC%88%E8%99%8E%E5%9D%8A%E8%B7%AF%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.376947,39.883753,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11098720"><name>155. Najia Xiaoguan, 798</name><description>那家小馆（798艺术区店）
+Chaoyang
+Strong all-round visit
+In an old-fashioned dining room just outside the factory galleries, Manchu-style serving plates carry crisp shell-on prawns, stewed tofu and sea cucumber.
+Look for the restaurant at 2 Jiuxianqiao North Road, beside North Gate 3 of 798. Share the prawns and tofu and check the price before adding sea cucumber.
+https://uri.amap.com/marker?position=116.493731,39.987640&amp;name=%E9%82%A3%E5%AE%B6%E5%B0%8F%E9%A6%86%EF%BC%88798%E8%89%BA%E6%9C%AF%E5%8C%BA%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.487668,39.986379,0</coordinates></Point></Placemark>
+<Placemark id="bj-c25079814"><name>156. Siji Minfu, Forbidden City</name><description>四季民福烤鸭店（故宫店）
+Dongcheng
+For enthusiasts
+Crisp duck carved at the table and tender lamb grilled Beijing-style draw diners to the branch beside the palace moat.
+Take a number at 11 Nanchizi Street. Ask for an estimate for the limited window seats before deciding whether to wait for the moat view.
+https://uri.amap.com/marker?position=116.402873,39.914525&amp;name=%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%83%A4%E9%B8%AD%E5%BA%97%EF%BC%88%E6%95%85%E5%AE%AB%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.396629,39.913122,0</coordinates></Point></Placemark>
+<Placemark id="bj-c11084447"><name>160. Moscow Restaurant</name><description>莫斯科餐厅
+Xicheng
+For enthusiasts
+A high-ceilinged dining room in the Beijing Exhibition Center preserves a local tradition of celebratory Russian meals dating to the 1950s.
+Enter the exhibition grounds on Xizhimen Outer Street and order the beef stew baked in a pot or the fish in cream sauce.
+https://uri.amap.com/marker?position=116.343076,39.940313&amp;name=%E8%8E%AB%E6%96%AF%E7%A7%91%E9%A4%90%E5%8E%85&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleF</styleUrl><Point><coordinates>116.336918,39.938983,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Shops</name>
+<Placemark id="bj-c10568581"><name>24. Ruifuxiang Silk Store, Dashilar</name><description>瑞蚨祥（大栅栏店）
+Xicheng
+Signature visit
+Bolts of patterned silk and brocade fill a historic fabric merchant’s shop behind an ornate façade on Dashilar’s old trading lane.
+Look for No. 5, compare the weave and drape of fabrics off the roll and ask about fitting time before ordering a garment.
+https://uri.amap.com/marker?position=116.396967,39.896031&amp;name=%E7%91%9E%E8%9A%A8%E7%A5%A5%EF%BC%88%E5%A4%A7%E6%A0%85%E6%A0%8F%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleR</styleUrl><Point><coordinates>116.390728,39.894631,0</coordinates></Point></Placemark>
+<Placemark id="bj-w2612131"><name>119. Parkview Green Fangcaodi</name><description>侨福芳草地
+Chaoyang
+For enthusiasts
+Large sculptures share the light-filled atrium and walkways with designer shops beneath a glass and steel enclosure.
+Walk south from Dongdaqiao station and use the centre’s collection guide to find works by Dalí and contemporary Chinese artists between the shops.
+https://uri.amap.com/marker?position=116.448621,39.919524&amp;name=%E4%BE%A8%E7%A6%8F%E8%8A%B3%E8%8D%89%E5%9C%B0&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleR</styleUrl><Point><coordinates>116.442424,39.918155,0</coordinates></Point></Placemark>
+<Placemark id="bj-c18175634"><name>124. Beijing Glasses City</name><description>北京眼镜城
+Chaoyang
+For enthusiasts
+Floor after floor of frame and lens dealers makes it possible to compare both styles and custom lens options in one building.
+Use the Beijing Glasses City name near Panjiayuan, bring a written prescription and confirm the lens specification and collection time before ordering.
+https://uri.amap.com/marker?position=116.462519,39.878491&amp;name=%E5%8C%97%E4%BA%AC%E7%9C%BC%E9%95%9C%E5%9F%8E&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleR</styleUrl><Point><coordinates>116.456363,39.877152,0</coordinates></Point></Placemark>
+<Placemark id="bj-c31683638"><name>127. Caibai Jewellery, Caishikou Department Store</name><description>菜百首饰（菜市口百货店）
+Xicheng
+For enthusiasts
+A department store devoted to gold brings together traditional wedding bangles, longevity locks and zodiac ornaments in a remarkable range of designs.
+Visit the main Guang’anmen Inner Street store and compare workmanship charges separately from the quoted price of the gold.
+https://uri.amap.com/marker?position=116.359274,39.888914&amp;name=%E8%8F%9C%E7%99%BE%E9%A6%96%E9%A5%B0%EF%BC%88%E8%8F%9C%E5%B8%82%E5%8F%A3%E7%99%BE%E8%B4%A7%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleR</styleUrl><Point><coordinates>116.353087,39.887557,0</coordinates></Point></Placemark>
+<Placemark id="bj-c18175563"><name>133. Taikoo Li Sanlitun</name><description>三里屯太古里
+Chaoyang
+Strong all-round visit
+Colourful low-rise blocks on the south side and quieter luxury courtyards to the north show how brands use entire buildings as flagship stores.
+Compare the two shopping precincts at 19 and 11 Sanlitun Road, leaving time for the smaller passages off the central squares.
+https://uri.amap.com/marker?position=116.454474,39.934736&amp;name=%E4%B8%89%E9%87%8C%E5%B1%AF%E5%A4%AA%E5%8F%A4%E9%87%8C&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleR</styleUrl><Point><coordinates>116.448289,39.933377,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Experiences</name>
+<Placemark id="bj-p11894570"><name>10. Lost Plate Hutong Food and Beer Walk</name><description>Lost Plate（什刹海站集合）
+Dongcheng
+Signature visit
+In the lanes near Shichahai, a walking dinner links family-run kitchens with local beer. A round of spring pancakes rolled at the table might be followed by a bowl of noodles.
+Book the evening walking tour and use the exact Shichahai station meeting point sent in the confirmation.
+https://uri.amap.com/marker?position=116.396309,39.937355&amp;name=Lost%20Plate%EF%BC%88%E4%BB%80%E5%88%B9%E6%B5%B7%E7%AB%99%E9%9B%86%E5%90%88%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.390065,39.935953,0</coordinates></Point></Placemark>
+<Placemark id="bj-c31677717"><name>14. Universal Beijing Resort</name><description>北京环球度假区
+Tongzhou
+Signature visit
+Inside the resort, an indoor Kung Fu Panda land has a lantern-lit boat ride, while Transformers Metrobase sends riders around a launch coaster.
+Take the subway to Universal Resort station, reserve park admission beyond CityWalk and check the day’s schedule for winter show closures.
+https://uri.amap.com/marker?position=116.676847,39.852259&amp;name=%E5%8C%97%E4%BA%AC%E7%8E%AF%E7%90%83%E5%BA%A6%E5%81%87%E5%8C%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.670929,39.851133,0</coordinates></Point></Placemark>
+<Placemark id="bj-t1937429"><name>21. The Hutong Cultural Centre</name><description>The Hutong（九道湾中巷1号）
+Dongcheng
+Signature visit
+Small-group classes in a hutong courtyard include hand-pulling noodles and making the sauce to serve with them, followed by a shared meal.
+Choose a dated class on the school calendar and use its map to find the brown doors at 1 Jiudaowan Zhongxiang.
+https://uri.amap.com/marker?position=116.419660,39.939550&amp;name=The%20Hutong%EF%BC%88%E4%B9%9D%E9%81%93%E6%B9%BE%E4%B8%AD%E5%B7%B71%E5%8F%B7%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.413417,39.938147,0</coordinates></Point></Placemark>
+<Placemark id="bj-t1514832"><name>22. Chaoyang Theatre Acrobatics</name><description>北京朝阳剧场
+Chaoyang
+Signature visit
+A compact stage show builds from balancing and contortion to high-speed acrobatic routines, with little need to understand Mandarin.
+Check the acrobatics schedule at 36 East Third Ring North Road near Hujialou before reserving. Red Theatre runs its own Sichuan show across town.
+https://uri.amap.com/marker?position=116.462462,39.922414&amp;name=%E5%8C%97%E4%BA%AC%E6%9C%9D%E9%98%B3%E5%89%A7%E5%9C%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.4563,39.921072,0</coordinates></Point></Placemark>
+<Placemark id="bj-c86171"><name>52. Happy Valley Beijing</name><description>北京欢乐谷
+Chaoyang
+Strong all-round visit
+A flying coaster sweeps across the water at this large thrill park, with a music-themed coaster among the other major rides.
+Use the Happy Valley Scenic Area subway stop and check the ride maintenance and cold-weather schedule before buying tickets.
+https://uri.amap.com/marker?position=116.494869,39.867769&amp;name=%E5%8C%97%E4%BA%AC%E6%AC%A2%E4%B9%90%E8%B0%B7&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.488825,39.866516,0</coordinates></Point></Placemark>
+<Placemark id="bj-c23124876"><name>60. Xishan Hot Springs</name><description>西山温泉
+Haidian
+For enthusiasts
+A large bathing complex pairs a dedicated Tibetan herbal bath area with a choice of pools and rooms for games and relaxation.
+Compare the duration of the entry passes and check which activities are open during your bathing session.
+https://uri.amap.com/marker?position=116.249706,40.067181&amp;name=%E8%A5%BF%E5%B1%B1%E6%B8%A9%E6%B3%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.243654,40.065958,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10758243"><name>66. Nanshan Ski Village</name><description>南山滑雪场
+Miyun
+For enthusiasts
+Practice slopes, rolling terrain and a snowboard park offer different ways to spend a winter day in the hills of Miyun.
+Book the correct day or evening session and arrange equipment and return transport before heading out to Shengshuitou.
+https://uri.amap.com/marker?position=116.862504,40.331660&amp;name=%E5%8D%97%E5%B1%B1%E6%BB%91%E9%9B%AA%E5%9C%BA&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.856499,40.330529,0</coordinates></Point></Placemark>
+<Placemark id="bj-c136653497"><name>69. Pop Land</name><description>泡泡玛特城市乐园
+Chaoyang
+For enthusiasts
+Pop Mart figures fill a purpose-built park where a castle houses both an immersive theatre and a collection of designer toys.
+Check the show calendar before booking and use the dedicated entrance on the Chaoyang Park side of the complex.
+https://uri.amap.com/marker?position=116.479438,39.942173&amp;name=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9%E5%9F%8E%E5%B8%82%E4%B9%90%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.473328,39.940873,0</coordinates></Point></Placemark>
+<Placemark id="bj-p12161335"><name>70. UnTour Old Beijing Dinner</name><description>UnTour（北新桥站附近集合）
+Dongcheng
+For enthusiasts
+Lamb skewers and a lesson in giving a baijiu toast introduce the customs of sharing dinner in the lanes around Beixinqiao. Stops and dishes change from night to night.
+Book ahead, mention dietary restrictions and follow the voucher to the meeting point near Beixinqiao station.
+https://uri.amap.com/marker?position=116.417360,39.941498&amp;name=UnTour%EF%BC%88%E5%8C%97%E6%96%B0%E6%A1%A5%E7%AB%99%E9%99%84%E8%BF%91%E9%9B%86%E5%90%88%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.4111147,39.9400943,0</coordinates></Point></Placemark>
+<Placemark id="bj-t25356690"><name>77. Red Theatre acrobatics</name><description>红剧场杂技
+Dongcheng
+For enthusiasts
+The Sichuan troupe weaves rapid opera mask changes into an acrobatics programme with bowl balancing and spinning diabolos. Choose this show for the Sichuan acts if you only see one circus performance.
+Check for Heroes of Shu at 44 Xingfu Street. Older guides describe a kung fu production here. Confirm the programme and collect the actual entry ticket before the show.
+https://uri.amap.com/marker?position=116.432225,39.885718&amp;name=%E7%BA%A2%E5%89%A7%E5%9C%BA%E6%9D%82%E6%8A%80&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.426002,39.884327,0</coordinates></Point></Placemark>
+<Placemark id="bj-v7494P12"><name>81. Lost Plate Hutong Breakfast Walk</name><description>胡同早餐之旅（中国美术馆站集合）
+Dongcheng
+For enthusiasts
+A morning walk through Longfusi follows pancakes and Beijing yoghurt from local breakfast counters to a market selling the season’s produce.
+Book the breakfast walk in advance. Meet outside Exit B of National Art Museum station on Line 8 and arrive hungry. Confirm dietary restrictions when booking.
+https://uri.amap.com/marker?position=116.411039,39.924614&amp;name=%E8%83%A1%E5%90%8C%E6%97%A9%E9%A4%90%E4%B9%8B%E6%97%85%EF%BC%88%E4%B8%AD%E5%9B%BD%E7%BE%8E%E6%9C%AF%E9%A6%86%E7%AB%99%E9%9B%86%E5%90%88%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.4047936,39.923209,0</coordinates></Point></Placemark>
+<Placemark id="bj-c134063452"><name>88. Mutianyu Chairlift and Toboggan</name><description>慕田峪长城索道滑道
+Huairou
+For enthusiasts
+An open chairlift climbs through the trees to the eastern section of the wall, with a winding downhill slide you control by hand.
+Buy the chairlift and slide ride separately from wall admission. Check for wind and rain restrictions before going up and keep your return ticket.
+https://uri.amap.com/marker?position=116.564688,40.433156&amp;name=%E6%85%95%E7%94%B0%E5%B3%AA%E9%95%BF%E5%9F%8E%E7%B4%A2%E9%81%93%E6%BB%91%E9%81%93&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.558803,40.432004,0</coordinates></Point></Placemark>
+<Placemark id="bj-c10548443"><name>90. Water Cube Water Park</name><description>水立方嬉水乐园
+Chaoyang
+For enthusiasts
+Raft rides and a giant funnel slide take over part of Beijing’s Olympic swimming venue beneath its bubble-patterned shell.
+Buy water park admission and check the opening dates and rider height limits separately from the stadium tour.
+https://uri.amap.com/marker?position=116.390339,39.993000&amp;name=%E6%B0%B4%E7%AB%8B%E6%96%B9%E5%AC%89%E6%B0%B4%E4%B9%90%E5%9B%AD&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.384092,39.9916,0</coordinates></Point></Placemark>
+<Placemark id="bj-v86263P1"><name>98. Our Beijing Hutong Experience by Bike</name><description>胡同骑行（东四北大街集合）
+Dongcheng
+For enthusiasts
+Riding through the lanes towards the Drum Tower leaves time to stop for a street snack and try a traditional game with the guide.
+Book the bike option and meet at Overtone on Dongsi North Street. Allow about three hours and be prepared for traffic on the short stretches between lanes.
+https://uri.amap.com/marker?position=116.417200,39.937942&amp;name=%E8%83%A1%E5%90%8C%E9%AA%91%E8%A1%8C%EF%BC%88%E4%B8%9C%E5%9B%9B%E5%8C%97%E5%A4%A7%E8%A1%97%E9%9B%86%E5%90%88%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.410955,39.936538,0</coordinates></Point></Placemark>
+<Placemark id="bj-v71091P1"><name>134. Hutong Calligraphy small-group class</name><description>小班书法课（王府井希尔顿酒店大堂集合）
+Dongcheng
+For enthusiasts
+A teacher shows how the angle of a brush changes the shape of a Chinese character. Practise the strokes and take a piece of your own writing home.
+Reserve the small-group class that meets in the lobby of Hilton Beijing Wangfujing at 8 Wangfujing East Street. The shorter Sunworld Dynasty option has its own meeting point.
+https://uri.amap.com/marker?position=116.413307,39.914802&amp;name=%E5%B0%8F%E7%8F%AD%E4%B9%A6%E6%B3%95%E8%AF%BE%EF%BC%88%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%B8%8C%E5%B0%94%E9%A1%BF%E9%85%92%E5%BA%97%E5%A4%A7%E5%A0%82%E9%9B%86%E5%90%88%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.407063,39.913398,0</coordinates></Point></Placemark>
+<Placemark id="bj-c56381203"><name>139. Qushui Lanting, Sihui</name><description>曲水兰亭（北京四惠店）
+Chaoyang
+Strong all-round visit
+Bamboo and reflecting pools lead into a bathhouse where a soak can be followed by a meal and a long rest in wood-panelled rooms.
+Check which meals your pass covers and ask about separate charges for scrubs before changing at the Sihui branch.
+https://uri.amap.com/marker?position=116.505462,39.904788&amp;name=%E6%9B%B2%E6%B0%B4%E5%85%B0%E4%BA%AD%EF%BC%88%E5%8C%97%E4%BA%AC%E5%9B%9B%E6%83%A0%E5%BA%97%EF%BC%89&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>116.499454,39.903565,0</coordinates></Point></Placemark>
+<Placemark id="bj-c24358817"><name>153. Yongshun Dyehouse</name><description>永顺染坊
+Miyun
+For enthusiasts
+An instructor guides visitors through making their own hand-printed or dyed fabric after a look at the plant dyes used in the workshop.
+Find No. 15-1 on Workshop Street inside Gubei Water Town and ask when the hands-on session begins before paying for materials.
+https://uri.amap.com/marker?position=117.271923,40.648420&amp;name=%E6%B0%B8%E9%A1%BA%E6%9F%93%E5%9D%8A&amp;coordinate=gaode&amp;callnative=0</description><styleUrl>#styleE</styleUrl><Point><coordinates>117.265439,40.646983,0</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>

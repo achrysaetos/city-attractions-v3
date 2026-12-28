@@ -1,0 +1,1199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>City Atlas · Taipei</name>
+<description>Selected map data © OpenStreetMap contributors, ODbL 1.0. See the included credit file.</description>
+<Style id="styleA"><IconStyle><color>ff687308</color><scale>1</scale></IconStyle></Style>
+<Style id="styleS"><IconStyle><color>ff9c5a3f</color><scale>1</scale></IconStyle></Style>
+<Style id="styleF"><IconStyle><color>ff2845b3</color><scale>1</scale></IconStyle></Style>
+<Style id="styleR"><IconStyle><color>ff185d87</color><scale>1</scale></IconStyle></Style>
+<Style id="styleE"><IconStyle><color>ff904384</color><scale>1</scale></IconStyle></Style>
+<Folder><name>Areas</name>
+<Placemark id="tw-w19892"><name>2. Huashan 1914 Creative Park</name><description>華山1914文化創意產業園區
+Zhongzheng
+Signature visit
+Old liquor warehouses and open yards now make space for design shows, independent cinema and weekend crowds on the grass.
+Enter from Bade Road, look for a show in the factory halls and continue past the cinema to the lawn.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%8F%AF%E5%B1%B11914%E6%96%87%E5%8C%96%E5%89%B5%E6%84%8F%E7%94%A2%E6%A5%AD%E5%9C%92%E5%8D%80+Zhongzheng+Taipei&amp;query_place_id=ChIJbSTgI2WpQjQRcVwWB2cnyfE</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.529358,25.04407,0</coordinates></Point></Placemark>
+<Placemark id="tw-w19890"><name>6. Songshan Cultural and Creative Park</name><description>松山文創園區
+Xinyi
+Signature visit
+Long windowed workshops wrap around a formal garden in a tobacco factory now given over to Taiwanese design.
+Walk from the boiler house into the central courtyard, then inspect a design exhibition in the former production rooms.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%BE%E5%B1%B1%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80+Xinyi+Taipei&amp;query_place_id=ChIJO0vOI7-rQjQR3Pl9_4cPK8g</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.560638,25.043837,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79089"><name>10. Raohe Street Night Market</name><description>饒河街觀光夜市
+Songshan
+Signature visit
+Pepper buns bake against the walls of hot clay ovens near the gate, with pots of herbal pork rib soup farther down the street.
+Enter beside Songshan Ciyou Temple, walk the stalls one way and take the river path by Rainbow Bridge on the return.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%A5%92%E6%B2%B3%E8%A1%97%E8%A7%80%E5%85%89%E5%A4%9C%E5%B8%82+Songshan+Taipei&amp;query_place_id=ChIJg6W0DZyrQjQR9vZdgYMRoj0</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.577489,25.050885,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79397"><name>16. Ningxia Night Market</name><description>寧夏夜市
+Datong
+Signature visit
+Two close rows of carts put the crisp shells of fried taro balls and the soft centres of oyster omelettes within a short stroll of each other.
+Start by the old traffic circle and work north toward Minsheng West Road, leaving room for a sit-down dish at the shopfronts.
+https://www.google.com/maps/search/?api=1&amp;query=25.053785%2C121.514666</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.514666,25.053785,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79405"><name>17. Dihua Street</name><description>迪化街
+Datong
+Signature visit
+Sacks of medicinal roots and dried seafood still spill out beneath the ornate façades of Dadaocheng’s old trading houses.
+Start at Yongle Market, pass the little Xia Hai temple and follow Section 1 north, looking up at the changing brick and stucco fronts.
+https://www.google.com/maps/search/?api=1&amp;query=25.054942%2C121.509998</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5099983,25.0549423,0</coordinates></Point></Placemark>
+<Placemark id="tw-w443289"><name>24. Ximending Pedestrian District</name><description>西門町徒步區
+Wanhua
+Signature visit
+Street dance, fashion arcades and cinema marquees compete for attention in a few pedestrian blocks west of the old city.
+Leave Ximen Station by Exit 6, follow Hanzhong Street and turn into Wuchang Street for the cinema strip and nearby murals.
+https://www.google.com/maps/search/?api=1&amp;query=25.042535%2C121.507724</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5077239,25.0425347,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1018095"><name>31. Nanmen Market</name><description>南門市場
+Zhongzheng
+Signature visit
+Jinhua ham, Nanjing duck and rice dumplings in different regional styles tell the story of migration to Taipei through its pantry.
+Start at the Roosevelt Road entrance and compare the cured meats with the ready-cooked banquet dishes before choosing a snack.
+https://www.google.com/maps/search/?api=1&amp;query=25.032473%2C121.518250</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5182504,25.0324727,0</coordinates></Point></Placemark>
+<Placemark id="tw-w32918"><name>40. Treasure Hill Artist Village</name><description>寶藏巖國際藝術村
+Zhongzheng
+Signature visit
+A maze of stairs joins homes and artists’ studios on a steep bank of the Xindian River.
+Begin by the temple at the foot of the hill, climb to open studios and pause at a river overlook, keeping clear of private doorways.
+https://www.google.com/maps/search/?api=1&amp;query=25.010548%2C121.533181</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.533181,25.010548,0</coordinates></Point></Placemark>
+<Placemark id="tw-c85951"><name>43. Maokong</name><description>貓空
+Wenshan
+Signature visit
+The slopes above Wenshan put a view over the city within a short walk of tea gardens and pots of deeply roasted Muzha Tieguanyin.
+From the upper gondola station follow Zhinan Road toward the Tea Promotion Center, then stop at a hillside tea house on the return.
+https://www.google.com/maps/search/?api=1&amp;query=24.968856%2C121.588302</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.588302,24.968856,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1145204"><name>46. Yongkang Street</name><description>永康街
+Da’an
+Signature visit
+The lanes behind the dumpling and shaved-ice shops lead to small tea rooms where the choice of pot matters as much as the leaf.
+Leave Dongmen Station on Xinyi Road and follow Yongkang Street south to the park, picking up a scallion pancake before exploring the side streets for tea.
+https://www.google.com/maps/search/?api=1&amp;query=25.033652%2C121.529485</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5294852,25.0336524,0</coordinates></Point></Placemark>
+<Placemark id="tw-w419964"><name>62. Nanjichang Night Market</name><description>南機場夜市
+Zhongzheng
+For enthusiasts
+A market named for a vanished airfield still feeds the surrounding housing blocks with poached chicken, dumplings and hot griddle snacks.
+Turn into Lane 307 off Section 2 of Zhonghua Road and follow the food stalls across the side lanes to the dumpling shops.
+https://www.google.com/maps/search/?api=1&amp;query=25.028707%2C121.505263</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5052633,25.0287071,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126734"><name>64. Dadaocheng Wharf</name><description>大稻埕碼頭
+Datong
+Strong all-round visit
+From the old tea and textile landing the view opens out across the Tamsui River to the mountains beyond the opposite bank.
+Enter through Water Gate 5, follow the riverside path toward Taipei Bridge and return to the container terraces for sunset.
+https://www.google.com/maps/search/?api=1&amp;query=25.056892%2C121.508139</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5081385,25.0568919,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126727"><name>65. Zhuzihu</name><description>竹子湖
+Beitou
+For enthusiasts
+In the damp basin of an old volcanic lake, fields of white calla lilies give way to drifts of hydrangeas as spring turns to summer.
+From the Zhuzihu bus stop, follow the farm paths between flower fields and mountain vegetable restaurants. Check blooms and admission first.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%AB%B9%E5%AD%90%E6%B9%96+Beitou+Taipei&amp;query_place_id=ChIJ77e2jh2yQjQR-H9rpswVIac</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.533332,25.172642,0</coordinates></Point></Placemark>
+<Placemark id="tw-w837242"><name>71. Jianguo Holiday Flower Market</name><description>建國假日花市
+Da’an
+For enthusiasts
+The space under an expressway turns into a long open nursery of orchids, miniature trees and gardening supplies on market weekends.
+Start on the south side of Ren’ai Road and walk toward Daan Park, looking for the shift from flowering pots to trained trees.
+https://www.google.com/maps/search/?api=1&amp;query=25.037969%2C121.537693</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5376933,25.0379695,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79375"><name>72. Linjiang Street Night Market</name><description>臨江街觀光夜市
+Da’an
+Strong all-round visit
+Small neighbourhood kitchens for braised meats and oyster noodles share a lively street with fashion stalls within walking distance of Xinyi.
+Come in from Keelung Road for supper and carry on to Tonghua Street for the clothing shops.
+https://www.google.com/maps/search/?api=1&amp;query=25.029419%2C121.557352</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5573517,25.0294189,0</coordinates></Point></Placemark>
+<Placemark id="tw-w528030"><name>94. Shilin Night Market</name><description>士林夜市
+Shilin
+For enthusiasts
+The old market around Cixian Temple spills across several streets, with skillet snacks, fruit stands and carnival games between the clothing shops.
+Start at 101 Jihe Road. Follow Dadong Road north to Danan Road, turn left for the temple stalls and try an oyster omelette in the market hall.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A3%AB%E6%9E%97%E5%A4%9C%E5%B8%82+Shilin+Taipei&amp;query_place_id=ChIJBa_9xLGuQjQRKfnnhr5twuc</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.52435,25.088497,0</coordinates></Point></Placemark>
+<Placemark id="tw-w470214"><name>96. Yongle Fabric Market</name><description>永樂市場
+Datong
+For enthusiasts
+Bolts of Taiwanese floral cotton fill a textile hall where a short flight of steps separates the fabric merchants from the sewing workshops.
+Go up to the second floor for cloth and the third for tailoring, then look for lace and trims in the surrounding lanes.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%B0%B8%E6%A8%82%E5%B8%82%E5%A0%B4+Datong+Taipei&amp;query_place_id=ChIJFVOnlROpQjQR_uVIl2iafuU</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.510216,25.05484,0</coordinates></Point></Placemark>
+<Placemark id="tw-w82640"><name>99. Bopiliao Historical Block</name><description>剝皮寮歷史街區
+Wanhua
+For enthusiasts
+A winding Qing-era street survives behind the straight, red-brick arcades laid out under Japanese rule.
+Start at Lane 173 on Kangding Road, trace the curve of the old lane and turn into the exhibition rooms during gallery hours.
+https://www.google.com/maps/search/?api=1&amp;query=25.036947%2C121.501529</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5015293,25.0369469,0</coordinates></Point></Placemark>
+<Placemark id="tw-w5095209"><name>107. Shidong Market</name><description>士東市場
+Shilin
+Strong all-round visit
+Tianmu’s unusually bright indoor market pairs carefully arranged fish and produce counters with a floor of small lunch kitchens.
+Start among the ground-floor fishmongers, look for seasonal fruit and head upstairs for lunch before the stalls wind down.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A3%AB%E6%9D%B1%E5%B8%82%E5%A0%B4+Shilin+Taipei&amp;query_place_id=ChIJx0l0WoSuQjQRJIqnZLjDego</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.529548,25.111842,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4878032"><name>122. Rongjin Gorgeous Time</name><description>榕錦時光生活園區
+Da’an
+For enthusiasts
+Timber houses built for Taipei Prison staff now hold tiny shops and cafés under spreading banyans.
+Follow the line of verandas from Jinhua Street, then look for the surviving prison wall near the end of the block.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%A6%95%E9%8C%A6%E6%99%82%E5%85%89%E7%94%9F%E6%B4%BB%E5%9C%92%E5%8D%80+Da%E2%80%99an+Taipei</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.526023,25.030394,0</coordinates></Point></Placemark>
+<Placemark id="tw-d2230462"><name>130. Beitou Heart Village</name><description>北投中心新村
+Beitou
+For enthusiasts
+Families attached to a military hospital built up this hillside settlement around Beitou’s hot springs, leaving houses from several eras side by side.
+Enter from Lane 22 of Xinmin Road, follow the alleys between the older quarters and visit an open exhibition room for residents’ stories.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%8A%95%E4%B8%AD%E5%BF%83%E6%96%B0%E6%9D%91+Beitou+Taipei&amp;query_place_id=ChIJZ8pdu0OuQjQR4yftBrf2H9E</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5074567,25.1392465,0</coordinates></Point></Placemark>
+<Placemark id="tw-w82849"><name>133. Jingmei Night Market</name><description>景美夜市
+Wenshan
+Strong all-round visit
+A daytime market for household goods turns into a busy supper stop for students and neighbours at the foot of Xianjiyan.
+Start where Jingmei Street meets Lane 103, Jingwen Street. Look north for pan-fried buns, then return past the braised snacks to the tofu pudding stalls.
+https://www.google.com/maps/search/?api=1&amp;query=24.990655%2C121.541729</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5417292,24.9906553,0</coordinates></Point></Placemark>
+<Placemark id="tw-w419970"><name>140. Gongguan Night Market</name><description>公館夜市
+Zhongzheng
+Strong all-round visit
+Student appetites sustain two lanes of inexpensive snacks, from scallion pancakes to sweet potato balls and Vietnamese desserts.
+From Gongguan Station Exit 1, loop from Lane 78 around the colourful Shuiyuan Market building to the food stalls on Lane 90, Roosevelt Road Section 4.
+https://www.google.com/maps/search/?api=1&amp;query=25.014347%2C121.534324</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5343241,25.0143467,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126772"><name>150. Guangzhou Street Night Market</name><description>廣州街夜市
+Wanhua
+Strong all-round visit
+Game booths and household stalls give Wanhua’s temple neighbourhood a different rhythm after dark.
+From Wuzhou Street walk west along Guangzhou Street, stopping for a snack and a round at a game stall before Huanhe South Road.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%BB%A3%E5%B7%9E%E8%A1%97%E5%A4%9C%E5%B8%82+Wanhua+Taipei&amp;query_place_id=ChIJ-W490KipQjQRIQknzhWhmYs</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.497613,25.036731,0</coordinates></Point></Placemark>
+<Placemark id="tw-w5033937"><name>158. Taipei Flower Market</name><description>台北花市
+Neihu
+For enthusiasts
+Florists stock up here in vast halls devoted to cut stems, wrapping supplies and potted plants.
+Go early on a trading morning in Neihu, browsing the cut flowers in Building A before crossing to the pots in Building B.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E8%8A%B1%E5%B8%82+Neihu+Taipei&amp;query_place_id=ChIJcQIe-IarQjQR9oTmYtKD5xg</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.574187,25.062978,0</coordinates></Point></Placemark>
+<Placemark id="tw-w5156426"><name>159. Xinzhongshan Linear Park</name><description>心中山線形公園
+Datong
+Strong all-round visit
+A green walk above the metro connects a subterranean book street with a cluster of small design shops off Chifeng Street.
+Start at Zhongshan Station, browse the underground shelves and surface for the walk north toward Shuanglian, weaving into the side lanes.
+https://www.google.com/maps/search/?api=1&amp;query=25.052626%2C121.520391</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.520391,25.052626,0</coordinates></Point></Placemark>
+<Placemark id="tw-w470944"><name>171. Yansan Night Market</name><description>延三夜市
+Datong
+For enthusiasts
+This strip of open kitchens rewards a sit-down supper of tube-steamed rice and small Taiwanese side dishes.
+Walk north from Daqiaotou Station along Section 3 of Yanping North Road, comparing the steamers on one side with the soup pots across the road.
+https://www.google.com/maps/search/?api=1&amp;query=25.063377%2C121.511704</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5117039,25.0633771,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4616389"><name>176. Four Four South Village</name><description>四四南村
+Xinyi
+For enthusiasts
+Low rows of former military family homes put the scale of Xinyi before the skyscrapers into sharp focus.
+Enter from Songqin Street, see the village displays at Xinyi Public Assembly Hall and walk out between the roofs toward Taipei 101.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9B%9B%E5%9B%9B%E5%8D%97%E6%9D%91+Xinyi+Taipei&amp;query_place_id=ChIJKbvNcgurQjQRipN6qlqqDdY</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.561881,25.031545,0</coordinates></Point></Placemark>
+<Placemark id="tw-d19124611"><name>180. Taiwan Contemporary Culture Lab</name><description>臺灣當代文化實驗場
+Da’an
+For enthusiasts
+The grounds of an industrial research institute and former air force headquarters now give artists room for experiments in sound, film and installation.
+Enter from Jianguo South Road, pick up a map at the I-CENTER and walk between the old buildings to a scheduled exhibition.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E7%81%A3%E7%95%B6%E4%BB%A3%E6%96%87%E5%8C%96%E5%AF%A6%E9%A9%97%E5%A0%B4+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJD-XzStarQjQRobpzaAY5wbE</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5389007,25.0390885,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126711"><name>192. Shuangcheng Street Market</name><description>雙城街夜市
+Zhongshan
+For enthusiasts
+Two shifts of traders use the same short stretch of street. Look for the numbered orange signs as a morning and lunch market gives way to the night stalls.
+Start near Lanes 10 and 13 a little before 4 pm. Walk towards Nong’an Street and retrace your steps to see which counters have changed hands. Stall times vary.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%9B%99%E5%9F%8E%E8%A1%97%E5%A4%9C%E5%B8%82+Zhongshan+Taipei&amp;query_place_id=ChIJV1siw0SpQjQR0-ZzGNkh8nI</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.524335,25.064486,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4011351"><name>193. Taipei Expo Farmers’ Market</name><description>台北花博農民市集
+Zhongshan
+For enthusiasts
+Growers from different parts of Taiwan bring regional fruit, tea and preserved foods to the old floral expo grounds.
+Check the weekend calendar before leaving, then walk in from Yuanshan Station Exit 1 and compare the fresh harvest with what growers make from it.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E8%8A%B1%E5%8D%9A%E8%BE%B2%E6%B0%91%E5%B8%82%E9%9B%86+Zhongshan+Taipei&amp;query_place_id=ChIJlS46ME-pQjQR8azKT1MaXJg</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.520935,25.070752,0</coordinates></Point></Placemark>
+<Placemark id="tw-w59588"><name>197. Jianguo Holiday Jade Market</name><description>建國假日玉市
+Da’an
+For enthusiasts
+Long rows of dealers under the elevated road lay out polished bangles, beads and intricately pierced carvings.
+On a market weekend start at Ren’ai Road and head north under the viaduct, comparing carving styles and seeking independent advice for costly purchases.
+https://www.google.com/maps/search/?api=1&amp;query=25.038205%2C121.537693</description><styleUrl>#styleA</styleUrl><Point><coordinates>121.5376928,25.0382053,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Sights</name>
+<Placemark id="tw-w950"><name>1. Taipei Zoo</name><description>臺北市立動物園
+Wenshan
+Signature visit
+The Formosan Animal Area offers a close look at species from Taiwan’s forests before the paths climb into the larger rainforest exhibits.
+Start with the native animals near the main entrance and check the day’s house closures before planning the uphill circuit.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%8B%95%E7%89%A9%E5%9C%92+Wenshan+Taipei&amp;query_place_id=ChIJj4EySmCqQjQRZte0Cf0G_qo</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.580986,24.998564,0</coordinates></Point></Placemark>
+<Placemark id="tw-w953"><name>3. National Palace Museum</name><description>國立故宮博物院
+Shilin
+Signature visit
+Imperial bronzes, carved jades, ceramics and paintings span centuries of collecting at the Chinese court.
+Choose two or three galleries for a first visit and check the Taipei display list before travelling for a particular treasure.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2+Shilin+Taipei&amp;query_place_id=ChIJfUpAzTqsQjQRwQl6ORhwbV0</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.548493,25.102355,0</coordinates></Point></Placemark>
+<Placemark id="tw-w948"><name>5. Chiang Kai-shek Memorial Hall</name><description>中正紀念堂
+Zhongzheng
+Signature visit
+The vast bronze figure of Taiwan’s former authoritarian ruler looks across a plaza that later became a gathering place for democracy activists.
+Approach through the Liberty Square gate between the two performance halls, then see the statue and check which history galleries are open below.
+https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82+Zhongzheng+Taipei&amp;query_place_id=ChIJTamiuZ2pQjQRsmnfkkID6UM</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.520183,25.035502,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126705"><name>7. Xingtian Temple</name><description>行天宮
+Zhongshan
+Signature visit
+Crowds gather in a broad, incense-free courtyard to honour Guan Gong and seek the help of blue-robed temple attendants.
+Watch quietly from the side as visitors pray and follow the posted rules on offerings and photography.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%A1%8C%E5%A4%A9%E5%AE%AE+Zhongshan+Taipei&amp;query_place_id=ChIJG3jOqVmpQjQRlMAW5wvvwrA</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.533873,25.062866,0</coordinates></Point></Placemark>
+<Placemark id="tw-w954"><name>8. Longshan Temple</name><description>艋舺龍山寺
+Wanhua
+Signature visit
+A sanctuary to Guanyin opens onto a rear court filled with the deities of everyday concerns, from learning to safe passage.
+Look for ceramic dragons on the roof and leave room for worshippers at the altars. Afterward, take a short detour to the herb stalls in Lane 224 on Xichang Street.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%89%8B%E8%88%BA%E9%BE%8D%E5%B1%B1%E5%AF%BA+Wanhua+Taipei&amp;query_place_id=ChIJCd7n16ipQjQRihzEWF4z6Pg</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.499865,25.037311,0</coordinates></Point></Placemark>
+<Placemark id="tw-w116931"><name>9. Taipei 101 Observatory</name><description>台北101觀景台
+Xinyi
+Signature visit
+A high view over the whole Taipei Basin comes with a rare look at the enormous suspended damper that steadies the tower.
+Go to the observatory ticket counter on 1F of the office tower. Check visibility before choosing a time and look for the suspended damper on the way down.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97101%E8%A7%80%E6%99%AF%E5%8F%B0+Xinyi+Taipei&amp;query_place_id=ChIJSTLZ6barQjQRMdkCqrP3CNU</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.564883,25.033675,0</coordinates></Point></Placemark>
+<Placemark id="tw-w19894"><name>11. Taipei Fine Arts Museum</name><description>臺北市立美術館
+Zhongshan
+Signature visit
+Stacked white galleries near Yuanshan give large installations and new work by Taiwanese artists room to unfold.
+Check the current exhibition list for Taiwanese artists and allow time to walk around the projecting galleries outside.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8+Zhongshan+Taipei&amp;query_place_id=ChIJ-ffZ_VGpQjQRcaEDDIjDQHo</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.524404,25.072136,0</coordinates></Point></Placemark>
+<Placemark id="tw-w947"><name>12. Yangmingshan National Park</name><description>陽明山國家公園
+Beitou
+Signature visit
+A chain of old volcanoes above Taipei holds cloud forest, hot springs and open grassland within one mountain bus circuit.
+Start at the main visitor centre to check trails and visibility, then choose a walk on the Taipei side and allow time for the last bus back.
+https://www.google.com/maps/search/?api=1&amp;query=25.155429%2C121.546695</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.546695,25.155429,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126730"><name>13. Nung Chan Monastery</name><description>法鼓山農禪寺
+Beitou
+Signature visit
+A long reflecting pool doubles the spare lines of the Water Moon complex, with text from the Diamond Sutra cut into a wall.
+Check the monastery’s retreat notices before leaving Qiyan Station and keep quiet around the practice halls.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%B3%95%E9%BC%93%E5%B1%B1%E8%BE%B2%E7%A6%AA%E5%AF%BA+Beitou+Taipei&amp;query_place_id=ChIJ9UvPvP6uQjQRq0CCfaWofcY</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.49538,25.122547,0</coordinates></Point></Placemark>
+<Placemark id="tw-w538203"><name>14. Qingtiangang Grassland</name><description>擎天崗草原
+Shilin
+Signature visit
+Grass rolls over the volcanic plateau in broad waves, with water buffalo sometimes visible against the ridges.
+Check the fog and trail notices before taking the loop from the visitor centre, staying on marked paths well away from the animals.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%93%8E%E5%A4%A9%E5%B4%97%E8%8D%89%E5%8E%9F+Shilin+Taipei&amp;query_place_id=ChIJNehVjGSyQjQRiHAgVTN2Gdk</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.575351,25.165756,0</coordinates></Point></Placemark>
+<Placemark id="tw-w941"><name>15. Guandu Temple</name><description>關渡宮
+Beitou
+Signature visit
+Intricately carved pillars give way to a tunnel lined with sacred figures running through the hill toward the river.
+Allow time after the main hall to follow the tunnel and look out over the water from the shrine at the far end.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%97%9C%E6%B8%A1%E5%AE%AE+Beitou+Taipei&amp;query_place_id=ChIJeaOR-EfFDRQRXhAcRnu-PZc</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.463955,25.117679,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126725"><name>18. National Taiwan Museum</name><description>國立臺灣博物館本館
+Zhongzheng
+Signature visit
+A stained-glass dome and Corinthian columns mark the entrance to collections on Taiwan’s peoples and natural history.
+Start beneath the dome in the main building at the north edge of Peace Park and check which island collections are on view.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%9C%AC%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJcRV3WHOpQjQRFpgzTpxZWgo</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.515119,25.042787,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79224"><name>20. Elephant Mountain</name><description>象山
+Xinyi
+Signature visit
+Taipei 101 stands clear of the surrounding towers from the rock outcrops on this steep, wooded slope.
+From Xiangshan MRT Exit 2 head south beside the park to Lingyun Temple. Follow the posted route to an open viewpoint and bring a light if you plan to stay past sunset.
+https://www.google.com/maps/search/?api=1&amp;query=25.027352%2C121.570761</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.5707605,25.0273523,0</coordinates></Point></Placemark>
+<Placemark id="tw-w942"><name>21. Dalongdong Baoan Temple</name><description>大龍峒保安宮
+Datong
+Signature visit
+Painted panels, ceramic figures and carved beams cover a carefully restored temple dedicated to Baosheng Dadi, a deity of medicine.
+Take a slow circuit of the side galleries for the murals, then look up at the roof ridges from the courtyard.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E9%BE%8D%E5%B3%92%E4%BF%9D%E5%AE%89%E5%AE%AE+Datong+Taipei&amp;query_place_id=ChIJoWFCL2qpQjQRPOoT7nFV3YU</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.51557,25.073109,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79411"><name>23. Lin An Tai Historical House</name><description>林安泰古厝
+Zhongshan
+Signature visit
+Stone once carried as ships’ ballast paves the approach to a merchant family’s courtyard home rebuilt beside a garden pond.
+Start at the paved forecourt and follow the sequence of gates and rooms before circling the pond for a view of the rooflines.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%9E%97%E5%AE%89%E6%B3%B0%E5%8F%A4%E5%8E%9D+Zhongshan+Taipei&amp;query_place_id=ChIJ85xGkFSpQjQRzTIFvt5DcmU</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.530354,25.072374,0</coordinates></Point></Placemark>
+<Placemark id="tw-w949"><name>27. Songshan Ciyou Temple</name><description>松山慈祐宮
+Songshan
+Signature visit
+Six storeys rise around a shrine to the black-faced Mazu, with paired dragons flanking three lucky immortals on the roof.
+Stand back from the entrance for the roofline, then visit the main hall before the evening queues form at Raohe Market.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%BE%E5%B1%B1%E6%85%88%E7%A5%90%E5%AE%AE+Songshan+Taipei&amp;query_place_id=ChIJy55HbZyrQjQRgTcmZb7QnQ4</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.577736,25.05103,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126713"><name>29. Xiaoyoukeng</name><description>小油坑
+Beitou
+Signature visit
+Jets of sulphurous steam hiss from yellow-stained rock in a great scar on the flank of Qixing Mountain.
+Take the signed path from the bus stop to the viewing platforms and keep well behind the barriers around the vents.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E6%B2%B9%E5%9D%91+Beitou+Taipei&amp;query_place_id=ChIJefxeSBiyQjQRpUoG2vwhcR8</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.547101,25.176663,0</coordinates></Point></Placemark>
+<Placemark id="tw-w19898"><name>32. The Red House</name><description>西門紅樓
+Wanhua
+Signature visit
+An octagonal red-brick market hall opens into a cruciform building where independent designers sell their work in small booths.
+Start on the Chengdu Road side to see the eight-sided frontage, then continue through the hall to the craft stalls.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%A5%BF%E9%96%80%E7%B4%85%E6%A8%93+Wanhua+Taipei&amp;query_place_id=ChIJi-yspAmpQjQRxcHc_lwnNHw</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.506859,25.042014,0</coordinates></Point></Placemark>
+<Placemark id="tw-w19900"><name>33. Taipei Xia Hai City God Temple</name><description>台北霞海城隍廟
+Datong
+Signature visit
+Yue Lao, the matchmaker god, draws a stream of visitors to a small temple packed with deities among Dihua Street’s trading houses.
+Look for the red threads associated with matchmaking and leave the narrow path between the altars free for worshippers.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F+Datong+Taipei&amp;query_place_id=ChIJ58RTchSpQjQR0nPhT8U-bWk</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.510217,25.055594,0</coordinates></Point></Placemark>
+<Placemark id="tw-w19888"><name>34. 228 Peace Memorial Park</name><description>二二八和平紀念公園
+Zhongzheng
+Signature visit
+A memorial to the victims of the 1947 crackdown stands near the old radio station from which news of the uprising spread.
+Walk in from Ketagalan Boulevard, pause at the monument and continue past the former broadcast building to the pond pavilions.
+https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%8C%E4%BA%8C%E5%85%AB%E5%92%8C%E5%B9%B3%E7%B4%80%E5%BF%B5%E5%85%AC%E5%9C%92+Zhongzheng+Taipei&amp;query_place_id=ChIJKX1kH3WpQjQRcyy76pvtt-s</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.51503,25.041572,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4884910"><name>35. National Railway Museum</name><description>國家鐵道博物館
+Xinyi
+Signature visit
+Locomotives and heavy machinery stand in the cavernous Taipei workshops where railway crews once maintained the fleet.
+Check which repair sheds are open before visiting the Civic Boulevard site as the museum opens in stages.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E5%AE%B6%E9%90%B5%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8+Xinyi+Taipei&amp;query_place_id=ChIJ2QQNMb6rQjQRA85vrPDJtEU</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.564753,25.047359,0</coordinates></Point></Placemark>
+<Placemark id="tw-d10807200"><name>36. Taipei Music Center Cultural Cube</name><description>臺北流行音樂中心文化館
+Nangang
+Signature visit
+A century of Taiwanese life comes through film themes, radio requests and the rise of portable music across three floors of exhibits.
+Use the south campus entrance for Music, Island, Stories and check the concert projection schedule before buying a ticket.
+https://www.google.com/maps/search/?api=1&amp;query=25.051589%2C121.598579</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.598579,25.051589,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79346"><name>49. Thermal Valley</name><description>地熱谷
+Beitou
+Signature visit
+Steam drifts over a green pool of near-boiling spring water that feeds the bathhouses below.
+Walk up from Beitou Park to the fenced overlook and stay on the marked path around the hot water.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%B0%E7%86%B1%E8%B0%B7+Beitou+Taipei&amp;query_place_id=ChIJq73cSEKuQjQRF6Pddi_UFeg</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.511886,25.137894,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126732"><name>50. National 228 Memorial Museum</name><description>二二八國家紀念館
+Zhongzheng
+Signature visit
+Victims’ individual stories give a human scale to the 1947 uprising and its brutal suppression across Taiwan.
+Go to the national museum on Nanhai Road for the second-floor displays and allow a separate stop for the memorial in Peace Park.
+https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%8C%E4%BA%8C%E5%85%AB%E5%9C%8B%E5%AE%B6%E7%B4%80%E5%BF%B5%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJY-50sJipQjQRnPeSBHkp7SM</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.513889,25.031645,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79409"><name>51. Presidential Office Building</name><description>總統府
+Zhongzheng
+Signature visit
+A red-and-white tower built for the Japanese governor-general still marks the centre of government, now housing Taiwan’s presidency.
+Bring photo ID to Gate 3 at Baoqing and Bo’ai roads. Check the official calendar for a weekday morning visit or a longer tour on a designated open day.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%B8%BD%E7%B5%B1%E5%BA%9C+Zhongzheng+Taipei&amp;query_place_id=ChIJJXNJjQqpQjQR-UfWtMFthwI</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.511951,25.039999,0</coordinates></Point></Placemark>
+<Placemark id="tw-w951"><name>53. Daan Forest Park</name><description>大安森林公園
+Da’an
+Strong all-round visit
+Herons and egrets nest on the wooded islands of a pond surrounded by busy central Taipei.
+Come early from Daan Park Station and take the pond loop before the paths around the amphitheatre fill up.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E5%AE%89%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJnzZlOoCpQjQRH-WG9egh-2E</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.536287,25.029659,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126749"><name>58. Taipei Astronomical Museum</name><description>臺北市立天文科學教育館
+Shilin
+Strong all-round visit
+A golden dome houses a wraparound sky theatre above galleries devoted to the solar system and the Milky Way.
+Choose a dome show by language and time when you arrive, then work through the astronomy displays before it starts.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%B8%82%E7%AB%8B%E5%A4%A9%E6%96%87%E7%A7%91%E5%AD%B8%E6%95%99%E8%82%B2%E9%A4%A8+Shilin+Taipei&amp;query_place_id=ChIJl8eBsL6uQjQRwwn6OA2ejxI</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.518363,25.095819,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79339"><name>60. Taipei Botanical Garden</name><description>臺北植物園
+Zhongzheng
+Strong all-round visit
+The lotus pond and paths through labelled tropical plant collections bring a quiet stretch of green to the old government quarter.
+Follow the Nanhai Road entrance toward the water and come early in summer if you hope to see lotus flowers open.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E6%A4%8D%E7%89%A9%E5%9C%92+Zhongzheng+Taipei&amp;query_place_id=ChIJe1ASN0-pQjQRIeghXqXkkAg</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.509459,25.031851,0</coordinates></Point></Placemark>
+<Placemark id="tw-w19885"><name>61. Chiang Kai-shek Shilin Residence</name><description>士林官邸正館
+Shilin
+For enthusiasts
+The domestic rooms where Chiang Kai-shek and Soong Mei-ling lived survive behind the formal flower gardens of Shilin.
+Check the main residence’s separate ticket and entry times before exploring the rose garden and paths outside.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8%E6%AD%A3%E9%A4%A8+Shilin+Taipei&amp;query_place_id=ChIJm5fgyKOuQjQR3vKgJWoDVPk</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.532396,25.093034,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126707"><name>63. Dahu Park</name><description>大湖公園
+Neihu
+Strong all-round visit
+The high white arch of Jindai Bridge and its reflection frame the wooded hills of Neihu across the lake.
+Leave the MRT at Dahu Park and follow the shoreline toward the pavilion for a side view of the arch.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E6%B9%96%E5%85%AC%E5%9C%92+Neihu+Taipei&amp;query_place_id=ChIJL25qhuqsQjQRjzwIZ7a6UbI</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.603164,25.082535,0</coordinates></Point></Placemark>
+<Placemark id="tw-w32913"><name>69. National Taiwan Museum, Natural History Branch</name><description>國立臺灣博物館古生物館
+Zhongzheng
+For enthusiasts
+Dinosaur skeletons rise through the old banking hall, with displays of Taiwan’s financial past sharing the same building.
+Cross Xiangyang Road from the main museum and allow time for the bank history displays after the fossils.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%8F%A4%E7%94%9F%E7%89%A9%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJa1U1VXOpQjQR6InZ2RmUU0s</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.51437,25.043643,0</coordinates></Point></Placemark>
+<Placemark id="tw-w944"><name>75. National Taiwan University</name><description>國立臺灣大學
+Da’an
+For enthusiasts
+A long avenue of palms leads into the former Taihoku Imperial University, where a library reading room has become a gallery of campus history.
+From the Roosevelt Road gate, follow Royal Palm Boulevard past the Fu Bell and check the History Gallery hours before going upstairs.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%A4%A7%E5%AD%B8+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJqS4y_ompQjQRZn8d7gQEdSE</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.539752,25.017341,0</coordinates></Point></Placemark>
+<Placemark id="tw-d18132933"><name>76. Period Museum</name><description>小紅厝月經博物館
+Datong
+For enthusiasts
+Displays of menstrual products, teaching materials and personal memories trace how different generations have talked about periods and stigma.
+Check the Friday-to-Sunday opening calendar and take Lane 335 off Chongqing North Road to the small red house.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E7%B4%85%E5%8E%9D%E6%9C%88%E7%B6%93%E5%8D%9A%E7%89%A9%E9%A4%A8+Datong+Taipei&amp;query_place_id=ChIJEY3acyipQjQRIh4t1FoV5HI</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.515182,25.074468,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4907332"><name>82. Railway Department Park</name><description>國立臺灣博物館鐵道部園區
+Datong
+For enthusiasts
+The curved red-brick headquarters near Beimen preserves the offices where officials once ran Taiwan’s railway network under Japanese rule.
+Begin with the arc of the façade on Yanping North Road and follow the displays on how trains changed travel across the island.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%8D%9A%E7%89%A9%E9%A4%A8%E9%90%B5%E9%81%93%E9%83%A8%E5%9C%92%E5%8D%80+Datong+Taipei&amp;query_place_id=ChIJZVl9mw2pQjQRNl7qT3nVk80</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.511207,25.048772,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79238"><name>85. Beitou Public Library</name><description>臺北市立圖書館北投分館
+Beitou
+For enthusiasts
+Broad eaves and timber balconies fit the reading rooms into the canopy above Beitou’s hot spring stream.
+Walk around the outside for the best view of the balconies and put the camera away indoors unless staff give permission.
+https://www.google.com/maps/search/?api=1&amp;query=25.136441%2C121.506170</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.50617,25.136441,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126745"><name>88. Battleship Rock</name><description>軍艦岩
+Beitou
+For enthusiasts
+A pale sandstone outcrop shaped like a ship’s bow rises abruptly above the Beitou neighbourhoods.
+Come up from Qilian Station through the Yangming campus and follow the Junjianyan signs, saving the exposed rock for a dry day.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%BB%8D%E8%89%A6%E5%B2%A9+Beitou+Taipei&amp;query_place_id=ChIJjVWDs2auQjQR36zJ5bJJZ-k</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.518718,25.127309,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126771"><name>89. Jinmianshan Trail</name><description>金面山親山步道
+Neihu
+For enthusiasts
+The final scramble leads to the angled slabs of Scissors Rock and a wide view over Neihu’s towers toward Taipei 101.
+From Lane 136, Huanshan Road Section 1, expect a steep, exposed scramble with fixed ropes. Allow daylight for the descent and avoid wet rock.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%87%91%E9%9D%A2%E5%B1%B1%E8%A6%AA%E5%B1%B1%E6%AD%A5%E9%81%93+Neihu+Taipei&amp;query_place_id=ChIJp6s0vUWsQjQRLocNbrRbuqA</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.567884,25.088664,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79342"><name>90. Beitou Park</name><description>北投公園
+Beitou
+Strong all-round visit
+A hot spring stream runs through a wooded public garden where the development of the spa town is still visible along its banks.
+Follow the water uphill from Xinbeitou Station, watching for the protected mineral deposits and the old bathhouse.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%8A%95%E5%85%AC%E5%9C%92+Beitou+Taipei&amp;query_place_id=ChIJGYla20SuQjQRpGbfpJ57k1Q</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.506264,25.136273,0</coordinates></Point></Placemark>
+<Placemark id="tw-d13386320"><name>92. Taipei Rose Garden</name><description>臺北玫瑰園
+Zhongshan
+For enthusiasts
+Beds of roses in many forms and colours fill a corner of the old floral expo grounds in Xinsheng Park.
+Check the spring or autumn bloom reports and go early to compare the individual cultivars before the sun climbs.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E7%8E%AB%E7%91%B0%E5%9C%92+Zhongshan+Taipei&amp;query_place_id=ChIJ5X1aDFGpQjQROYTjlSR0GAQ</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.52877,25.06935,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126737"><name>93. Zhishan Garden</name><description>至善園
+Shilin
+For enthusiasts
+A scholar’s garden beside the National Palace Museum links the Brush Washing Pond with a waterside pavilion at the Jade Bridge.
+Walk the circuit to the Orchid Pavilion while there is daylight. The garden keeps its own hours and normally closes on Mondays.
+https://www.google.com/maps/search/?api=1&amp;query=25.101689%2C121.549857</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.549857,25.101689,0</coordinates></Point></Placemark>
+<Placemark id="tw-w32916"><name>95. Miniatures Museum of Taiwan</name><description>袖珍博物館
+Zhongshan
+For enthusiasts
+Furnished houses and storybook scenes shrink whole rooms to a scale where it takes a second look to spot the smallest objects.
+Give your eyes time to adjust and look through the windows for tiny place settings, lamps and furniture.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%A2%96%E7%8F%8D%E5%8D%9A%E7%89%A9%E9%A4%A8+Zhongshan+Taipei&amp;query_place_id=ChIJbVjU3GGpQjQRf-842jJJufc</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.536058,25.050421,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79349"><name>98. Taipei Grand Mosque</name><description>台北清真寺
+Da’an
+For enthusiasts
+Slender minarets, a domed prayer hall and mosaic-trimmed arches face the trees of Daan Forest Park.
+Study the arches from Xinsheng South Road, dress modestly and ask before entering outside prayer times.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E6%B8%85%E7%9C%9F%E5%AF%BA+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJbU-sK4epQjQRiI5_TrD3Bm8</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.534191,25.02797,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126758"><name>100. Dajia Riverside Park</name><description>大佳河濱公園
+Zhongshan
+Strong all-round visit
+Open lawns and a long cycling path give an uninterrupted view across the river toward the red roofs of the Grand Hotel.
+Enter from Binjiang Street, pick up the river path and take the ride toward Yuanshan in the cooler part of the day.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E4%BD%B3%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92+Zhongshan+Taipei&amp;query_place_id=ChIJoxwgmQCsQjQRseq7tt1OFuU</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.541101,25.07469,0</coordinates></Point></Placemark>
+<Placemark id="tw-w19893"><name>101. Museum of Contemporary Art Taipei</name><description>台北當代藝術館
+Datong
+Strong all-round visit
+Artists turn the classrooms and corridors of a red-brick school that later served as city hall into temporary installations.
+Check which exhibitions are open between changeovers and leave time for the smaller MoCA Studio projects.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%93%E9%A4%A8+Datong+Taipei&amp;query_place_id=ChIJc-TxSWypQjQR-8Eh7elK97Q</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.518977,25.050805,0</coordinates></Point></Placemark>
+<Placemark id="tw-d2723833"><name>103. LOHAS Park</name><description>樂活公園
+Neihu
+For enthusiasts
+A ribbon of cherry trees follows the Neigou stream through a residential corner of eastern Taipei.
+Time the trip for the local bloom reports, usually in February or March, and follow the stream path off Kangle Street.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%A8%82%E6%B4%BB%E5%85%AC%E5%9C%92+Neihu+Taipei&amp;query_place_id=ChIJU2M04LCsQjQRJt5uR8qKeNo</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.618887,25.068283,0</coordinates></Point></Placemark>
+<Placemark id="tw-w84400"><name>104. National Taiwan Science Education Center</name><description>國立臺灣科學教育館
+Shilin
+Strong all-round visit
+The tall central atrium brings the scale of a physics experiment to life with a bicycle suspended high above the floor.
+Begin with the hands-on physics galleries and check the operating and height rules for the SkyCycle separately.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%A7%91%E5%AD%B8%E6%95%99%E8%82%B2%E9%A4%A8+Shilin+Taipei&amp;query_place_id=ChIJ42fAy7iuQjQRE2DgdH7p7fQ</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.516644,25.095588,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126714"><name>105. Evergreen Maritime Museum</name><description>長榮海事博物館
+Zhongzheng
+For enthusiasts
+Detailed ship models, marine paintings and navigational instruments trace the development of ocean travel in a shipping company founder’s collection.
+Take the lift to the fifth-floor ship galleries and work down through the Taiwan and navigation displays.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%95%B7%E6%A6%AE%E6%B5%B7%E4%BA%8B%E5%8D%9A%E7%89%A9%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJ35pHwXWpQjQR3Q86rghjY2k</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.518855,25.038585,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1786710"><name>108. MoNTUE</name><description>北師美術館
+Da’an
+For enthusiasts
+Twelve restored plaster casts from a gift by New York’s Metropolitan Museum of Art occupy the public spaces of this university museum.
+Look for the casts outside the temporary exhibition rooms and check the museum calendar before heading to Heping East Road.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E5%B8%AB%E7%BE%8E%E8%A1%93%E9%A4%A8+Da%E2%80%99an+Taipei</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.544546,25.024623,0</coordinates></Point></Placemark>
+<Placemark id="tw-w946"><name>109. Zhinan Temple</name><description>指南宮
+Wenshan
+For enthusiasts
+Terraces dedicated to the immortal Lü Dongbin look out across Wenshan from a wooded spur below the tea hills.
+Leave the gondola at Zhinan Temple Station for the pond and small shrine east of the exit. Follow the marked paths to whichever halls are open.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%8C%87%E5%8D%97%E5%AE%AE+Wenshan+Taipei&amp;query_place_id=ChIJVztw6IGqQjQRzHe2LA8qrj8</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.586626,24.979824,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126706"><name>112. Taipei Guest House</name><description>臺北賓館
+Zhongzheng
+For enthusiasts
+The former governor-general’s residence pairs a Western formal forecourt with a Japanese strolling garden behind the reception rooms.
+Check the Ministry of Foreign Affairs calendar for a public open day and follow the designated route from Ketagalan Boulevard.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E8%B3%93%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJVQLmGXWpQjQRE2IFPLgJ0b0</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.51675,25.040155,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126704"><name>114. National Revolutionary Martyrs’ Shrine</name><description>國民革命忠烈祠
+Zhongshan
+For enthusiasts
+The formal route from a ceremonial gate to a red-pillared sanctuary commemorates those who died in the service of the Republic of China.
+Check the shrine’s works notices, as repairs can change both the accessible courtyards and the guard ceremony.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E5%BF%A0%E7%83%88%E7%A5%A0+Zhongshan+Taipei&amp;query_place_id=ChIJb5w3o6uuQjQRlsXYoJ97zS4</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.532956,25.079412,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126757"><name>115. Tianmu Historic Trail</name><description>天母古道
+Shilin
+For enthusiasts
+Stone steps climb beside a huge water pipe on a section of the old route used to carry fish across the mountains.
+Check weather and posted trail closures before climbing from the top of Zhongshan North Road Section 7. Wear shoes with grip and keep food packed away around macaques.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A9%E6%AF%8D%E5%8F%A4%E9%81%93+Shilin+Taipei&amp;query_place_id=ChIJP5qfhn6uQjQR3MEGeIhFZDE</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.533674,25.127636,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126720"><name>116. Beitou Museum</name><description>北投文物館
+Beitou
+For enthusiasts
+Folk art occupies the tatami rooms of the former Koyama Hotel, a two-storey timber hot spring inn with a Japanese garden.
+Allow for the uphill walk on Youya Road and wear socks for the rooms where visitors take off their shoes.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%8A%95%E6%96%87%E7%89%A9%E9%A4%A8+Beitou+Taipei&amp;query_place_id=ChIJ64wm5WmuQjQRZ0BQwNMuyBM</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.514687,25.138021,0</coordinates></Point></Placemark>
+<Placemark id="tw-w467138"><name>118. Bishan Temple</name><description>碧山巖開漳聖王廟
+Neihu
+For enthusiasts
+The shrine to Chen Yuanguang and his generals sits high enough to see the curve of the rivers across the Taipei Basin.
+Take the hill road up from Neihu and visit the main hall. Check the platform signs before setting out for the viewpoint.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%A2%A7%E5%B1%B1%E5%B7%96%E9%96%8B%E6%BC%B3%E8%81%96%E7%8E%8B%E5%BB%9F+Neihu+Taipei&amp;query_place_id=ChIJMRbm0_usQjQR7fQ2U5bZn-4</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.58771,25.097074,0</coordinates></Point></Placemark>
+<Placemark id="tw-d2723809"><name>119. Shezi Daotou Park</name><description>社子島島頭公園
+Shilin
+For enthusiasts
+At the tip of the Shezi peninsula the Keelung River meets the Tamsui, opening a broad view toward the Guandu wetlands.
+Approach by the riverside cycle path or from the end of Yanping North Road and plan your return before dusk.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%A4%BE%E5%AD%90%E5%B3%B6%E5%B3%B6%E9%A0%AD%E5%85%AC%E5%9C%92+Shilin+Taipei&amp;query_place_id=ChIJV69K-0CvQjQRAjNwXdEg8no</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.466059,25.109848,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126795"><name>120. Songshan Cihui Temple</name><description>松山慈惠堂
+Xinyi
+For enthusiasts
+A hillside sanctuary to the Golden Mother of the Jasper Pool is a centre of Taipei’s annual celebrations of the mother goddess.
+Follow Lane 251 from Fude Street and check the temple calendar if you want to see a procession.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%BE%E5%B1%B1%E6%85%88%E6%83%A0%E5%A0%82+Xinyi+Taipei&amp;query_place_id=ChIJwTIvWAmrQjQRqIYE2mEtbuY</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.587608,25.036773,0</coordinates></Point></Placemark>
+<Placemark id="tw-w461643"><name>121. Qixing Mountain</name><description>七星山
+Beitou
+For enthusiasts
+The climb through silver grass ends on Yangmingshan’s highest summit, with the Taipei Basin far below in clear weather.
+Ask the park whether the Lengshuikeng trail is open before setting out. Allow about 2 km each way, with steep stone steps. Pack a wind layer and wear shoes with grip.
+https://www.google.com/maps/search/?api=1&amp;query=25.170702%2C121.553440</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.55344,25.170702,0</coordinates></Point></Placemark>
+<Placemark id="tw-w19884"><name>123. Taipei Confucius Temple</name><description>臺北市孔廟
+Datong
+For enthusiasts
+The measured sequence of gates and courtyards leads to a great hall centred on a tablet honouring Confucius.
+Approach through the side gates, look for the gold-lettered plaque and check the calendar for ritual music and dance.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%B8%82%E5%AD%94%E5%BB%9F+Datong+Taipei&amp;query_place_id=ChIJoWFCL2qpQjQRs7QGBRmf42Q</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.516179,25.072762,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126773"><name>124. Fuyang Eco Park</name><description>富陽自然生態公園
+Da’an
+For enthusiasts
+Forest has grown around the old ammunition storage grounds, leaving shaded pools and an unusual pocket of amphibian habitat near Linguang Station.
+Enter from Lane 272 of Wolong Street and walk quietly by the wet areas before taking the uphill paths toward Fuzhou Mountain.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%AF%8C%E9%99%BD%E8%87%AA%E7%84%B6%E7%94%9F%E6%85%8B%E5%85%AC%E5%9C%92+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJfQNTLDiqQjQRfVU8bVpiGS0</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.557498,25.01672,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126760"><name>125. AMA Museum</name><description>阿嬤家和平與女性人權館
+Datong
+For enthusiasts
+Survivors’ accounts document the lives of Taiwanese women forced into sexual slavery by the Japanese military during World War II.
+Head to the fifth floor at 32 Chengde Road Section 3. Check the museum’s Tuesday to Saturday schedule for gaps between exhibitions.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%98%BF%E5%AC%A4%E5%AE%B6%E5%92%8C%E5%B9%B3%E8%88%87%E5%A5%B3%E6%80%A7%E4%BA%BA%E6%AC%8A%E9%A4%A8+Datong+Taipei&amp;query_place_id=ChIJPTMS9xWpQjQR8Rvk6oUM7ig</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.518101,25.064459,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126813"><name>127. Shuanglian Wenchang Temple</name><description>台北市文昌宮
+Zhongshan
+For enthusiasts
+Exam candidates come to this small temple among the produce stalls to ask Wenchang, god of literature, for success.
+Turn into Lane 45 off Minsheng West Road on a market morning and leave the offering tables clear for students and families.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E5%B8%82%E6%96%87%E6%98%8C%E5%AE%AE+Zhongshan+Taipei&amp;query_place_id=ChIJd55_FkKpQjQRzAaz_lDtVP0</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.520994,25.059187,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79384"><name>132. Xinbeitou Historic Station</name><description>新北投車站
+Beitou
+For enthusiasts
+This little wooden station from the spa railway returned to Beitou after years in another county, carved brackets and unusual roof windows intact.
+Look for the group of three dormer windows and the odd fourth one before stepping into the former station building.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E5%8C%97%E6%8A%95%E8%BB%8A%E7%AB%99+Beitou+Taipei&amp;query_place_id=ChIJ3zetT0WuQjQRj2C3jKmX7jM</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.50346,25.136646,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126785"><name>137. Guandu Nature Park</name><description>關渡自然公園
+Beitou
+For enthusiasts
+Where the Keelung and Tamsui rivers meet, marshes and shallow pools draw wading birds within view of hides and the nature centre.
+Bring binoculars, start at the observation windows and ask which hides are open before walking out.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%97%9C%E6%B8%A1%E8%87%AA%E7%84%B6%E5%85%AC%E5%9C%92+Beitou+Taipei&amp;query_place_id=ChIJ5zkxI2yvQjQR-kyqKyvvdns</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.469434,25.119452,0</coordinates></Point></Placemark>
+<Placemark id="tw-w466433"><name>142. Whitestone Gallery Taipei</name><description>白石畫廊台北
+Neihu
+For enthusiasts
+Offset layers of timber give Kengo Kuma’s gallery on Jihu Road a rippling façade.
+Check the current exhibition before making the trip and look along the façade from one end to see the boards change alignment.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%99%BD%E7%9F%B3%E7%95%AB%E5%BB%8A%E5%8F%B0%E5%8C%97+Neihu+Taipei&amp;query_place_id=ChIJezN71W2sQjQR559R4QAd_cQ</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.565496,25.081668,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79101"><name>143. Taipei Tianhou Temple</name><description>台北天后宮
+Wanhua
+For enthusiasts
+A narrow entrance between Ximending shops leads to a Mazu temple that also honours the Japanese Buddhist teacher Kōbō Daishi.
+Watch for the gateway on Chengdu Road and look for the shrine to Hongfa Dashi, the teacher’s Chinese title.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E5%A4%A9%E5%90%8E%E5%AE%AE+Wanhua+Taipei&amp;query_place_id=ChIJbSR3CAmpQjQRaGSNghiSyrw</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.506327,25.042795,0</coordinates></Point></Placemark>
+<Placemark id="tw-t623490"><name>145. Taipei National University of the Arts</name><description>國立臺北藝術大學
+Beitou
+For enthusiasts
+Sculptures, brick studios and a bell tower climb a hillside above the Guandu plain on a campus designed by architect C. Y. Lee.
+Start by Egret Meadow and follow the public paths to the sculpture park, timing your walk for a show at the Kuandu Museum of Fine Arts.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E7%AB%8B%E8%87%BA%E5%8C%97%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8+Beitou+Taipei&amp;query_place_id=ChIJQ6iJ4HSvQjQRKv7lAp2njNs</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.4696818,25.1325182,0</coordinates></Point></Placemark>
+<Placemark id="tw-t14214520"><name>146. Sin Hong Choon Tea Museum</name><description>新芳春茶行
+Datong
+For enthusiasts
+The rooms of a 1934 merchant’s house preserve the close quarters in which Dadaocheng’s tea traders lived and worked.
+Look for the frontage at 309 Minsheng West Road and explore the exhibits on the tea trade before stopping for a cup.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E8%8A%B3%E6%98%A5%E8%8C%B6%E8%A1%8C+Datong+Taipei&amp;query_place_id=ChIJu14c4BSpQjQRxaMbJuTpAec</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.5125483,25.0570811,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4540984"><name>147. National Center of Photography and Images</name><description>國家攝影文化中心臺北館
+Zhongzheng
+For enthusiasts
+Changing shows of photography and visual archives occupy a restored shipping office opposite Taipei Main Station.
+Check the Taipei gallery’s exhibition dates and look up at the curved corner of the building from Zhongxiao West Road.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E5%AE%B6%E6%94%9D%E5%BD%B1%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83%E8%87%BA%E5%8C%97%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJ8U2K0nKpQjQRTiKA4BaWP1E</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.514315,25.046688,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126782"><name>148. Jiantanshan Trail</name><description>劍潭山親山步道
+Zhongshan
+For enthusiasts
+From the ridge behind the Grand Hotel, aircraft drop toward Songshan Airport against the skyline across the Keelung River.
+From the Zhongshan North Road entrance follow signs to Old Place lookout. Allow about 1.8 km each way and daylight to come back. Follow signed detours around any closed steps.
+https://www.google.com/maps/search/?api=1&amp;query=25.080890%2C121.524496</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.5244963,25.0808896,0</coordinates></Point></Placemark>
+<Placemark id="tw-w551244"><name>149. Postal Museum, Taipei</name><description>郵政博物館臺北館
+Zhongzheng
+For enthusiasts
+The history of getting mail across Taiwan unfolds through stamps, postboxes and the tools of the postal service.
+Choose the Taipei branch on Chongqing South Road and check the special exhibition calendar if you collect stamps.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%83%B5%E6%94%BF%E5%8D%9A%E7%89%A9%E9%A4%A8%E8%87%BA%E5%8C%97%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJ0QGCo5ipQjQRRVNCf4ND6VM</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.514772,25.031622,0</coordinates></Point></Placemark>
+<Placemark id="tw-d16194560"><name>151. Entobuzz Taipei</name><description>蟲蟲巴斯台北館
+Songshan
+For enthusiasts
+A small Fujin Street collection makes a game of spotting insects whose bodies look convincingly like leaves, twigs and bark.
+Choose a self-guided visit or book a weekend guide in advance, making sure you select the Taipei branch.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%9F%B2%E8%9F%B2%E5%B7%B4%E6%96%AF%E5%8F%B0%E5%8C%97%E9%A4%A8+Songshan+Taipei&amp;query_place_id=ChIJh8EI6DqrQjQRFp_nugdXZNA</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.5576592,25.060409,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4942746"><name>154. Not Just Library</name><description>不只是圖書館
+Xinyi
+For enthusiasts
+Shelves of art and design books follow the contours of a former bathhouse at the Songshan tobacco factory.
+Buy a day ticket early enough to read for a while and use it for the Taiwan Design Museum on the same day.
+https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%8D%E5%8F%AA%E6%98%AF%E5%9C%96%E6%9B%B8%E9%A4%A8+Xinyi+Taipei&amp;query_place_id=ChIJN8tHrMCrQjQRPaXcqehMn-Q</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.559897,25.043776,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126776"><name>155. Dadaocheng Cisheng Temple</name><description>大稻埕慈聖宮
+Datong
+For enthusiasts
+The stone pillars of this Mazu temple survived a move across Dadaocheng, and morning food stalls still draw neighbours to its forecourt.
+Visit before lunch to study the reused carvings and see how breakfast tables spread into the shade outside.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E7%A8%BB%E5%9F%95%E6%85%88%E8%81%96%E5%AE%AE+Datong+Taipei&amp;query_place_id=ChIJjcZR1z-pQjQR-2Ya_zUQo_o</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.512095,25.060234,0</coordinates></Point></Placemark>
+<Placemark id="tw-w5659732"><name>156. Xianjiyan</name><description>仙跡岩
+Wenshan
+For enthusiasts
+An impression in the summit rock said to be an immortal’s footprint gives this low ridge above Jingmei its name.
+From Jingmei Station follow Jingzhong Street to Jingxing Road. Turn right for the arch at Lane 243 and climb the steps to the ridge.
+https://www.google.com/maps/search/?api=1&amp;query=%E4%BB%99%E8%B7%A1%E5%B2%A9+Wenshan+Taipei&amp;query_place_id=ChIJtcqEgg-qQjQR1G3ExAwW5Rk</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.54833,24.992359,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79341"><name>161. National Museum of History</name><description>國立歷史博物館
+Zhongzheng
+For enthusiasts
+The collection includes Tang ceramics from Henan with glazes that run together in green, amber and cream.
+Check which ceramic galleries are open and look back at the red museum façade from the botanical garden’s lotus pond.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E7%AB%8B%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJzx49raOpQjQR7NYRaIqDppk</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.511199,25.03157,0</coordinates></Point></Placemark>
+<Placemark id="tw-w398383"><name>165. Juansi Waterfall Trail</name><description>絹絲瀑布步道
+Shilin
+For enthusiasts
+A shaded trail cut into the Yangmingshan hillside leads past a narrow veil of water falling into a wooded ravine.
+Start at the lower trailhead off Jingshan Road and turn back at the falls or continue uphill toward Qingtiangang in good weather.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%B5%B9%E7%B5%B2%E7%80%91%E5%B8%83%E6%AD%A5%E9%81%93+Shilin+Taipei&amp;query_place_id=ChIJq6qqqtqtQjQR6NkhaxniRU4</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.562246,25.151714,0</coordinates></Point></Placemark>
+<Placemark id="tw-w5743669"><name>167. Taipei Fa Zhu Gong Temple</name><description>臺北法主公廟
+Datong
+For enthusiasts
+A temple to the protector of tea growers and traders bridges an alley behind a tall brick wall on Nanjing West Road.
+Look for the passage under the structure on Lane 344, then follow the signs to the worship space above.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E6%B3%95%E4%B8%BB%E5%85%AC%E5%BB%9F+Datong+Taipei&amp;query_place_id=ChIJjSzHbxOpQjQR4IOQpmgqdP4</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.512129,25.053814,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126855"><name>168. Nylon Cheng Memorial Museum</name><description>鄭南榕紀念館
+Songshan
+For enthusiasts
+Manuscripts and surviving issues of Freedom Era Weekly occupy the former magazine office where Cheng campaigned for free speech.
+Arrange a visit before going and look for the entrance on Liberty Lane off Minquan East Road.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%84%AD%E5%8D%97%E6%A6%95%E7%B4%80%E5%BF%B5%E9%A4%A8+Songshan+Taipei&amp;query_place_id=ChIJUxRq3-SrQjQRFeaAHjg9bSs</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.545426,25.061542,0</coordinates></Point></Placemark>
+<Placemark id="tw-d1276841"><name>169. Zhishanyan Cultural and Historical Park</name><description>芝山岩文化史蹟公園
+Shilin
+For enthusiasts
+Traces of several prehistoric cultures share this wooded hill with a Qing-era temple and monuments from later periods.
+Follow the heritage signs up from Yusheng Street and include Huiji Temple on the circuit.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%8A%9D%E5%B1%B1%E5%B2%A9%E6%96%87%E5%8C%96%E5%8F%B2%E8%B9%9F%E5%85%AC%E5%9C%92+Shilin+Taipei&amp;query_place_id=ChIJxfjS_5uuQjQRm-DWluKfyYw</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.529978,25.102452,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79399"><name>170. Kishu An Forest of Literature</name><description>紀州庵文學森林
+Zhongzheng
+For enthusiasts
+A Japanese-style former riverside restaurant under old trees now hosts readings and exhibitions about Taiwanese writers.
+Look for the timber building behind the literary centre on Tong’an Street and check the programme for a talk or reading.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%B4%80%E5%B7%9E%E5%BA%B5%E6%96%87%E5%AD%B8%E6%A3%AE%E6%9E%97+Zhongzheng+Taipei&amp;query_place_id=ChIJ_UqnT5GpQjQRLiNTTq95w9k</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.520672,25.021545,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126794"><name>174. Garden 91</name><description>草山玉溪
+Shilin
+For enthusiasts
+A small garden on the road to Yangmingshan surrounds rooms of stone Buddhist figures, decorated vessels and domestic carvings.
+Reserve a visit with the foundation in advance and collect an audio guide when you arrive at 91 Yangde Boulevard Section 2.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%8D%89%E5%B1%B1%E7%8E%89%E6%BA%AA+Shilin+Taipei&amp;query_place_id=ChIJz6fDBi-sQjQRYqP7D7FWbzM</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.545329,25.107354,0</coordinates></Point></Placemark>
+<Placemark id="tw-d2723503"><name>177. Taipei Zhongshan Hall</name><description>臺北市中山堂
+Zhongzheng
+For enthusiasts
+The former Taipei Assembly Hall hosted the formal surrender of Japanese forces in Taiwan in 1945 and holds Huang Tu-shui’s relief of water buffalo.
+Inspect the tiled façade from the plaza and check access to the public rooms before going in search of the relief.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%A0%82+Zhongzheng+Taipei&amp;query_place_id=ChIJYfq-ogupQjQRT-5x_7-VvaE</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.509679,25.04319,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126746"><name>179. Baishihu Suspension Bridge</name><description>白石湖吊橋
+Neihu
+For enthusiasts
+A low-slung crossing without tall suspension towers links two wooded slopes in Neihu’s strawberry-growing hills.
+Check the path is open, start by the Bishan Temple car park and continue beyond the bridge into the orchard lanes.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%99%BD%E7%9F%B3%E6%B9%96%E5%90%8A%E6%A9%8B+Neihu+Taipei&amp;query_place_id=ChIJMRbm0_usQjQROwTu4kmhUSI</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.587361,25.099682,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126791"><name>181. Zhangshu Trail</name><description>樟樹步道
+Wenshan
+For enthusiasts
+A gently graded trail through Maokong’s tea fields passes an old charcoal kiln and a granary that recall life on the hillside farms.
+Follow the trail signs from Maokong Station and allow about half an hour each way along the main path.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%A8%9F%E6%A8%B9%E6%AD%A5%E9%81%93+Wenshan+Taipei&amp;query_place_id=ChIJ7z1HcjIAaDQRc_nMbAt7gl8</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.587402,24.967289,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4826267"><name>182. Sun Yun-suan Memorial Museum</name><description>孫運璿科技人文紀念館
+Zhongzheng
+For enthusiasts
+Western and Japanese rooms in a former premier’s home connect family life with the rise of Taiwan’s technology industries.
+Use the lane off Chongqing South Road and leave time for the garden and its family fish pond after the displays.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%AD%AB%E9%81%8B%E7%92%BF%E7%A7%91%E6%8A%80%E4%BA%BA%E6%96%87%E7%B4%80%E5%BF%B5%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJc5ZdgaGpQjQRnCApyvuz0qU</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.511536,25.033643,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126805"><name>186. National Taiwan Museum, Nanmen Branch</name><description>國立臺灣博物館南門館
+Zhongzheng
+For enthusiasts
+Former monopoly buildings reveal how camphor moved from Taiwan’s forests into an industrial export trade under Japanese rule.
+Start at the red warehouse on Nanchang Road and compare the machinery models with the surviving factory buildings.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%8D%97%E9%96%80%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJ7TD9Fp-pQjQRFIFLWDgRrtU</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.515768,25.033421,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126837"><name>188. Yangmingshan Chung-Shan Hall</name><description>陽明山中山樓
+Beitou
+For enthusiasts
+A palace-style building in the sulphur hills preserves grand halls used for political assemblies and state banquets.
+Confirm an individual Saturday tour before going up to Yangmingshan. Arrive in time for the ticket window and bring cash for the guided visit.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%99%BD%E6%98%8E%E5%B1%B1%E4%B8%AD%E5%B1%B1%E6%A8%93+Beitou+Taipei&amp;query_place_id=ChIJ4djAF_atQjQRQPDzjrL3Ihc</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.552655,25.155619,0</coordinates></Point></Placemark>
+<Placemark id="tw-w52249"><name>189. Museum of Drinking Water</name><description>自來水博物館
+Zhongzheng
+For enthusiasts
+Arched windows and ornate stonework frame original machinery inside a pumping station that supplied early modern Taipei.
+Enter through Taipei Water Park on Siyuan Street and head for the historic pump hall near the river.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%AA%E4%BE%86%E6%B0%B4%E5%8D%9A%E7%89%A9%E9%A4%A8+Zhongzheng+Taipei&amp;query_place_id=ChIJa1Rks4ypQjQRPgfDs1jd8RQ</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.530022,25.012528,0</coordinates></Point></Placemark>
+<Placemark id="tw-w446718"><name>190. Jut Art Museum</name><description>忠泰美術館
+Da’an
+For enthusiasts
+Architects and artists use changing exhibitions to question how people will live in the cities of the future.
+Check the current show and leave time for the public art along the broad pavement on Civic Boulevard.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%BF%A0%E6%B3%B0%E7%BE%8E%E8%A1%93%E9%A4%A8+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJ8aWhC9irQjQRUUFvYR-cCvo</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.537315,25.044295,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4019509"><name>196. Linji Huguo Chan Temple</name><description>臨濟護國禪寺
+Zhongshan
+For enthusiasts
+A timber gate and wooden main hall preserve the architecture of a Japanese Zen monastery a short walk from Yuanshan Station.
+Approach along Yumen Street and look up at the timber joinery from the courtyard while keeping quiet near the halls.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%A8%E6%BF%9F%E8%AD%B7%E5%9C%8B%E7%A6%AA%E5%AF%BA+Zhongshan+Taipei&amp;query_place_id=ChIJlVgnLkipQjQRI9uO0KKT0vE</description><styleUrl>#styleS</styleUrl><Point><coordinates>121.520868,25.072491,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Food &amp; Drink</name>
+<Placemark id="tw-w4128159"><name>4. Moon Moon Food, Qingdao East Road</name><description>雙月食品社青島店
+Zhongzheng
+Signature visit
+Bowls piled high with chicken and cabbage give a sense of how much goes into this Taipei kitchen’s long-simmered stock.
+Choose the Qingdao East Road shop for chicken soup with sesame noodles and arrive early for sticky rice.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%9B%99%E6%9C%88%E9%A3%9F%E5%93%81%E7%A4%BE%E9%9D%92%E5%B3%B6%E5%BA%97+Zhongzheng+Taipei&amp;query_place_id=ChIJgbsfD3GpQjQR7z5ZO22KdVQ</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.522038,25.043702,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1497373"><name>22. Xing Fu Tang, Ximending</name><description>幸福堂西門町旗艦店
+Wanhua
+Signature visit
+At the Hanzhong Street window you can watch the pearls being stirred through hot brown sugar before they streak a cup of cold milk.
+Order brown sugar boba with fresh milk and try a warm pearl before stirring it all together.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%B9%B8%E7%A6%8F%E5%A0%82%E8%A5%BF%E9%96%80%E7%94%BA%E6%97%97%E8%89%A6%E5%BA%97+Wanhua+Taipei&amp;query_place_id=ChIJu8eht52pQjQR3aHj2SHCj-8</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.507368,25.043382,0</coordinates></Point></Placemark>
+<Placemark id="tw-w2321241"><name>30. Din Tai Fung, Xinsheng</name><description>鼎泰豐新生店
+Zhongzheng
+Signature visit
+A short walk east of the original dumpling shop, the Xinsheng kitchen turns out bamboo baskets of finely pleated pork xiaolongbao.
+Take a queue number at 277 Xinyi Road Section 2 for a table and save room for steamed taro buns.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%BC%8E%E6%B3%B0%E8%B1%90%E6%96%B0%E7%94%9F%E5%BA%97+Zhongzheng+Taipei&amp;query_place_id=ChIJA-U6X-epQjQR-T9BLmEfUlc</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.532169,25.033806,0</coordinates></Point></Placemark>
+<Placemark id="tw-d8443091"><name>38. Taihodien, Xinyi Road</name><description>太和殿鴛鴦麻辣火鍋
+Da’an
+Signature visit
+Chili bean paste, Sichuan pepper and smoky black cardamom flavor a broth that soaks into remarkably tender tofu and duck blood curd.
+Reserve at 315 Xinyi Road Section 4 and try the curd before cooking thin slices of beef in the red broth.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%AA%E5%92%8C%E6%AE%BF%E9%B4%9B%E9%B4%A6%E9%BA%BB%E8%BE%A3%E7%81%AB%E9%8D%8B+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJ_z7E28urQjQRAWHwki-BPDE</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.555875,25.033388,0</coordinates></Point></Placemark>
+<Placemark id="tw-w419968"><name>39. Le Palais</name><description>頤宮中餐廳
+Datong
+Signature visit
+Yilan’s Cherry Valley ducks are the centerpiece of a Cantonese banquet here, with crisp roast skin and the option of a Peking duck feast in four courses.
+Reserve the 17th-floor restaurant at Palais de Chine and order your preferred duck preparation in advance.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%A0%A4%E5%AE%AE%E4%B8%AD%E9%A4%90%E5%BB%B3+Datong+Taipei&amp;query_place_id=ChIJr4YudW2pQjQR6s2rQHF7d5A</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.51687,25.049148,0</coordinates></Point></Placemark>
+<Placemark id="tw-w471694"><name>41. Yao Yue Teahouse</name><description>邀月茶坊
+Wenshan
+Signature visit
+A quiet slope beyond Maokong’s gondola station gives you space to follow the flavor of a locally grown oolong through several infusions.
+Take the Br15 or S10 bus from across the road at Maokong gondola station. The teahouse is at 6 Lane 40, Zhinan Road Section 3.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%82%80%E6%9C%88%E8%8C%B6%E5%9D%8A+Wenshan+Taipei&amp;query_place_id=ChIJGeXVHiUAaDQRh5iAH6qA7E4</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.597309,24.96743,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1464741"><name>42. Shin Tung Nan Seafood, Tingzhou</name><description>新東南海鮮餐廳汀州店
+Zhongzheng
+Signature visit
+What began as a family noodle stall grew into a Taiwanese banquet house where a table can work through shellfish, whole fish and stir-fries.
+Take a group to 105 Tingzhou Road Section 1 and check the day’s prices for scallion abalone and pan-fried pomfret.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%96%B0%E6%9D%B1%E5%8D%97%E6%B5%B7%E9%AE%AE%E9%A4%90%E5%BB%B3%E6%B1%80%E5%B7%9E%E5%BA%97+Zhongzheng+Taipei&amp;query_place_id=ChIJtT-8VKOpQjQRRpmHnNwXNog</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.508736,25.028942,0</coordinates></Point></Placemark>
+<Placemark id="tw-w462491"><name>44. Niu Dian Beef Noodles</name><description>牛店精燉牛肉麵
+Wanhua
+Signature visit
+A chef’s long-simmered stock gives unusual depth to both the delicate clear soup and the spicier red-braised bowl at this Ximen noodle house.
+Order one of each to share at 91 Kunming Street and taste the broths before adding condiments.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%89%9B%E5%BA%97%E7%B2%BE%E7%87%89%E7%89%9B%E8%82%89%E9%BA%B5+Wanhua+Taipei&amp;query_place_id=ChIJSzyDUAipQjQRPLcYN7ta84k</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.504781,25.042553,0</coordinates></Point></Placemark>
+<Placemark id="tw-w419948"><name>47. Indulge Experimental Bistro</name><description>實驗創新餐酒館
+Da’an
+Signature visit
+Aki Wang’s bar treats the growing region and processing of Taiwanese tea as starting points for cocktails with local fruit and botanicals.
+Book on Fuxing South Road and ask the bartender to build your first choice around a favorite tea style.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%AF%A6%E9%A9%97%E5%89%B5%E6%96%B0%E9%A4%90%E9%85%92%E9%A4%A8+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJ5TXg4tCrQjQRNDAoeL3zmoE</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.544798,25.039145,0</coordinates></Point></Placemark>
+<Placemark id="tw-d18132863"><name>52. Taiwan Salt and Pepper Chicken, Dazhi</name><description>臺灣鹽酥雞創始總店
+Zhongshan
+Signature visit
+The long display at this Dazhi counter lets you build a bag of Taiwanese fried snacks one ingredient at a time.
+At 530 Beian Road, add squid or mushrooms to popcorn chicken and ask for basil and a dusting of pepper salt.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E7%81%A3%E9%B9%BD%E9%85%A5%E9%9B%9E%E5%89%B5%E5%A7%8B%E7%B8%BD%E5%BA%97+Zhongshan+Taipei&amp;query_place_id=ChIJtfTMuAWsQjQRZAjRu3jqBPc</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.54663,25.079711,0</coordinates></Point></Placemark>
+<Placemark id="tw-w6142712"><name>54. Taiwanese Handmade Fruit Ice Cream</name><description>台灣手作水果冰淇淋
+Da’an
+For enthusiasts
+A freezer on Linjiang Street holds a collection of light, almost sorbet-like ices in flavors drawn from Taiwan’s fruit stalls.
+At number 64, check for custard apple or longan and split two flavors with a friend.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E7%81%A3%E6%89%8B%E4%BD%9C%E6%B0%B4%E6%9E%9C%E5%86%B0%E6%B7%87%E6%B7%8B+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJi6zs38qrQjQR-ZKgcHPbgiw</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.555746,25.029719,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1461747"><name>56. Hanko 60</name><description>如醉如夢
+Wanhua
+For enthusiasts
+A mock ticket booth near Ximen’s cinema strip leads to a bar where even the cocktail glasses play tricks on the audience.
+Find the mock cinema at 60 Hankou Street Section 2 and ask whether the drink hidden in popcorn is on the menu.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A6%82%E9%86%89%E5%A6%82%E5%A4%A2+Wanhua+Taipei&amp;query_place_id=ChIJJ6OuLg-pQjQRDfq7CLUh-Ac</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.505214,25.045944,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1461749"><name>68. Geography Bar</name><description>地理系酒吧
+Wanhua
+For enthusiasts
+Each part of Taiwan gets a different flavor on a drinks list that draws on the island’s fruit and teas.
+Go up to the fourth floor at 92-2 Kunming Street and pick a drink for a region you’ve visited.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%B0%E7%90%86%E7%B3%BB%E9%85%92%E5%90%A7+Wanhua+Taipei&amp;query_place_id=ChIJpZ9I1wipQjQRiFxIZvVP9EY</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.505248,25.044854,0</coordinates></Point></Placemark>
+<Placemark id="tw-w3605408"><name>70. Yi Pin Huadiao Chicken, Civic Boulevard</name><description>一品花雕雞市民旗艦店
+Songshan
+For enthusiasts
+One pot changes course halfway through dinner as chicken cooked down with fragrant rice wine becomes the base for a shared soup.
+Order the house huadiao chicken with friends at the Civic Boulevard flagship and eat some straight from the pan before the broth goes in.
+https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%80%E5%93%81%E8%8A%B1%E9%9B%95%E9%9B%9E%E5%B8%82%E6%B0%91%E6%97%97%E8%89%A6%E5%BA%97+Songshan+Taipei&amp;query_place_id=ChIJ32GmDMSrQjQRSIMBVtVqVVQ</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.552743,25.044658,0</coordinates></Point></Placemark>
+<Placemark id="tw-d13386185"><name>74. Kasasagi Coffee Roasters</name><description>鵲咖啡
+Xinyi
+For enthusiasts
+At a roastery tucked away near Yongchun, the team sets the pace for a reserved coffee tasting built around its own beans.
+Reserve before visiting 19 Alley 3, Lane 236, Zhongxiao East Road Section 5. Check whether you can add the house tiramisu.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%B5%B2%E5%92%96%E5%95%A1+Xinyi+Taipei&amp;query_place_id=ChIJ60gbTomrQjQRasmFzCTIHhQ</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.573115,25.040526,0</coordinates></Point></Placemark>
+<Placemark id="tw-w9979796"><name>80. Douhua Sen</name><description>豆花森
+Xinyi
+For enthusiasts
+Soft curds float in soy milk or brown sugar syrup at this small shop behind the towers of Xinyi. The contrast comes from peanuts and two different jellies.
+Try the soy milk version with peanuts, aiyu and agar jelly. From Wuxing Street take Lane 156, turn into Alley 2 and look for number 6.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%B1%86%E8%8A%B1%E6%A3%AE+Xinyi+Taipei&amp;query_place_id=ChIJ4c3ftQ2rQjQRCvL4uzlgRUA</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.5614,25.02917,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4936732"><name>81. Bandao Beef Noodle</name><description>半島牛肉麵
+Xinyi
+Strong all-round visit
+Generous chunks of beef fill the bowl at this little noodle shop in a side lane near Taipei City Hall.
+Order the beef noodle soup at 23 Lane 215, Zhongxiao East Road Section 5. Look for 半島牛肉麵 just north of the avenue.
+https://www.google.com/maps/search/?api=1&amp;query=25.041890%2C121.570298</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.570298,25.04189,0</coordinates></Point></Placemark>
+<Placemark id="tw-w478512"><name>84. Maokong Tea House, Gondola Branch</name><description>貓空茶屋纜車店
+Wenshan
+For enthusiasts
+The little shop near the upper gondola station serves Maokong’s tea flavors as soft serve finished with a cat-shaped biscuit.
+Look along Lane 38 and try the Tieguanyin ice cream before browsing the small tins of loose tea.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%B2%93%E7%A9%BA%E8%8C%B6%E5%B1%8B%E7%BA%9C%E8%BB%8A%E5%BA%97+Wenshan+Taipei&amp;query_place_id=ChIJA9P30zkBaDQR6BRIueOOjTA</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.587955,24.968017,0</coordinates></Point></Placemark>
+<Placemark id="tw-d7153336"><name>87. Lao Peng You, Anhe Road</name><description>老朋友小酌熱炒
+Da’an
+Strong all-round visit
+A table covered in small plates of wok-fried food and glasses of cold beer captures the social ritual of a Taiwanese rechao dinner.
+Bring friends to 36 Anhe Road Section 2 and start with a stir-fried shellfish dish and the day’s greens.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%80%81%E6%9C%8B%E5%8F%8B%E5%B0%8F%E9%85%8C%E7%86%B1%E7%82%92+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJ7YtJ8cyrQjQRiNsxNu9BYvo</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.552248,25.031544,0</coordinates></Point></Placemark>
+<Placemark id="tw-w83242"><name>91. SunnyHills, Minsheng Park</name><description>微熱山丘民生公園門市
+Songshan
+For enthusiasts
+This quiet stop beside the park pairs tea with a sharply fruity cake whose filling keeps the texture of Taiwan-grown pineapple.
+Find the shop down Lane 36 and taste the original cake with tea before choosing a box to carry home.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%BE%AE%E7%86%B1%E5%B1%B1%E4%B8%98%E6%B0%91%E7%94%9F%E5%85%AC%E5%9C%92%E9%96%80%E5%B8%82+Songshan+Taipei&amp;query_place_id=ChIJq4s2Bu2rQjQRfjAcdNLFsrY</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.557164,25.057899,0</coordinates></Point></Placemark>
+<Placemark id="tw-w467493"><name>111. A Cheng Goose, Jilin Road Takeaway</name><description>阿城鵝肉吉林店
+Zhongshan
+For enthusiasts
+The Jilin Road counter sells goose from Yunlin sliced to order, with a choice of fragrant smoked skin or the subtler boiled version.
+Go to number 105 on Jilin Road for takeaway and ask for a portion of smoked goose to share.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%98%BF%E5%9F%8E%E9%B5%9D%E8%82%89%E5%90%89%E6%9E%97%E5%BA%97+Zhongshan+Taipei&amp;query_place_id=ChIJj50p7F2pQjQR4PKzyg50owk</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.530362,25.056406,0</coordinates></Point></Placemark>
+<Placemark id="tw-w3632287"><name>113. Qin Wei Guan</name><description>秦味館
+Da’an
+For enthusiasts
+The kitchen gives you a round of flatbread to tear into the little pieces that will soak up your lamb broth.
+Book ahead on Yanji Street and order the lamb paomo with a side of tart shredded potato.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%A7%A6%E5%91%B3%E9%A4%A8+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJ0_ua_cWrQjQRIbUBC-UUu_E</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.554592,25.039898,0</coordinates></Point></Placemark>
+<Placemark id="tw-d13362734"><name>117. Qingcheng Hainanese Chicken Rice</name><description>慶城海南雞飯
+Songshan
+Strong all-round visit
+The lunchtime line in this office district moves through just two choices, both featuring gently poached thigh meat over rice.
+Drop into Lane 16 behind Nanjing Fuxing Station on a weekday and ask for set two to include the vegetable sides.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%85%B6%E5%9F%8E%E6%B5%B7%E5%8D%97%E9%9B%9E%E9%A3%AF+Songshan+Taipei&amp;query_place_id=ChIJobbAd-erQjQRTyr_YtJbjOc</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.545538,25.052913,0</coordinates></Point></Placemark>
+<Placemark id="tw-w5371540"><name>126. Healing Herbar</name><description>老濟安青草店
+Wanhua
+For enthusiasts
+A traditional Wanhua herb shop doubles as a tea counter where leaves and roots go into drinks ranging from mild and sweet to intensely bitter.
+Go to 84 Xichang Street and tell the staff how bitter you like your tea before they suggest a blend.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%80%81%E6%BF%9F%E5%AE%89%E9%9D%92%E8%8D%89%E5%BA%97+Wanhua+Taipei&amp;query_place_id=ChIJ2yK2J6ipQjQRzR5cJ_Bw37o</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.500691,25.041205,0</coordinates></Point></Placemark>
+<Placemark id="tw-d19124539"><name>128. A Joy at Taipei 101</name><description>饗 A Joy
+Xinyi
+Strong all-round visit
+On the 86th floor of Taipei 101, a sprawling buffet puts seasonal Taiwanese produce into Japanese, European and local dishes.
+Book a sitting in advance and look for the island’s seafood and fruit before filling a plate at the international counters.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%A5%97+A+Joy+Xinyi+Taipei&amp;query_place_id=ChIJbwzev3arQjQRYhE7fLo9EnI</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.564539,25.033976,0</coordinates></Point></Placemark>
+<Placemark id="tw-w5038216"><name>131. Jingimoo, Yongkang</name><description>金雞母永康店
+Da’an
+For enthusiasts
+A Taiwanese bowl of shaved ice takes the form of an elaborate plated dessert at this small shop in a lane off Lishui Street.
+Go to 11 Lane 7 and ask which seasonal fruit ice is available before choosing a bowl to share.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%87%91%E9%9B%9E%E6%AF%8D%E6%B0%B8%E5%BA%B7%E5%BA%97+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJVW7LCoKpQjQRSjckGD6x8hY</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.52931,25.03097,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1278969"><name>135. Yang Shin Vegetarian, Songjiang</name><description>養心茶樓蔬食飲茶
+Zhongshan
+For enthusiasts
+Whole baskets of traditionally meat-filled dim sum get vegetarian interpretations alongside Taiwanese dishes such as stinky tofu.
+Book the main restaurant at 128 Songjiang Road and start with vegetarian xiaolongbao.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%A4%8A%E5%BF%83%E8%8C%B6%E6%A8%93%E8%94%AC%E9%A3%9F%E9%A3%B2%E8%8C%B6+Zhongshan+Taipei&amp;query_place_id=ChIJG9CYlmCpQjQRUPsSe31WS4I</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.532793,25.052786,0</coordinates></Point></Placemark>
+<Placemark id="tw-w3577527"><name>136. Yangming Spring, Shilin</name><description>陽明春天心五藝文創園區
+Shilin
+For enthusiasts
+A garden retreat on the way up Yangmingshan frames a series of vegan dishes built around produce selected each day.
+Reserve the Jingshan Road dining room, share dietary needs in advance and leave time to walk the grounds.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%99%BD%E6%98%8E%E6%98%A5%E5%A4%A9%E5%BF%83%E4%BA%94%E8%97%9D%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80+Shilin+Taipei&amp;query_place_id=ChIJp602Vu2tQjQRlBz62h-C6Rk</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.559389,25.144195,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1497305"><name>138. Taihu Driftwood, Ximen</name><description>臺虎西門
+Wanhua
+Strong all-round visit
+Taihu’s Ximen taproom brings a beach bar’s weathered wood and a broad choice of Taiwanese draft beer to the old cinema district.
+Find the ground-floor bar at 46 Kunming Street and try a fruit beer alongside a hop-forward pale ale.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E8%99%8E%E8%A5%BF%E9%96%80+Wanhua+Taipei&amp;query_place_id=ChIJu3RaJw-pQjQR3vka7zlAlSk</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.505598,25.046824,0</coordinates></Point></Placemark>
+<Placemark id="tw-w99001"><name>141. Yu Chocolatier</name><description>畬室法式巧克力甜點創作
+Da’an
+For enthusiasts
+Yu Hsuan Cheng brings the fruit and tea flavors of Taiwan into a French chocolate workshop with fresh pastries and a library of spirits.
+Look for the boutique off Ren’ai Road and ask which seasonal bonbons pair well with the Taiwanese tea on offer.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%95%AC%E5%AE%A4%E6%B3%95%E5%BC%8F%E5%B7%A7%E5%85%8B%E5%8A%9B%E7%94%9C%E9%BB%9E%E5%89%B5%E4%BD%9C+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJPz68SM6rQjQR3LcCwUhidLA</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.550085,25.03708,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1552152"><name>144. Paris 1930 de Hideki Takayama</name><description>巴黎廳1930高山英紀
+Zhongshan
+For enthusiasts
+Taiwanese teas and spices tie together Japanese and local seafood in Hideki Takayama’s French menus at the Landis.
+Book the second-floor dining room and ask about matching teas to the courses.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%B7%B4%E9%BB%8E%E5%BB%B31930%E9%AB%98%E5%B1%B1%E8%8B%B1%E7%B4%80+Zhongshan+Taipei&amp;query_place_id=ChIJt3yXuFupQjQR0pLIrUjWiN8</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.530066,25.062904,0</coordinates></Point></Placemark>
+<Placemark id="tw-w419955"><name>152. Draft Land, Zhongxiao</name><description>Draft Land 東區店
+Da’an
+For enthusiasts
+Angus Zou’s compact standing bar uses a whole bank of taps to pour cocktails at the speed of draft beer.
+Look for number 2 in Lane 248 and ask which of the current taps features Taiwanese tea.
+https://www.google.com/maps/search/?api=1&amp;query=Draft+Land+%E6%9D%B1%E5%8D%80%E5%BA%97+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJpQsd38WrQjQRhjxdDMIXkPg</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.554006,25.040977,0</coordinates></Point></Placemark>
+<Placemark id="tw-w445447"><name>157. Fika Fika Cafe, Yitong</name><description>Fika Fika Cafe 伊通店
+Zhongshan
+Strong all-round visit
+A Taipei winner of the Nordic roasting competition created this bright café by a Zhongshan park to show off lighter roasts.
+Choose a single-origin filter coffee at the Yitong Street branch and ask about the roast before buying beans.
+https://www.google.com/maps/search/?api=1&amp;query=Fika+Fika+Cafe+%E4%BC%8A%E9%80%9A%E5%BA%97+Zhongshan+Taipei&amp;query_place_id=ChIJEfselmGpQjQR7yaK-dqDBJ4</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.535247,25.050456,0</coordinates></Point></Placemark>
+<Placemark id="tw-w5039105"><name>160. Kavalan Whisky Bar</name><description>噶瑪蘭威士忌酒吧
+Zhongshan
+For enthusiasts
+The Yilan distillery’s city bar puts different cask finishes of Taiwan’s warm-climate single malt within reach of one tasting.
+Head upstairs at 1 Nanjing East Road Section 2 and ask which Solist single casks are available side by side.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%99%B6%E7%91%AA%E8%98%AD%E5%A8%81%E5%A3%AB%E5%BF%8C%E9%85%92%E5%90%A7+Zhongshan+Taipei&amp;query_place_id=ChIJJWVXOCKpQjQRtkz2_8tap9o</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.527949,25.05233,0</coordinates></Point></Placemark>
+<Placemark id="tw-w437929"><name>162. CÉ LA VI Taipei</name><description>CÉ LA VI 台北
+Xinyi
+Strong all-round visit
+The step-like sections of Taipei 101 come into view at eye level from a terrace high on the neighboring Breeze Nanshan tower.
+Check terrace access and minimum spend for the 48th-floor Skybar before reserving around sunset.
+https://www.google.com/maps/search/?api=1&amp;query=C%C3%89+LA+VI+%E5%8F%B0%E5%8C%97+Xinyi+Taipei&amp;query_place_id=ChIJBbmWOFurQjQRNX37_nw5dB4</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.567383,25.03435,0</coordinates></Point></Placemark>
+<Placemark id="tw-d19346928"><name>163. Golden Taiwanese Vermicelli</name><description>黃金麵線
+Songshan
+For enthusiasts
+At this Songshan stall, fine noodles carry a bonito broth with oysters, diced pork and intestine, alongside an unexpected second specialty of soup dumplings.
+Ask for the mixed bowl in Lane 160 off Minquan East Road Section 3, then add garlic or chili oil to taste.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%BB%83%E9%87%91%E9%BA%B5%E7%B7%9A+Songshan+Taipei&amp;query_place_id=ChIJ62CYaOWrQjQRgDwg4C5xxyA</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.547706,25.060653,0</coordinates></Point></Placemark>
+<Placemark id="tw-w436870"><name>166. Simple Kaffa, Huashan Flagship</name><description>興波咖啡華山旗艦店
+Zhongzheng
+For enthusiasts
+World barista champion Berg Wu’s flagship makes a showcase of roast profiles in a tall, brick-lined room across from Huashan 1914.
+At the counter on Zhongxiao East Road, ask which single origin they recommend for a hand pour that day.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%88%88%E6%B3%A2%E5%92%96%E5%95%A1%E8%8F%AF%E5%B1%B1%E6%97%97%E8%89%A6%E5%BA%97+Zhongzheng+Taipei&amp;query_place_id=ChIJOSHdzpqpQjQReth3v_hHnTk</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.52769,25.043903,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4814169"><name>172. Serenity Vegetarian, Qingcheng</name><description>祥和蔬食料理慶城店
+Songshan
+For enthusiasts
+Meatless cooking meets the heat of Sichuan at a dining room facing Qingcheng Park, with vegetables taking the lead in familiar stir-fries.
+Reserve the Songshan branch and ask which dishes pair the heat of Sichuan pepper with king oyster mushrooms or tofu.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%A5%A5%E5%92%8C%E8%94%AC%E9%A3%9F%E6%96%99%E7%90%86%E6%85%B6%E5%9F%8E%E5%BA%97+Songshan+Taipei&amp;query_place_id=ChIJLQTXZxmrQjQRSPNU-lDDoSg</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.54639,25.05281,0</coordinates></Point></Placemark>
+<Placemark id="tw-w3066525"><name>173. Tien Hsiang Lo</name><description>天香樓
+Zhongshan
+For enthusiasts
+A line of Hangzhou cooking that traveled through Hong Kong survives in a room at the Landis inspired by West Lake.
+Reserve the basement restaurant for river shrimp with Longjing tea and a bowl of the Song-style fish soup.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A9%E9%A6%99%E6%A8%93+Zhongshan+Taipei&amp;query_place_id=ChIJt3yXuFupQjQR4fGsPcwIluI</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.529991,25.062883,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1718151"><name>175. Taipei Leechi</name><description>台北犁記
+Zhongshan
+For enthusiasts
+This Chang’an East Road bakery is a place to seek out flaky round pastries filled with fine mung bean paste alongside the usual pineapple cakes.
+Ask which mung bean cakes are in season and check the filling and use-by date if you are buying gifts for the journey home.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E7%8A%81%E8%A8%98+Zhongshan+Taipei&amp;query_place_id=ChIJIfjWzGOpQjQR85xiXimTS3k</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.534032,25.048597,0</coordinates></Point></Placemark>
+<Placemark id="tw-w442504"><name>178. Chun Shan Tea Shop</name><description>春山茶水舖
+Da’an
+Strong all-round visit
+A tea counter near Technology Building Station pours fragrant Four Seasons oolong and milk tea made with unusually small pearls.
+Look for 323 Fuxing South Road Section 2 on a weekday morning and order the oolong unsweetened.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%98%A5%E5%B1%B1%E8%8C%B6%E6%B0%B4%E8%88%96+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJhffc2i6qQjQRcEMd2wIyjGc</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.543567,25.023897,0</coordinates></Point></Placemark>
+<Placemark id="tw-d20053357"><name>183. Sugar Bistro, Yongkang</name><description>小食糖永康本店
+Zhongzheng
+For enthusiasts
+Cambodian palm blossom sugar flavors the chiffon cakes and other desserts at this café in a Japanese-era house near Dongmen.
+Find the little courtyard in Lane 181 off Xinyi Road Section 2 and share a slice of chiffon cake over coffee.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E9%A3%9F%E7%B3%96%E6%B0%B8%E5%BA%B7%E6%9C%AC%E5%BA%97+Zhongzheng+Taipei&amp;query_place_id=ChIJfyatdoKpQjQRIGP49wVWMIQ</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.529468,25.034252,0</coordinates></Point></Placemark>
+<Placemark id="tw-w4863294"><name>185. Comida Toast, Beimen</name><description>可蜜達吐司北門店
+Zhongzheng
+Strong all-round visit
+Pork and egg toast shares the menu with a distinctly Taiwanese breakfast pizza made on a thin egg pancake.
+Head into Lane 21 off Zhonghua Road before lunch and pair the crisp toast with unsweetened black tea.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%AF%E8%9C%9C%E9%81%94%E5%90%90%E5%8F%B8%E5%8C%97%E9%96%80%E5%BA%97+Zhongzheng+Taipei&amp;query_place_id=ChIJj3oVX-GpQjQR4dbvBh0_Nb0</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.510464,25.046436,0</coordinates></Point></Placemark>
+<Placemark id="tw-w84175"><name>187. Wulao, Zhongshan</name><description>無老鍋台北中山店
+Zhongshan
+For enthusiasts
+Folded sheets of beancurd and dumplings called ice cream tofu make a distinctive counterpoint to this Taiwanese chain’s rich broths.
+Book the branch at 36-1 Zhongshan North Road Section 2 and ask for the house tofu in a split pot with spicy and mild sides.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%84%A1%E8%80%81%E9%8D%8B%E5%8F%B0%E5%8C%97%E4%B8%AD%E5%B1%B1%E5%BA%97+Zhongshan+Taipei&amp;query_place_id=ChIJlXqQA2mpQjQRBwJxnKmq3Ek</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.522374,25.054402,0</coordinates></Point></Placemark>
+<Placemark id="tw-w3605344"><name>195. Hao Ji Danzai Noodles</name><description>好記擔仔麵
+Zhongshan
+For enthusiasts
+Small bowls of Tainan-style noodles topped with shrimp and minced pork leave room for a meal chosen from the dishes on display.
+At 79 Jilin Road, order a bowl each and point out a few seafood dishes to share.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A5%BD%E8%A8%98%E6%93%94%E4%BB%94%E9%BA%B5+Zhongshan+Taipei&amp;query_place_id=ChIJDV9uW2epQjQR43zG4K2WfJ4</description><styleUrl>#styleF</styleUrl><Point><coordinates>121.530249,25.055182,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Shops</name>
+<Placemark id="tw-w79400"><name>25. Guang Hua Digital Plaza</name><description>光華數位新天地
+Zhongzheng
+Signature visit
+Small computer merchants fill successive floors with enough boards, drives and peripherals to assemble a PC part by part.
+Bring exact model numbers and compare quotes and overseas warranty terms at several counters before buying.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%85%89%E8%8F%AF%E6%95%B8%E4%BD%8D%E6%96%B0%E5%A4%A9%E5%9C%B0+Zhongzheng+Taipei&amp;query_place_id=ChIJfc45RGOpQjQRh_HHWVA41kw</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.532033,25.045272,0</coordinates></Point></Placemark>
+<Placemark id="tw-w454355"><name>28. Eslite Spectrum Songyan</name><description>誠品生活松菸
+Xinyi
+Signature visit
+Taipei’s tradition of late-night book browsing lives on in a third-floor book and music hall beside the former tobacco factory.
+Come before the lower floors close for stationery and craft counters, or go straight to the bookshop after a late performance.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%AA%A0%E5%93%81%E7%94%9F%E6%B4%BB%E6%9D%BE%E8%8F%B8+Xinyi+Taipei&amp;query_place_id=ChIJid5gFL-rQjQRuDnNVuYE0gk</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.561457,25.044545,0</coordinates></Point></Placemark>
+<Placemark id="tw-d2723510"><name>48. Wang Tea, Dadaocheng</name><description>有記名茶大稻埕門市
+Datong
+Signature visit
+A working refinery behind the shop still uses baskets and charcoal to finish Taiwanese tea.
+Compare Wenshan pouchong with a deeper roast of Tieguanyin in the shop. Book the factory tour in advance. The listed group rate is NT$4,000 for up to 20.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%89%E8%A8%98%E5%90%8D%E8%8C%B6%E5%A4%A7%E7%A8%BB%E5%9F%95%E9%96%80%E5%B8%82+Datong+Taipei&amp;query_place_id=ChIJB21VvxSpQjQRV9S18iotapg</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.5131205,25.0556719,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126735"><name>67. Syntrend</name><description>三創生活園區
+Zhongzheng
+Strong all-round visit
+Hands-on electronics showrooms give way to gaming equipment, anime figures and collectible toys in a tower beside Guang Hua.
+Try the display gear first, then check the floor guide for gaming and model shops as you go up.
+https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%89%E5%89%B5%E7%94%9F%E6%B4%BB%E5%9C%92%E5%8D%80+Zhongzheng+Taipei&amp;query_place_id=ChIJc1otWHupQjQRYn2ASKtWHps</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.531319,25.045498,0</coordinates></Point></Placemark>
+<Placemark id="tw-w3543000"><name>77. Lai Hao, Yongkang</name><description>來好永康店
+Da’an
+Strong all-round visit
+Old window grilles, patterned tiles and striped market bags turn up as motifs on small gifts from Taiwanese designers.
+From Dongmen Exit 5, look for 11 Lane 6, Yongkang Street. Compare the patterns on the stationery and the fabrics.
+https://www.google.com/maps/search/?api=1&amp;query=%E4%BE%86%E5%A5%BD%E6%B0%B8%E5%BA%B7%E5%BA%97+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJcQs8RYKpQjQR9TIAoiWqJoU</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.529218,25.032756,0</coordinates></Point></Placemark>
+<Placemark id="tw-d4312155"><name>79. Taipei Design Materials Center</name><description>台北設計建材中心
+Neihu
+For enthusiasts
+Designers can compare architectural finishes at full scale across several floors of specialist showrooms in Neihu.
+Go to the fourth floor for timber and fabrics, then move up one level to see the kitchen systems and tiles.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E8%A8%AD%E8%A8%88%E5%BB%BA%E6%9D%90%E4%B8%AD%E5%BF%83+Neihu+Taipei&amp;query_place_id=ChIJ-WoD5oOrQjQRW7kr7bOQPKs</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.5784656,25.0596691,0</coordinates></Point></Placemark>
+<Placemark id="tw-w388937"><name>129. White Wabbit Records</name><description>小白兔唱片
+Da’an
+For enthusiasts
+This Pucheng Street shop puts Taiwan’s independent bands on the same racks as imports from small labels overseas.
+Look for local releases on CD and vinyl and ask the staff for a Taiwanese band in a style you like.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E7%99%BD%E5%85%94%E5%94%B1%E7%89%87+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJR1oIi4-pQjQRW3Cb-H5c2fE</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.527178,25.0243,0</coordinates></Point></Placemark>
+<Placemark id="tw-w126726"><name>134. Taipei City Mall</name><description>台北地下街
+Zhongzheng
+For enthusiasts
+Beneath Civic Boulevard, rows of display cabinets and capsule machines make it possible to compare game releases and anime figures across dozens of small shops.
+Follow the yellow Y signs from Taipei Main Station. Use Y18 as a meeting point and note the nearest exit number before comparing prices farther along the corridor.
+https://www.google.com/maps/search/?api=1&amp;query=25.049065%2C121.514034</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.5140345,25.0490649,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1864242"><name>139. Pon Ding</name><description>朋丁
+Zhongshan
+For enthusiasts
+A former three-storey home in a Zhongshan lane takes publications directly from independent artists and makes room for exhibitions upstairs.
+Start with locally made zines and photobooks, then check what is showing before heading upstairs.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%8B%E4%B8%81+Zhongshan+Taipei&amp;query_place_id=ChIJccqgUG6pQjQRCTInoN_IsYU</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.52204,25.049193,0</coordinates></Point></Placemark>
+<Placemark id="tw-d6919786"><name>184. Plain Stationery and Café</name><description>直物生活文具
+Zhongzheng
+For enthusiasts
+An independent stationery designer sells its own Research Notes notebooks, rubber stamps and ink pads alongside a house coffee roaster.
+Turn right from Zhongxiao Xinsheng Station Exit 5 and compare the paper stocks and stamp designs before settling in for coffee.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%9B%B4%E7%89%A9%E7%94%9F%E6%B4%BB%E6%96%87%E5%85%B7+Zhongzheng+Taipei&amp;query_place_id=ChIJV-yxcXypQjQRUPv6rvDFgyA</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.5318946,25.0410535,0</coordinates></Point></Placemark>
+<Placemark id="tw-d10882290"><name>194. NOKE</name><description>忠泰樂生活
+Zhongshan
+Strong all-round visit
+Changing installations and illustration shows thread through a mall with dedicated floors for design objects and books.
+Check the art schedule before browsing the creative shops on level three and the Tsutaya bookshop on four.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%BF%A0%E6%B3%B0%E6%A8%82%E7%94%9F%E6%B4%BB+Zhongshan+Taipei&amp;query_place_id=ChIJs6PcNdqtQjQRvHODLFa0L-s</description><styleUrl>#styleR</styleUrl><Point><coordinates>121.5570418,25.0821469,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Experiences</name>
+<Placemark id="tw-w126752"><name>19. Kuo Yuan Ye Pastry Museum, Shilin</name><description>郭元益糕餅博物館台北士林館
+Shilin
+Signature visit
+At a family confectioner’s museum you press pineapple cakes into moulds, then learn how pastries mark weddings and first birthdays while the batch bakes.
+Book the Shilin class on the fourth floor at 546 Wenlin Road. Allow two hours plus 20 minutes to check in. Check the age rules for individual and family sessions.
+https://www.google.com/maps/search/?api=1&amp;query=%E9%83%AD%E5%85%83%E7%9B%8A%E7%B3%95%E9%A4%85%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%8F%B0%E5%8C%97%E5%A3%AB%E6%9E%97%E9%A4%A8+Shilin+Taipei&amp;query_place_id=ChIJSfGSF72uQjQRrsKSQnyDY6g</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.524117,25.097461,0</coordinates></Point></Placemark>
+<Placemark id="tw-w6498234"><name>26. Taipei Dome</name><description>臺北大巨蛋
+Xinyi
+Signature visit
+A baseball crowd here follows the action with player chants and choreographed cheering beneath the great enclosed roof.
+Look for a professional game listed specifically at Taipei Dome and choose a seat near your team’s cheering section.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%A4%A7%E5%B7%A8%E8%9B%8B+Xinyi+Taipei&amp;query_place_id=ChIJm6BTWcerQjQR-JQqd521Sv8</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.559507,25.042437,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1145153"><name>37. Maokong Gondola</name><description>貓空纜車
+Wenshan
+Signature visit
+The cabins swing out over forested ravines toward Zhinan Temple and the tea hills above Wenshan.
+Board by Taipei Zoo. Check wind and maintenance notices, especially for Mondays. Glass-floor cabins have a separate queue.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%B2%93%E7%A9%BA%E7%BA%9C%E8%BB%8A+Wenshan+Taipei&amp;query_place_id=ChIJD5VOMYuqQjQRwVwA5ywyWvM</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.576333,24.995951,0</coordinates></Point></Placemark>
+<Placemark id="tw-w116926"><name>45. TaipeiEYE</name><description>臺北戲棚
+Zhongshan
+Signature visit
+Short, surtitled productions bring the painted faces, acrobatics and percussion of Peking opera into a theatre small enough to follow the gestures.
+Book a show and arrive early to watch the makeup. At 113 Zhongshan North Road Section 2, turn onto Jinzhou Street for the entrance.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E6%88%B2%E6%A3%9A+Zhongshan+Taipei&amp;query_place_id=ChIJd_mcLNCoQjQReW80_YeRhug</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.523353,25.060427,0</coordinates></Point></Placemark>
+<Placemark id="tw-w952"><name>55. Taipei Children’s Amusement Park</name><description>臺北市兒童新樂園
+Shilin
+Strong all-round visit
+Children can ride the monorail, a carousel of sea creatures and a swinging treasure ship in a single compact park.
+Check the height rules for each ride and look up the maintenance schedule before choosing a day in Shilin.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%92%E7%AB%A5%E6%96%B0%E6%A8%82%E5%9C%92+Shilin+Taipei&amp;query_place_id=ChIJG9qGWr-uQjQRR1iXVOTfVl8</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.514951,25.097235,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79274"><name>57. National Concert Hall</name><description>國家音樂廳
+Zhongzheng
+For enthusiasts
+A monumental pipe organ towers above the stage where Taiwan’s National Symphony Orchestra gives its Taipei concerts.
+Choose an orchestral or organ programme in the main hall and head to the north side of Liberty Square for the entrance.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E5%AE%B6%E9%9F%B3%E6%A8%82%E5%BB%B3+Zhongzheng+Taipei&amp;query_place_id=ChIJcwObHJ6pQjQRgnIm9Ugv0Nc</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.519236,25.037049,0</coordinates></Point></Placemark>
+<Placemark id="tw-w6839949"><name>59. TourMeAway Old Town Walk</name><description>Zhongzheng
+For enthusiasts
+Guides trace changes of government and the events of 1947 on foot from 228 Peace Memorial Park past the Presidential Office to the old market streets.
+Reserve a tip-based departure and meet at NTU Hospital Station Exit 4 for the walk toward Ximending.
+https://www.google.com/maps/search/?api=1&amp;query=25.042766%2C121.516260</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.51626,25.042766,0</coordinates></Point></Placemark>
+<Placemark id="tw-w3996595"><name>66. Witch House</name><description>女巫店
+Da’an
+For enthusiasts
+At this feminist café near National Taiwan University, songwriters and indie bands play to an audience seated close to the stage.
+Pick a set from the live calendar and bring cash and ID for the door unless the listing specifies advance tickets.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%A5%B3%E5%B7%AB%E5%BA%97+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJXWgb_4ipQjQR5zaBg-r3ryU</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.533642,25.020572,0</coordinates></Point></Placemark>
+<Placemark id="tw-d13386276"><name>73. Ximen Wuchang Marble Arcade</name><description>小彈珠研究所 西門武昌店
+Wanhua
+For enthusiasts
+Play a Taiwanese night market game indoors. Pull back the spring and judge how much force will send the marble into a scoring pocket.
+Find 26 Wuchang Street Section 2 in Ximending. Some maps label the arcade 小時候彈珠堂. Ask for one round to learn the board before buying more games.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E5%BD%88%E7%8F%A0%E7%A0%94%E7%A9%B6%E6%89%80+%E8%A5%BF%E9%96%80%E6%AD%A6%E6%98%8C%E5%BA%97+Wanhua+Taipei&amp;query_place_id=ChIJc-V8WB2pQjQRPVGhq_xw9aI</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.5078447,25.0443911,0</coordinates></Point></Placemark>
+<Placemark id="tw-w79273"><name>78. National Theater</name><description>國家戲劇院
+Zhongzheng
+For enthusiasts
+Inside the palace-style hall on the south side of Liberty Square, Taiwanese dance and theatre companies share the stage with visiting productions.
+Look for a local company on the calendar and check the language and surtitles before booking a spoken play.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E5%AE%B6%E6%88%B2%E5%8A%87%E9%99%A2+Zhongzheng+Taipei&amp;query_place_id=ChIJcwObHJ6pQjQRQtvoATqmt5k</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.51816,25.035305,0</coordinates></Point></Placemark>
+<Placemark id="tw-w813530"><name>83. Miramar Ferris Wheel</name><description>美麗華摩天輪
+Zhongshan
+Strong all-round visit
+The wheel rises above a department store for a slow turn between the hills and the lights of the Keelung River valley.
+From Jiannan Road Station head to Miramar’s fifth floor and check the weather before buying a ticket near dusk.
+https://www.google.com/maps/search/?api=1&amp;query=%E7%BE%8E%E9%BA%97%E8%8F%AF%E6%91%A9%E5%A4%A9%E8%BC%AA+Zhongshan+Taipei&amp;query_place_id=ChIJc33P9hKsQjQRIc4lByk_c00</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.557748,25.082932,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1577630"><name>86. Taipei Music Center</name><description>臺北流行音樂中心
+Nangang
+For enthusiasts
+A hall designed for amplified music faces a separate exhibition building devoted to the story of Taiwanese pop.
+Use the hall north of Civic Boulevard for concerts. Check the calendar for a Taiwanese act. The rating covers the venue.
+https://www.google.com/maps/search/?api=1&amp;query=%E8%87%BA%E5%8C%97%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83+Nangang+Taipei&amp;query_place_id=ChIJGz-kcGWrQjQR8LeDgwnd8H0</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.599042,25.052693,0</coordinates></Point></Placemark>
+<Placemark id="tw-v194587P2"><name>97. Taipei Bike Works morning ride</name><description>Datong
+For enthusiasts
+After a Taiwanese breakfast, ride between the produce stalls of Shuanglian and the trading houses of Dihua Street, with time on the Tamsui riverside bikeway.
+Book the four-hour, 15 km ride. Meet at the blue sign at number 9, Lane 70, Section 2 of Chongqing North Road. Riders must be at least 12 and minors need a parent or guardian.
+https://www.google.com/maps/search/?api=1&amp;query=25.056154%2C121.513170</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.51317,25.056154,0</coordinates></Point></Placemark>
+<Placemark id="tw-kk12030"><name>102. HUBOX lamp workshop</name><description>HUBOX 手作復古工業風燈具
+Xinyi
+For enthusiasts
+At a workbench in Songyan, choose a wooden base, plan a laser engraving and fit metal pipes together to make a working desk lamp.
+Find HUBOX on level 2 of Eslite Songyan. Check the plug and voltage for home before booking. A shaped bulb or special switch may cost extra.
+https://www.google.com/maps/search/?api=1&amp;query=25.044519%2C121.561204</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.561204,25.044519,0</coordinates></Point></Placemark>
+<Placemark id="tw-t11879872"><name>106. VIVELAND Taipei</name><description>VIVELAND 台北三創
+Zhongzheng
+For enthusiasts
+HTC’s own arcade lets players take its headsets through a racing simulation or a cooperative game in the middle of Taipei’s electronics district.
+Go to the third floor of Syntrend and check the Taipei game menu and group size rules before buying a session.
+https://www.google.com/maps/search/?api=1&amp;query=VIVELAND+%E5%8F%B0%E5%8C%97%E4%B8%89%E5%89%B5+Zhongzheng+Taipei&amp;query_place_id=ChIJ2whYqGSpQjQRLkY9MejhsyE</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.5311294,25.0454897,0</coordinates></Point></Placemark>
+<Placemark id="tw-p13285644"><name>110. Withlocals, The 10 Tastings of Taipei</name><description>Da’an
+For enthusiasts
+A private guide pairs scallion pancakes and braised pork with stories of Dongmen’s food lanes and the surviving Taipei Prison wall.
+Book the three-hour street food tour, mention dietary needs in advance and meet outside Giordano by Dongmen Station Exit 5.
+https://www.google.com/maps/search/?api=1&amp;query=25.033555%2C121.529638</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.529638,25.033555,0</coordinates></Point></Placemark>
+<Placemark id="tw-d1274742"><name>153. EZ5 Live House</name><description>EZ5音樂餐廳
+Da’an
+For enthusiasts
+A succession of singers takes the stage in close quarters at an Anhe Road club that has hosted Taipei’s pop scene since 1991.
+Confirm the lineup and cover charge at 211 Anhe Road Section 2. Allow time to hear several singers over the course of the evening.
+https://www.google.com/maps/search/?api=1&amp;query=EZ5%E9%9F%B3%E6%A8%82%E9%A4%90%E5%BB%B3+Da%E2%80%99an+Taipei&amp;query_place_id=ChIJPc-mpBUCaDQRa-1Ew_XI0yA</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.550257,25.026053,0</coordinates></Point></Placemark>
+<Placemark id="tw-w3996530"><name>164. Legacy Taipei</name><description>傳音樂展演空間
+Zhongzheng
+For enthusiasts
+Mandarin singer-songwriters and touring bands play to a standing crowd in one of Huashan’s old industrial halls.
+Choose Legacy Taipei on the programme and head to central Hall 5A at Huashan 1914. Legacy TERA is across town in Nangang.
+https://www.google.com/maps/search/?api=1&amp;query=%E5%82%B3%E9%9F%B3%E6%A8%82%E5%B1%95%E6%BC%94%E7%A9%BA%E9%96%93+Zhongzheng+Taipei&amp;query_place_id=ChIJ_QYiGnupQjQRf4pPuC7qhJc</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.529481,25.045046,0</coordinates></Point></Placemark>
+<Placemark id="tw-w1461640"><name>191. PIPE Live Music</name><description>水管音樂
+Zhongzheng
+For enthusiasts
+The old riverside pumping station in Gongguan now fits a small standing audience around an independent band’s stage.
+Check the night’s bill before booking and walk from Gongguan Station Exit 2 toward the Xindian River.
+https://www.google.com/maps/search/?api=1&amp;query=%E6%B0%B4%E7%AE%A1%E9%9F%B3%E6%A8%82+Zhongzheng+Taipei&amp;query_place_id=ChIJa1Rks4ypQjQRj61Zbkvp-x8</description><styleUrl>#styleE</styleUrl><Point><coordinates>121.529012,25.010662,0</coordinates></Point></Placemark>
+</Folder>
+</Document></kml>

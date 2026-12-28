@@ -1,0 +1,21 @@
+{
+"version":"1.0 / 2026-12-26",
+"scales":{"sh":100,"ty":600,"ky":500,"os":500,"sz":100,"bj":100,"tw":1000,"hk":500,"sg":900},
+"category":{"A":"Areas","S":"Sights","F":"Food & Drink","R":"Shops","E":"Experiences"},
+"columns":["minimum reviewed","times B","leading star floor","combined star floor"],
+"bands":{
+"A":{"Standard":[150,0.75,4.2,4.10],"Wide":[1500,3,4.1,4.04],"Agreement":[150,0.5,4.1,4.10],"Exceptional":[100,0.33,4.5,4.35]},
+"S":{"Standard":[150,1,4.4,4.30],"Wide":[1500,4,4.2,4.16],"Agreement":[150,0.75,4.2,4.2],"Exceptional":[100,0.33,4.6,4.50]},
+"F":{"Standard":[200,1.5,4.5,4.40],"Wide":[2000,5,4.3,4.26],"Agreement":[200,1,4.3,4.30],"Exceptional":[120,0.5,4.7,4.57]},
+"R":{"Standard":[150,1,4.3,4.22],"Wide":[1500,4,4.2,4.14],"Agreement":[150,0.75,4.2,4.20],"Exceptional":[100,0.33,4.6,4.45]},
+"E":{"Standard":[150,1,4.5,4.35],"Wide":[1500,4,4.3,4.22],"Agreement":[150,0.75,4.3,4.25],"Exceptional":[100,0.33,4.7,4.55]}
+},
+"agreement":{"A":4.1,"S":4.2,"F":4.3,"R":4.2,"E":4.3},
+"floor":{"A":4.04,"S":4.16,"F":4.26,"R":4.14,"E":4.22},
+"veto":"Any below 3.5 with 100 reviews, or below 3.9 with at least 100 and at least a quarter of N",
+"consensus":"Sum of stars times square root of count, divided by sum of square roots across distinct platforms",
+"regret":"Only 22, 21, 12. Distinctiveness first, payoff second. Require a 2 on at least one axis, no zero. Distinctiveness 2 for a signature of the city or a truly unusual specimen, 1 if specifically differentiated, 0 if interchangeable. Payoff 2 for a compelling focused visit even on a short trip given friction, 1 if specifically worth a trip for the interested visitor, 0 if mostly a convenience.",
+"rank":"22 precedes 21 and 12. Within a group sort descending by evidence index, then N, combined, stable ID. Index = 45*clamp((adjusted - category floor)/(4.90 - category floor),0,1) + 45*clamp(log2(1 + N/B)/6,0,1) + 10*min(1,pairs/2). adjusted = (N*combined + 80*4)/(N+80). pairs counts platforms with at least 100 reviews and agreement rating. Index never affects admission.",
+"onePerBrand":"Ordinary branches compete for a single visit. Distinct flagship or concept can stand on its own only on separate evidence, same rule for each child in a district.",
+"cap":500
+}
