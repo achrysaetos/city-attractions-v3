@@ -1,0 +1,8 @@
+# Preserve release checksums, including CSV line endings, on every platform.
+* -text
+*.ttf binary
+*.pdf binary
+*.zip binary
+*.xlsx binary
+*.png binary
+*.bin binary
