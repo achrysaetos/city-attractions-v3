@@ -1,9 +1,0 @@
-S230 *119 This guide names the exact pair of trails in the reservoir walk.
-S320,321 ~*119 Each of these two sections covers part of the walk.
-S380 *170 The article identifies Maha Sasani Ramsi by its English name, Burmese Buddhist Temple.
-F893 *248 The restaurant list includes the Owen Road outlet by street.
-F601 ~*86 Separate restaurant at 10 Craig Road. The selected place is at number 7.
-F593 ~*252 The collective houses several dining brands at the same address. The individual counter needs a separate recommendation.
-F848 *46 Mavalli Tiffin Rooms is MTR. Both records say 438 Serangoon Road. Use the street address because the postcodes differ by one digit.
-F569 ~*55 New Bahru, different from the MacPherson outlet.
-F930 !*202 The earlier Liat Towers listing cannot substantiate the renamed restaurant in Palais Renaissance.

@@ -1,8 +1,0 @@
-KJ(190,'S','真如堂|永観堂|清水寺|安祥院|安養寺（倒蓮華）|誓願寺',loc=re.findall(r'【住所】(京都市[^\s]+)',string(article(190))),by='田中 京子',note='All six stops in the Rakuyo pilgrimage. The ritual has designated monthly dates.')
-KJ(200,'SAEFSFF','北野天満宮|上七軒|北野をどり|桜井屋|西陣織会館|西陣おのみやす|鶴屋吉信 本店',loc={3:'上七軒歌舞練場',4:'北野天満宮 東門近く',6:'西陣織会館 1階',7:'堀川今出川'},by='中村 ゆか',take='Kitano and Nishijin wheelchair itinerary with spring dance venue and restaurant inside the textile center. Consult the article for detailed ramp and door measurements.',note='Some places require assistance or a seat transfer. The itinerary is not entirely step free.')
-KJ(209,'R','フレスコ御池店|フレスコ東山安井店',tier='Reference',by='五島 望',take='Two named locations in the local supermarket shopping feature. Product mentions excluded.')
-KJ(218,'E','二条城公式ガイドツアー',tier="Reference",loc=['元離宮二条城 東大手門'],by='立岡美佐子',take="Guided castle visit. Japanese and English sessions, with same-day places subject to availability.")
-KJ(227,'F','盛華亭|竹香|京都中華 ハマムラ',loc={1:'左京区',2:'祇園'},by='立岡美佐子',note="Kyoto-style Chinese food. The historic 盛京亭 is distinct from 盛華亭.")
-KJ(235,'R','大垣書店 新文化ビルヂング店|大垣書店京都本店',loc=['西陣 area','京都経済センター 1F 四条烏丸'],tier="Reference",by='上田 ふみこ',take='Two named bookstore branches with different collections.')
-KJ(243,'E','香盛（こうもり）',loc=['仁和寺 右京区'],tier="Reference",by='京都観光Naviぷらす編集部',take='Incense experience at Ninna-ji. Confirm booking windows and current availability.')
-KJ(249,'E','大 文 字|妙法|船形|左大文字|鳥居形',loc=['銀閣寺奥八神社境内保存会集会所前','松ヶ崎 武與門ビル入口','西方寺駐車場','金閣寺門前','嵯峨鳥居本小坂町 八体地蔵付近'],tier='Reference',by="Kyoto Love.Kyoto",take="Five offering points for the 2026 Gozan fire festival. Annual addresses and dates need reconfirmation. No access to the fires themselves implied.")

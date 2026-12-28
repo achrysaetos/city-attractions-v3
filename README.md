@@ -1,60 +1,54 @@
 # City Atlas
 
-**Nine cities · 1,679 ranked visits · 435 signature picks · 252 outings**
+**1,679 ranked places · 9 cities · 5 categories · 252 outings**
 
-## Which file do I need?
+Open `City-Atlas.sqlite` with any current SQLite client. For the final list, start with **`places`**. For a quick count by city, use `city_summary`. The entire database is a snapshot intended for reading of the 28 December 2026 edition. The original record of the research remains in [commit 6c3bf4e](https://github.com/achrysaetos/city-attractions-v3/tree/6c3bf4efc1d7c8d4bb91bec7ffe8bf76df063339).
 
-Choose one file for your goal. Click **Download raw file** on its GitHub page. You can skip cloning the repository.
-
-| I want to | Download |
-|---|---|
-| Explore all nine cities on an offline map | [City-Atlas.html](outputs/five-category-atlas/City-Atlas.html) |
-| Use the final ranked dataset, including coordinates, ratings, review counts and guide matches | [Places.csv](outputs/five-category-atlas/Places.csv) |
-| Filter and compare places in Excel | [City-Atlas.xlsx](outputs/five-category-atlas/City-Atlas.xlsx) |
-| Get the map, planning tools, published evidence and method together | [City-Atlas-complete.zip](outputs/five-category-atlas/City-Atlas-complete.zip) |
-
-Open the standalone HTML in a browser. If you chose the ZIP, extract it and open `City-Atlas/START.html`. External links need an internet connection.
-
-For the finished map or list you can skip `atlas2/`, `atlas3/`, `archive/` and [discovery/](discovery). These folders support research, rebuilding and version history.
-
-## Shanghai second look
-
-[Illustrated notes](outputs/five-category-atlas/Shanghai-second-look.html) · [13 map pins](outputs/five-category-atlas/Shanghai-second-look.kml)
-
-These 13 cases explore what a traveler might miss when review thresholds change or when a walk has no listing of its own. This supplement came after the ZIP and is separate from the 148 ranked Shanghai visits.
-
-## Explore the release
-
-| City | Ranked visits | Outings |
-|---|---:|---:|
-| Shanghai | 148 | 22 |
-| Tokyo | 368 | 63 |
-| Kyoto | 196 | 28 |
-| Osaka | 116 | 15 |
-| Shenzhen | 56 | 13 |
-| Beijing | 162 | 23 |
-| Taipei | 197 | 26 |
-| Hong Kong | 165 | 24 |
-| Singapore | 271 | 38 |
-
-Each city uses the same five categories with separate selection rules for Areas, Sights, Food & Drink, Shops and Experiences. The ceiling is 500 visits per city. The evidence and judgment behind each selection are available for review.
-
-- [Field guide](outputs/five-category-atlas/Field-Guide.pdf) · [Workbook](outputs/five-category-atlas/City-Atlas.xlsx) · [Ranked places CSV](outputs/five-category-atlas/Places.csv)
-- [GeoJSON](outputs/five-category-atlas/All-cities.geojson) · [KML](outputs/five-category-atlas/All-cities.kml) · [Individual city maps](atlas3/delivery/City-Atlas/Maps)
-- [Decision search](outputs/five-category-atlas/Coverage.html) · [Guide comparison](outputs/five-category-atlas/Guide-Comparison.html)
-- [Reader’s guide](atlas3/delivery/City-Atlas/README.md) · [Method](atlas3/delivery/City-Atlas/Method/Notes.md) · [Credits and licenses](atlas3/delivery/City-Atlas/Credits.txt)
-- [Review evidence](atlas3/delivery/City-Atlas/Evidence) · [Guide register and matches](atlas3/delivery/City-Atlas/Guides) · [Sensitivity checks](atlas3/delivery/City-Atlas/Checks)
-
-## Verify the data
-
-The [unpacked release](atlas3/delivery/City-Atlas) contains the same files as the complete ZIP. From the repository root, run the offline verifier with Python 3.
-
-```sh
-python3 -B atlas3/delivery/City-Atlas/verify.py
+```sql
+SELECT city_rank, place, district, category, lead_stars, lead_count, guide_matches
+FROM places
+WHERE city = 'Shanghai'
+ORDER BY city_rank
+LIMIT 10;
 ```
 
-It checks file integrity, replays 37,925 decisions and compares the published lists across formats. It also checks 2,661 guides and 31,782 mentions. These checks establish internal consistency. Opening hours, access and individual preferences can change.
+You can also download the [offline map](outputs/five-category-atlas/City-Atlas.html), [ranked CSV](outputs/five-category-atlas/Places.csv), [Excel workbook](outputs/five-category-atlas/City-Atlas.xlsx) or [published travel package](outputs/five-category-atlas/City-Atlas-complete.zip). The travel package predates the SQLite project. The [Shanghai follow-up](outputs/five-category-atlas/Shanghai-second-look.html) is a separate study.
 
-## Source and history
+## How to follow a place
 
-See the [build instructions](BUILD.md) for the code, research inputs and reproducibility checks. The [archive](archive) preserves the earlier editions and interim previews. Use the [current release](outputs/five-category-atlas) for trip planning.
+| Question | Where to look |
+|---|---|
+| What made the final list? | `places` has all 73 published fields. The key is `atlas_id`. |
+| Why was a place included or excluded? | `candidates` contains 37,925 decisions. A selected place’s `atlas_id` equals its `candidate_id`. |
+| Which ratings support that decision? | `listings` has 54,166 source rows. `place_listings` gives the 3,590 supporting rows for the selected places. |
+| Who recommended the place? | `place_guides` has 6,378 direct links to 1,218 selected places. See `guide_links` and `guide_assessments` for prior and indirect comparisons. |
+| What was named in the sources? | `guides` and `mentions` distinguish 2,661 guides and 31,782 mentions from 715 supporting references and 4,702 reference mentions. `name_groups` includes unresolved names. |
+| What happened to a search lead? | `search_leads` and `lead_links` retain the supplied keys. Four references resolved through listing IDs. |
+| Where are the walks and exceptions? | `outings`, `outing_stops`, `area_notes` and `area_guides` describe routes and unranked areas. `second_look` keeps the 13 Shanghai follow-up cases separate. |
+| Where are the other checks? | `datasets` indexes all 60 release tables. `study_rows` stores supporting tables row by row as JSON with SQL-friendly field names. |
+
+Each listing has a `candidate_keys` identity. The 10,213 rows in `unassessed_listings` carried an outside-scope or closure flag without a separate decision. A flag reflects the observation at the time of research. It does not establish current operating status.
+
+For example, The Bund is `sh-c75611`. It has three supporting listings and 31 direct article links. Query each relationship separately or aggregate before joining. Joining both one-to-many tables first would inflate the counts. [Example queries](queries.sql) cover this and other common lookups.
+
+## Discovery and preservation
+
+- `discovery_files` indexes 37,613 original paths across the five archived research sets. A path can represent repeated content, a list, an unsuccessful lookup or a snapshot. File counts do not count places.
+- `raw_observations` exposes the 25,479 JSON paths from three rounds plus 44 tourism extracts. `observations_by_content` collapses byte-identical repeats. `listing_files` is an exact URL join, so it cannot establish identity on its own.
+- `documents` stores each distinct payload once. Raw observations are SQL-readable JSON. Larger supporting files can be extracted without changing their stored bytes.
+- The source archive already documented 2,794 changes, such as removing page text, masking URL parameters and shortening error traces. `source_sha256` records the earlier digest. `sha256` identifies the archived bytes actually available. All 4,225 JSON files from the current observation round retain their original bytes.
+- `repository_files` inventories the 4,037 original tracked paths, with `embedded` indicating whether a file can be recovered from the database. All CSVs and structured research files are included. `edition_files` preserves earlier tabular releases. The Git snapshot retains the complete source, design assets, original ZIPs and rendered outputs.
+- The database covers the checked-in research, including its documented redactions. It does not reconstruct temporary downloads, private workspace material, or text removed before archival. See the [research method](https://github.com/achrysaetos/city-attractions-v3/blob/6c3bf4efc1d7c8d4bb91bec7ffe8bf76df063339/atlas3/delivery/City-Atlas/Method/Notes.md) and [credits](https://github.com/achrysaetos/city-attractions-v3/blob/6c3bf4efc1d7c8d4bb91bec7ffe8bf76df063339/atlas3/delivery/City-Atlas/Credits.txt). Map data © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright).
+
+## Rebuild, check or extract
+
+The database is a generated download, kept outside normal Git tracking. Building needs a full Git clone containing the archived commit, Python 3.12 and SQLite with JSON support. The build reads the snapshot locally and leaves the checkout untouched. If the database already exists, skip the build or choose a fresh destination.
+
+```sh
+python3 atlas.py build City-Atlas.sqlite
+python3 atlas.py verify City-Atlas.sqlite
+python3 atlas.py summary City-Atlas.sqlite
+python3 atlas.py extract City-Atlas.sqlite atlas3/delivery/City-Atlas/Places.csv saved-places.csv
+```
+
+Verification checks database integrity, foreign keys, ranks, guide and listing membership, every field in the published tables and the embedded file hashes. It tests fidelity to the stored research. Current conditions and the quality of recommendations require separate judgment. To compare the underlying research with a future edition, preserve this snapshot and use stable IDs to identify changes.
