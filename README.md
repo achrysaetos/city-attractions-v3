@@ -1,22 +1,70 @@
 # City Atlas
 
-**1,679 ranked places · 9 cities · 5 categories · 252 outings**
+**1,463 ranked visits · 9 cities · 5 categories · 29 December 2026**
 
-**[Download City-Atlas.sqlite](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.28/City-Atlas.sqlite)** · 460 MiB · [Release notes](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.28) · [SHA-256 checksum](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.28/SHA256SUMS.txt)
+[Download the offline map](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.html) · [Ranked CSV](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.csv) · [SQLite database, 480 MiB](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.sqlite) · [Database checksum](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/SHA256SUMS.txt) · [Release notes](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.29)
 
-Open the downloaded database in an SQLite client. Start with **`places`** for the ranked list or **`city_summary`** to compare coverage across cities. This edition reflects the research available on 28 December 2026. [Browse the original 4,037-file research snapshot](https://github.com/achrysaetos/city-attractions-v3/tree/research-2026-12-28).
+Open the downloaded HTML file in a browser. Choose a city, then filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
+
+| City | Essential | Two weeks | Four weeks | Full list |
+|---|---:|---:|---:|---:|
+| Shanghai | 24 | 86 | 147 | 183 |
+| Tokyo | 28 | 92 | 174 | 220 |
+| Kyoto | 24 | 81 | 139 | 166 |
+| Osaka | 18 | 68 | 109 | 126 |
+| Shenzhen | 16 | 54 | 83 | 90 |
+| Beijing | 22 | 71 | 117 | 131 |
+| Taipei | 24 | 85 | 154 | 168 |
+| Hong Kong | 26 | 89 | 160 | 176 |
+| Singapore | 29 | 95 | 183 | 203 |
+| **Total** | **211** | **721** | **1,266** | **1,463** |
+
+### Research and methodology
+
+- **[How to add a city](ADDING-A-CITY.md)** covers both discovery searches, five category tests, review thresholds, independent recommendations and the final time trade-offs. The [offline handbook](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/Adding-a-city.html) includes a calculator, seven examples and reusable templates.
+- The [selection audit](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas-selection-audit.html) explores omissions, contested choices and reliance on individual sources. Its second opinions leave the published selections unchanged.
+- The [earlier studies](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/Earlier-studies.zip) preserve ten intermediate reports, exports and maps. Their counts reflect the corresponding stage of research.
+- [Current files in the repository](outputs/balanced-atlas/) include the map, CSV, audit and interactive handbook. SQLite is distributed as a release asset. Source links need an internet connection. Review scores and practical details are dated observations.
+
+## Using the updated database
+
+**Start with `atlas_list`.** The original 1,679-place public review study remains available in `places`. The original `metadata` entry dates that study. See `atlas_readme` for the newer selection date, evidence rules and history.
 
 ```sql
-SELECT city_rank, place, district, category, lead_stars, lead_count, guide_matches
-FROM places
-WHERE city = 'Shanghai'
-ORDER BY city_rank
-LIMIT 10;
+SELECT city_rank, place, category, desirability, priority_reason, visit_id
+FROM atlas_list
+WHERE city = 'Shanghai' AND two_week_pick = 1
+ORDER BY city_rank;
 ```
 
-You can also download the [offline map](outputs/five-category-atlas/City-Atlas.html), [ranked CSV](outputs/five-category-atlas/Places.csv), [Excel workbook](outputs/five-category-atlas/City-Atlas.xlsx) or [published travel package](outputs/five-category-atlas/City-Atlas-complete.zip). The travel package predates the SQLite project. The [Shanghai follow-up](outputs/five-category-atlas/Shanghai-second-look.html) is a separate study.
+| Question | Where to look |
+|---|---|
+| What earned a spot? | `atlas_list` contains ranks, priorities, trip flags, practical advice and pins. `atlas_city_summary` and `atlas_balance` give totals. |
+| How did it qualify? | 674 pass both tests, 336 qualify on public reviews alone and 453 on independent editorial support alone. `admission` holds `Both`, `Reviews` or `Editorial`. |
+| Which ratings and recommendations apply? | Read `atlas_reviews` by `visit_id` and `atlas_evidence` by `case_id`. `in_valid_pair = 1` identifies passages in qualifying pairs. Aggregate these separately to avoid multiplying rows. |
+| Which alternatives lost their place? | `atlas_selection_review` records the latest comparison for each city. `atlas_decisions` includes earlier assessments, `atlas_watchlist` preserves promising cases and `atlas_inclusions` records named stops inside larger visits. |
+| How can I trace prior versions? | `atlas_prior_*`, `atlas_previous` and `shanghai_*` preserve intermediate stages. `atlas_previous` uses the 214-place comparison for Shanghai and the pre-balance lists for the other eight cities. |
 
-## How to follow a place
+See [example queries](queries.sql) for current and historical records. The two-week and four-week selections are editorial judgments. Neither agreement between sources nor the audit gives a measured completeness rate.
+
+## Download and verify
+
+From a clean directory, with GitHub CLI access to the repository, download the database and its SHA-256 checksum. Run the Python commands from a clone of this revision with the downloaded database in the working directory, or provide its path.
+
+```sh
+gh release download v2026.12.29 --repo achrysaetos/city-attractions-v3 --pattern City-Atlas.sqlite --pattern SHA256SUMS.txt
+sha256sum --check SHA256SUMS.txt
+python3 atlas.py summary City-Atlas.sqlite
+python3 atlas.py verify City-Atlas.sqlite
+```
+
+The summary selects the appropriate tables for each release. Verification checks the current trip selections when present, then the preserved research. The build command below reproduces only the earlier public review study.
+
+## December 28 archive
+
+The [previous database release](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.28) preserves 1,679 places and 252 outings. [Earlier maps and travel files](outputs/five-category-atlas/) include the workbook, field guide, GeoJSON and KML from that edition. [Browse the 4,037-file research snapshot](https://github.com/achrysaetos/city-attractions-v3/tree/research-2026-12-28).
+
+### How to follow a place in the original study
 
 | Question | Where to look |
 |---|---|
@@ -33,7 +81,7 @@ Each listing has a `candidate_keys` identity. The 10,213 rows in `unassessed_lis
 
 For example, The Bund is `sh-c75611`. It has three supporting listings and 31 direct article links. Query each relationship separately or aggregate before joining. Joining both one-to-many tables first would inflate the counts. [Example queries](queries.sql) cover this and other common lookups.
 
-## Discovery and preservation
+### Discovery and preservation
 
 - `discovery_files` indexes 37,613 original paths across the five archived research sets. A path can represent repeated content, a list, an unsuccessful lookup or a snapshot. File counts do not count places.
 - `raw_observations` exposes the 25,479 JSON paths from three rounds plus 44 tourism extracts. `observations_by_content` collapses byte-identical repeats. `listing_files` is an exact URL join, so it cannot establish identity on its own.
@@ -42,22 +90,15 @@ For example, The Bund is `sh-c75611`. It has three supporting listings and 31 di
 - `repository_files` inventories the 4,037 original tracked paths, with `embedded` indicating whether a file can be recovered from the database. All CSVs and structured research files are included. `edition_files` preserves earlier tabular releases. The Git snapshot retains the complete source, design assets, original ZIPs and rendered outputs.
 - The database covers the checked-in research, including its documented redactions. It does not reconstruct temporary downloads, private workspace material, or text removed before archival. See the [research method](https://github.com/achrysaetos/city-attractions-v3/blob/6c3bf4efc1d7c8d4bb91bec7ffe8bf76df063339/atlas3/delivery/City-Atlas/Method/Notes.md) and [credits](https://github.com/achrysaetos/city-attractions-v3/blob/6c3bf4efc1d7c8d4bb91bec7ffe8bf76df063339/atlas3/delivery/City-Atlas/Credits.txt). Map data © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright).
 
-## Rebuild, check or extract
+### Rebuild the original snapshot
 
-The database is a release asset. To download it from a terminal with the GitHub CLI and check its integrity, run the following in a folder without an existing copy.
-
-```sh
-gh release download v2026.12.28 --repo achrysaetos/city-attractions-v3 --pattern City-Atlas.sqlite --pattern SHA256SUMS.txt
-sha256sum --check SHA256SUMS.txt
-```
-
-To build from the original research, use a full Git clone containing [commit 6c3bf4e](https://github.com/achrysaetos/city-attractions-v3/tree/6c3bf4efc1d7c8d4bb91bec7ffe8bf76df063339), Python 3.12 and SQLite with JSON support. All data checks run offline. Skip the build command if you already downloaded the database.
+To build from the original research, use a full Git clone containing [commit 6c3bf4e](https://github.com/achrysaetos/city-attractions-v3/tree/6c3bf4efc1d7c8d4bb91bec7ffe8bf76df063339), Python 3.12 and SQLite with JSON support. All data checks run offline. Use a new filename so the current database stays intact.
 
 ```sh
-python3 atlas.py build City-Atlas.sqlite
-python3 atlas.py verify City-Atlas.sqlite
-python3 atlas.py summary City-Atlas.sqlite
-python3 atlas.py extract City-Atlas.sqlite atlas3/delivery/City-Atlas/Places.csv saved-places.csv
+python3 atlas.py build Review-study.sqlite
+python3 atlas.py verify Review-study.sqlite
+python3 atlas.py summary Review-study.sqlite
+python3 atlas.py extract Review-study.sqlite atlas3/delivery/City-Atlas/Places.csv saved-places.csv
 ```
 
 Verification checks database integrity, foreign keys, ranks, guide and listing membership, every field in the published tables and the embedded file hashes. It tests fidelity to the stored research. Current conditions and the quality of recommendations require separate judgment. To compare the underlying research with a future edition, preserve this snapshot and use stable IDs to identify changes.

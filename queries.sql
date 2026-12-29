@@ -1,4 +1,37 @@
 -- Run these read-only queries individually in an SQLite client.
+-- Current rankings, v2026.12.29. For v2026.12.28, skip to the original study below.
+
+SELECT * FROM atlas_city_summary ORDER BY city;
+
+-- Choose from the two-week list. Change two_week_pick to four_week_pick for a longer trip.
+SELECT city_rank, place, local_name, category, district, desirability,
+       priority_reason, why_go, visit_tip, included_stops, admission, visit_id
+FROM atlas_list WHERE city='Shanghai' AND two_week_pick=1
+ORDER BY city_rank;
+
+-- An editorial-only workshop. The host museum's ratings stay separate.
+SELECT city_rank, place, admission, rating_platforms, independent_pairs
+FROM atlas_list WHERE visit_id='tw-w126761';
+
+SELECT grade, origin_family, assessment, in_valid_pair, url
+FROM atlas_evidence WHERE case_id='tw-w126761' ORDER BY position;
+
+-- For the Bund, inspect the underlying ratings and recommendations separately.
+SELECT source, stars, "count", access_date, listing_url
+FROM atlas_reviews WHERE visit_id='sh-c75611' ORDER BY "count" DESC;
+
+SELECT origin_family, grade, assessment, url
+FROM atlas_evidence WHERE case_id='sh-c75611' AND in_valid_pair=1
+ORDER BY position;
+
+-- Serious contenders from an earlier list, including places folded into a larger visit.
+SELECT city, category, place, evidence_route, selection_reason, now_included_in
+FROM atlas_selection_review
+WHERE city='Kyoto' AND action='Removed' AND evidence_route='Both'
+ORDER BY previous_display_rank;
+
+-- Original public review study, preserved in both databases.
+-- The ranks and guide counts below describe the December 28 edition.
 -- 1. Review city coverage without counting supporting references as guides.
 SELECT * FROM city_summary ORDER BY city;
 

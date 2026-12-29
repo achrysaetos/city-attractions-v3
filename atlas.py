@@ -569,10 +569,60 @@ def verify_documents(c):
           'Changed current research')
     print(f'All 37,613 discovery paths and {len(hashes):,} embedded contents verified.',flush=True)
 
+def has_rankings(c):
+    """The original review snapshot is embedded in the later trip edition."""
+    return bool(one(c, "SELECT count(*) FROM sqlite_master WHERE name IN ('atlas_ranking','atlas_list')"))
+
+def verify_rankings(c):
+    totals = dict(c.execute("SELECT city, count(*) FROM atlas_list GROUP BY city"))
+    check(totals == {'Beijing':131, 'Hong Kong':176, 'Kyoto':166, 'Osaka':126,
+                     'Shanghai':183, 'Shenzhen':90, 'Singapore':203, 'Taipei':168,
+                     'Tokyo':220}, 'Balanced city totals')
+    check(dict(c.execute('SELECT city,visits FROM atlas_city_summary')) == totals, 'City summary')
+    for sql, expected in [
+        ("SELECT count(*) FROM atlas_visits",1463),
+        ("SELECT count(*) FROM atlas_ranking",1463),
+        ("SELECT count(DISTINCT visit_id) FROM atlas_list",1463),
+        ("SELECT count(*) FROM atlas_decisions WHERE selected=1",1463),
+        ("SELECT count(*) FROM atlas_reviews",2820),
+        ("SELECT count(*) FROM atlas_pairs",2276),
+        ("SELECT count(*) FROM atlas_inclusions",110),
+        ("SELECT count(*) FROM atlas_list WHERE two_week_pick=1",721),
+        ("SELECT count(*) FROM atlas_list WHERE four_week_pick=1",1266),
+        ("SELECT count(*) FROM atlas_list WHERE desirability='Essential'",211),
+        ("SELECT count(*) FROM atlas_list WHERE two_week_pick > four_week_pick "
+         "OR (desirability='Essential' AND two_week_pick<>1) "
+         "OR (desirability='Optional')<>(four_week_pick=0) "
+         "OR latitude IS NULL OR longitude IS NULL OR length(trim(priority_reason))=0",0),
+        ("SELECT count(*) FROM (SELECT city_rank, category_rank, "
+         "row_number() OVER (PARTITION BY city ORDER BY city_rank) city_pos, "
+         "row_number() OVER (PARTITION BY city,category ORDER BY city_rank) category_pos "
+         "FROM atlas_list) WHERE city_rank IS NOT city_pos OR category_rank IS NOT category_pos",0),
+        ("SELECT count(*) FROM atlas_list a LEFT JOIN atlas_decisions d ON d.case_id=a.visit_id "
+         "WHERE d.selected IS NOT 1 OR a.category IS NOT d.category OR a.city IS NOT d.city "
+         "OR a.editorial_route IS NOT d.independent_route "
+         "OR a.admission IS NOT CASE WHEN a.review_route AND a.editorial_route THEN 'Both' "
+         "WHEN a.review_route THEN 'Reviews' WHEN a.editorial_route THEN 'Editorial' END",0),
+        ("SELECT count(*) FROM atlas_list a LEFT JOIN "
+         "(SELECT visit_id, count(*) n, count(DISTINCT platform_code) platforms FROM atlas_reviews GROUP BY visit_id) r "
+         "USING(visit_id) WHERE a.rating_platforms IS NOT coalesce(r.n,0) OR r.n<>r.platforms "
+         "OR (a.review_route AND r.n IS NULL)",0),
+        ("SELECT count(*) FROM atlas_list a LEFT JOIN "
+         "(SELECT case_id, count(*) n FROM atlas_pairs GROUP BY case_id) p ON p.case_id=a.visit_id "
+         "WHERE a.independent_pairs IS NOT coalesce(p.n,0) OR a.editorial_route IS NOT (p.n IS NOT NULL)",0),
+    ]:
+        check(one(c,sql)==expected,sql)
+    check(dict(c.execute('SELECT admission,count(*) FROM atlas_list GROUP BY admission')) ==
+          {'Both':674, 'Reviews':336, 'Editorial':453}, 'Evidence routes')
+    print('Balanced edition verified. 1,463 ranked visits across nine cities.',flush=True)
+
 def verify(c):
     check(one(c,'pragma integrity_check')=='ok','SQLite integrity')
     check(not c.execute('pragma foreign_key_check').fetchone(),'Broken foreign key')
     check(one(c,"select value from metadata where key='source_commit'")==REVISION,'Wrong edition')
+    if has_rankings(c):
+        verify_rankings(c)
+        print('Checking the preserved public review study and discovery archive.',flush=True)
     expected = {'cities':9,'places':1679,'candidates':37925,'candidate_keys':48125,
                 'listings':54166,'place_listings':3590,'unassessed_listings':10213,
                 'guides':3376,'mentions':36484,'guide_mentions':31782,'guide_links':10273,
@@ -667,7 +717,7 @@ def extract(c,source,target):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     sub=p.add_subparsers(dest='op',required=True)
-    for name,help_text in [('build','build and verify from the archived commit'),
+    for name,help_text in [('build','rebuild the December 28 review snapshot from the archived commit'),
                            ('verify','run the integrity and data checks'),
                            ('extract','restore one original by indexed path'),
                            ('summary','report counts per city')]:
@@ -690,7 +740,8 @@ def main():
         elif args.op=='extract':
             extract(c,args.source,args.output)
         elif args.op=='summary':
-            data=c.execute('select * from city_summary')
+            data=c.execute('SELECT * FROM atlas_city_summary ORDER BY city' if has_rankings(c)
+                           else 'SELECT * FROM city_summary ORDER BY city')
             out=csv.writer(sys.stdout)
             out.writerow([d[0] for d in data.description])
             out.writerows(data)
