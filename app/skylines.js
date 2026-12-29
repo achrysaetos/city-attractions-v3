@@ -1,6 +1,22 @@
 // Small original city sketches. Draw in one coordinate system so the skyline
 // can also be used as a compact city-picker thumbnail.
 const landmarks = {
+  bk: `<path d="M63 84v-5h5v-6h4v-5h2l3-9h-2l4-6-1-2 3-5 3-17 2-13 2 13 3 17 3 5-1 2 4 6h-2l3 9h2v5h4v6h5v5Z"/>
+    <path d="M86 9v15M52 39v30m68-30v30" stroke="currentColor" stroke-width="1.4"/>
+    <path d="M41 84v-6l4-1v-7l3-6 4-18 4 18 3 6v7l4 1v6Zm68 0v-6l4-1v-7l3-6 4-18 4 18 3 6v7l4 1v6Z"/>
+    <path d="M139 84V29h5v-5h13v19h-4v5h5v36Z"/>
+    <path d="M139 40h5v6h6v5h7m-88 23h34m-28-7h22M80 57h12m-7 26V61h2v22" stroke="white" fill="none" opacity=".74" stroke-width="1.6"/>`,
+  se: `<path d="M1 84q30-7 45-20 23-18 37-6l25 15 31 12Z"/>
+    <path d="M61 57l1-28h6l1 28zm-4-31 1-6h14l1 6-4 5h-8zm7-6V4h2v16Z"/>
+    <path d="M126 85q2-49 17-74h5q8 35 7 74Z"/>
+    <path d="M146 12l-4 69M60 26h11" stroke="white" opacity=".72"/>
+    <path d="M71 84V69h46v15Zm6-23h34v9H77Zm-8-4q18 0 25-10 6 9 25 10l-5 4H74Zm-6 10q21 1 31-9 9 10 31 9l-5 5H68Z"/>
+    <path d="M72 73h44M75 60h38m-20 16v9m-12-9v9m24-9v9" stroke="white" opacity=".78" stroke-width="1.8"/>`,
+  gz: `<path d="M44 85V35q8-6 15 0v50Zm23 0V26h5v-5h9v5h4v59Z"/>
+    <path d="M107 85q14-39 5-60l18-6q-12 33 1 66Z"/>
+    <path d="M120 23V4m2 17V10" stroke="currentColor" stroke-width="1.3"/>
+    <path d="M113 27q10 15 14 55m-1-59q-4 31-14 59m2-48 11 10-10 12 13 15m-2-40-10 14 10 12-14 15" stroke="white" stroke-width=".95" opacity=".79" fill="none"/>
+    <path d="M10 84h177m-85-1q40-31 75 1" fill="none" stroke="currentColor" stroke-width="2.4"/>`,
   sh: `<path d="M43 85l10-31h2l10 31h-3l-8-26-8 26z"/><path d="M52 74h4V27h-4z"/>
     <path d="M54 6V36m-1.2-12h2.4" stroke="currentColor" stroke-width="1.25"/>
     <circle cx="54" cy="43" r="7.8"/><circle cx="54" cy="63" r="11.3"/><circle cx="54" cy="28" r="2.5"/>
@@ -51,8 +67,8 @@ const landmarks = {
     <circle cx="157" cy="54" r="23" stroke="currentColor" stroke-width="2.2" fill="none"/><path d="M146 85l11-31 12 31zm-11-31h43m-21-23v46m-15-39 30 32m0-32-30 32" fill="none" stroke="currentColor" stroke-width="1.1"/>`,
 };
 function skyline(key, id, mini = false) {
-  const hills = ['ky', 'bj', 'tw', 'hk'].includes(key);
-  const tint = { sh: 211, ty: 227, ky: 164, os: 205, sz: 183, bj: 21, tw: 172, hk: 220, sg: 185 }[key] || 210;
+  const hills = ['ky', 'bj', 'tw', 'hk', 'se'].includes(key);
+  const tint = { sh: 211, ty: 227, ky: 164, os: 205, sz: 183, bj: 21, tw: 172, hk: 220, sg: 185, bk: 19, se: 237, gz: 188 }[key] || 210;
   const buildings = (seed, y, width, amount) =>
     Array.from({ length: 43 }, (_, i) => {
       const num = (Math.sin((seed + i) * 9.742) * Math.cos((seed * 3 + i) * 5.21) + 1) / 2;

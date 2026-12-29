@@ -32,7 +32,7 @@
         <div id="pins" role="group" aria-label="Map markers"></div>
         <div id="tip" hidden></div>
         <div class="m-header only-mobile" id="mobileHeader">
-          <button type="button" class="m-city glass" data-act="city">
+          <button type="button" class="m-city glass" data-act="city" aria-controls="world">
             <span class="brand-mark" data-icon="compass"></span>
             <strong id="mCity"></strong>
             <i data-icon="chevDown"></i>
@@ -133,9 +133,9 @@
           <span></span>
         </button>
         <div id="browse">
-          <div id="cover">
-            <div id="skyline" aria-hidden="true"></div>
-            <div id="brandLine">
+          <div id="cover" class="cover">
+            <div id="skyline" class="skyline" aria-hidden="true"></div>
+            <div id="brandLine" class="brand-line">
               <div class="brand">
                 <span class="brand-mark" data-icon="compass"></span>
                 City Atlas
@@ -160,7 +160,7 @@
               </div>
             </div>
             <h1>
-              <button type="button" id="cityButton" data-act="city">
+              <button type="button" id="cityButton" data-act="city" aria-controls="world">
                 <span id="cityName"></span>
                 <span class="down" data-icon="chevDown"></span>
               </button>
@@ -234,6 +234,54 @@
           <div id="results" role="region" class="scroll" tabindex="-1" aria-label="Places"></div>
         </div>
         <article id="detail" hidden aria-label="Place details"></article>
+      </section>
+      <section id="world" aria-label="Choose a city" hidden>
+        <div id="planet">
+          <canvas id="earth" tabindex="0"
+            aria-label="World map. Drag or use arrow keys to rotate. Plus and minus zoom. Home fits the cities."
+          ></canvas>
+          <div id="cityPins" role="group" aria-label="City pins"></div>
+        </div>
+        <div id="worldHeader" class="inline">
+          <div class="m-city glass only-mobile">
+            <span class="brand-mark" data-icon="compass"></span>
+            <strong>Choose a city</strong>
+          </div>
+          <button type="button" class="round glass only-wide" data-act="layers"
+            data-icon="layers" aria-label="Map appearance" title="Map appearance"></button>
+          <button type="button" class="round glass" id="worldClose"
+            data-icon="x" aria-label="Close city picker" title="Close (Esc)"></button>
+        </div>
+        <div class="stack" id="worldTools">
+          <button type="button" class="round glass" id="worldFit" data-icon="fit"
+            aria-label="Fit cities on globe" title="Fit cities"></button>
+          <button type="button" class="round glass only-wide" id="worldCenter" data-icon="nav"
+            aria-label="Center current city" title="Center current city"></button>
+          <div class="zoom glass">
+            <button type="button" id="worldPlus" data-icon="plus" aria-label="Zoom globe in" title="Zoom in"></button>
+            <button type="button" id="worldMinus" data-icon="minus" aria-label="Zoom globe out" title="Zoom out"></button>
+          </div>
+        </div>
+        <section id="worldPanel" aria-label="Cities">
+          <div class="cover only-wide">
+            <div class="skyline" id="worldSkyline" aria-hidden="true"></div>
+            <div class="brand-line" id="worldBrand"></div>
+            <h1>Choose a city</h1>
+          </div>
+          <button type="button" id="worldGrip" class="only-mobile" aria-label="Expand city list"
+            aria-expanded="false" aria-controls="cityRows"><span></span></button>
+          <div class="head-controls">
+            <label class="search">
+              <i data-icon="search"></i>
+              <input id="cityQuery" type="search" placeholder="Search cities" aria-label="Search cities"
+                autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" />
+              <button type="button" id="worldClear" class="reset-query" aria-label="Clear city search"
+                data-icon="clear" hidden></button>
+            </label>
+          </div>
+          <div id="cityRows" class="scroll"></div>
+          <p id="noCities" role="status" hidden>No matching cities</p>
+        </section>
       </section>
       <div id="announce" role="status" aria-live="polite"></div>
     </main>

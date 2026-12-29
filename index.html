@@ -2,7 +2,10 @@
 layout: null
 ---
 {%- capture shell -%}{% include_relative app/index.html %}{%- endcapture -%}
-{%- capture styles -%}{% include_relative app/style.css %}{%- endcapture -%}
+{%- capture styles -%}
+{% include_relative app/style.css %}
+{% include_relative app/globe.css %}
+{%- endcapture -%}
 {%- capture client -%}
 {% include_relative app/pages.js %}
 openPublishedAtlas(() => {
@@ -11,6 +14,8 @@ openPublishedAtlas(() => {
   {% include_relative app/map.js %}
   {% include_relative app/guide.js %}
   {% include_relative app/places.js %}
+  {% include_relative app/world-data.js %}
+  {% include_relative app/globe.js %}
   {% include_relative app/app.js %}
 });
 {%- endcapture -%}

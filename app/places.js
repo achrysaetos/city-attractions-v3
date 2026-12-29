@@ -445,6 +445,7 @@ function reset() {
 function chooseCity(id, options = {}) {
   if (!cities[id]) return;
   dismiss();
+  cityPicker.close();
   if (selected) closeDetail(false);
   if (code !== id) clearPosition();
   searchBefore = null;
@@ -681,6 +682,7 @@ function openPlace(id, opts = {}) {
   if (!p) return;
   if (cityOf(p) !== code) chooseCity(cityOf(p));
   dismiss();
+  cityPicker.close();
   clearMapHover();
   if (!selected) {
     beforeDetail = {

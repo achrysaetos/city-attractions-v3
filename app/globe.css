@@ -1,0 +1,355 @@
+/* The world overview shares the city guide's panel, header, controls and search field. */
+#world {
+  --btn: 44px;
+  --ocean-backdrop: #f2f7fd;
+  --globe-shadow: #509bce45;
+  --globe-shade: #2470aa0c 95%, #1967a436;
+  --pin-ink: #141e31;
+  --halo: #fffe;
+  --pin-blue: #0879f8;
+  --dot: 22px;
+  --world-bottom: 0px;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--ocean-backdrop);
+}
+:root[data-theme='dark'] #world {
+  --ocean-backdrop: #151d2b;
+  --globe-shadow: #0009;
+  --globe-shade: #06152622 95%, #06152663;
+  --pin-ink: #fff;
+  --halo: #142339df;
+  --pin-blue: #1387ff;
+}
+#map[inert],
+#panel[inert] {
+  visibility: hidden;
+  transition: none;
+}
+#planet {
+  position: absolute;
+  inset: 0 0 var(--world-bottom);
+  isolation: isolate;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+/* Keep lighting stationary as the map rotates underneath. */
+#planet::before,
+#planet::after {
+  content: '';
+  position: absolute;
+  top: var(--cy);
+  left: var(--cx);
+  width: var(--diameter);
+  height: var(--diameter);
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+#planet::before {
+  box-shadow: 0 4px 24px var(--globe-shadow);
+}
+#planet::after {
+  background: radial-gradient(closest-side, transparent 84%, var(--globe-shade));
+}
+#planet:active {
+  cursor: grabbing;
+}
+#earth,
+#cityPins {
+  position: absolute;
+  inset: 0;
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+#earth:focus-visible {
+  outline-offset: -4px;
+}
+#cityPins {
+  z-index: 1;
+  pointer-events: none;
+  font-size: clamp(15px, 1.26vw, 21px);
+  line-height: 1.15;
+  font-weight: 670;
+  letter-spacing: -0.025em;
+  color: var(--pin-ink);
+}
+#world.compact {
+  --dot: 16px;
+}
+#world.compact #cityPins {
+  font-size: 14px;
+}
+.world-pin {
+  pointer-events: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 32px;
+  white-space: nowrap;
+  border-radius: 8px;
+  padding: 0 3px;
+  touch-action: none;
+}
+.world-pin span {
+  /* Keep text tappable above another button's transparent hit area. */
+  position: relative;
+  z-index: 2;
+  -webkit-text-stroke: 0.15em var(--halo);
+  paint-order: stroke fill;
+  text-shadow:
+    0 1px 2px var(--halo),
+    0 -1px 2px var(--halo);
+}
+.world-pin.dot-only {
+  pointer-events: none;
+}
+.world-pin.dot-only span {
+  visibility: hidden;
+}
+.world-pin.dot-only i {
+  pointer-events: auto;
+}
+.world-pin:not([aria-current]) .ico,
+.city-row:not([aria-current]) > .ico {
+  display: none;
+}
+.world-pin i {
+  position: absolute;
+  z-index: 1;
+  width: var(--dot);
+  height: var(--dot);
+  border-radius: 50%;
+  background: var(--pin-blue);
+  border: 2.5px solid #fff;
+  box-shadow:
+    0 2px 5px #1d416f52,
+    0 0 1px #2e5c8c40;
+  transform: translate(-50%, -50%);
+}
+.world-pin i:after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+}
+.world-pin[aria-current] i {
+  width: calc(var(--dot) * 1.65);
+  height: calc(var(--dot) * 1.65);
+  border-radius: 52% 52% 52% 12%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  box-shadow: -2px 2px 5px #1d416f57;
+}
+.world-pin[aria-current] .ico {
+  width: 70%;
+  height: 70%;
+  transform: rotate(45deg);
+  color: white;
+}
+.world-pin.emphasis,
+.world-pin:focus-visible {
+  color: var(--link);
+}
+.world-pin.emphasis i,
+.world-pin:focus-visible i {
+  box-shadow:
+    0 0 0 5px #0879f83b,
+    0 3px 9px #1d416f70;
+}
+#worldHeader,
+#worldTools {
+  position: absolute;
+  right: var(--edge);
+}
+#worldHeader {
+  top: var(--edge);
+}
+#worldTools {
+  bottom: calc(var(--edge) + 17px);
+  gap: 10px;
+}
+#world .round .ico,
+#world .zoom .ico {
+  width: 22px;
+  height: 22px;
+}
+#worldPanel .cover h1 {
+  font-size: clamp(29px, 2.2vw, 36px);
+  letter-spacing: -1.15px;
+}
+#worldPanel .search {
+  width: 100%;
+}
+#worldPanel .search input {
+  font-size: clamp(16px, 1.13vw, 18px);
+}
+#cityRows {
+  --badge: clamp(32px, 7vh - 22px, 44px);
+  padding: 10px 12px 12px;
+  display: flex;
+  flex-direction: column;
+}
+.city-row {
+  position: relative;
+  width: 100%;
+  flex: 1 0 40px;
+  max-height: 64px;
+  padding: 0 calc(var(--gap) - 12px);
+  border-radius: 13px;
+  gap: 12px;
+}
+.city-row + .city-row:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: calc(var(--gap) + var(--badge));
+  right: calc(var(--gap) - 12px);
+  height: 1px;
+  background: var(--hair);
+}
+.city-row:is(.emphasis, [aria-current], :focus-visible):before,
+.city-row:is(.emphasis, [aria-current], :focus-visible) + .city-row:before {
+  opacity: 0;
+}
+.city-row:is(.emphasis, :focus-visible) {
+  background: var(--surface);
+}
+.city-row[aria-current] {
+  background: var(--pale);
+}
+.city-row strong {
+  letter-spacing: -0.42px;
+  font-size: clamp(17px, 1.26vw, 20px);
+  font-weight: 635;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.city-row small {
+  margin-left: auto;
+  font-size: clamp(14px, 1.05vw, 17px);
+  letter-spacing: -0.22px;
+  white-space: nowrap;
+  color: var(--muted);
+}
+.city-row > .ico {
+  margin-left: -6px;
+  stroke-width: 2.8;
+  color: var(--blue);
+}
+.city-badge {
+  flex: none;
+  display: grid;
+  place-items: center;
+  height: var(--badge);
+  width: var(--badge);
+  border-radius: 50%;
+  color: var(--tint);
+  background: color-mix(in srgb, var(--tint) 13%, var(--panel));
+  overflow: hidden;
+}
+.city-badge svg {
+  height: 78%;
+  width: 88%;
+  overflow: hidden;
+}
+#noCities {
+  margin: 22px 0 auto;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+}
+#cityRows:has(+ #noCities:not([hidden])) {
+  flex: none;
+  padding: 0;
+}
+@media (max-width: 760px) {
+  #world {
+    --world-bottom: max(40%, calc(100% - 100vw - 70px - var(--st)));
+  }
+  #worldHeader {
+    top: var(--sp);
+    left: var(--edge);
+    justify-content: space-between;
+    pointer-events: none;
+  }
+  #worldHeader .round {
+    pointer-events: auto;
+  }
+  #worldHeader .m-city {
+    align-items: center;
+    background: transparent;
+    box-shadow: none;
+    border: 0;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    padding-left: 4px;
+  }
+  #worldTools {
+    bottom: calc(var(--world-bottom) + 8px);
+  }
+  #worldPanel {
+    inset: auto 0 0;
+    width: 100%;
+    height: var(--world-bottom);
+    border-radius: var(--radius) var(--radius) 0 0;
+    padding-bottom: var(--sb);
+    transition: height 0.25s var(--ease);
+  }
+  #world.expanded #worldPanel {
+    height: calc(100% - var(--sp) - 51px);
+    padding-bottom: max(var(--sb), var(--keyboard, 0px));
+  }
+  #world.expanded #worldTools {
+    visibility: hidden;
+  }
+  #worldGrip {
+    height: 26px;
+    touch-action: none;
+  }
+  #worldGrip span {
+    width: 40px;
+    height: 5px;
+    border-radius: 10px;
+    background: var(--line);
+  }
+  #worldPanel .head-controls {
+    padding-top: 0;
+  }
+  #cityRows {
+    --badge: 36px;
+    padding: 8px 10px 12px;
+  }
+  .city-row {
+    flex-basis: 50px;
+  }
+}
+@media (max-width: 374px) {
+  #world.compact #cityPins {
+    font-size: 13px;
+  }
+  .city-row {
+    gap: 8px;
+  }
+  .city-row strong {
+    font-size: 16px;
+  }
+}
+@media (max-width: 760px) and (max-height: 530px) {
+  #world {
+    --world-bottom: 78px;
+  }
+  #world:not(.expanded) #cityRows {
+    visibility: hidden;
+  }
+  #world.expanded #worldPanel {
+    padding-bottom: min(var(--keyboard, 0px), max(0px, 100dvh - 240px));
+  }
+}

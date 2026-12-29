@@ -1,4 +1,4 @@
-# GitHub Pages compiles the homepage from the app sources. Only publish the result.
+# GitHub Pages compiles the homepage from the app sources. Serve it with data/atlas.bin.
 exclude:
   - app
   - outputs

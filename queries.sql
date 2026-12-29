@@ -1,5 +1,6 @@
 -- Run these read-only queries individually in an SQLite client.
--- Current rankings, v2026.12.29. For v2026.12.28, skip to the original study below.
+-- Balanced rankings in both the nine- and twelve-city editions.
+-- For v2026.12.28, skip to the original study below.
 
 SELECT * FROM atlas_city_summary ORDER BY city;
 
@@ -30,7 +31,52 @@ FROM atlas_selection_review
 WHERE city='Kyoto' AND action='Removed' AND evidence_route='Both'
 ORDER BY previous_display_rank;
 
--- Original public review study, preserved in both databases.
+-- The next examples use the twelve-city database.
+-- Compare the independently collected evidence and the final decisions.
+SELECT city, districts, public_records, city_reference, registered_documents,
+       publisher_families, nominations, evaluated_cases, limitations
+FROM atlas_city_research ORDER BY city;
+
+-- Which editorial choices have no comparable public sample?
+SELECT city, place, category, city_rank, independent_pairs, visit_id
+FROM atlas_list
+WHERE city IN (SELECT city FROM atlas_city_research)
+  AND admission='Editorial' AND rating_platforms=0
+ORDER BY city, city_rank;
+
+-- Follow a late addition and a reconsideration. Ranks are null outside the list.
+SELECT place, first_outcome, before_reserved, final_outcome,
+       initial_rank, before_reserved_rank, final_rank, evidence_change
+FROM atlas_challenge WHERE final_rank IS NOT NULL AND initial_rank IS NULL;
+
+-- Dapsimni qualified on two independent recommendations despite a small sample.
+SELECT grade, origin_family, author, vintage, in_valid_pair, assessment, url
+FROM atlas_evidence WHERE case_id='se-dapsimni' ORDER BY position;
+
+-- A well-known restaurant on the watchlist. Separate the kitchen from neighbors.
+SELECT d.place, d.action, d.reason, a.public_triggers_veto, a.change_trigger
+FROM atlas_decisions d JOIN atlas_assessments a USING(case_id)
+WHERE case_id='bk-jayfai';
+
+SELECT counted, listing_name, source, stars, "count", rounded, scope_note, listing_url
+FROM atlas_case_reviews WHERE case_id='bk-jayfai' ORDER BY counted DESC, "count" DESC;
+
+-- Why keep one branch of a successful restaurant chain?
+SELECT d.place, d.action, a.lead_count, a.lead_stars, a.admission, d.reason
+FROM atlas_decisions d JOIN atlas_assessments a USING(case_id)
+WHERE d.city='Guangzhou' AND d.place LIKE 'Dian Dou De%' ORDER BY d.selected DESC;
+
+-- Look for thin district coverage. Counts of provisional groups may include duplicates.
+SELECT district, category, public_groups, initial_rating_flags, located_decisions, visits
+FROM atlas_district_coverage WHERE city='Guangzhou' AND category='Shops'
+ORDER BY public_groups;
+
+-- A trial changes one input at a time. Each of these visits loses all eligibility
+-- when a particular platform's displayed score falls by a tenth of a star.
+SELECT city, place, admission, visit_id
+FROM atlas_source_quality WHERE fragile_to_01=1 AND desirability='Essential';
+
+-- Original public review study, preserved in every edition.
 -- The ranks and guide counts below describe the December 28 edition.
 -- 1. Review city coverage without counting supporting references as guides.
 SELECT * FROM city_summary ORDER BY city;

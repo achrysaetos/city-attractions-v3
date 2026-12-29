@@ -1,14 +1,14 @@
 # City Atlas
 
-**1,463 ranked visits · 9 cities · 5 categories · 29 December 2026**
+**1,869 ranked visits · 12 cities · 5 categories · 29 December 2026**
 
-[**Open the interactive atlas**](https://achrysaetos.github.io/city-attractions-v3/)
+[Build the 12-city map](#rebuild-the-map-app) · [Research guide](ADDING-A-CITY.md) · [Database queries](queries.sql)
 
-[Download the offline map](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.html) · [Ranked CSV](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.csv) · [SQLite database, 480 MiB](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.sqlite) · [Database checksum](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/SHA256SUMS.txt) · [All six downloads and release notes](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.29)
+Bangkok, Seoul and Guangzhou add **406 visits** and **272 stops** within larger visits. The city ranks, IDs and trip selections for the first nine cities are unchanged. The [hosted atlas](https://achrysaetos.github.io/city-attractions-v3/) follows the deployed version of `main`. The [v2026.12.29 downloads](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.29) cover the original nine cities.
 
-Open the live atlas or download the offline edition. Choose a city, then filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
+Choose a city, then filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
 
-Download the map for offline use. The live site and external links need an internet connection. Review scores and practical details reflect the date of research.
+The offline HTML contains the maps and place cards. The live site and external links need an internet connection. Review scores and practical details reflect the date of research.
 
 | City | Essential | Two weeks | Four weeks | Full list |
 |---|---:|---:|---:|---:|
@@ -21,30 +21,57 @@ Download the map for offline use. The live site and external links need an inter
 | Taipei | 24 | 85 | 154 | 168 |
 | Hong Kong | 26 | 89 | 160 | 176 |
 | Singapore | 29 | 95 | 183 | 203 |
-| **Total** | **211** | **721** | **1,266** | **1,463** |
+| Bangkok | 29 | 77 | 151 | 160 |
+| Seoul | 28 | 89 | 152 | 161 |
+| Guangzhou | 19 | 50 | 79 | 85 |
+| **Total** | **287** | **937** | **1,648** | **1,869** |
 
 ### Rebuild the map app
 
-Each push to `main` updates the [live atlas](https://achrysaetos.github.io/city-attractions-v3/) through GitHub Pages’ built-in **pages build and deployment** workflow. Keep the Pages source set to **Deploy from a branch → main → / (root)**. Jekyll assembles [index.html](index.html) from the same app sources as the offline build. No generated map needs to be committed.
-
-The first visit needs a connection. The [web loader](app/pages.js) reads the map from the exact commit tagged `v2026.12.29`, checks its SHA-256 checksum and uses only its JSON data. Browsers that allow local storage can reuse the verified copy. For a new edition, update the source URL, checksum and offline link in the loader together.
-
-The [app source](app/) builds a single offline HTML file. It reads the structured data block from the 29 December map linked above, including the simplified OpenStreetMap geometry, ranks, annotations, and sources. You can also rebuild from an HTML file made by this version. The builder uses Python 3.10 or newer and the standard library.
+From a clone of this revision, run the following command with Python 3.10 or newer. It uses the standard library and works offline. The compressed web data contains all 12 maps, the selected visits, sources and comparison notes. The full research database is optional for this step.
 
 ```sh
-python3 app/build.py City-Atlas.html
+python3 app/build.py data/atlas.bin --csv outputs/City-Atlas.csv
 ```
 
-Open `outputs/City-Atlas.html` in a browser with JavaScript enabled. The app opens with all 183 Shanghai places. Choose the city name to switch cities. Each city starts on **All**. Use **Filters → Trip length** to choose All, 2 weeks, or 4 weeks. Choose a category on the map. Check **Best** beside the sort control to see only Essentials. Uncheck it to return to the same trip length and category. Reset inside Filters clears just that menu. Reset next to the place count restores the whole city. Select a place or its map label for details. A numbered pin opens its group. Search includes local names and stops within larger visits. Press `/` to search and Escape to go back. The menu contains city comparisons, selection history, and CSV export.
+To regenerate both outputs and the web data from the 12-city SQLite database, use the command below. The older nine-city database predates the embedded map layers. To reproduce that edition, pass its matching HTML as input.
+
+```sh
+python3 app/build.py City-Atlas.sqlite --csv outputs/City-Atlas.csv --web-data data/atlas.bin
+```
+
+GitHub Pages uses **Deploy from a branch → main → / (root)**. Jekyll assembles [index.html](index.html) from the same app sources. The [web loader](app/pages.js) downloads [data/atlas.bin](data/atlas.bin) from the same site, checks the SHA-256 digest of its uncompressed JSON and caches the verified copy when permitted. For a new edition, put the digest printed by the builder in `app/pages.js` and commit both files together. Keep the generated HTML, CSV and large database outside Git.
+
+Open `outputs/City-Atlas.html` in a browser with JavaScript enabled. The app opens with all 183 Shanghai places. Select the city name to open the globe. Drag to rotate, pinch or scroll to zoom, and choose a pin, a label or a city in the list. Search accepts English and local names. On a phone, pull up the list for more room. Close the globe or select the current city to keep your filters and map position.
+
+With the globe focused, use the arrow keys to rotate, **+** and **−** to zoom, and **Home** to fit the cities. Press **/** to search. In the search field, use **↓** to reach a result and **Enter** to open it.
+
+Each city starts on **All**. Use **Filters → Trip length** to choose All, 2 weeks, or 4 weeks. Choose a category on the map. Check **Best** beside the sort control to see only Essentials. Uncheck it to return to the same trip length and category. Reset inside Filters clears just that menu. Reset next to the place count restores the whole city. Select a place or its map label for details. A numbered pin opens its group. Search includes local names and stops within larger visits. Press `/` to search and Escape to go back. The menu contains city comparisons, selection history, and CSV export.
 
 Saved hearts and display preferences use browser storage. Before changing browsers or moving the file, use **Saved places → Manage saved places → Back up saved places**. Importing a backup merges matching IDs. **Map position → Use my location** is optional and requests one reading. The app keeps it in memory until you clear it, change cities, or reload. You can also pan and sort by the map center. Directions and source websites require a connection.
 
 To run the optional offline browser tests with [Playwright for Python](https://playwright.dev/python/) and Chromium installed, run `python3 app/check.py outputs/City-Atlas.html`. Pass `--browser /path/to/chromium` to select an executable. Generated maps belong in release assets. The build leaves the original HTML and database unchanged.
 
+The [globe](app/globe.js) uses the [bundled vector layer](app/world-data.js) from [Natural Earth](https://www.naturalearthdata.com/). It works offline. Pins use the city centers in the atlas, with a little spacing for nearby cities at low zoom. Adding a city does not require rebuilding the world layer. The optional [geography generator](app/make_world.py) documents the data sources and dependencies for updating the layer itself.
+
 ### Research and methodology
 
 - **[How to add a city](ADDING-A-CITY.md)** covers both discovery searches, five category tests, review thresholds, independent recommendations and the final time trade-offs. The [offline handbook](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/Adding-a-city.html) includes a calculator, seven examples and reusable templates.
-- The [selection audit](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas-selection-audit.html) explores omissions, contested choices and reliance on individual sources. Its second opinions leave the published selections unchanged.
+- The earlier [nine-city selection audit](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas-selection-audit.html) explores omissions, contested choices and reliance on individual sources.
+
+### Three new city studies
+
+| City | Areas | Sights | Food & Drink | Shops | Experiences | Both tests | Reviews only | Editorial only |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Bangkok | 33 | 34 | 52 | 14 | 27 | 79 | 43 | 38 |
+| Seoul | 31 | 41 | 49 | 13 | 27 | 63 | 46 | 52 |
+| Guangzhou | 18 | 29 | 22 | 4 | 12 | 24 | 37 | 24 |
+
+Public listings and editorial recommendations were collected separately before matching by location, branch and activity. The three studies contain 25,659 listing observations, 10,629 extracted mentions and 1,952 individual decisions. Counts include duplicates, related venues and unconfirmed leads. A guide mention earns credit only after its origin, date and recommendation are checked. Each visit also competes for limited travel time against similar options.
+
+The first ranking had 403 visits. Follow-up checks added Miro Sikdang. Opening six reserved publishers and validating their leads added Dapsimni Antiques Market and moved Yongma Land from the watchlist to Optional. The two passes added 15 stops to existing visits and left the Essentials unchanged. This is a check on omissions, with no estimate of complete coverage.
+
+Scope follows municipal boundaries. The search had public candidates in all 86 districts. The strongest remaining uncertainties are small neighborhood businesses in Bangkok, Korean-language places outside the accessible review platforms in Seoul, and craft retailers, workshops and small kitchens in Guangzhou. Guangzhou had the thinnest cross-platform coverage. Shopping streets and markets appear under Areas when the draw is exploring the district.
 
 ## Using the updated database
 
@@ -60,22 +87,25 @@ ORDER BY city_rank;
 | Question | Where to look |
 |---|---|
 | What earned a spot? | `atlas_list` contains ranks, priorities, trip flags, practical advice and pins. `atlas_city_summary` and `atlas_balance` give totals. |
-| How did it qualify? | 674 pass both tests, 336 qualify on public reviews alone and 453 on independent editorial support alone. `admission` holds `Both`, `Reviews` or `Editorial`. |
+| How did it qualify? | 840 pass both tests, 462 qualify on public reviews alone and 567 on independent editorial support alone. `admission` holds `Both`, `Reviews` or `Editorial`. |
 | Which ratings and recommendations apply? | Read `atlas_reviews` by `visit_id` and `atlas_evidence` by `case_id`. `in_valid_pair = 1` identifies passages in qualifying pairs. Aggregate these separately to avoid multiplying rows. |
 | Which alternatives lost their place? | `atlas_selection_review` records the latest comparison for each city. `atlas_decisions` includes earlier assessments, `atlas_watchlist` preserves promising cases and `atlas_inclusions` records named stops inside larger visits. |
 | How can I trace prior versions? | `atlas_prior_*`, `atlas_previous` and `shanghai_*` preserve intermediate stages. `atlas_previous` uses the 214-place comparison for Shanghai and the pre-balance lists for the other eight cities. |
+| How do I compare all 12 cities? | Use `atlas_listings` for the listing pool and `atlas_rules` for all 240 review rules. Historical tables such as `listings` and `admission_rules` retain their original rows. |
+| How were the three additions researched? | Start with `atlas_city_research`, `atlas_district_coverage` and `atlas_checklist`. Inspect `atlas_screening`, `atlas_observations` and `atlas_nominations` for discovery, including tentative matches. |
+| Why was a lead dropped? | Join `atlas_decisions` to `atlas_assessments` by `case_id`. See `atlas_case_reviews` for counted and excluded ratings, `atlas_challenge` for changes and `atlas_source_quality` for sensitivity to individual sources. |
+| What can I recover? | `atlas_data_files` indexes the new research archive. It includes the opening registers, normalized observations, rules and decision checkpoints. The database preserves citations, locators and judgments. Full third-party articles are outside this archive. |
 
 See [example queries](queries.sql) for current and historical records. The two-week and four-week selections are editorial judgments. Neither agreement between sources nor the audit gives a measured completeness rate.
 
-## Download and verify
+## Verify a copy
 
-From a clean directory, with GitHub CLI access to the repository, download the database and its SHA-256 checksum. Run the Python commands from a clone of this revision with the downloaded database in the working directory, or provide its path.
+From the folder containing the supplied files, use `sha256sum --check SHA256SUMS.txt`. From the repository root, point these commands at the corresponding database. The last command extracts the original research brief from the 12-city database.
 
 ```sh
-gh release download v2026.12.29 --repo achrysaetos/city-attractions-v3 --pattern City-Atlas.sqlite --pattern SHA256SUMS.txt
-sha256sum --check SHA256SUMS.txt
 python3 atlas.py summary City-Atlas.sqlite
 python3 atlas.py verify City-Atlas.sqlite
+python3 atlas.py extract City-Atlas.sqlite research::notes/brief.md outputs/city-brief.md
 ```
 
 The summary selects the appropriate tables for each release. Verification checks the current trip selections when present, then the preserved research. The build command below reproduces only the earlier public review study.

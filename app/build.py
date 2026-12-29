@@ -1,7 +1,9 @@
-"""Build a standalone offline City Atlas using a map from the same data edition."""
+"""Build the offline City Atlas from a web data file, database with maps or HTML export."""
 
 import argparse
 import base64
+import gzip
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -11,7 +13,8 @@ from collections import Counter
 
 APP = Path(__file__).resolve().parent
 INDEX = '<script id="data" type="application/json">'
-CLIENT = ("icons.js", "skylines.js", "map.js", "guide.js", "places.js", "app.js")
+CLIENT = ("icons.js", "skylines.js", "map.js", "guide.js", "places.js",
+          "world-data.js", "globe.js", "app.js")
 
 
 def read_tag(text, start=INDEX):
@@ -53,18 +56,22 @@ def validate(data):
     return seen
 
 
+def payload(data):
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+
+
 def render(data):
     # Keep the original data separate from the application code. Escape HTML
     # delimiters so that a quoted source passage cannot terminate the JSON tag.
-    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    raw = payload(data)
     code = "\n".join((APP / src).read_text(encoding="utf-8") for src in CLIENT)
     if "</script" in code.lower():
         raise ValueError("Inline script contains an HTML end tag.")
     output = (APP / "index.html").read_text(encoding="utf-8")
     for key, value in [
-        ("CSS", (APP / "style.css").read_text(encoding="utf-8")),
+        ("CSS", "\n".join((APP / name).read_text(encoding="utf-8") for name in ("style.css", "globe.css"))),
         ("CLIENT", code),
-        ("DATA", payload.replace("<", r"\u003c")),
+        ("DATA", raw.replace("<", r"\u003c")),
     ]:
         token = f"<!--{key}-->"
         if output.count(token) != 1:
@@ -75,14 +82,28 @@ def render(data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("source", type=Path, help="Original or rebuilt City-Atlas.html")
+    parser.add_argument("source", type=Path, help="data/atlas.bin, City-Atlas.sqlite or City-Atlas.html")
     parser.add_argument("-o", "--output", type=Path, default=APP.parent / "outputs" / "City-Atlas.html")
+    parser.add_argument("--csv", type=Path, help="Also write the ranked UTF-8 spreadsheet")
+    parser.add_argument("--web-data", type=Path, help="Also write a gzip-compressed Pages asset (.bin)")
     args = parser.parse_args()
     if args.output.resolve() == args.source.resolve():
         parser.error("Choose an output different from the source.")
     if args.output.suffix.lower() != ".html":
         parser.error("Use an .html output filename.")
-    data = read_tag(args.source.read_text(encoding="utf-8"))
+    if args.csv and (args.csv.suffix.lower() != ".csv" or args.csv.resolve() == args.source.resolve()):
+        parser.error("Choose a separate .csv file for the spreadsheet.")
+    if args.web_data and (args.web_data.suffix != ".bin" or args.web_data.resolve() == args.source.resolve()):
+        parser.error("Choose a separate .bin file for the web data.")
+    if args.source.suffix.lower() in {".db", ".sqlite", ".sqlite3"}:
+        from edition import read_database
+
+        data = read_database(args.source)
+    elif args.source.suffix.lower() == ".bin":
+        with gzip.open(args.source, "rt", encoding="utf-8") as source:
+            data = json.load(source)
+    else:
+        data = read_tag(args.source.read_text(encoding="utf-8"))
     ids = validate(data)
     output = render(data).encode("utf-8")
     args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -90,6 +111,22 @@ def main():
         tmp.write(output)
     os.replace(tmp.name, args.output)
     print(f"{args.output} · {len(ids):,} places · {len(output)/1e6:.1f} MB")
+    if args.csv:
+        from edition import write_csv
+
+        args.csv.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.NamedTemporaryFile(dir=args.csv.parent, mode="w", encoding="utf-8-sig",
+                                         newline="", delete=False) as tmp:
+            write_csv(data, tmp)
+        os.replace(tmp.name, args.csv)
+        print(f"{args.csv} · {len(ids):,} rows")
+    if args.web_data:
+        raw = payload(data).encode("utf-8")
+        args.web_data.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.NamedTemporaryFile(dir=args.web_data.parent, delete=False) as tmp:
+            tmp.write(gzip.compress(raw, compresslevel=6, mtime=0))
+        os.replace(tmp.name, args.web_data)
+        print(f"{args.web_data} · SHA-256 of JSON for app/pages.js · {hashlib.sha256(raw).hexdigest()}")
 
 
 if __name__ == "__main__":

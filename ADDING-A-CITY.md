@@ -4,7 +4,7 @@
 
 Start with a wide search. Finish with a short, defensible set of choices. A traveler should be able to open a pin and understand what is special here, what to do, how to get started and why this visit earned time over the alternatives.
 
-This guide uses the nine-city selection of **29 December 2026**. The public review thresholds are the ones we used. The editorial test and trip priorities reflect the later, balanced edition. Steps marked **Recommended** extend the method after auditing that edition.
+The worked examples come from the nine-city selection of **29 December 2026**. The public review thresholds are the ones we used. The editorial test and trip priorities reflect the later, balanced edition. The subsequent Bangkok, Seoul and Guangzhou addition applied this workflow with a frozen first ranking, a second checkpoint before opening reserved publishers and a final comparison.
 
 ## The workflow
 
@@ -270,14 +270,18 @@ Keep one versioned SQLite database as the working record. Start a new edition in
 
 These are reference tables and views. For new runs, retain a dated history of the inputs and decisions even when an edition exposes only the latest status. Store new research in the underlying records and generate the views. A guide discovery may have a case ID even when it has no matching public candidate. Join on stable keys. Aggregate reviews and editorial evidence separately before joining them to avoid multiplying counts.
 
-**Edition warning.** The [28 December GitHub release](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.28) has 1,679 ranked records in `places`. Its `atlas.py` rebuilds a pinned historical snapshot. The later balanced database has 1,463 visits in `atlas_list`, including guide-only admissions. This guide describes the latter selection process. Adding an arbitrary city requires new research inputs and extending the data and map build. Running the old rebuild command alone reproduces the old edition.
+**Choose the correct edition.** The [28 December GitHub release](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.28) has 1,679 records in `places`. The balanced nine-city database has 1,463 visits in `atlas_list`, including guide-only admissions. The expanded database has 1,869 visits in that same view. `atlas.py build` reproduces the historical public review study. Adding a new city requires new research and map data.
+
+For the three additions, `atlas_city_research` records the scope and calibration. Use `atlas_rules` and `atlas_listings` across all 12 cities. The original `admission_rules` and `listings` tables preserve the earlier published files. Follow a new candidate through `atlas_screening` or `atlas_nominations`, then read `atlas_assessments`, `atlas_case_reviews` and `atlas_evidence`. The `atlas_challenge` and `atlas_checkpoints` tables record what changed between searches. `atlas_source_quality` shows which selected visits would lose all support in each sensitivity test. See [worked queries](queries.sql).
 
 ### Add the city to the combined atlas
 
 1. Choose an unused city code. Prefix new IDs with it, preserve earlier IDs and keep ranks separate from identifiers. Register the city name, boundary, districts, scripts and map extent.
 2. Generate the city's **20 rule rows** from its frozen B and the thresholds below. Load the source, candidate, visit and ranking records in a staging copy. Rebuild the city summaries and check that a guide-only visit with no ratings survives every join.
-3. Add the city to the map selector, search index, category filters, trip-length controls and export choices. Package a licensed offline basemap with readable local labels. Test an outer district as well as the center. Verify that map links and pins point to the same entrance.
+3. Supply the English and local city names and a map center in latitude, longitude order. The globe and searchable city list use these fields automatically. Check the pin and name at desktop and phone sizes, especially near another city. Test the category filters, trip lengths and exports. Package a licensed offline basemap with readable local labels. Test an outer district as well as the center. Verify that map links and pins point to the same entrance.
 4. Compare the new edition with the previous one by ID. On a first addition, all the new city's ranked entries are additions. Previously unseen candidates count as discoveries, while old candidates promoted on new evidence count as reconsiderations. Report these separately.
+
+The expanded database stores the map layers in `atlas_map_data` and the shared settings in `atlas_export_metadata`. [The builder](app/build.py) regenerates the three additions from the visit and evidence tables. It reads the earlier cities’ preserved map blocks and checks their IDs, ranks, pins and trip levels against `atlas_list`. Follow the [build instructions](README.md#rebuild-the-map-app) to produce the offline HTML, ranked CSV and compressed web data. When adding another city, update the verification totals and test its labels, addresses, search aliases and geographic extent.
 
 ### Write for the traveler
 

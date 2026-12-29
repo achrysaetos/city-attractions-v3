@@ -176,7 +176,7 @@ i > .ico {
   background: var(--surface);
 }
 .circle:before,
-#brandLine .over:before {
+.brand-line .over:before {
   content: '';
   position: absolute;
   inset: -4px;
@@ -667,7 +667,8 @@ kbd {
 }
 
 /* Main sheet */
-#panel {
+#panel,
+#worldPanel {
   position: absolute;
   top: var(--edge);
   bottom: var(--edge);
@@ -695,7 +696,7 @@ kbd {
   display: flex;
   flex-direction: column;
 }
-#cover {
+.cover {
   height: var(--hero);
   position: relative;
   isolation: isolate;
@@ -705,24 +706,24 @@ kbd {
   flex-shrink: 0;
   padding: 16px var(--gap) 14px;
 }
-#skyline {
+.skyline {
   position: absolute;
   inset: 0;
   z-index: -1;
   pointer-events: none;
   overflow: hidden;
 }
-#skyline svg {
+.skyline svg {
   position: absolute;
   bottom: 0;
   right: 0;
   width: 100%;
   height: 100%;
 }
-:root[data-theme='dark'] #skyline svg {
+:root[data-theme='dark'] .skyline svg {
   filter: saturate(1.32) brightness(0.96);
 }
-#brandLine {
+.brand-line {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -743,7 +744,7 @@ kbd {
 .brand-mark {
   color: var(--blue);
 }
-#brandLine .over {
+.brand-line .over {
   position: relative;
   color: var(--ink);
   background: color-mix(in srgb, var(--panel) 85%, transparent);
@@ -754,11 +755,11 @@ kbd {
   height: 36px;
   backdrop-filter: blur(14px);
 }
-#brandLine .inline {
+.brand-line .inline {
   gap: 8px;
   margin-right: -6px;
 }
-#cover h1 {
+.cover h1 {
   font-size: clamp(34px, 2.8vw, 43px);
   font-weight: 700;
   letter-spacing: -1.45px;
@@ -1682,8 +1683,7 @@ dialog footer .primary {
   flex-shrink: 1;
 }
 .menu-item > span:nth-child(2),
-.choice span,
-.city-label {
+.choice span {
   flex: 1;
 }
 .menu {
@@ -1700,17 +1700,14 @@ dialog footer .primary {
   background: color-mix(in srgb, var(--cat) 11%, var(--panel));
   border-radius: 11px;
 }
-.menu-item > .ico,
-.city-item > .ico {
+.menu-item > .ico {
   color: var(--soft);
 }
-.choice[aria-pressed='true'],
-.city-item[aria-pressed='true'] > .ico {
+.choice[aria-pressed='true'] {
   color: var(--link);
 }
 .menu-item small,
 .choice small,
-.city-label small,
 details.history small {
   display: block;
   margin-top: 3px;
@@ -1726,57 +1723,6 @@ details.history small {
 }
 #sheet > .fine:first-child {
   margin: 0 0 14px;
-}
-#sheet .cities {
-  display: grid;
-  gap: 12px;
-  grid-template-columns: repeat(3, 1fr);
-  padding-top: 4px;
-}
-.city-item {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 0;
-  position: relative;
-  background: var(--faint);
-  border-radius: 16px;
-  overflow: hidden;
-  border: 1px solid var(--hair);
-  min-width: 0;
-  transition: transform 0.2s;
-}
-.city-item[aria-pressed='true'] {
-  border-color: var(--blue);
-  box-shadow: 0 0 0 1px var(--blue);
-}
-.city-item:focus-visible {
-  outline-offset: 1px;
-}
-.city-mini {
-  height: 98px;
-  background: var(--panel);
-  display: block;
-  overflow: hidden;
-}
-.city-mini svg {
-  width: 100%;
-  height: 100%;
-  display: block;
-  overflow: visible;
-}
-.city-item > .ico {
-  position: absolute;
-  right: 14px;
-  bottom: 25px;
-}
-.city-label {
-  padding: 13px 28px 13px 15px;
-}
-.city-label strong {
-  font-size: 17px;
-  font-weight: 665;
-  letter-spacing: -0.43px;
 }
 .skin h3 {
   margin: 4px 0 12px;
@@ -2044,9 +1990,6 @@ blockquote {
     text-decoration: underline;
     text-underline-offset: 3px;
   }
-  .city-item:hover {
-    transform: translateY(-2px);
-  }
   .secondary:hover,
   .primary:hover,
   .foot-action:hover {
@@ -2128,7 +2071,7 @@ blockquote {
     width: 44px;
     height: 44px;
   }
-  #cover h1 {
+  .cover h1 {
     font-size: 34px;
   }
 }
@@ -2162,7 +2105,7 @@ blockquote {
   .action-row button {
     font-size: 13px;
   }
-  #cover h1 {
+  .cover h1 {
     font-size: 31px;
   }
 }
@@ -2171,11 +2114,11 @@ blockquote {
     --hero: 116px;
     --edge: 14px;
   }
-  #cover {
+  .cover {
     padding-top: 13px;
     padding-bottom: 13px;
   }
-  #cover h1 {
+  .cover h1 {
     font-size: 33px;
   }
   .head-controls {
@@ -2195,11 +2138,11 @@ blockquote {
   :root {
     --hero: 84px;
   }
-  #cover {
+  .cover {
     padding-top: 8px;
     padding-bottom: 9px;
   }
-  #cover h1 {
+  .cover h1 {
     font-size: 26px;
   }
   .brand-mark .ico {
@@ -2266,7 +2209,7 @@ blockquote {
     display: inline-flex !important;
   }
   .only-wide,
-  #cover,
+  .cover,
   kbd,
   .zoom {
     display: none !important;
@@ -2537,15 +2480,8 @@ blockquote {
     width: 36px;
     height: 36px;
   }
-  #sheet .cities {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 9px;
-  }
   #sheet select {
     font-size: 16px;
-  }
-  .city-mini {
-    height: 92px;
   }
   #sheet .segments button {
     font-size: 13px;
@@ -2622,27 +2558,6 @@ blockquote {
     top: calc(var(--edge) + 58px);
   }
 }
-@media (max-width: 565px) {
-  #sheet .cities {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  #sheet .city-mini {
-    height: 74px;
-  }
-  .city-label {
-    padding: 10px 21px 10px 12px;
-  }
-  .city-label strong {
-    font-size: 15px;
-  }
-  .city-label small {
-    font-size: 11.5px;
-  }
-  .city-item > .ico {
-    right: 9px;
-    width: 14px;
-  }
-}
 @media (max-width: 374px) {
   :root,
   dialog,
@@ -2691,13 +2606,6 @@ blockquote {
   }
   .action-row button {
     font-size: 13px;
-  }
-  .city-label small {
-    white-space: normal;
-    line-height: 1.4;
-  }
-  .city-label strong {
-    font-size: 14px;
   }
 }
 @media (max-height: 650px) and (max-width: 760px) {

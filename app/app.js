@@ -9,6 +9,7 @@ function setAppearance() {
     localStorage.setItem('atlas.preferences', JSON.stringify(settings));
   } catch {}
   if (city) scheduleMap();
+  cityPicker.redraw();
 }
 let messageTimer;
 function announce(msg, undo = '') {
@@ -65,6 +66,7 @@ function updateFragment(id, addVisit = false) {
   }
 }
 function followFragment() {
+  cityPicker.close();
   const key = location.hash.slice(1),
     which = key.slice(0, 2);
   if (!Object.hasOwn(cities, which)) {
@@ -119,7 +121,7 @@ function applyFilter() {
 }
 const action = {
   menu,
-  city: cityDialog,
+  city: cityPicker.open,
   sort: sortDialog,
   filters: () => filterDialog(),
   clearDraft: () => filterDialog({ ...filters, ...menuDefaults() }),
@@ -250,9 +252,8 @@ document.addEventListener('click', (e) => {
     openSelected(d.open, btn);
     return;
   }
-  if (d.city) {
-    if (d.city === code) dismiss();
-    else chooseCity(d.city);
+  if (d.city || d.pinCity) {
+    cityPicker.select(d.city || d.pinCity);
     return;
   }
   if (d.category) {
@@ -348,6 +349,7 @@ $('results').addEventListener('mouseout', syncHover);
 $('results').addEventListener('scroll', clearMapHover, { passive: true });
 document.addEventListener('keydown', (e) => {
   if (dialog.open || e.isComposing) return;
+  if (cityPicker.active()) return cityPicker.keydown(e);
   const input = ['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName);
   if (e.key === 'Escape') {
     if (selected) stepBack();

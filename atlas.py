@@ -4,9 +4,11 @@ import argparse
 import ast
 import csv
 from collections import Counter, defaultdict
+import gzip
 import hashlib
 import io
 import json
+import math
 import os
 from pathlib import Path, PurePosixPath
 import re
@@ -573,23 +575,139 @@ def has_rankings(c):
     """The original review snapshot is embedded in the later trip edition."""
     return bool(one(c, "SELECT count(*) FROM sqlite_master WHERE name IN ('atlas_ranking','atlas_list')"))
 
+def verify_additions(c):
+    """Recompute admissions from individual observations and audit pair provenance."""
+    counts = {
+        'atlas_map_data':12, 'atlas_city_research':3, 'atlas_balance':60,
+        'atlas_rules':240, 'atlas_addition_listings':25659, 'atlas_assessments':1952,
+        'atlas_source_register':2250, 'atlas_nominations':10629, 'atlas_included_stops':272,
+        'atlas_decision_trials':10836, 'atlas_checklist':43, 'atlas_district_coverage':430,
+        'atlas_passage_credits':3134, 'atlas_checkpoints':5751,
+    }
+    for table, n in counts.items():
+        check(one(c,'SELECT count(*) FROM '+ident(table)) == n, table)
+    archived = {}
+    manifests = {}
+    for path, source, edits, sha, size, data in c.execute(
+            'SELECT path,source_sha256,redactions,sha256,original_bytes,contents FROM atlas_research_files'):
+        raw = gzip.decompress(data)
+        check(len(raw) == size and digest(raw) == sha, path)
+        check((edits > 0) == (source != sha), path)
+        archived[path] = source
+        if path.endswith('.sha256'):
+            manifests[path] = raw.decode('utf-8').splitlines()
+    for checkpoint in ('start', 'calibration', 'guides', 'first-ranking', 'probe'):
+        name = f'checks/{checkpoint}.sha256'
+        check(manifests.get(name), name)
+        for record in manifests[name]:
+            original, path = record.split('  ', 1)
+            check(archived.get(path) == original, path)
+    for code, stage, sha in c.execute("""
+        SELECT DISTINCT substr(case_id,1,2), stage, stage_digest FROM atlas_checkpoints
+    """):
+        folder = {'First cut':'checks/first', 'Before reserved test':'checks/probe', 'Final':'build'}[stage]
+        check(archived[f'{folder}/{code}.json'] == sha, stage)
+    for city, sha, data in c.execute('SELECT city,sha256,map_and_context FROM atlas_map_data'):
+        check(digest(gzip.decompress(data)) == sha, city)
+
+    rules = defaultdict(list)
+    for city, cat, path, _, *limits in c.execute('SELECT * FROM atlas_addition_rules'):
+        rules[city,cat].append((path, *limits))
+    check(len(rules) == 15 and all(len(r) == 4 for r in rules.values()), 'Admission tests')
+    samples = defaultdict(list)
+    for key, platform, stars, n, uid in c.execute("""
+        SELECT r.case_id,l.platform_code,l.stars,l.count,o.external_id
+        FROM atlas_case_ratings r JOIN atlas_addition_listings l USING(source_id)
+        JOIN atlas_observations o USING(source_id) WHERE r.counted
+    """):
+        check(0 < stars <= 5 and n > 0, key)
+        samples[key].append((n, stars, platform, uid))
+    for key, city, cat, passed, veto, n, stars, combined in c.execute("""
+        SELECT case_id,city,category,public_pass,public_triggers_veto,lead_count,lead_stars,combined
+        FROM atlas_assessments JOIN atlas_decisions USING(case_id)
+    """):
+        obs = samples[key]
+        if not obs:
+            check(not passed and not veto and n is stars is combined is None, key)
+            continue
+        check(len(obs) == len({row[2] for row in obs}), key)
+        top = min(obs, key=lambda row: (-row[0], row[3]))
+        q = sum(math.sqrt(k)*r for k,r,_,_ in obs) / sum(math.sqrt(k) for k,_,_,_ in obs)
+        check((n,stars) == top[:2] and math.isclose(combined,q,abs_tol=1e-9),key)
+        low = any(k >= 100 and (r < 3.5 or (r < 3.9 and 4*k >= n)) for k,r,_,_ in obs)
+        qualified = any(
+            n >= size and stars >= lead and q+1e-9 >= minimum and
+            (name != 'Agreement' or sum(k >= cutoff and r >= both for k,r,_,_ in obs) >= 2)
+            for name,size,lead,minimum,both,cutoff,_ in rules[city,cat]
+        )
+        check(low == veto and passed == (qualified and not low), key)
+    # A repeated reference can include both a factual note and an endorsement.
+    # Match the qualifying passage on each side, independent of display order.
+    check(one(c,"""
+        SELECT count(*) FROM atlas_pairs p JOIN atlas_assessments s USING(case_id)
+        JOIN atlas_decisions d USING(case_id) WHERE NOT EXISTS (
+            SELECT 1 FROM atlas_citations a JOIN atlas_citations b USING(case_id)
+            JOIN atlas_passage_credits ca ON a.case_id=ca.case_id AND a.position=ca.position
+            JOIN atlas_passage_credits cb ON b.case_id=cb.case_id AND b.position=cb.position
+            WHERE a.case_id=p.case_id AND a.source_key=p.source_a AND b.source_key=p.source_b
+            AND a.in_valid_pair=1 AND b.in_valid_pair=1 AND a.origin_family<>b.origin_family
+            AND NOT EXISTS (SELECT value FROM json_each(ca.author_keys)
+                            INTERSECT SELECT value FROM json_each(cb.author_keys))
+            AND a.grade IN ('A','B') AND b.grade IN ('A','B') AND (a.grade='A' OR b.grade='A')
+            AND (substr(a.vintage,1,4) BETWEEN '2024' AND '2026'
+              OR substr(b.vintage,1,4) BETWEEN '2024' AND '2026'
+              OR (d.category IN ('Areas','Sights') AND length(d.continuity)>0)))
+    """) == 0, 'Invalid credited source pair')
+    check(one(c,"""
+        SELECT count(*) FROM atlas_assessments s JOIN atlas_list a ON a.visit_id=s.case_id
+        WHERE s.public_triggers_veto OR s.public_pass<>a.review_route OR s.admission<>a.admission
+        OR s.raw_pair_pass<>a.editorial_route OR s.lead_count IS NOT a.lead_count
+        OR s.combined IS NOT a.combined_stars OR a.pin_source='' OR a.local_name=''
+    """) == 0, 'New visit evidence')
+    check(one(c,"""
+        SELECT count(*) FROM atlas_assessments s JOIN atlas_decisions d USING(case_id)
+        LEFT JOIN (SELECT case_id,count(*) n FROM atlas_pairs GROUP BY case_id) p USING(case_id)
+        WHERE s.raw_pair_pass IS NOT (p.n IS NOT NULL) OR s.selected IS NOT d.selected
+           OR d.independent_route IS NOT (s.raw_pair_pass AND NOT s.public_triggers_veto)
+           OR s.admission IS NOT CASE WHEN s.public_pass AND d.independent_route THEN 'Both'
+             WHEN s.public_pass THEN 'Reviews' WHEN d.independent_route THEN 'Editorial' ELSE '' END
+    """) == 0, 'Assessment routes')
+    check(one(c,"""
+        SELECT count(*) FROM atlas_source_register r JOIN atlas_sources g USING(source_key)
+        WHERE length(raw_sha256) <> 64 OR (reserved_publisher AND study_stage <> 'hold')
+           OR g.old_mentions <> (SELECT count(*) FROM atlas_nominations n WHERE n.source_key=r.source_key)
+    """) == 0, 'Discovery records')
+    check(one(c,"""
+        SELECT count(*) FROM atlas_city_research e
+        WHERE e.public_records <> (SELECT count(*) FROM atlas_addition_listings WHERE city=e.city)
+           OR e.evaluated_cases <> (SELECT count(*) FROM atlas_decisions WHERE city=e.city)
+           OR e.registered_documents <> (SELECT count(*) FROM atlas_sources WHERE city=e.city)
+           OR e.nominations <> (SELECT count(*) FROM atlas_nominations WHERE city=e.city)
+           OR e.districts <> (SELECT count(*) FROM atlas_scope WHERE city=e.city)
+    """) == 0, 'City research totals')
+    print('Verified the three research registers, ratings, exclusions and credited pairs.',flush=True)
+
 def verify_rankings(c):
+    expanded = one(c, "SELECT count(*) FROM sqlite_master WHERE name='atlas_city_research'")
     totals = dict(c.execute("SELECT city, count(*) FROM atlas_list GROUP BY city"))
-    check(totals == {'Beijing':131, 'Hong Kong':176, 'Kyoto':166, 'Osaka':126,
-                     'Shanghai':183, 'Shenzhen':90, 'Singapore':203, 'Taipei':168,
-                     'Tokyo':220}, 'Balanced city totals')
+    expected = {'Beijing':131, 'Hong Kong':176, 'Kyoto':166, 'Osaka':126, 'Shanghai':183,
+                'Shenzhen':90, 'Singapore':203, 'Taipei':168, 'Tokyo':220}
+    if expanded:
+        expected.update(Bangkok=160, Seoul=161, Guangzhou=85)
+    places = sum(expected.values())
+    check(totals == expected, 'Balanced city totals')
     check(dict(c.execute('SELECT city,visits FROM atlas_city_summary')) == totals, 'City summary')
     for sql, expected in [
-        ("SELECT count(*) FROM atlas_visits",1463),
-        ("SELECT count(*) FROM atlas_ranking",1463),
-        ("SELECT count(DISTINCT visit_id) FROM atlas_list",1463),
-        ("SELECT count(*) FROM atlas_decisions WHERE selected=1",1463),
-        ("SELECT count(*) FROM atlas_reviews",2820),
-        ("SELECT count(*) FROM atlas_pairs",2276),
-        ("SELECT count(*) FROM atlas_inclusions",110),
-        ("SELECT count(*) FROM atlas_list WHERE two_week_pick=1",721),
-        ("SELECT count(*) FROM atlas_list WHERE four_week_pick=1",1266),
-        ("SELECT count(*) FROM atlas_list WHERE desirability='Essential'",211),
+        ("SELECT count(*) FROM atlas_visits",places),
+        ("SELECT count(*) FROM atlas_ranking",places),
+        ("SELECT count(DISTINCT visit_id) FROM atlas_list",places),
+        ("SELECT count(*) FROM atlas_decisions WHERE selected=1",places),
+        ("SELECT count(*) FROM atlas_reviews",3664 if expanded else 2820),
+        ("SELECT count(*) FROM atlas_pairs",3070 if expanded else 2276),
+        ("SELECT count(*) FROM atlas_inclusions",382 if expanded else 110),
+        ("SELECT count(*) FROM atlas_list WHERE two_week_pick=1",937 if expanded else 721),
+        ("SELECT count(*) FROM atlas_list WHERE four_week_pick=1",1648 if expanded else 1266),
+        ("SELECT count(*) FROM atlas_list WHERE desirability='Essential'",287 if expanded else 211),
         ("SELECT count(*) FROM atlas_list WHERE two_week_pick > four_week_pick "
          "OR (desirability='Essential' AND two_week_pick<>1) "
          "OR (desirability='Optional')<>(four_week_pick=0) "
@@ -612,9 +730,11 @@ def verify_rankings(c):
          "WHERE a.independent_pairs IS NOT coalesce(p.n,0) OR a.editorial_route IS NOT (p.n IS NOT NULL)",0),
     ]:
         check(one(c,sql)==expected,sql)
-    check(dict(c.execute('SELECT admission,count(*) FROM atlas_list GROUP BY admission')) ==
-          {'Both':674, 'Reviews':336, 'Editorial':453}, 'Evidence routes')
-    print('Balanced edition verified. 1,463 ranked visits across nine cities.',flush=True)
+    routes = {'Both':840, 'Reviews':462, 'Editorial':567} if expanded else {'Both':674, 'Reviews':336, 'Editorial':453}
+    check(dict(c.execute('SELECT admission,count(*) FROM atlas_list GROUP BY admission')) == routes, 'Evidence routes')
+    if expanded:
+        verify_additions(c)
+    print(f'Balanced edition verified. {places:,} ranked visits across {len(totals)} cities.',flush=True)
 
 def verify(c):
     check(one(c,'pragma integrity_check')=='ok','SQLite integrity')
@@ -702,7 +822,13 @@ def write_new(db, repo):
 
 def extract(c,source,target):
     """Extract an exact CSV or archived file to a new path, never over an existing file."""
-    if '::' in source:
+    if source.startswith('research::') and one(c, "SELECT count(*) FROM sqlite_master WHERE name='atlas_research_files'"):
+        name = source.split('::', 1)[1]
+        row = c.execute('SELECT sha256, contents FROM atlas_research_files WHERE path=?',(name,)).fetchone()
+        check(row,'Missing research file')
+        raw = gzip.decompress(row[1])
+        check(digest(raw) == row[0],name)
+    elif '::' in source:
         edition,name=source.split('::',1)
         row=c.execute('select d.sha256,d.encoding,d.content from edition_files f join documents d using(sha256) where f.edition=? and f.path=?',(edition,name)).fetchone()
         check(row,'Missing edition file')
@@ -710,6 +836,7 @@ def extract(c,source,target):
         check(digest(raw)==row[0],source)
     else:
         raw=document(c,source)
+    target.parent.mkdir(parents=True, exist_ok=True)
     with target.open('xb') as f:
         f.write(raw)
     print('Restored',source,'to',target)

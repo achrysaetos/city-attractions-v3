@@ -43,7 +43,7 @@ function menuItem(icon, txt, act, description = '', color = 'var(--link)') {
 }
 function menu() {
   const items = [
-    menuItem('grid', 'Compare cities', 'compare', 'See all nine cities by trip length'),
+    menuItem('grid', 'Compare cities', 'compare', 'See all ' + Object.keys(cities).length + ' cities by trip length'),
     menuItem('changes', 'Selection history', 'changes', 'Additions, removals and research in ' + city.city),
     menuItem('book', 'About City Atlas', 'about', 'How places were chosen and ranked'),
     menuItem('layers', 'Map appearance', 'layers', 'Colors and labels'),
@@ -53,31 +53,10 @@ function menu() {
   showModal(
     'menu',
     'City Atlas',
-    '<div class="menu">' + items.join('') + '</div><p class="fine">Offline edition · 29 December 2026</p>',
+    '<div class="menu">' + items.join('') + '</div><p class="fine">' +
+      (typeof openPublishedAtlas === 'function' ? 'Web' : 'Offline') + ' edition · 29 December 2026</p>',
     { compact: true }
   );
-}
-function cityDialog() {
-  const list = Object.entries(cities)
-    .map(
-      ([k, v]) =>
-        '<button class="city-item" data-city="' +
-        k +
-        '" aria-pressed="' +
-        (code === k) +
-        '"><span class="city-mini">' +
-        skyline(k, 'pick' + k, true) +
-        '</span><span class="city-label"><strong>' +
-        esc(v.city) +
-        '</strong><small>' +
-        esc(v.city === v.native ? '' : v.native + ' · ') +
-        counts(v.rows.length) +
-        '</small></span>' +
-        (code === k ? ico('check', 21) : ico('chev', 15)) +
-        '</button>'
-    )
-    .join('');
-  showModal('cities', 'Choose a city', '<div class="cities">' + list + '</div>', { wide: true });
 }
 function choice(k, title, sub, active, action) {
   return (
@@ -232,7 +211,7 @@ function layerDialog(back) {
     'Map appearance',
     '<div class="skin"><h3>Appearance</h3><div class="segments">' +
       choices +
-      '</div><h3>Labels</h3>' +
+      '</div><h3>City map labels</h3>' +
       labels +
       '</div>',
     { compact: true, back }
@@ -548,7 +527,7 @@ function about() {
     counts(all.length) +
     ' in ' +
     Object.keys(cities).length +
-    ' cities. Each city opens with every place. Check <b>Best</b> to see only the Essentials, or choose <b>Filters → Trip length</b> for a two- or four-week list. Use the categories on the map to narrow your choices. Tap a place for tips, practical details and sources.</p>' +
+    ' cities. Each city opens with every place. Check <b>Best</b> to see only the Essentials, or choose <b>Filters → Trip length</b> for a two- or four-week list. Choose the city name to open the globe. Drag to rotate, tap a city name or search the list. Use the categories on the map to narrow your choices. Tap a place for tips, practical details and sources.</p>' +
     headers.map(([k, v]) => '<p><b>' + k + '</b> &nbsp;' + v + '</p>').join('') +
     '<h3>How the list was chosen</h3><p>We looked for places that reward a traveler’s limited time. Each one competes with similar options for the same walk, meal or evening. The aim is a distinct reason to go. There is no quota per category.</p>' +
     '<p>Places must pass the public review test, the independent guide test or both. These checks measure the evidence we recorded. They cannot prove coverage is complete.</p>' +
@@ -608,7 +587,8 @@ function about() {
     ext('OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright') +
     ', under the ' +
     ext('Open Database License', 'https://opendatacommons.org/licenses/odbl/1-0/') +
-    '. Simplified from Geofabrik extracts, for orientation.</p>' +
+    '. Simplified from Geofabrik extracts, for orientation. Globe geography by ' +
+    ext('Natural Earth', 'https://www.naturalearthdata.com/') + '.</p>' +
     '<button class="txt" data-act="geo">' +
     ico('download', 17) +
     ' Download ' +
@@ -677,7 +657,7 @@ function exportDialog() {
       '</button>' +
       '<button class="detail-link" data-act="exportAll">' +
       ico('globe') +
-      'All nine cities</button>',
+      'All ' + Object.keys(cities).length + ' cities</button>',
     { back: menu, compact: true }
   );
 }

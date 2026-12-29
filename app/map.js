@@ -487,6 +487,12 @@ const geography = {
   ],
   sz: [['river', 'Shenzhen Bay', 22.4907, 113.965, 0]],
   sg: [['river', 'Marina Bay', 1.2833, 103.8565, 5]],
+  bk: [
+    ['river', 'Chao Phraya', 13.766, 100.49518, -51],
+    ['river', 'Chao Phraya', 13.715, 100.51015, -59],
+  ],
+  se: [['river', 'Han River', 37.5108, 126.975, 12]],
+  gz: [['river', 'Pearl River', 23.11332, 113.279, 20]],
 };
 const shortNames = {
   'Former French Concession': 'French Concession',
