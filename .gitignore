@@ -7,4 +7,11 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
+
+# Generated exports and local copies of the GitHub release
+/outputs/
+/Adding-a-city.html
+/City-Atlas-selection-audit.html
+/City-Atlas.csv
+/City-Atlas.html
 /SHA256SUMS.txt

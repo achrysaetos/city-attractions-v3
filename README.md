@@ -2,9 +2,11 @@
 
 **1,463 ranked visits · 9 cities · 5 categories · 29 December 2026**
 
-[Download the offline map](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.html) · [Ranked CSV](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.csv) · [SQLite database, 480 MiB](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.sqlite) · [Database checksum](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/SHA256SUMS.txt) · [Release notes](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.29)
+[Download the offline map](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.html) · [Ranked CSV](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.csv) · [SQLite database, 480 MiB](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.sqlite) · [Database checksum](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/SHA256SUMS.txt) · [All six downloads and release notes](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.29)
 
-Open the downloaded HTML file in a browser. Choose a city, then filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
+Open the downloaded map in a browser. Choose a city, then filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
+
+The map works offline. Source links need an internet connection. Review scores and practical details reflect the date of research.
 
 | City | Essential | Two weeks | Four weeks | Full list |
 |---|---:|---:|---:|---:|
@@ -23,8 +25,6 @@ Open the downloaded HTML file in a browser. Choose a city, then filter by Areas,
 
 - **[How to add a city](ADDING-A-CITY.md)** covers both discovery searches, five category tests, review thresholds, independent recommendations and the final time trade-offs. The [offline handbook](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/Adding-a-city.html) includes a calculator, seven examples and reusable templates.
 - The [selection audit](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas-selection-audit.html) explores omissions, contested choices and reliance on individual sources. Its second opinions leave the published selections unchanged.
-- The [earlier studies](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/Earlier-studies.zip) preserve ten intermediate reports, exports and maps. Their counts reflect the corresponding stage of research.
-- [Current files in the repository](outputs/balanced-atlas/) include the map, CSV, audit and interactive handbook. SQLite is distributed as a release asset. Source links need an internet connection. Review scores and practical details are dated observations.
 
 ## Using the updated database
 
@@ -62,7 +62,7 @@ The summary selects the appropriate tables for each release. Verification checks
 
 ## December 28 archive
 
-The [previous database release](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.28) preserves 1,679 places and 252 outings. [Earlier maps and travel files](outputs/five-category-atlas/) include the workbook, field guide, GeoJSON and KML from that edition. [Browse the 4,037-file research snapshot](https://github.com/achrysaetos/city-attractions-v3/tree/research-2026-12-28).
+The [previous database release](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.28) preserves 1,679 places and 252 outings. [Earlier maps and travel files](https://github.com/achrysaetos/city-attractions-v3/tree/v2026.12.28/outputs/five-category-atlas) include the workbook, field guide, GeoJSON and KML from that edition. [Browse the 4,037-file research snapshot](https://github.com/achrysaetos/city-attractions-v3/tree/research-2026-12-28).
 
 ### How to follow a place in the original study
 
