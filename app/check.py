@@ -30,44 +30,6 @@ def load(browser, html, phone, errors):
     return page
 
 
-def check_globe(page, data, phone):
-    def press(button):
-        button.tap() if phone else button.click()
-
-    switch = page.get_by_role("button", name="Switch city, Shanghai")
-    press(switch)
-    page.wait_for_function("document.querySelector('#surface')?.height > 150")
-    labels = page.locator("#cityNames button:visible")
-    assert set(labels.all_text_contents()) == {c["city"] for c in data["cities"].values()}
-    assert page.locator('#cityNames [aria-pressed="true"]').inner_text() == "Shanghai"
-    assert labels.evaluate_all("""buttons => buttons.every(b => {
-        const r = b.getBoundingClientRect();
-        return document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)?.closest('button') === b &&
-          !buttons.some(other => {
-            const s = other.getBoundingClientRect();
-            return other !== b && s.left < r.right && r.left < s.right && s.top < r.bottom && r.top < s.bottom;
-          });
-    })""")
-    globe = page.locator("#leaders")
-    original = page.locator("#earth").bounding_box()["width"]
-    press(page.locator("#earthPlus"))
-    page.wait_for_function("w => $('earth').offsetWidth > w + 1", arg=original)
-    globe.press("ArrowLeft")
-    press(page.get_by_role("button", name="Show all cities"))
-    page.wait_for_selector("#showCities", state="hidden")
-    assert labels.count() == len(data["cities"])
-    press(page.get_by_role("button", name="Grid", exact=True))
-    assert page.locator(".city-item").count() == len(data["cities"])
-    press(page.get_by_role("button", name="Globe", exact=True))
-    press(page.get_by_role("button", name="Kyoto", exact=True))
-    assert page.locator("#mCity" if phone else "#cityName").inner_text() == "Kyoto"
-    assert page.url.endswith("#ky")
-    press(page.get_by_role("button", name="Switch city, Kyoto"))
-    page.keyboard.press("Escape")
-    assert not page.locator("dialog").is_visible()
-    print("Checked the city globe, labels, zoom, reset, grid and selection.")
-
-
 def check_catalog(page, data):
     # Check the actual ranked IDs against each trip flag, then verify that all
     # place IDs are represented once and only once after fitting the map.
@@ -356,7 +318,6 @@ def main():
         browser = playwright.chromium.launch(executable_path=args.browser)
         for phone in (False, True):
             page = load(browser, html, phone, errors)
-            check_globe(page, data, phone)
             if not phone:
                 check_catalog(page, data)
                 check_search(page)

@@ -6,9 +6,7 @@
 
 [Download the offline map](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.html) · [Ranked CSV](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.csv) · [SQLite database, 480 MiB](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.sqlite) · [Database checksum](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/SHA256SUMS.txt) · [All six downloads and release notes](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.29)
 
-Open the live atlas or download the offline edition. Tap the current city name in the live atlas to open the globe. Tap any city label to switch, or choose **Grid** for illustrated cards with local names and place counts.
-
-Filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
+Open the live atlas or download the offline edition. Choose a city, then filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
 
 Download the map for offline use. The live site and external links need an internet connection. Review scores and practical details reflect the date of research.
 
@@ -33,15 +31,11 @@ The first visit needs a connection. The [web loader](app/pages.js) reads the map
 
 The [app source](app/) builds a single offline HTML file. It reads the structured data block from the 29 December map linked above, including the simplified OpenStreetMap geometry, ranks, annotations, and sources. You can also rebuild from an HTML file made by this version. The builder uses Python 3.10 or newer and the standard library.
 
-The globe uses [Natural Earth 1 with shaded relief and water](https://naturalearth.s3.amazonaws.com/50m_raster/NE1_50M_SR_W.zip), a public-domain world map. Pages loads [the terrain](assets/earth.webp) on first use. The offline builder embeds it directly. The original December release predates the globe.
-
 ```sh
 python3 app/build.py City-Atlas.html
 ```
 
-Open `outputs/City-Atlas.html` in a browser with JavaScript enabled. The app opens with all 183 Shanghai places. Tap Shanghai to open the globe. Drag or use the arrow keys to rotate it. Pinch, scroll or use + and − to zoom. **Show all cities** or the Home key restores the opening view.
-
-Each city starts on **All**. Use **Filters → Trip length** to choose All, 2 weeks, or 4 weeks. Choose a category on the map. Check **Best** beside the sort control to see only Essentials. Uncheck it to return to the same trip length and category. Reset inside Filters clears just that menu. Reset next to the place count restores the whole city. Select a place or its map label for details. A numbered pin opens its group. Search includes local names and stops within larger visits. Press `/` to search and Escape to go back. The menu contains city comparisons, selection history, and CSV export.
+Open `outputs/City-Atlas.html` in a browser with JavaScript enabled. The app opens with all 183 Shanghai places. Choose the city name to switch cities. Each city starts on **All**. Use **Filters → Trip length** to choose All, 2 weeks, or 4 weeks. Choose a category on the map. Check **Best** beside the sort control to see only Essentials. Uncheck it to return to the same trip length and category. Reset inside Filters clears just that menu. Reset next to the place count restores the whole city. Select a place or its map label for details. A numbered pin opens its group. Search includes local names and stops within larger visits. Press `/` to search and Escape to go back. The menu contains city comparisons, selection history, and CSV export.
 
 Saved hearts and display preferences use browser storage. Before changing browsers or moving the file, use **Saved places → Manage saved places → Back up saved places**. Importing a backup merges matching IDs. **Map position → Use my location** is optional and requests one reading. The app keeps it in memory until you clear it, change cities, or reload. You can also pan and sort by the map center. Directions and source websites require a connection.
 

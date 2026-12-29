@@ -454,7 +454,7 @@ function chooseCity(id, options = {}) {
   filters = { ...defaultFilters(), ...options };
   root.dataset.city = code;
   $('cityName').textContent = $('mCity').textContent = city.city;
-  for (const trigger of $$('[data-act="city"]')) trigger.setAttribute('aria-label', 'Switch city, ' + city.city);
+  $('cityButton').setAttribute('aria-label', 'Switch city, ' + city.city);
   $('skyline').innerHTML = skyline(code, 'hero');
   $('areaButton').hidden = true;
   setCollapsed(false);

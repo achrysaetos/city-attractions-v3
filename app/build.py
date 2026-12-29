@@ -11,7 +11,7 @@ from collections import Counter
 
 APP = Path(__file__).resolve().parent
 INDEX = '<script id="data" type="application/json">'
-CLIENT = ("icons.js", "skylines.js", "map.js", "globe.js", "guide.js", "places.js", "app.js")
+CLIENT = ("icons.js", "skylines.js", "map.js", "guide.js", "places.js", "app.js")
 
 
 def read_tag(text, start=INDEX):
@@ -58,12 +58,6 @@ def render(data):
     # delimiters so that a quoted source passage cannot terminate the JSON tag.
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     code = "\n".join((APP / src).read_text(encoding="utf-8") for src in CLIENT)
-    # Pages can load the globe on demand. The portable file must also work offline.
-    asset = "assets/earth.webp"
-    if code.count(asset) != 1:
-        raise ValueError("Expected one globe texture reference.")
-    texture = base64.b64encode((APP.parent / asset).read_bytes()).decode("ascii")
-    code = code.replace(asset, "data:image/webp;base64," + texture)
     if "</script" in code.lower():
         raise ValueError("Inline script contains an HTML end tag.")
     output = (APP / "index.html").read_text(encoding="utf-8")
