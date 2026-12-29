@@ -8,7 +8,7 @@
 
 Open the live atlas or download the offline edition. Choose a city, then filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
 
-The map works offline. Source links need an internet connection. Review scores and practical details reflect the date of research.
+Download the map for offline use. The live site and external links need an internet connection. Review scores and practical details reflect the date of research.
 
 | City | Essential | Two weeks | Four weeks | Full list |
 |---|---:|---:|---:|---:|
@@ -25,7 +25,9 @@ The map works offline. Source links need an internet connection. Review scores a
 
 ### Rebuild the map app
 
-Each push to `main` builds the [live atlas](https://achrysaetos.github.io/city-attractions-v3/) with [GitHub Actions](.github/workflows/pages.yml). The build verifies the release map's SHA-256 checksum and publishes only the resulting `index.html` to Pages. The downloadable edition stays pinned to its release. To switch the live atlas to a newer data edition, update `DATA_RELEASE` and `MAP_SHA256` together in the workflow.
+Each push to `main` updates the [live atlas](https://achrysaetos.github.io/city-attractions-v3/) through GitHub Pages’ built-in **pages build and deployment** workflow. Keep the Pages source set to **Deploy from a branch → main → / (root)**. Jekyll assembles [index.html](index.html) from the same app sources as the offline build. No generated map needs to be committed.
+
+The first visit needs a connection. The [web loader](app/pages.js) reads the map from the exact commit tagged `v2026.12.29`, checks its SHA-256 checksum and uses only its JSON data. Browsers that allow local storage can reuse the verified copy. For a new edition, update the source URL, checksum and offline link in the loader together.
 
 The [app source](app/) builds a single offline HTML file. It reads the structured data block from the 29 December map linked above, including the simplified OpenStreetMap geometry, ranks, annotations, and sources. You can also rebuild from an HTML file made by this version. The builder uses Python 3.10 or newer and the standard library.
 

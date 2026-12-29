@@ -1,0 +1,9 @@
+# GitHub Pages compiles the homepage from the app sources. Only publish the result.
+exclude:
+  - app
+  - outputs
+  - README.md
+  - ADDING-A-CITY.md
+  - atlas.py
+  - queries.sql
+  - __pycache__
