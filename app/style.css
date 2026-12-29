@@ -2747,3 +2747,260 @@ blockquote {
     scroll-behavior: auto !important;
   }
 }
+
+/* The city globe uses the same modal, close control and keyboard focus trap. */
+#cityView,
+#showCities {
+  border-radius: 22px;
+  background: var(--surface);
+  font-weight: 575;
+  font-size: 14px;
+  letter-spacing: -0.18px;
+  padding: 0 15px;
+  height: 40px;
+}
+dialog.globe {
+  width: min(970px, 95vw, 125dvh);
+  height: min(760px, 91dvh);
+  max-height: none;
+  color: white;
+  background: radial-gradient(ellipse at 45% 47%, #102c52, #060f21 60%, #030714);
+  border-radius: 30px;
+  box-shadow:
+    0 30px 100px #00103259,
+    0 0 0 1px #ffffff30;
+  --rim: 21px;
+}
+dialog.globe::backdrop {
+  background: rgba(10, 20, 40, 0.36);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.globe header,
+.globe-tools {
+  position: absolute;
+  left: var(--rim);
+  right: var(--rim);
+  padding: 0;
+  border: none;
+  pointer-events: none;
+  z-index: 1;
+}
+.globe header {
+  top: var(--rim);
+}
+.globe #heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+#modal.globe #sheet {
+  padding: 0;
+  overflow: hidden;
+}
+#world {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#stars,
+#leaders,
+#cityNames {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#earth,
+#surface {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+#earth {
+  overflow: hidden;
+  border-radius: 50%;
+  background: radial-gradient(circle at 36% 32%, #275496, #0d3261 44%, #07142d 80%);
+  box-shadow:
+    0 0 3px 1px #88d4ffb0,
+    0 0 16px 2px #258aff78,
+    0 0 70px #147bff55;
+}
+#earth::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow:
+    inset 1px 2px 3px #c2ebffe6,
+    inset 2px 5px 20px #5eb7ffa6;
+}
+#leaders {
+  cursor: grab;
+  touch-action: none;
+  outline-offset: -3px;
+}
+/* Follow the sheet corners and safe area when the globe has keyboard focus. */
+dialog.globe:has(#leaders:focus-visible) {
+  outline: 2px solid #85bdff;
+  outline-offset: -2px;
+}
+dialog.globe:has(#leaders:focus-visible) #leaders {
+  outline: none;
+}
+#leaders:active {
+  cursor: grabbing;
+}
+#cityNames {
+  pointer-events: none;
+}
+#cityNames button,
+.globe #cityView,
+.globe #showCities,
+.globe .circle,
+.globe-zoom {
+  color: #fff;
+  background: rgba(26, 40, 66, 0.78);
+  border: 1px solid #d3eaff38;
+  box-shadow:
+    0 2px 7px #0002,
+    0 5px 15px #0001;
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+}
+.globe button {
+  pointer-events: auto;
+  transition:
+    background 0.16s,
+    border-color 0.16s;
+}
+.globe :focus-visible {
+  outline-color: #fff;
+}
+.globe .circle {
+  width: 40px;
+  height: 40px;
+}
+#cityNames button {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 42px;
+  border-radius: 24px;
+  padding: 0 16px;
+  font-size: 16px;
+  letter-spacing: -0.35px;
+  font-weight: 600;
+  white-space: nowrap;
+  gap: 5px;
+  text-shadow: 0 1px 4px #0002;
+}
+#cityNames button::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+}
+#cityNames button[aria-pressed='true'] {
+  padding-left: 12px;
+  background: #006ae4;
+  border-color: #99d4ff;
+  box-shadow:
+    0 0 0 3px #057aff36,
+    0 3px 12px #001a4c50;
+}
+.globe-tools {
+  bottom: var(--rim);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#orbitHint {
+  color: #c0cce2;
+  font-size: 14px;
+  letter-spacing: -0.15px;
+  padding-left: 6px;
+}
+.globe-zoom {
+  display: flex;
+  border-radius: 24px;
+  align-items: center;
+}
+.globe-zoom button {
+  width: 45px;
+  height: 40px;
+  border-radius: 23px;
+}
+.globe-zoom::before {
+  content: '';
+  width: 1px;
+  height: 18px;
+  background: #ffffff45;
+  order: 1;
+}
+#earthPlus {
+  order: 2;
+}
+@media (hover: hover) {
+  #cityNames button:hover,
+  .globe #cityView:hover,
+  .globe #showCities:hover,
+  .globe .circle:hover,
+  .globe-zoom button:enabled:hover {
+    background: #056cdde8;
+    border-color: #ffffffb0;
+  }
+}
+@media (max-width: 760px) {
+  dialog.globe {
+    --rim: 16px;
+    width: 100%;
+    height: min(100dvh - max(18px, var(--st)), 100vw + 244px);
+    border-radius: 26px 26px 0 0;
+  }
+  #world {
+    bottom: var(--sb);
+  }
+  .globe #cityView,
+  .globe #showCities,
+  .globe .circle,
+  .globe-zoom button {
+    min-width: 44px;
+    height: 44px;
+  }
+  #cityNames button {
+    font-size: 14px;
+    height: 38px;
+    padding: 0 12px;
+  }
+  #cityNames button[aria-pressed='true'] {
+    padding-left: 9px;
+  }
+  #showCities {
+    padding: 0 12px;
+  }
+}
+@media (max-height: 480px) {
+  dialog.globe {
+    --rim: 9px;
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    border-radius: 0;
+  }
+  .globe header,
+  .globe-tools {
+    left: max(var(--rim), env(safe-area-inset-left));
+    right: max(var(--rim), env(safe-area-inset-right));
+  }
+  #cityNames button {
+    font-size: 13px;
+    height: 34px;
+    padding-inline: 10px;
+  }
+}

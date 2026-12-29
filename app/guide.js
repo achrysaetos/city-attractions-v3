@@ -2,11 +2,15 @@
 const dialog = $('modal');
 let activeModal = '',
   returnModal = null,
-  filterDraft = null;
+  filterDraft = null,
+  disposeGlobe = null;
 function showModal(id, title, content, opts = {}) {
+  disposeGlobe?.();
+  disposeGlobe = null;
   activeModal = id;
   returnModal = opts.back || null;
-  dialog.className = opts.wide ? 'wide' : opts.compact ? 'compact' : '';
+  dialog.className = id === 'globe' ? 'globe' : opts.wide ? 'wide' : opts.compact ? 'compact' : '';
+  $('cityView').hidden = id !== 'globe' && id !== 'cities';
   $('heading').textContent = title;
   $('sheet').innerHTML = content;
   $('modalBack').hidden = !returnModal;
@@ -18,6 +22,8 @@ function showModal(id, title, content, opts = {}) {
   focus?.focus({ preventScroll: true });
 }
 function dismiss() {
+  disposeGlobe?.();
+  disposeGlobe = null;
   if (dialog.open) dialog.close();
   if ($('announce').parentNode === dialog) root.append($('announce'));
   activeModal = '';
@@ -58,6 +64,16 @@ function menu() {
   );
 }
 function cityDialog() {
+  const toggle = $('cityView');
+  toggle.innerHTML = ico('grid', 17) + 'Grid';
+  toggle.onclick = cityGrid;
+  showModal('globe', 'Cities', globeMarkup(), { focus: 'leaders' });
+  disposeGlobe = mountGlobe();
+}
+function cityGrid() {
+  const toggle = $('cityView');
+  toggle.innerHTML = ico('globe', 19) + 'Globe';
+  toggle.onclick = cityDialog;
   const list = Object.entries(cities)
     .map(
       ([k, v]) =>
@@ -77,7 +93,7 @@ function cityDialog() {
         '</button>'
     )
     .join('');
-  showModal('cities', 'Choose a city', '<div class="cities">' + list + '</div>', { wide: true });
+  showModal('cities', 'Cities', '<div class="cities">' + list + '</div>', { wide: true });
 }
 function choice(k, title, sub, active, action) {
   return (
@@ -601,14 +617,17 @@ function about() {
           .join('') +
         '</details>'
       : '') +
-    '<h3>Using the map</h3><p>Pan or zoom, then choose Search this area to limit results to the visible map. Numbers on pins group places close together. Select a group to zoom in. Distances use straight lines between pins and can differ from a walking route.</p>' +
+    '<h3>Using the map</h3><p>Tap the city name to open the globe. Tap another city to explore it, or choose Grid for illustrated city cards.</p>' +
+    '<p>Pan or zoom, then choose Search this area to limit results to the visible map. Numbers on pins group places close together. Select a group to zoom in. Distances use straight lines between pins and can differ from a walking route.</p>' +
     '<p>Search includes local names and stops within a larger visit. Use / to search and Escape to go back. With the map focused, use the arrow keys to move and + or − to zoom.</p>' +
     '<h3>About this edition</h3><p>29 December 2026. Hours, ratings, events and availability change. Check current information before traveling. Data for the guide and map stays on this device. External links and directions need a connection.</p>' +
     '<p>Map data © ' +
     ext('OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright') +
     ', under the ' +
     ext('Open Database License', 'https://opendatacommons.org/licenses/odbl/1-0/') +
-    '. Simplified from Geofabrik extracts, for orientation.</p>' +
+    '. Simplified from Geofabrik extracts, for orientation. Globe terrain from ' +
+    ext('Natural Earth', 'https://www.naturalearthdata.com/') +
+    '.</p>' +
     '<button class="txt" data-act="geo">' +
     ico('download', 17) +
     ' Download ' +
