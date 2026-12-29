@@ -2,9 +2,11 @@
 
 **1,463 ranked visits · 9 cities · 5 categories · 29 December 2026**
 
+[**Open the interactive atlas**](https://achrysaetos.github.io/city-attractions-v3/)
+
 [Download the offline map](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.html) · [Ranked CSV](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.csv) · [SQLite database, 480 MiB](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.sqlite) · [Database checksum](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/SHA256SUMS.txt) · [All six downloads and release notes](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.29)
 
-Open the downloaded map in a browser. Choose a city, then filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
+Open the live atlas or download the offline edition. Choose a city, then filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
 
 The map works offline. Source links need an internet connection. Review scores and practical details reflect the date of research.
 
@@ -22,6 +24,8 @@ The map works offline. Source links need an internet connection. Review scores a
 | **Total** | **211** | **721** | **1,266** | **1,463** |
 
 ### Rebuild the map app
+
+Each push to `main` builds the [live atlas](https://achrysaetos.github.io/city-attractions-v3/) with [GitHub Actions](.github/workflows/pages.yml). The build verifies the release map's SHA-256 checksum and publishes only the resulting `index.html` to Pages. The downloadable edition stays pinned to its release. To switch the live atlas to a newer data edition, update `DATA_RELEASE` and `MAP_SHA256` together in the workflow.
 
 The [app source](app/) builds a single offline HTML file. It reads the structured data block from the 29 December map linked above, including the simplified OpenStreetMap geometry, ranks, annotations, and sources. You can also rebuild from an HTML file made by this version. The builder uses Python 3.10 or newer and the standard library.
 
