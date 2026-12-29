@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>City Atlas</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230071f4'/%3E%3Cpath fill='white' d='M6 16 26 6 16 26 14 18Z'/%3E%3C/svg%3E"
+    />
+    <style>
+      <!--CSS-->
+    </style>
+  </head>
+  <body>
+    <div id="opening" role="status" aria-label="Opening City Atlas">
+      <span aria-hidden="true"></span>
+      City Atlas
+    </div>
+    <main id="atlas" data-sheet="half">
+      <section id="map" aria-label="Explore the map">
+        <div id="viewport" aria-hidden="true"></div>
+        <canvas id="terrain" aria-hidden="true"></canvas>
+        <canvas
+          id="canvas"
+          tabindex="0"
+          aria-label="City map. Use arrow keys to pan, plus and minus to zoom. All places are also in the list."
+        ></canvas>
+        <div id="pins" role="group" aria-label="Map markers"></div>
+        <div id="tip" hidden></div>
+        <div class="m-header only-mobile" id="mobileHeader">
+          <button type="button" class="m-city glass" data-act="city">
+            <span class="brand-mark" data-icon="compass"></span>
+            <strong id="mCity"></strong>
+            <i data-icon="chevDown"></i>
+          </button>
+          <button
+            type="button"
+            class="glass round"
+            aria-label="Saved places"
+            data-act="saved"
+            data-icon="heart"
+          ></button>
+          <button
+            type="button"
+            class="glass round"
+            aria-label="More options"
+            data-act="menu"
+            data-icon="more"
+          ></button>
+        </div>
+        <div id="categories" role="group" aria-label="Categories"></div>
+        <div class="stack" id="mapOptions">
+          <button
+            type="button"
+            class="glass round"
+            aria-label="Map appearance"
+            title="Map appearance"
+            data-act="layers"
+            data-icon="layers"
+          ></button>
+        </div>
+        <div id="controls" class="stack">
+          <button
+            type="button"
+            aria-label="Show all results on map"
+            title="Fit results"
+            class="glass round"
+            data-act="fit"
+            data-icon="fit"
+          ></button>
+          <button
+            type="button"
+            aria-label="Map position"
+            title="My location or city center"
+            class="glass round"
+            data-act="position"
+            data-icon="nav"
+          ></button>
+          <div class="zoom glass">
+            <button
+              type="button"
+              aria-label="Zoom in"
+              title="Zoom in"
+              data-act="plus"
+              data-icon="plus"
+            ></button>
+            <button
+              type="button"
+              aria-label="Zoom out"
+              title="Zoom out"
+              data-act="minus"
+              data-icon="minus"
+            ></button>
+          </div>
+        </div>
+        <button type="button" id="areaButton" class="glass" data-act="area" hidden></button>
+        <button type="button" id="showPanel" class="glass only-wide" data-act="expand" hidden>
+          <i data-icon="sidebar"></i>
+          Show list
+        </button>
+        <button
+          type="button"
+          id="fullMap"
+          class="glass round only-wide"
+          data-act="collapse"
+          title="Hide list"
+          aria-label="Hide list"
+          data-icon="sidebar"
+        ></button>
+        <span id="scale"></span>
+        <a
+          id="attribution"
+          href="https://www.openstreetmap.org/copyright"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>© OpenStreetMap contributors</span>
+        </a>
+      </section>
+      <section id="panel" aria-label="City guide">
+        <button
+          id="grab"
+          class="only-mobile"
+          type="button"
+          data-act="size"
+          aria-label="Expand list"
+          aria-expanded="false"
+        >
+          <span></span>
+        </button>
+        <div id="browse">
+          <div id="cover">
+            <div id="skyline" aria-hidden="true"></div>
+            <div id="brandLine">
+              <div class="brand">
+                <span class="brand-mark" data-icon="compass"></span>
+                City Atlas
+              </div>
+              <div class="inline">
+                <button
+                  type="button"
+                  class="round over"
+                  data-act="saved"
+                  title="Saved places"
+                  aria-label="Saved places"
+                  data-icon="heart"
+                ></button>
+                <button
+                  type="button"
+                  class="round over"
+                  data-act="menu"
+                  title="More options"
+                  aria-label="More options"
+                  data-icon="more"
+                ></button>
+              </div>
+            </div>
+            <h1>
+              <button type="button" id="cityButton" data-act="city">
+                <span id="cityName"></span>
+                <span class="down" data-icon="chevDown"></span>
+              </button>
+            </h1>
+          </div>
+          <div class="head-controls">
+            <div class="search-row">
+              <label class="search">
+                <i data-icon="search"></i>
+                <input
+                  id="query"
+                  type="search"
+                  placeholder="Search places"
+                  autocomplete="off"
+                  autocorrect="off"
+                  spellcheck="false"
+                  aria-label="Search the city"
+                  enterkeyhint="search"
+                />
+                <button
+                  type="button"
+                  data-act="clearSearch"
+                  class="reset-query"
+                  aria-label="Clear search"
+                  hidden
+                  data-icon="clear"
+                ></button>
+                <kbd id="hotkey">/</kbd>
+              </label>
+              <button
+                type="button"
+                class="tune"
+                data-act="filters"
+                aria-label="Filters"
+                title="Filters"
+                aria-haspopup="dialog"
+                aria-controls="modal"
+              >
+                <i data-icon="tune"></i>
+                <span id="tripLabel" hidden></span>
+              </button>
+              <button
+                type="button"
+                id="mapToggle"
+                class="only-mobile"
+                data-act="size"
+                aria-label="Expand list"
+                data-icon="list"
+              ></button>
+            </div>
+          </div>
+          <div id="resultBar">
+            <div class="inline">
+              <h2 id="count" aria-live="polite"></h2>
+              <button type="button" id="reset" class="txt" data-act="reset" hidden>Reset</button>
+            </div>
+            <div class="list-options">
+              <label class="priority" title="Show only Essentials">
+                <input type="checkbox" id="priority" aria-describedby="priorityHint" />
+                Best
+              </label>
+              <span id="priorityHint" hidden>Show only Essentials</span>
+              <button type="button" id="sortButton" data-act="sort" aria-haspopup="dialog" aria-controls="modal">
+                <i data-icon="sort"></i>
+                <span id="sorting"></span>
+                <span id="shortSort"></span>
+                <i data-icon="chevDown"></i>
+              </button>
+            </div>
+          </div>
+          <div id="results" role="region" class="scroll" tabindex="-1" aria-label="Places"></div>
+        </div>
+        <article id="detail" hidden aria-label="Place details"></article>
+      </section>
+      <div id="announce" role="status" aria-live="polite"></div>
+    </main>
+    <dialog id="modal" aria-labelledby="heading">
+      <header>
+        <button
+          type="button"
+          id="modalBack"
+          class="circle"
+          aria-label="Back"
+          data-act="backModal"
+          data-icon="back"
+          hidden
+        ></button>
+        <h2 id="heading"></h2>
+        <button type="button" class="circle" aria-label="Close" data-act="dismiss" data-icon="x"></button>
+      </header>
+      <div id="sheet" class="scroll"></div>
+      <footer id="modalFoot" hidden></footer>
+    </dialog>
+    <input id="importSaved" type="file" accept=".json,application/json" hidden />
+    <noscript>
+      <style>
+        #atlas,#opening{display:none}
+      </style>
+      Open the downloaded City Atlas file in a browser with JavaScript enabled to use the interactive map.
+    </noscript>
+    <script id="data" type="application/json">
+      <!--DATA-->
+    </script>
+    <script>
+      'use strict';
+      <!--CLIENT-->
+    </script>
+  </body>
+</html>

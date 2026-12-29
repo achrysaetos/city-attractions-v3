@@ -21,6 +21,20 @@ The map works offline. Source links need an internet connection. Review scores a
 | Singapore | 29 | 95 | 183 | 203 |
 | **Total** | **211** | **721** | **1,266** | **1,463** |
 
+### Rebuild the map app
+
+The [app source](app/) builds a single offline HTML file. It reads the structured data block from the 29 December map linked above, including the simplified OpenStreetMap geometry, ranks, annotations, and sources. You can also rebuild from an HTML file made by this version. The builder uses Python 3.10 or newer and the standard library.
+
+```sh
+python3 app/build.py City-Atlas.html
+```
+
+Open `outputs/City-Atlas.html` in a browser with JavaScript enabled. The app opens with all 183 Shanghai places. Choose the city name to switch cities. Each city starts on **All**. Use **Filters → Trip length** to choose All, 2 weeks, or 4 weeks. Choose a category on the map. Check **Best** beside the sort control to see only Essentials. Uncheck it to return to the same trip length and category. Reset inside Filters clears just that menu. Reset next to the place count restores the whole city. Select a place or its map label for details. A numbered pin opens its group. Search includes local names and stops within larger visits. Press `/` to search and Escape to go back. The menu contains city comparisons, selection history, and CSV export.
+
+Saved hearts and display preferences use browser storage. Before changing browsers or moving the file, use **Saved places → Manage saved places → Back up saved places**. Importing a backup merges matching IDs. **Map position → Use my location** is optional and requests one reading. The app keeps it in memory until you clear it, change cities, or reload. You can also pan and sort by the map center. Directions and source websites require a connection.
+
+To run the optional offline browser tests with [Playwright for Python](https://playwright.dev/python/) and Chromium installed, run `python3 app/check.py outputs/City-Atlas.html`. Pass `--browser /path/to/chromium` to select an executable. Generated maps belong in release assets. The build leaves the original HTML and database unchanged.
+
 ### Research and methodology
 
 - **[How to add a city](ADDING-A-CITY.md)** covers both discovery searches, five category tests, review thresholds, independent recommendations and the final time trade-offs. The [offline handbook](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/Adding-a-city.html) includes a calculator, seven examples and reusable templates.
