@@ -1,10 +1,10 @@
 # City Atlas
 
-**1,869 ranked visits · 12 cities · 5 categories · 29 December 2026**
+**2,982 ranked visits · 19 cities · 5 categories · 30 December 2026**
 
-[Build the 12-city map](#rebuild-the-map-app) · [Research guide](ADDING-A-CITY.md) · [Database queries](queries.sql)
+[Build the 19-city map](#rebuild-the-map-app) · [Research guide](ADDING-A-CITY.md) · [Database queries](queries.sql)
 
-Bangkok, Seoul and Guangzhou add **406 visits** and **272 stops** within larger visits. The city ranks, IDs and trip selections for the first nine cities are unchanged. The [hosted atlas](https://achrysaetos.github.io/city-attractions-v3/) follows the deployed version of `main`. The [v2026.12.29 downloads](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.29) cover the original nine cities.
+Paris, Rome, London, Barcelona, Amsterdam, Copenhagen and Zurich add **1,113 visits** and **484 named stops** inside larger visits. The first 12 cities keep their existing data, including ranks, IDs, trip selections and maps. The [hosted atlas](https://achrysaetos.github.io/city-attractions-v3/) follows the deployed version of `main`. Check the city count when choosing a [download](https://github.com/achrysaetos/city-attractions-v3/releases).
 
 Choose a city, then filter by Areas, Sights, Food & Drink, Shops or Experiences. The two-week and four-week lists are cumulative pools of choices. Both include the Essentials. Optional places suit a particular interest, season or occasion.
 
@@ -24,17 +24,24 @@ The offline HTML contains the maps and place cards. The live site and external l
 | Bangkok | 29 | 77 | 151 | 160 |
 | Seoul | 28 | 89 | 152 | 161 |
 | Guangzhou | 19 | 50 | 79 | 85 |
-| **Total** | **287** | **937** | **1,648** | **1,869** |
+| Paris | 34 | 100 | 196 | 198 |
+| Rome | 34 | 93 | 157 | 158 |
+| London | 38 | 113 | 248 | 251 |
+| Barcelona | 30 | 78 | 131 | 138 |
+| Amsterdam | 32 | 91 | 145 | 151 |
+| Copenhagen | 28 | 79 | 130 | 132 |
+| Zurich | 18 | 48 | 79 | 85 |
+| **Total** | **501** | **1,539** | **2,734** | **2,982** |
 
 ### Rebuild the map app
 
-From a clone of this revision, run the following command with Python 3.10 or newer. It uses the standard library and works offline. The compressed web data contains all 12 maps, the selected visits, sources and comparison notes. The full research database is optional for this step.
+From a clone of this revision, run the following command with Python 3.10 or newer. It uses the standard library and works offline. The compressed web data contains all 19 maps, the selected visits, sources and comparison notes. The full research database is optional for this step.
 
 ```sh
 python3 app/build.py data/atlas.bin --csv outputs/City-Atlas.csv
 ```
 
-To regenerate both outputs and the web data from the 12-city SQLite database, use the command below. The older nine-city database predates the embedded map layers. To reproduce that edition, pass its matching HTML as input.
+To regenerate both outputs and the web data from the 19-city SQLite database, use the command below. The older nine-city database predates the embedded map layers. To reproduce that edition, pass its matching HTML as input.
 
 ```sh
 python3 app/build.py City-Atlas.sqlite --csv outputs/City-Atlas.csv --web-data data/atlas.bin
@@ -59,7 +66,32 @@ The [globe](app/globe.js) uses the [bundled vector layer](app/world-data.js) fro
 - **[How to add a city](ADDING-A-CITY.md)** covers both discovery searches, five category tests, review thresholds, independent recommendations and the final time trade-offs. The [offline handbook](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/Adding-a-city.html) includes a calculator, seven examples and reusable templates.
 - The earlier [nine-city selection audit](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas-selection-audit.html) explores omissions, contested choices and reliance on individual sources.
 
-### Three new city studies
+### Seven European cities
+
+The optional `City-Atlas-research.html` report lets you search all 3,836 European decisions offline. You can compare the sources behind a choice, see why a place missed the cut and find stops listed within another visit. Save it beside `City-Atlas.html` to open a selected place on the map.
+
+| City | Areas | Sights | Food & Drink | Shops | Experiences | Both tests | Reviews only | Editorial only |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Paris | 27 | 49 | 75 | 21 | 26 | 98 | 45 | 55 |
+| Rome | 21 | 43 | 62 | 12 | 20 | 80 | 26 | 52 |
+| London | 35 | 69 | 91 | 20 | 36 | 142 | 43 | 66 |
+| Barcelona | 17 | 34 | 49 | 15 | 23 | 63 | 38 | 37 |
+| Amsterdam | 21 | 37 | 50 | 13 | 30 | 77 | 33 | 41 |
+| Copenhagen | 19 | 32 | 46 | 13 | 22 | 57 | 36 | 39 |
+| Zurich | 9 | 20 | 26 | 8 | 22 | 41 | 22 | 22 |
+| **Europe** | **149** | **284** | **399** | **102** | **179** | **558** | **243** | **312** |
+
+The first comparison used 46,504 public listing observations and 2,131 guide and reference pages from 155 source families. After follow-up research the seven studies contain 50,945 public observations, 40,493 extracted mentions and 3,836 explicit decisions. The discovery totals include duplicates, passing references and leads that went no further. Only specific recommendations from independent origins can form a qualifying pair.
+
+The first ranking contained 1,011 visits. Checks of branches, weak evidence and district gaps added 69 and removed one. At Rome’s Freni e Frizioni, the direct restaurant listing contradicted the rounded rating elsewhere. A final comparison against 274 pages from publishers held out of each city’s earlier search added 34 visits. Of these, 28 were new to the decision register and six were reconsiderations, including the Hunterian Museum in London. Another 484 stops have directions inside larger visits. For example, look for the Ceremony of the Keys under the Tower of London.
+
+Evidence and traveler judgment answer different questions. Among the 149 areas, 70 relied on independent recommendations alone. Among the 179 experiences, 76 relied on reviews alone. A rating belongs to a particular visit, so a stadium’s popularity cannot qualify a match. Weak public feedback kept Freetown Christiania and Porta Portese on the watchlist. A change in access or visitor experience could justify a new assessment.
+
+The search covered 111 districts, with ranked visits in 99. The city boundaries include Vatican City with Rome and Frederiksberg with Copenhagen. Paris follows the commune and London covers Greater London. Day trips such as Versailles, Windsor and the Louisiana Museum in Humlebæk fall outside these guides. Coverage is less certain for changing performances, seasonal visits and smaller businesses. Zurich had the smallest initial set of guide and reference pages. Check the venue before making a special trip.
+
+European map layers use [OpenStreetMap](https://www.openstreetmap.org/copyright) under ODbL 1.0, with extracts from [BBBike](https://download.bbbike.org/osm/bbbike/) and [OpenStreetMap France](https://download.openstreetmap.fr/). District data also comes from the [City of Amsterdam](https://data.amsterdam.nl/) and [City of Copenhagen](https://data.kk.dk/). Some Paris addresses use the [Base Adresse Nationale](https://adresse.data.gouv.fr/) from 30 December 2026 under [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/).
+
+### Bangkok, Seoul and Guangzhou
 
 | City | Areas | Sights | Food & Drink | Shops | Experiences | Both tests | Reviews only | Editorial only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -87,12 +119,12 @@ ORDER BY city_rank;
 | Question | Where to look |
 |---|---|
 | What earned a spot? | `atlas_list` contains ranks, priorities, trip flags, practical advice and pins. `atlas_city_summary` and `atlas_balance` give totals. |
-| How did it qualify? | 840 pass both tests, 462 qualify on public reviews alone and 567 on independent editorial support alone. `admission` holds `Both`, `Reviews` or `Editorial`. |
+| How did it qualify? | 1,398 pass both tests, 705 qualify on public reviews alone and 879 on independent editorial support alone. `admission` holds `Both`, `Reviews` or `Editorial`. |
 | Which ratings and recommendations apply? | Read `atlas_reviews` by `visit_id` and `atlas_evidence` by `case_id`. `in_valid_pair = 1` identifies passages in qualifying pairs. Aggregate these separately to avoid multiplying rows. |
 | Which alternatives lost their place? | `atlas_selection_review` records the latest comparison for each city. `atlas_decisions` includes earlier assessments, `atlas_watchlist` preserves promising cases and `atlas_inclusions` records named stops inside larger visits. |
 | How can I trace prior versions? | `atlas_prior_*`, `atlas_previous` and `shanghai_*` preserve intermediate stages. `atlas_previous` uses the 214-place comparison for Shanghai and the pre-balance lists for the other eight cities. |
-| How do I compare all 12 cities? | Use `atlas_listings` for the listing pool and `atlas_rules` for all 240 review rules. Historical tables such as `listings` and `admission_rules` retain their original rows. |
-| How were the three additions researched? | Start with `atlas_city_research`, `atlas_district_coverage` and `atlas_checklist`. Inspect `atlas_screening`, `atlas_observations` and `atlas_nominations` for discovery, including tentative matches. |
+| How do I compare all 19 cities? | Use `atlas_listings` for the listing pool and `atlas_rules` for all 380 review rules. Historical tables such as `listings` and `admission_rules` retain their original rows. |
+| How were the ten additions researched? | Start with `atlas_city_research`, `atlas_district_coverage` and `atlas_checklist`. Inspect `atlas_screening`, `atlas_observations` and `atlas_nominations` for discovery, including tentative matches. |
 | Why was a lead dropped? | Join `atlas_decisions` to `atlas_assessments` by `case_id`. See `atlas_case_reviews` for counted and excluded ratings, `atlas_challenge` for changes and `atlas_source_quality` for sensitivity to individual sources. |
 | What can I recover? | `atlas_data_files` indexes the new research archive. It includes the opening registers, normalized observations, rules and decision checkpoints. The database preserves citations, locators and judgments. Full third-party articles are outside this archive. |
 
@@ -100,12 +132,12 @@ See [example queries](queries.sql) for current and historical records. The two-w
 
 ## Verify a copy
 
-From the folder containing the supplied files, use `sha256sum --check SHA256SUMS.txt`. From the repository root, point these commands at the corresponding database. The last command extracts the original research brief from the 12-city database.
+From the folder containing the supplied files, use `sha256sum --check SHA256SUMS.txt`. From the repository root, point these commands at the corresponding database. The last command extracts the European scope and the original plan for the independent check from the 19-city database.
 
 ```sh
 python3 atlas.py summary City-Atlas.sqlite
 python3 atlas.py verify City-Atlas.sqlite
-python3 atlas.py extract City-Atlas.sqlite research::notes/brief.md outputs/city-brief.md
+python3 atlas.py extract City-Atlas.sqlite research::europe/notes/scope.md outputs/europe-scope.md
 ```
 
 The summary selects the appropriate tables for each release. Verification checks the current trip selections when present, then the preserved research. The build command below reproduces only the earlier public review study.

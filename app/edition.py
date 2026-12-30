@@ -1,4 +1,4 @@
-"""Read the map layers and visit data from the twelve-city database, offline."""
+"""Read the map layers and visit data from the atlas database, offline."""
 
 from collections import defaultdict
 from contextlib import closing

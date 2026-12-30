@@ -1,7 +1,7 @@
 // GitHub Pages serves this data alongside the application at any project path.
 // Verify the uncompressed JSON so gzip metadata can vary between build hosts.
 async function publishedData() {
-  const checksum = 'b9cc63ddc7b483c21f59305dd27b07f577c7ccb93d1a41c8a1ea56a937860222';
+  const checksum = '15ff48a550904c19f7ac426b99e5c2942afb534c584ad69f2c3c05aef9da5ca0';
   const source = new URL('./data/atlas.bin?v=' + checksum.slice(0, 16), document.baseURI).href;
 
   async function extract(bytes) {
@@ -58,7 +58,7 @@ async function openPublishedAtlas(start) {
       '<div class="blank"><h3>The map couldn’t load</h3>' +
       '<p>Check your connection and try again.</p>' +
       '<button type="button" class="primary">Try again</button>' +
-      '<p><a href="https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.29/City-Atlas.html">Download the earlier nine-city edition</a></p></div>';
+      '<p><a href="https://github.com/achrysaetos/city-attractions-v3/releases">See available offline editions</a></p></div>';
     opening.querySelector('button').onclick = () => location.reload();
   }
 }

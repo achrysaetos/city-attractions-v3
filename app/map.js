@@ -459,6 +459,11 @@ function markerPart(m) {
   return [key, el];
 }
 
+const districtSources = {
+  am: ['Gemeente Amsterdam', 'https://data.amsterdam.nl/datasets/gebieden/'],
+  cp: ['Københavns Kommune', 'https://data.kk.dk/'],
+};
+
 // Water labels and broad neighborhood anchors supplement the administrative centroids.
 const geography = {
   sh: [
@@ -493,6 +498,50 @@ const geography = {
   ],
   se: [['river', 'Han River', 37.5108, 126.975, 12]],
   gz: [['river', 'Pearl River', 23.11332, 113.279, 20]],
+  pa: [
+    ['river', 'Seine', 48.86376, 2.3171, 5],
+    ['river', 'Seine', 48.84334, 2.36839, 48],
+    ['local', 'Le Marais', 48.859, 2.3598],
+    ['local', 'Montmartre', 48.8865, 2.339],
+    ['local', 'Latin Quarter', 48.8479, 2.346],
+  ],
+  rm: [
+    ['river', 'Tiber', 41.8913, 12.47746, 23],
+    ['local', 'Trastevere', 41.8879, 12.4686],
+    ['local', 'Monti', 41.8961, 12.4945],
+    ['local', 'Testaccio', 41.8792, 12.475],
+  ],
+  lo: [
+    ['river', 'Thames', 51.50978, -0.11127, -6],
+    ['river', 'Thames', 51.50611, -0.07746, 23],
+    ['local', 'Soho', 51.5136, -0.1336],
+    ['local', 'South Bank', 51.505, -0.1148],
+    ['local', 'Shoreditch', 51.5249, -0.0777],
+  ],
+  bc: [
+    ['river', 'Mediterranean Sea', 41.3784, 2.2044, -39],
+    ['local', 'El Born', 41.3852, 2.1831],
+    ['local', 'Barri Gòtic', 41.3823, 2.1769],
+    ['local', 'La Barceloneta', 41.3792, 2.1889],
+  ],
+  am: [
+    ['river', 'IJ', 52.3821, 4.9023, 28],
+    ['river', 'Amstel', 52.35822, 4.90513, 74],
+    ['local', 'Jordaan', 52.3753, 4.88],
+    ['local', 'De Pijp', 52.3545, 4.8954],
+  ],
+  cp: [
+    ['river', 'Inderhavnen', 55.6776, 12.5943, -44],
+    ['river', 'Øresund', 55.692, 12.633, 69],
+    ['local', 'Christianshavn', 55.6732, 12.5924],
+    ['local', 'Frederiksstaden', 55.6849, 12.5894],
+  ],
+  zh: [
+    ['river', 'Zürichsee', 47.3521, 8.5485, -61],
+    ['river', 'Limmat', 47.38207, 8.53992, 53],
+    ['local', 'Niederdorf', 47.3751, 8.5445],
+    ['local', 'Langstrasse', 47.3797, 8.5276],
+  ],
 };
 const shortNames = {
   'Former French Concession': 'French Concession',
@@ -567,7 +616,7 @@ function mapLabels() {
         continue;
       if (!m.selected && m.rows.length > 1 && V.z < 26 && p.rank > 3) continue;
       let name = shortNames[p.n] || p.n;
-      if (name.length > 25) name = name.split(/, | at | and | – | from /)[0];
+      if (name.length > 25) name = name.split(/ · |, | at | and | – | from /)[0];
       if (name.length > 28 && !m.selected) continue;
       ctx.font = (m.selected ? '700 14px ' : '620 13px ') + font;
       const lines = [name];

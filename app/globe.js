@@ -20,6 +20,8 @@ const cityPicker = (() => {
   const aliases = {
     bk: ['Krung Thep'],
     bj: ['Peking'],
+    cp: ['Koebenhavn', 'Copenhague'],
+    zh: ['Zuerich', 'Zurigo'],
     gz: ['Canton', '廣州'],
     ky: ['京都'],
     sg: ['新加坡'],
@@ -254,10 +256,60 @@ const cityPicker = (() => {
 
   const overlaps = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
 
+  // In a tight group, make room on both sides for names before separating
+  // individual dots. An isolated dot keeps its original position.
+  function spread(markers) {
+    const { size, font, left, w, top, h } = box;
+    const step = Math.max(size + 5, font * 1.45, 23);
+    const pending = new Set(markers);
+    for (const first of pending) {
+      const cluster = [first];
+      pending.delete(first);
+      for (const a of cluster) {
+        for (const b of pending) {
+          if (Math.hypot(a.x - b.x, a.y - b.y) > 1.7 * step) continue;
+          cluster.push(b);
+          pending.delete(b);
+        }
+      }
+      if (cluster.length < 3) continue;
+      // A slight tilt breaks ties between northwestern and southeastern dots.
+      cluster.sort((a, b) => a.x - b.x + (a.y - b.y) / 4);
+      const mid = Math.floor(cluster.length / 2);
+      const center = cluster.reduce((sum, p) => sum + p.x, 0) / cluster.length;
+      for (const side of [-1, 1]) {
+        const group = side < 0 ? cluster.slice(0, mid) : cluster.slice(mid);
+        group.sort((a, b) => a.y - b.y);
+        const mean = group.reduce((sum, p) => sum + p.y, 0) / group.length;
+        const gaps = group.map((a, i) =>
+          i ? Math.max(step, a.r + group[i - 1].r + 5 + (group[i - 1].current ? size * 0.3 : 0)) : 0
+        );
+        let y = mean - gaps.reduce((sum, n) => sum + n, 0) / 2;
+        for (const [i, a] of group.entries()) {
+          y += gaps[i];
+          a.y = clamp(y, top + a.r, h - a.r);
+          a.side = side;
+        }
+      }
+      // Only neighbors on the same line have to move for a long edge label.
+      for (const a of cluster) {
+        const edge = (b) => b.p.width + b.r * 2 + 9 - Math.max(0, Math.abs(b.y - a.y) - step) * 0.75;
+        const axis = clamp(
+          center,
+          left + Math.max(...cluster.slice(0, mid).map(edge)),
+          w - Math.max(...cluster.slice(mid).map(edge))
+        );
+        const offset = a.r + 3, margin = a.r + 6 + a.p.width;
+        a.x = a.side < 0 ? clamp(a.x, left + margin, axis - offset) : clamp(a.x, axis + offset, w - margin);
+      }
+    }
+  }
+
   // Dots for cities a few kilometres apart need separate tap targets. Push only
   // the colliding pairs apart in screen space. The geography never moves.
   function layout(markers) {
     const { w, h, left, top, size, font, controls } = box;
+    if (camera.zoom < 1.5) spread(markers);
     // Bring the tip toward the anchor as space permits. In clusters,
     // preserve relative directions (e.g. Kyoto stays northeast of Osaka).
     const current = markers.find((p) => p.current);
@@ -304,8 +356,8 @@ const cityPicker = (() => {
       const above = -d - half,
         below = d + half + (a.current ? r * 0.4 : 0);
       const offsets = [
-        [u + d, 0],
-        [-u - d, 0],
+        [(a.side || 1) * (u + d), 0],
+        [-(a.side || 1) * (u + d), 0],
         [0, above],
         [0, below],
         [u + d, -half],
@@ -472,18 +524,25 @@ const cityPicker = (() => {
   function badge(id) {
     // Crops of the same landmarks that appear in each guide's header.
     const [color, x] = {
+      am: ['#eb783a', 54],
+      bc: ['#ed5375', 53],
       bk: ['#0d7dff', 31],
       bj: ['#fc7448', 47],
+      cp: ['#0a9dcf', 65],
       gz: ['#15ae76', 57],
       hk: ['#a467ed', 37],
       ky: ['#f65998', 49],
+      lo: ['#7762ef', 47],
       os: ['#229afa', 44],
+      pa: ['#486ef6', 55],
+      rm: ['#ed6b43', 65],
       se: ['#995bf3', 10],
       sh: ['#357cff', 6],
       sz: ['#10b4a4', 46],
       sg: ['#e9a30b', 25],
       tw: ['#9862ea', 42],
       ty: ['#f55796', 68],
+      zh: ['#17af90', 53],
     }[id] || ['var(--blue)', 0];
     const art = landmarks[id]
       ? '<svg aria-hidden="true" viewBox="' +

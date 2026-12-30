@@ -1,5 +1,5 @@
 -- Run these read-only queries individually in an SQLite client.
--- Balanced rankings in both the nine- and twelve-city editions.
+-- Balanced rankings in the nine-, twelve- and nineteen-city editions.
 -- For v2026.12.28, skip to the original study below.
 
 SELECT * FROM atlas_city_summary ORDER BY city;
@@ -31,7 +31,7 @@ FROM atlas_selection_review
 WHERE city='Kyoto' AND action='Removed' AND evidence_route='Both'
 ORDER BY previous_display_rank;
 
--- The next examples use the twelve-city database.
+-- The next examples use the twelve- or nineteen-city database.
 -- Compare the independently collected evidence and the final decisions.
 SELECT city, districts, public_records, city_reference, registered_documents,
        publisher_families, nominations, evaluated_cases, limitations
@@ -75,6 +75,35 @@ ORDER BY public_groups;
 -- when a particular platform's displayed score falls by a tenth of a star.
 SELECT city, place, admission, visit_id
 FROM atlas_source_quality WHERE fragile_to_01=1 AND desirability='Essential';
+
+-- The following examples use the nineteen-city database.
+-- New decision or reconsideration after opening the reserved sources?
+SELECT city, place, category,
+       CASE WHEN nullif(before_reserved,'') IS NULL THEN 'New decision'
+            ELSE 'Reconsidered' END AS change, final_route, final_rank
+FROM atlas_challenge
+WHERE city IN (SELECT city FROM atlas_city_research WHERE study_date='2026-12-30')
+  AND final_rank IS NOT NULL AND before_reserved_rank IS NULL
+ORDER BY city, final_rank;
+
+-- See how one exact-address listing changed a Rome decision.
+SELECT first_outcome, before_reserved, final_outcome, initial_rank, final_rank
+FROM atlas_challenge WHERE case_id='rm-freni';
+SELECT source, listing_name, stars, "count", counted, scope_note, listing_url
+FROM atlas_case_reviews WHERE case_id='rm-freni' ORDER BY counted DESC, "count" DESC;
+
+-- Find recommendations blocked by a contradictory public sample.
+SELECT d.city, d.place, d.action, d.reason, a.change_trigger
+FROM atlas_decisions d JOIN atlas_assessments a USING(case_id)
+WHERE a.raw_pair_pass AND a.public_triggers_veto
+  AND d.city IN (SELECT city FROM atlas_city_research WHERE study_date='2026-12-30')
+ORDER BY d.city, d.place;
+
+-- Examine all of London's boroughs, including those with no independent pin.
+SELECT district, SUM(public_groups) AS provisional_groups, SUM(visits) AS places,
+       SUM(two_weeks) AS two_week_picks
+FROM atlas_district_coverage WHERE city='London'
+GROUP BY district ORDER BY places, district;
 
 -- Original public review study, preserved in every edition.
 -- The ranks and guide counts below describe the December 28 edition.

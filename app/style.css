@@ -771,6 +771,10 @@ kbd {
   max-width: 100%;
   text-align: left;
 }
+#cityButton.long {
+  font-size: 0.86em;
+  gap: 8px;
+}
 .down {
   width: 25px;
   height: 25px;

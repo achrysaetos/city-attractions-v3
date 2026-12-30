@@ -208,6 +208,7 @@ const action = {
     download(
       JSON.stringify({
         credit: '© OpenStreetMap contributors · ODbL 1.0',
+        districtSource: districtSources[code],
         city: city.city,
         layers,
         geometry: city.geo,

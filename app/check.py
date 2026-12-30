@@ -99,6 +99,10 @@ def check_search(page, data):
         ("bk", "วัดสระเกศ", "Golden Mount"), ("bk", "แจ๊คส์บาร์", "Charoen Krung"),
         ("se", "답십리 고미술상가", "Dapsimni"), ("se", "성천막국수", "Dapsimni"),
         ("gz", "陈家祠", "Chen Clan"), ("gz", "黄振龙凉茶", "Shangxiajiu"),
+        ("pa", "Champ de Mars", "Eiffel Tower"), ("rm", "Anfiteatro Flavio", "Colosseum"),
+        ("lo", "Ceremony of the Keys", "Tower of London"), ("bc", "Parc Guell", "Park Güell"),
+        ("am", "Achterhuis", "Anne Frank House"), ("cp", "Jaegersborggade", "Nørrebro"),
+        ("zh", "Zurcher Altstadt", "Old Town"),
     ]
     cases.extend(t for t in extra if t[0] in data["cities"])
     for city, query, result in cases:
@@ -124,6 +128,7 @@ def check_search(page, data):
         ("bk-jayfai", "Raan Jay Fai", "crab omelet"),
         ("se-tongin", "Tongin Market", "lunchbox"),
         ("gz-dehuifu", "Dian Dou De", "Longjin"),
+        ("am-amaze", "AMAZE Amsterdam", "permanent closure"),
     ]:
         if uid[:2] not in data["cities"]:
             continue
@@ -271,9 +276,9 @@ def check_globe(page, phone, data):
     assert page.locator(".city-row[aria-current]").get_attribute("data-city") == "sh"
     assert page.locator(".world-pin[aria-current]").get_attribute("data-pin-city") == "sh"
     assert page.evaluate("$('map').inert && $('panel').inert")
-    # Check hit testing on the two close pairs and the active city. The
-    # list remains accessible even for cities on the far side of the globe.
-    page.wait_for_function("""() => ['sh','ky','os','hk','sz'].every(id => {
+    # The current edition fits in a hemisphere. Check each dot and its
+    # label, including the tight groups in Europe, Japan and southern China.
+    page.wait_for_function("""() => Object.keys(cities).every(id => {
         const pin = document.querySelector('[data-pin-city="' + id + '"]');
         return Array.from(pin.children).every(el => {
             const r = el.getBoundingClientRect();
@@ -319,6 +324,20 @@ def check_globe(page, phone, data):
     assert page.locator(".city-row:visible").count() == 1
     page.keyboard.press("Enter")
     assert page.evaluate("code==='ty' && !cityPicker.active()")
+    if "cp" in data["cities"]:
+        press(opener)
+        press('[data-pin-city="pa"] span')
+        assert page.evaluate("code==='pa' && !cityPicker.active()")
+        press(opener)
+        press('[data-pin-city="am"] i')
+        assert page.evaluate("code==='am' && !cityPicker.active()")
+        press(opener)
+        for term, key in [("København", "cp"), ("Kobenhavn", "cp"), ("Roma", "rm"),
+                          ("Zürich", "zh"), ("Zuerich", "zh")]:
+            page.locator("#cityQuery").fill(term)
+            assert page.locator(".city-row:visible").get_attribute("data-city") == key
+        page.keyboard.press("Enter")
+        assert page.evaluate("code==='zh' && !cityPicker.active()")
     press(opener)
     press("#worldClose")
     assert page.evaluate("!cityPicker.active() && !$('panel').inert")

@@ -575,8 +575,9 @@ def has_rankings(c):
     """The original review snapshot is embedded in the later trip edition."""
     return bool(one(c, "SELECT count(*) FROM sqlite_master WHERE name IN ('atlas_ranking','atlas_list')"))
 
-def verify_additions(c):
+def verify_additions(c, city_count):
     """Recompute admissions from individual observations and audit pair provenance."""
+    # The newer archive extends the same tables and keeps all earlier checkpoints.
     counts = {
         'atlas_map_data':12, 'atlas_city_research':3, 'atlas_balance':60,
         'atlas_rules':240, 'atlas_addition_listings':25659, 'atlas_assessments':1952,
@@ -584,6 +585,18 @@ def verify_additions(c):
         'atlas_decision_trials':10836, 'atlas_checklist':43, 'atlas_district_coverage':430,
         'atlas_passage_credits':3134, 'atlas_checkpoints':5751,
     }
+    checkpoints = {'': ('start', 'calibration', 'guides', 'first-ranking', 'probe')}
+    europe_codes = set()
+    if city_count == 19:
+        counts.update(
+            atlas_map_data=19, atlas_city_research=10, atlas_balance=95,
+            atlas_rules=380, atlas_addition_listings=76604, atlas_assessments=5788,
+            atlas_source_register=11301, atlas_nominations=51122, atlas_included_stops=756,
+            atlas_decision_trials=32208, atlas_checklist=479, atlas_district_coverage=985,
+            atlas_passage_credits=9156, atlas_checkpoints=16586,
+        )
+        europe_codes = {'pa', 'rm', 'lo', 'bc', 'am', 'cp', 'zh'}
+        checkpoints['europe/'] = ('00-scope', '01-public', '02-guides', 'first-ranking', 'pre-reserve', 'reserve')
     for table, n in counts.items():
         check(one(c,'SELECT count(*) FROM '+ident(table)) == n, table)
     archived = {}
@@ -596,24 +609,26 @@ def verify_additions(c):
         archived[path] = source
         if path.endswith('.sha256'):
             manifests[path] = raw.decode('utf-8').splitlines()
-    for checkpoint in ('start', 'calibration', 'guides', 'first-ranking', 'probe'):
-        name = f'checks/{checkpoint}.sha256'
-        check(manifests.get(name), name)
-        for record in manifests[name]:
-            original, path = record.split('  ', 1)
-            check(archived.get(path) == original, path)
+    for prefix, names in checkpoints.items():
+        for checkpoint in names:
+            name = f'{prefix}checks/{checkpoint}.sha256'
+            check(manifests.get(name), name)
+            for record in manifests[name]:
+                original, path = record.split('  ', 1)
+                check(archived.get(prefix + path) == original, prefix + path)
     for code, stage, sha in c.execute("""
         SELECT DISTINCT substr(case_id,1,2), stage, stage_digest FROM atlas_checkpoints
     """):
         folder = {'First cut':'checks/first', 'Before reserved test':'checks/probe', 'Final':'build'}[stage]
-        check(archived[f'{folder}/{code}.json'] == sha, stage)
+        prefix = 'europe/' if code in europe_codes else ''
+        check(archived[f'{prefix}{folder}/{code}.json'] == sha, stage)
     for city, sha, data in c.execute('SELECT city,sha256,map_and_context FROM atlas_map_data'):
         check(digest(gzip.decompress(data)) == sha, city)
 
     rules = defaultdict(list)
     for city, cat, path, _, *limits in c.execute('SELECT * FROM atlas_addition_rules'):
         rules[city,cat].append((path, *limits))
-    check(len(rules) == 15 and all(len(r) == 4 for r in rules.values()), 'Admission tests')
+    check(len(rules) == counts['atlas_city_research'] * 5 and all(len(r) == 4 for r in rules.values()), 'Admission tests')
     samples = defaultdict(list)
     for key, platform, stars, n, uid in c.execute("""
         SELECT r.case_id,l.platform_code,l.stars,l.count,o.external_id
@@ -685,7 +700,7 @@ def verify_additions(c):
            OR e.nominations <> (SELECT count(*) FROM atlas_nominations WHERE city=e.city)
            OR e.districts <> (SELECT count(*) FROM atlas_scope WHERE city=e.city)
     """) == 0, 'City research totals')
-    print('Verified the three research registers, ratings, exclusions and credited pairs.',flush=True)
+    print(f"Verified {counts['atlas_city_research']} research registers, ratings, exclusions and credited pairs.",flush=True)
 
 def verify_rankings(c):
     expanded = one(c, "SELECT count(*) FROM sqlite_master WHERE name='atlas_city_research'")
@@ -694,6 +709,16 @@ def verify_rankings(c):
                 'Shenzhen':90, 'Singapore':203, 'Taipei':168, 'Tokyo':220}
     if expanded:
         expected.update(Bangkok=160, Seoul=161, Guangzhou=85)
+        if one(c, "SELECT count(*) FROM atlas_city_research WHERE code='pa'"):
+            expected.update(Paris=198, Rome=158, London=251, Barcelona=138,
+                            Amsterdam=151, Copenhagen=132, Zurich=85)
+    city_count = len(expected)
+    # Review rows, pairs, included stops, two weeks, four weeks, Essentials.
+    reviews, pairs, stops, two, four, essentials = {
+        9: (2820, 2276, 110, 721, 1266, 211),
+        12: (3664, 3070, 382, 937, 1648, 287),
+        19: (5830, 4870, 866, 1539, 2734, 501),
+    }[city_count]
     places = sum(expected.values())
     check(totals == expected, 'Balanced city totals')
     check(dict(c.execute('SELECT city,visits FROM atlas_city_summary')) == totals, 'City summary')
@@ -702,12 +727,12 @@ def verify_rankings(c):
         ("SELECT count(*) FROM atlas_ranking",places),
         ("SELECT count(DISTINCT visit_id) FROM atlas_list",places),
         ("SELECT count(*) FROM atlas_decisions WHERE selected=1",places),
-        ("SELECT count(*) FROM atlas_reviews",3664 if expanded else 2820),
-        ("SELECT count(*) FROM atlas_pairs",3070 if expanded else 2276),
-        ("SELECT count(*) FROM atlas_inclusions",382 if expanded else 110),
-        ("SELECT count(*) FROM atlas_list WHERE two_week_pick=1",937 if expanded else 721),
-        ("SELECT count(*) FROM atlas_list WHERE four_week_pick=1",1648 if expanded else 1266),
-        ("SELECT count(*) FROM atlas_list WHERE desirability='Essential'",287 if expanded else 211),
+        ("SELECT count(*) FROM atlas_reviews",reviews),
+        ("SELECT count(*) FROM atlas_pairs",pairs),
+        ("SELECT count(*) FROM atlas_inclusions",stops),
+        ("SELECT count(*) FROM atlas_list WHERE two_week_pick=1",two),
+        ("SELECT count(*) FROM atlas_list WHERE four_week_pick=1",four),
+        ("SELECT count(*) FROM atlas_list WHERE desirability='Essential'",essentials),
         ("SELECT count(*) FROM atlas_list WHERE two_week_pick > four_week_pick "
          "OR (desirability='Essential' AND two_week_pick<>1) "
          "OR (desirability='Optional')<>(four_week_pick=0) "
@@ -730,10 +755,14 @@ def verify_rankings(c):
          "WHERE a.independent_pairs IS NOT coalesce(p.n,0) OR a.editorial_route IS NOT (p.n IS NOT NULL)",0),
     ]:
         check(one(c,sql)==expected,sql)
-    routes = {'Both':840, 'Reviews':462, 'Editorial':567} if expanded else {'Both':674, 'Reviews':336, 'Editorial':453}
+    routes = {
+        9: {'Both':674, 'Reviews':336, 'Editorial':453},
+        12: {'Both':840, 'Reviews':462, 'Editorial':567},
+        19: {'Both':1398, 'Reviews':705, 'Editorial':879},
+    }[city_count]
     check(dict(c.execute('SELECT admission,count(*) FROM atlas_list GROUP BY admission')) == routes, 'Evidence routes')
     if expanded:
-        verify_additions(c)
+        verify_additions(c, city_count)
     print(f'Balanced edition verified. {places:,} ranked visits across {len(totals)} cities.',flush=True)
 
 def verify(c):

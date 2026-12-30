@@ -1,6 +1,86 @@
 // Small original city sketches. Draw in one coordinate system so the skyline
 // can also be used as a compact city-picker thumbnail.
 const landmarks = {
+  pa: `<path fill-rule="evenodd" d="M77 84Q103 60 107 14h6q4 46 30 70h-12a22 20 0 0 0-42 0Zm20-23q9-14 13-35 4 21 13 35Z"/>
+    <path d="M109 3h2v11h-2zM105 12h10v4h-10zM98 45h24v3H98zM89 60h42v5H89z"/>
+    <path d="M98 46h24M89 62h42m-32-12 3 5-8 4m27-9-3 5 8 4M96 66l-8 8 4 2m32-10 8 8-4 2" stroke="white" opacity=".76" fill="none"/>
+    <path fill-rule="evenodd" d="M35 84V55h35v29H59V72a6.5 7 0 0 0-13 0v12ZM34 51h37v3H34Z"/>
+    <path d="M35 59h35m-30 6v14m25-14v14" stroke="white" opacity=".6" stroke-width="1.8"/>
+    <path d="M143 84V54h-1q0-7 5-10 5 3 5 10h-1v30Zm13 0V49h-2q0-16 10-19 10 3 10 19h-2v35Zm21 0V56h-2q0-8 5-10 5 2 5 10h-1v28Z"/>
+    <path d="M164 32V24m-3 3h6m-20 13v9m33-7v9" stroke="currentColor" stroke-width="1.7"/>
+    <path d="M154 49h20m-22 20 12-10 12 10m-18 9v-6m6 6v-6m6 6v-6" stroke="white" opacity=".7" fill="none" stroke-width="1.6"/>`,
+  rm: `<path d="M131 84V49h5c0-16 9-24 16-27v-5q3-5 6 0v5c7 3 16 11 16 27h5v35Z" opacity=".84"/>
+    <path d="M155 16V7m-3 3h6m-26 39h46m-45 10h44" stroke="currentColor" stroke-width="2.1"/>
+    <path d="M134 50h42m-35-2q1-15 12-25m-3 25 4-25m6 25-4-25m13 25q-1-15-12-25m-18 29v6m7 0v-6m6 6v-6m6 6v-6m6 6v-6m6 6v-6" stroke="white" fill="none" opacity=".68" stroke-width="1.5"/>
+    <path d="M130 69l25-10 27 10v15h-52Z"/><path d="M131 69h50m-31 3v12m7 0V72m7 12V72m7 12V72" stroke="white" stroke-width="2" opacity=".78"/>
+    <path d="M32 84V51q-22-1-15-8 2-5 10-5 6-7 14-1 12-1 13 8-2 5-19 6v33Z"/>
+    <path d="M39 67Q79 37 141 57V84H39Z" opacity=".52"/>
+    <path d="M41 84V51q26-19 59-18v7h8v6h8v6h8v6h8v5h10v21Z"/>
+    <path d="M41 58q27-16 65-15M41 66q29-13 77-12M41 74q31-8 101-9" fill="none" stroke="white" stroke-width="1.4" opacity=".76"/>
+    <g fill="white" opacity=".84">${[6, 7, 9, 10].map((n, i) =>
+      Array.from({ length: n }, (_, j) => {
+        const x = 46 + j * 9.9, y = 41.5 + i * 12.9 + (3 - i) * 4.15 * (1 - j / n) ** 2;
+        return `<path d="M${x} ${y}v-3a2.7 2.7 0 0 1 5.4 0v3Z"/>`;
+      }).join('')
+    ).join('')}</g>`,
+  lo: `<circle cx="72" cy="50" r="29" stroke="currentColor" stroke-width="2.5" fill="none"/>
+    <g transform="translate(72 50)">${Array.from({ length: 16 }, (_, i) =>
+      `<g transform="rotate(${i * 22.5})"><path d="M0 0V-29" stroke="currentColor" opacity=".66"/><ellipse cy="-30" rx="2.9" ry="2.2"/></g>`
+    ).join('')}<circle r="4"/><path d="M-13 34 0-4 13 34H8L0 6l-8 28Z"/></g>
+    <path d="M96 84V69h6v-7h9v-5h71v27Zm20-23V32h19v29zm-2-29 5-11h13l5 11zm6-13 5.5-14 5.5 14Z"/>
+    <path d="M125.5 1v9m-7 10h15m-17 6v8m19-8v8M143 41v19m6-13v13m7-13v13m7-13v13m7-19v19m8-24v22m7-22v22" stroke="currentColor" stroke-width="1.6"/>
+    <path d="M115 84V49h21v35zm58 0V42l5-5h7l4 5v42Z"/>
+    <circle cx="125.5" cy="40" r="6.3" fill="white"/>
+    <path d="M125.5 35v5l3.5 2" stroke="currentColor" fill="none" stroke-width="1.8"/>
+    <path d="M115 50h21m-17 4v23m6.5-23v23m6.5-23v23m7-17h33m-33 8h33m-33 8h33m-30-13v19m6-19v19m6-19v19m6-19v19m6-19v19m11-33v25m6-25v25" stroke="white" stroke-width="1.35" opacity=".74"/>`,
+  bc: `<path d="M44 84V65q4-8 8-3t14-5v27Zm111 0V52q4 10 11 8t14 4 13-6v26Z" opacity=".62"/>
+    <path d="M108 4v12m-5-7h10" stroke="currentColor" stroke-width="2.9"/>
+    <path d="M93 74q6-22 11-57l4-5 4 5q5 35 11 57Z"/>
+    <path d="m108 22-5 24 5 8 5-8Z" fill="white" opacity=".69"/>
+    ${[64, 82, 134, 152].map((x, i) =>
+      `<g transform="translate(${x} ${i === 1 || i === 2 ? 12 : 23})">
+        <path d="M-8 60Q-7 26-3 12l-1-6 4-6 4 6-1 6q4 14 5 48Z"/>
+        <path d="M-4 13h8m-6 6h4m-5 5h6m-6 6h6m-7 6h8m-8 6h8m-9 6H5" stroke="white" opacity=".77" stroke-width="1.9"/>
+      </g>`
+    ).join('')}
+    <path d="M55 84V68l11-10 6 6 12-15 5 9 8-16 11 15 10-15 9 16 5-9 12 15 6-6 11 10v16Z"/>
+    <path d="M67 84q2-16 9-18 7 3 9 18m6 0q4-20 17-26 13 6 17 26m6 0q2-16 9-18 7 3 9 18" stroke="white" fill="none" opacity=".85" stroke-width="2"/>
+    <path d="M101 84q0-12 7-15 7 3 7 15Z" fill="white" opacity=".72"/>`,
+  am: `<path d="M30 84V49h6v-6h5v-6h8v6h5v6h5v35Zm32 0V36h-2v-4q9-1 9-6t7-5 7 5 9 6v4h-2v48Z"/>
+    <path d="M93 84V43h-2v-3q11 0 11-13h11q0 13 11 13v3h-2v41Zm32 0V32h4v-5h4v-6h4v-6h7v6h4v6h4v5h4v52Z"/>
+    <path d="M159 84V48h-2v-4h5l4-5h4v-5h8v5h4l4 5h5v4h-2v36Z"/>
+    <g fill="white" opacity=".84">${[44, 76, 107, 140, 174].map((x, i) =>
+      `<g transform="translate(${x} 0)"><path d="M-8 66v-7m8 7v-7m8 7v-7M-8 55v-7m8 7v-7m8 7v-7" stroke="white" stroke-width="3.6"/>
+      ${i % 2 ? '<path d="M-8 44v-7m8 7v-7m8 7v-7M0 32v-6" stroke="white" stroke-width="3.6"/>' : '<circle cy="41" r="2.4"/>'}</g>`
+    ).join('')}</g>
+    <path d="M34 84q8-16 22 0h31q20-20 41 0h28q10-16 23 0Z" fill="white" opacity=".83"/>
+    <path d="M20 75Q106 59 199 75" fill="none" stroke="white" stroke-width="2.4" opacity=".86"/>`,
+  cp: `<path d="M144 84V52h4V41h11v11h4v32ZM146 38q10-10 7-26 9 13 8 26Z"/>
+    <circle cx="154" cy="10" r="2.7"/><path d="M154 10V4m-2 2h4M145 40h17m-20 13h23" stroke="currentColor" stroke-width="1.9"/>
+    <path d="M144 36q13 0 19-8m-13 1q9-2 10-6m-7-1 5-3m-11 35h14m-8-10v5" fill="none" stroke="white" stroke-width="1.85" opacity=".89"/>
+    <path d="M34 84V51l13-13 13 13v33Zm28 0V40l14-17 14 17v44Zm30 0V49l12-14 13 14v35Zm27 0V47l12-13 11 13v37Zm46 0V50l12-16 12 16v34Z"/>
+    <path d="M34 55h26m2-14h28m2 9h25m2-2h23m23 2h24" stroke="white" stroke-width="1.6" opacity=".79"/>
+    ${[47, 76, 104, 131, 177].map((x, i) =>
+      `<path transform="translate(${x} 0)" d="M-6 63v-6m6 6v-6m6 6v-6M-6 74v-6m6 6v-6m6 6v-6${i === 1 ? 'M-6 52v-6m6 6v-6m6 6v-6M0 37v-6' : ''}" stroke="white" stroke-width="2.65" opacity=".71"/>`
+    ).join('')}
+    <path d="M83 80q19-21 29-57v49Zm32-45q17 12 24 37h-24ZM76 77h72l-11 9H86Z" fill="white" opacity=".95"/>
+    <path d="M113 79V19m1 3h11l-11 5" stroke="currentColor" stroke-width="1.6"/>`,
+  zh: `<path d="M24 66 50 44l12 7 29-28 21 18 19-13 23 21 20-10 29 27v18H24Z" opacity=".26"/>
+    <path d="m70 44 21-21 18 16-13-5-4 4-5-6Z" fill="white" opacity=".8"/>
+    <path d="M29 84V65l11-9 12 9v19Zm20 0V62h6l8-11h16l15 16v17Z"/>
+    <path d="M63 84V39h16v45Zm-2-46Q69 25 71 6q2 19 10 32Z"/>
+    <path d="M71 2v10M59 39h24" stroke="currentColor" stroke-width="1.6"/>
+    <circle cx="71" cy="48" r="5.4" fill="white"/>
+    <path d="M71 44v4l3 2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+    <path d="M108 84V57l14-10h39l24 18v19Z"/>
+    ${[123, 147].map((x) =>
+      `<g transform="translate(${x} 0)">
+      <path d="M-9 84V33h-1v-3h2q-1-8 8-15 9 7 8 15h2v3H9v51Z"/>
+      <path d="M0 17V10m-3 2h6" stroke="currentColor" stroke-width="1.55"/>
+      <path d="M-8 33H8M-4 37v10m8-10v10M-8 51H8M-4 56v6m8 0v-6" stroke="white" stroke-width="2.2" opacity=".79"/></g>`
+    ).join('')}
+    <path d="M89 84q9-16 25-16h61" fill="none" stroke="currentColor" stroke-width="4"/>
+    <path d="M73 84q23-23 83-15" fill="none" stroke="white" stroke-width="2" opacity=".72"/>`,
   bk: `<path d="M63 84v-5h5v-6h4v-5h2l3-9h-2l4-6-1-2 3-5 3-17 2-13 2 13 3 17 3 5-1 2 4 6h-2l3 9h2v5h4v6h5v5Z"/>
     <path d="M86 9v15M52 39v30m68-30v30" stroke="currentColor" stroke-width="1.4"/>
     <path d="M41 84v-6l4-1v-7l3-6 4-18 4 18 3 6v7l4 1v6Zm68 0v-6l4-1v-7l3-6 4-18 4 18 3 6v7l4 1v6Z"/>
@@ -67,8 +147,11 @@ const landmarks = {
     <circle cx="157" cy="54" r="23" stroke="currentColor" stroke-width="2.2" fill="none"/><path d="M146 85l11-31 12 31zm-11-31h43m-21-23v46m-15-39 30 32m0-32-30 32" fill="none" stroke="currentColor" stroke-width="1.1"/>`,
 };
 function skyline(key, id, mini = false) {
-  const hills = ['ky', 'bj', 'tw', 'hk', 'se'].includes(key);
-  const tint = { sh: 211, ty: 227, ky: 164, os: 205, sz: 183, bj: 21, tw: 172, hk: 220, sg: 185, bk: 19, se: 237, gz: 188 }[key] || 210;
+  const hills = ['ky', 'bj', 'tw', 'hk', 'se', 'bc', 'rm', 'zh'].includes(key);
+  const tint = {
+    sh: 211, ty: 227, ky: 164, os: 205, sz: 183, bj: 21, tw: 172, hk: 220, sg: 185,
+    bk: 19, se: 237, gz: 188, pa: 229, rm: 15, lo: 257, bc: 348, am: 23, cp: 194, zh: 171,
+  }[key] || 210;
   const buildings = (seed, y, width, amount) =>
     Array.from({ length: 43 }, (_, i) => {
       const num = (Math.sin((seed + i) * 9.742) * Math.cos((seed * 3 + i) * 5.21) + 1) / 2;
@@ -77,14 +160,19 @@ function skyline(key, id, mini = false) {
         w = width - 2 + Math.round(num * 6);
       return '<path d="M' + x + ' ' + y + 'v-' + h + 'h' + w + 'v' + h + 'Z"/>';
     }).join('');
+  // Leave space for longer city names and the circular buttons above the spires.
+  const inset = id === 'hero' && cities[key].city.length > 9;
+  const art = inset ? 'translate(242 57) scale(.85 .9)'
+    : ['pa', 'lo', 'bc', 'zh'].includes(key) ? 'translate(204 56) scale(1.04 .91)'
+    : 'translate(204 48) scale(1.04 1)';
   const skyId = 'atSky' + id,
     fade = 'atFade' + id;
   return `<svg aria-hidden="true" viewBox="${mini ? '0 0 196 98' : '0 0 410 150'}" preserveAspectRatio="${mini ? 'xMidYMid meet' : 'none'}" style="color:hsl(${tint} 65% 53%)">
     <defs><linearGradient id="${skyId}" x2=".86" y2=".67"><stop stop-color="currentColor" stop-opacity=".025"/><stop offset="1" stop-color="currentColor" stop-opacity=".21"/></linearGradient>
-    <linearGradient id="${fade}"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".51" stop-color="#fff" stop-opacity="0"/><stop offset=".675" stop-color="#fff" stop-opacity=".76"/><stop offset=".93" stop-color="#fff"/></linearGradient>
+    <linearGradient id="${fade}"><stop stop-color="#fff" stop-opacity="0"/><stop offset="${inset ? .625 : .51}" stop-color="#fff" stop-opacity="0"/><stop offset="${inset ? .75 : .675}" stop-color="#fff" stop-opacity=".76"/><stop offset=".93" stop-color="#fff"/></linearGradient>
     <mask id="m${id}"><rect x="0" y="0" width="410" height="150" fill="url(#${fade})"/></mask></defs>
     <rect x="-75" y="-18" width="490" height="170" fill="url(#${skyId})"/>
-    <g ${mini ? '' : 'mask="url(#m' + id + ')"'}><g transform="${mini ? '' : 'translate(204 48) scale(1.04 1)'}" fill="currentColor">
+    <g ${mini ? '' : 'mask="url(#m' + id + ')"'}><g transform="${mini ? '' : art}" fill="currentColor">
       <circle cx="${hills ? 67 : 84}" cy="36" r="18" fill="#ffbf74" opacity=".85"/>
       <path d="M-24 56h50q7-9 15-3 9-12 22 0l45 3-9 1H5ZM105 23l21-3h29q5-7 13-5 6-4 17 4l18 4Z" fill="#fff" opacity=".65"/>
       ${hills ? '<path d="M-70 68Q28 24 66 55l46-19 26 11q22-20 139-14v55H-70Z" opacity=".18"/><path d="M-67 57Q38 68 101 56t115-9l44-5v42H-67Z" opacity=".13"/>' : ''}

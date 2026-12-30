@@ -456,6 +456,7 @@ function chooseCity(id, options = {}) {
   root.dataset.city = code;
   $('cityName').textContent = $('mCity').textContent = city.city;
   $('cityButton').setAttribute('aria-label', 'Switch city, ' + city.city);
+  $('cityButton').classList.toggle('long', city.city.length > 9);
   $('skyline').innerHTML = skyline(code, 'hero');
   $('areaButton').hidden = true;
   setCollapsed(false);

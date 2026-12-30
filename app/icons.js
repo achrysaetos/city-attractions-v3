@@ -76,6 +76,10 @@ const norm = (s) =>
   String(s || '')
     .normalize('NFKD')
     .toLowerCase()
+    .replace(/ø/g, 'o')
+    .replace(/æ/g, 'ae')
+    .replace(/œ/g, 'oe')
+    .replace(/ß/g, 'ss')
     .replace(/[^\p{L}\p{N}]/gu, '');
 const validURL = (u) => /^https?:\/\//i.test(u || '');
 const ext = (label, url, cls = '') =>

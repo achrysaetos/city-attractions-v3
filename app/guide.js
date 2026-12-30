@@ -1,5 +1,6 @@
 // Less frequent controls and research are kept behind one consistent sheet.
 const dialog = $('modal');
+const editionDate = cities.pa ? '30 December 2026' : '29 December 2026';
 let activeModal = '',
   returnModal = null,
   filterDraft = null;
@@ -54,7 +55,7 @@ function menu() {
     'menu',
     'City Atlas',
     '<div class="menu">' + items.join('') + '</div><p class="fine">' +
-      (typeof openPublishedAtlas === 'function' ? 'Web' : 'Offline') + ' edition · 29 December 2026</p>',
+      (typeof openPublishedAtlas === 'function' ? 'Web' : 'Offline') + ' edition · ' + editionDate + '</p>',
     { compact: true }
   );
 }
@@ -505,6 +506,16 @@ function rememberDialog() {
     };
 }
 function about() {
+  const districtSource = districtSources[code];
+  const coverage = {
+    pa: 'Paris covers the 20 arrondissements, including the Bois de Boulogne and Bois de Vincennes. Versailles and Saint-Ouen are outside the guide.',
+    rm: 'Rome covers Roma Capitale including Ostia. The guide also includes Vatican City. Tivoli and Fiumicino are outside the guide.',
+    lo: 'London covers all 32 boroughs and the City of London. Windsor and Watford are outside the guide.',
+    bc: 'Barcelona covers the city’s ten districts, including Montjuïc and the waterfront. Montserrat and Sitges are separate excursions.',
+    am: 'Amsterdam follows the municipality, including Noord, Zuidoost and Weesp. Haarlem, Zaanse Schans and Keukenhof are outside the guide.',
+    cp: 'Copenhagen includes Frederiksberg, the municipality surrounded by the city. Louisiana Museum of Modern Art is a separate trip to Humlebæk.',
+    zh: 'Covers the city’s twelve districts and its lakeshore. Kilchberg and the summit of Uetliberg are outside the guide.',
+  }[code];
   const rows = city.rows,
     guide = rows.filter((p) => p.e === 'Editorial');
   const originNames = [...new Set(rows.flatMap((p) => p.weak))].sort();
@@ -582,13 +593,20 @@ function about() {
       : '') +
     '<h3>Using the map</h3><p>Pan or zoom, then choose Search this area to limit results to the visible map. Numbers on pins group places close together. Select a group to zoom in. Distances use straight lines between pins and can differ from a walking route.</p>' +
     '<p>Search includes local names and stops within a larger visit. Use / to search and Escape to go back. With the map focused, use the arrow keys to move and + or − to zoom.</p>' +
-    '<h3>About this edition</h3><p>29 December 2026. Hours, ratings, events and availability change. Check current information before traveling. Data for the guide and map stays on this device. External links and directions need a connection.</p>' +
+    (coverage ? '<h3>Where the guide ends</h3><p>' + coverage + '</p>' : '') +
+    '<h3>About this edition</h3><p>' + editionDate +
+    '. Hours, ratings, events and availability change. Check current information before traveling. Data for the guide and map stays on this device. External links and directions need a connection.</p>' +
     '<p>Map data © ' +
     ext('OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright') +
     ', under the ' +
     ext('Open Database License', 'https://opendatacommons.org/licenses/odbl/1-0/') +
-    '. Simplified from Geofabrik extracts, for orientation. Globe geography by ' +
+    '. Simplified for orientation. Globe geography by ' +
     ext('Natural Earth', 'https://www.naturalearthdata.com/') + '.</p>' +
+    (code === 'pa'
+      ? '<p>Some addresses use France’s ' + ext('Base Adresse Nationale', 'https://adresse.data.gouv.fr/') +
+        ' (30 December 2026, ' + ext('Licence Ouverte 2.0', 'https://www.etalab.gouv.fr/licence-ouverte-open-licence/') + ').</p>'
+      : '') +
+    (districtSource ? '<p>District data from ' + ext(...districtSource) + '.</p>' : '') +
     '<button class="txt" data-act="geo">' +
     ico('download', 17) +
     ' Download ' +
