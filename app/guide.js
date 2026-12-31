@@ -48,7 +48,7 @@ function menu() {
     menuItem('changes', 'Selection history', 'changes', 'Additions, removals and research in ' + city.city),
     menuItem('book', 'About City Atlas', 'about', 'How places were chosen and ranked'),
     menuItem('layers', 'Map appearance', 'layers', 'Colors and labels'),
-    menuItem('nav', 'Map position', 'position', 'My location or city center'),
+    cityPicker.active() ? '' : menuItem('nav', 'Map position', 'position', 'My location or city center'),
     menuItem('download', 'Export places', 'export', 'CSV of the current list or your saved places'),
     menuItem('heart', 'Manage saved places', 'backup', 'Back up or import favorites', 'var(--heart)'),
   ];
@@ -172,7 +172,9 @@ function savedDialog(keep = false) {
       'heart',
       'Save your favorites',
       'Tap a heart beside any place. Your picks will appear here, grouped by city.',
-      '<button class="secondary" data-act="dismiss">Explore ' + esc(city.city) + '</button>'
+      '<button class="secondary" data-act="dismiss">' +
+        (cityPicker.active() ? 'Back to cities' : 'Explore ' + esc(city.city)) +
+        '</button>'
     );
   showModal('saved', 'Saved places', content, {
     footer:
@@ -219,14 +221,15 @@ function layerDialog(back) {
     { compact: true, back }
   );
 }
-function comparison(category = '', mode = 'trip') {
+function comparison(category = '', mode = 'trip', fromPicker = activeModal === 'compareVisible') {
   const cols =
     mode === 'trip'
       ? ['essential', 'two_weeks', 'four_weeks', 'total']
       : ['previous', 'added', 'removed', 'total'];
   const header = mode === 'trip' ? ['Top', '2 wk', '4 wk', 'All'] : ['Before', 'Added', 'Cut', 'Now'];
   const sums = cols.map(() => 0);
-  const rows = Object.entries(cities)
+  const compared = fromPicker ? cityPicker.visibleCities() : Object.entries(cities);
+  const rows = compared
     .map(([k, v]) => {
       const vals = Object.values(v.balance).filter((t) => !category || t.category === cats[category]);
       return (
@@ -288,14 +291,19 @@ function comparison(category = '', mode = 'trip') {
     (mode === 'trip'
       ? 'Top includes just the Essentials. Select a number to open that list. The two-week and four-week selections are cumulative.'
       : 'Each city’s most recent review. Shanghai uses 214 as its starting point. Category transfers are excluded from additions and cuts. Choose a number in the last column to explore.') +
-    '</p>' +
-    '<button class="detail-link" data-act="balance">' +
-    ico('grid') +
-    ' Breakdown for ' +
-    esc(city.city) +
-    ico('chev', 16) +
-    '</button>';
-  showModal('compare', 'Compare cities', t, { back: menu });
+    '</p>';
+  if (fromPicker) {
+    showModal('compareVisible', 'Compare cities', t);
+  } else {
+    const breakdownLink =
+      '<button class="detail-link" data-act="balance">' +
+      ico('grid') +
+      ' Breakdown for ' +
+      esc(city.city) +
+      ico('chev', 16) +
+      '</button>';
+    showModal('compare', 'Compare cities', t + breakdownLink, { back: menu });
+  }
 }
 function breakdown() {
   const fields = ['essential', 'two_weeks', 'four_weeks', 'total'];
@@ -536,7 +544,7 @@ function about() {
     counts(all.length) +
     ' in ' +
     Object.keys(cities).length +
-    ' cities. Each city opens with every place. Check <b>Best</b> to see only the Essentials, or choose <b>Filters → Trip length</b> for a two- or four-week list. Choose the city name to open the globe. Drag to rotate, tap a city name or search the list. Use the categories on the map to narrow your choices. Tap a place for tips, practical details and sources.</p>' +
+    ' cities. Each city opens with every place. Check <b>Best</b> to see only the Essentials, or choose <b>Filters → Trip length</b> for a two- or four-week list. Choose the city name to open the globe. Tap a pin, browse by region or search for a city or country. <b>Compare</b> shows trip lists for the matching cities. Use the categories on the map to narrow your choices. Tap a place for tips, practical details and sources.</p>' +
     headers.map(([k, v]) => '<p><b>' + k + '</b> &nbsp;' + v + '</p>').join('') +
     '<h3>How the list was chosen</h3><p>We looked for places that reward a traveler’s limited time. Each one competes with similar options for the same walk, meal or evening. The aim is a distinct reason to go. There is no quota per category.</p>' +
     '<p>Places must pass the public review test, the independent guide test or both. These checks measure the evidence we recorded. They cannot prove coverage is complete.</p>' +

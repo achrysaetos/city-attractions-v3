@@ -152,25 +152,12 @@
       </section>
       <section id="world" aria-label="Choose a city" hidden>
         <div id="planet">
-          <canvas id="earth" tabindex="0"
-            aria-label="World map. Drag or use arrow keys to rotate. Plus and minus zoom. Home fits the cities."
-          ></canvas>
+          <canvas id="earth" tabindex="0" aria-label="World map. Drag or use arrow keys to rotate. Plus and minus zoom. Home fits the cities."></canvas>
           <div id="cityPins" role="group" aria-label="City pins"></div>
         </div>
-        <div id="worldHeader" class="inline">
-          <div class="m-city glass only-mobile">
-            <span class="brand-mark" data-icon="compass"></span>
-            <strong>Choose a city</strong>
-          </div>
-          <button type="button" class="round glass only-wide" data-act="layers"
-            data-icon="layers" aria-label="Map appearance" title="Map appearance"></button>
-          <button type="button" class="round glass" id="worldClose"
-            data-icon="x" aria-label="Close city picker" title="Close (Esc)"></button>
-        </div>
         <div class="stack" id="worldTools">
-          <button type="button" class="round glass" id="worldFit" data-icon="fit"
-            aria-label="Fit cities on globe" title="Fit cities"></button>
-          <button type="button" class="round glass only-wide" id="worldCenter" data-icon="nav"
+          <button type="button" class="round glass" id="worldFit" data-icon="fit" aria-label="Fit cities on globe" title="Fit cities"></button>
+          <button type="button" class="round glass only-wide" id="worldCenter" data-icon="locate"
             aria-label="Center current city" title="Center current city"></button>
           <div class="zoom glass">
             <button type="button" id="worldPlus" data-icon="plus" aria-label="Zoom globe in" title="Zoom in"></button>
@@ -178,30 +165,37 @@
           </div>
         </div>
         <section id="worldPanel" aria-label="Cities">
-          <div class="cover only-wide">
-            <div class="skyline" id="worldSkyline" aria-hidden="true"></div>
-            <div class="brand-line" id="worldBrand">
-              <div class="brand"><span class="brand-mark" data-icon="compass"></span>City Atlas</div>
-              <div class="inline">
-                <button class="round over" data-act="saved" aria-label="Saved places" data-icon="heart"></button>
-                <button class="round over" data-act="menu" aria-label="More options" data-icon="moreCircle"></button>
-              </div>
-            </div>
-            <h1>Choose a city</h1>
-          </div>
           <button type="button" id="worldGrip" class="only-mobile" aria-label="Expand city list"
             aria-expanded="false" aria-controls="cityRows"><span></span></button>
-          <div class="head-controls">
-            <label class="search">
-              <i data-icon="search"></i>
-              <input id="cityQuery" type="search" placeholder="Search cities" aria-label="Search cities"
-                autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" />
-              <button type="button" id="worldClear" class="reset-query" aria-label="Clear city search"
-                data-icon="clear" hidden></button>
-            </label>
-          </div>
-          <div id="cityRows" class="scroll"></div>
-          <p id="noCities" role="status" hidden>No matching cities</p>
+          <header id="worldHeader">
+            <h1>Choose a city</h1>
+            <div class="search-row" role="search">
+              <label class="search">
+                <i data-icon="search"></i>
+                <input id="cityQuery" type="search" placeholder="Search cities or countries" aria-label="Search cities or countries"
+                  autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" />
+              </label>
+              <button type="button" id="worldClear" class="reset-query" aria-label="Clear city search" data-icon="clear" hidden></button>
+            </div>
+            <div id="regionBar" role="group" aria-label="Filter by region">
+              <button type="button" data-region="" aria-pressed="true"><i data-icon="globe"></i>All cities</button>
+            </div>
+            <div class="world-actions inline">
+              <button type="button" class="saved-button only-wide" data-act="saved" aria-label="Saved places" aria-haspopup="dialog">
+                <i data-icon="heart"></i><span>Saved</span>
+              </button>
+              <button type="button" class="round only-wide" data-act="menu" aria-label="More options" data-icon="moreCircle" aria-haspopup="dialog"></button>
+              <button type="button" class="circle" id="worldClose" data-icon="x" aria-label="Close city picker" title="Close (Esc)"></button>
+            </div>
+          </header>
+          <section id="worldList" aria-labelledby="citiesCount">
+            <div id="worldCount">
+              <h2 id="citiesCount" aria-live="polite"></h2>
+              <button type="button" class="txt" data-act="compareVisible" aria-haspopup="dialog"><i data-icon="grid"></i>Compare</button>
+            </div>
+            <div id="cityRows" class="scroll" role="group" aria-label="City list"></div>
+            <p id="noCities" role="status" hidden>No matching cities</p>
+          </section>
         </section>
       </section>
       <div id="announce" role="status" aria-live="polite"></div>

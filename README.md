@@ -10,24 +10,32 @@ An interactive guide to **2,982 places in 19 cities** across Asia and Europe. Fi
 
 Start at [The Bund](https://achrysaetos.github.io/city-attractions-v3/#sh-c75611) in Shanghai. Walk south along the waterfront to East Jinling Road and catch the [Dongjin ferry](https://achrysaetos.github.io/city-attractions-v3/#sh-bundferry) to Pudong. Check **Nearby** at either stop for lunch.
 
-- **Choose a city.** Tap the city name to open the globe. Each city starts on **All**. Check **Best** for just the Essentials, or use **Filters → Trip length** for a two- or four-week shortlist.
+- **Set your pace.** Each city starts on **All**. Check **Best** for just the Essentials, or use **Filters → Trip length** for a two- or four-week shortlist.
 - **Explore a neighborhood.** Pan the map, select **Search this area**, then browse Areas, Sights, Food & Drink, Shops or Experiences. Search also works with local names.
 - **Tap a pin.** See why to go and what to book. The [Tower of London](https://achrysaetos.github.io/city-attractions-v3/#lo-tower) entry explains which tours come with admission and why the Ceremony of the Keys needs a separate ticket.
 - **Save your picks.** Tap the heart on any place. Your list stays in your browser. Use **Manage saved places** to back it up or move it to another device.
 
 <p align="center">
-  <img src="docs/screenshots/city-picker.png" width="31%" alt="Choose a city on the globe or search an alphabetical list">
+  <img src="docs/screenshots/city-picker.png" width="31%" alt="Searching for Japan on a phone shows Kyoto, Osaka and Tokyo on the globe and in the city list">
   <img src="docs/screenshots/dongjin-ferry.png" width="31%" alt="The Dongjin ferry selected on the Shanghai Experiences map, with its local name and directions">
   <img src="docs/screenshots/tower-of-london.png" width="31%" alt="Tower of London visitor tips, booking advice, nearest station and nearby sights">
 </p>
 
 ## Choose a city
 
-**Asia**<br>
-[Bangkok][bk] · [Beijing][bj] · [Guangzhou][gz] · [Hong Kong][hk] · [Kyoto][ky] · [Osaka][os] · [Seoul][se] · [Shanghai][sh] · [Shenzhen][sz] · [Singapore][sg] · [Taipei][tw] · [Tokyo][ty]
+Tap the city name to open the globe. Pick a pin, browse by country or search in English or a local language. Try **Japan** or **日本**, then choose **Compare** to see how many places fit each trip length in Kyoto, Osaka and Tokyo.
 
-**Europe**<br>
-[Amsterdam][am] · [Barcelona][bc] · [Copenhagen][cp] · [London][lo] · [Paris][pa] · [Rome][rm] · [Zurich][zh]
+[![The desktop city picker with all 19 cities on the globe, region filters and a list grouped by country with place and Essentials counts](docs/screenshots/city-picker-desktop.png)](https://achrysaetos.github.io/city-attractions-v3/)
+
+### Asia
+
+China · [Beijing][bj] · [Guangzhou][gz] · [Hong Kong][hk] · [Shanghai][sh] · [Shenzhen][sz]<br>
+Japan · [Kyoto][ky] · [Osaka][os] · [Tokyo][ty]<br>
+[Singapore][sg] · [Seoul][se] (South Korea) · [Taipei][tw] (Taiwan) · [Bangkok][bk] (Thailand)
+
+### Europe
+
+[Copenhagen][cp] (Denmark) · [Paris][pa] (France) · [Rome][rm] (Italy) · [Amsterdam][am] (Netherlands) · [Barcelona][bc] (Spain) · [Zurich][zh] (Switzerland) · [London][lo] (United Kingdom)
 
 [Compare trip lists by city](docs/RESEARCH.md#trip-lists-by-city) · [Map controls, shortcuts and saved places](docs/APP.md)
 

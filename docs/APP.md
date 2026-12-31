@@ -4,7 +4,11 @@
 
 ## Find a place
 
-Open the [web map](https://achrysaetos.github.io/city-attractions-v3/) or the [offline build](#build-the-offline-map) in a browser with JavaScript enabled. The map starts with all 183 places in Shanghai. Select the city name to open the globe. Drag to rotate, pinch or scroll to zoom, and choose a pin, a label or a city in the list. Search accepts English and local names. On a phone, pull up the list for more room. Close the globe or select the current city to keep your filters and map position.
+Open the [web map](https://achrysaetos.github.io/city-attractions-v3/) or the [offline build](#build-the-offline-map) in a browser with JavaScript enabled. The map starts with all 183 places in Shanghai. Select the city name to open the globe. Drag to rotate, pinch or scroll to zoom, and choose a pin, a label or a city in the list. When dots overlap, tap a dot to choose between nearby cities or tap a city name to open it directly. Close the globe or select the current city to keep your filters and map position.
+
+The globe and list start on **All cities**. Choose **Asia** or **Europe** to narrow both. Cities are grouped by country, with the country beside the name when there’s only one city. Search accepts city and country names, including local names such as **København** and **日本**. Clear the search to stay in the same region. **Compare** shows the matching cities by trip length and category. Select a number to open that list.
+
+On a phone, tap or drag the handle to expand the list. Searching expands it automatically. With several matches, press **Enter** to see them on the globe. A single match opens directly.
 
 With the globe focused, use the arrow keys to rotate, **+** and **−** to zoom, and **Home** to fit the cities. Press **/** to search. In the search field, use **↓** to reach a result and **Enter** to open it.
 
@@ -60,6 +64,6 @@ Pass `--browser /path/to/chromium` to select an executable. Generated maps belon
 
 City maps use data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under ODbL 1.0. See the [regional sources](RESEARCH.md#seven-european-cities) for additional datasets.
 
-The [globe](../app/globe.js) uses the [bundled vector layer](../app/world-data.js) from [Natural Earth](https://www.naturalearthdata.com/). It works offline. Pins use the city centers in the atlas, with a little spacing for nearby cities at low zoom. Adding a city does not require rebuilding the world layer. The optional [geography generator](../app/make_world.py) documents the data sources and dependencies for updating the layer itself.
+The [globe](../app/globe.js) uses the [bundled vector layer](../app/world-data.js) from [Natural Earth](https://www.naturalearthdata.com/). It works offline. Green accents mark the cores of mountain ranges, thin blue lines follow major rivers and white lines show national boundaries in light mode. Dots stay at the city centers in the atlas. Labels move to make room for one another. Adding a city does not require rebuilding the world layer. The optional [geography generator](../app/make_world.py) documents the data sources and dependencies for updating the layer itself.
 
 City Atlas uses the Apple system font where available and bundles [Inter](../data/inter.woff2) under the [SIL Open Font License](../data/Inter-OFL.txt). The offline builder embeds the font and its license in the HTML.

@@ -7,6 +7,7 @@ const cityPicker = (() => {
   const input = $('cityQuery'),
     rows = $('cityRows'),
     pins = $('cityPins'),
+    regions = $('regionBar'),
     grip = $('worldGrip');
   const active = () => !world.hidden;
   const rad = Math.PI / 180;
@@ -17,6 +18,23 @@ const cityPicker = (() => {
     Math.sin(lat * rad),
   ];
   const dot = (u, v) => u[0] * v[0] + u[1] * v[1] + u[2] * v[2];
+  // Region, country, city keys and local names for the editions of the atlas.
+  // Build the groups from the cities actually present in the loaded edition.
+  const destinations = [
+    ['Asia', 'China', ['bj', 'gz', 'hk', 'sh', 'sz'], ['中国', '中國']],
+    ['Asia', 'Japan', ['ky', 'os', 'ty'], ['日本', 'Nippon']],
+    ['Asia', 'Singapore', ['sg'], ['新加坡']],
+    ['Asia', 'South Korea', ['se'], ['Korea', '대한민국', '한국']],
+    ['Asia', 'Taiwan', ['tw'], ['台灣', '臺灣']],
+    ['Asia', 'Thailand', ['bk'], ['ไทย', 'ประเทศไทย']],
+    ['Europe', 'Denmark', ['cp'], ['Danmark']],
+    ['Europe', 'France', ['pa']],
+    ['Europe', 'Italy', ['rm'], ['Italia']],
+    ['Europe', 'Netherlands', ['am'], ['The Netherlands', 'Nederland', 'Holland']],
+    ['Europe', 'Spain', ['bc'], ['España']],
+    ['Europe', 'Switzerland', ['zh'], ['Schweiz', 'Suisse', 'Svizzera']],
+    ['Europe', 'United Kingdom', ['lo'], ['UK', 'England', 'Great Britain', 'Britain']],
+  ];
   const aliases = {
     bk: ['Krung Thep'],
     bj: ['Peking'],
@@ -24,16 +42,25 @@ const cityPicker = (() => {
     zh: ['Zuerich', 'Zurigo'],
     gz: ['Canton', '廣州'],
     ky: ['京都'],
-    sg: ['新加坡'],
     tw: ['台北市'],
   };
-  const entries = Object.entries(cities)
-    .map(([id, c]) => {
-      const [lat, lon] = c.center;
-      const names = [c.city, c.native, ...(aliases[id] || [])].map(norm);
-      return { id, c, names, lat, lon, point: vector(lon, lat) };
-    })
-    .sort((a, b) => a.c.city.localeCompare(b.c.city, 'en'));
+  const groups = new Map();
+  const entries = Object.entries(cities).map(([id, c]) => {
+    const [region, country, , otherNames = []] = destinations.find(([, , ids]) => ids.includes(id)) || [];
+    const [lat, lon] = c.center;
+    const names = [c.city, c.native, ...(aliases[id] || []), country, ...otherNames]
+      .filter(Boolean)
+      .map(norm);
+    return { id, c, region, country, names, lat, lon, point: vector(lon, lat) };
+  });
+  function byCountry(a, b) {
+    return (
+      (a.region || '').localeCompare(b.region || '', 'en') ||
+      (a.country || a.c.city).localeCompare(b.country || b.c.city, 'en') ||
+      Number(b.id === code) - Number(a.id === code) ||
+      a.c.city.localeCompare(b.c.city, 'en')
+    );
+  }
 
   let geography,
     camera,
@@ -41,6 +68,7 @@ const cityPicker = (() => {
     frame,
     flight,
     settle,
+    region = '',
     matches = entries;
   // Decode once, on first use. Project from cached unit vectors on every frame.
   function decode() {
@@ -107,23 +135,28 @@ const cityPicker = (() => {
       return { lon: target.lon, lat: target.lat, zoom: 1 };
     }
     // The widest angular separation determines how close the camera can get.
-    const zoom = clamp(0.5 * Math.sqrt((1 + farthest) / Math.max(0.00001, 1 - farthest)), 1, 2.4);
+    let zoom = clamp(0.5 * Math.sqrt((1 + farthest) / Math.max(0.00001, 1 - farthest)), 1, 2.4);
+    if (items.length > 1 && items[0].country && items.every((p) => p.country === items[0].country)) {
+      // A country search can move beyond the hemisphere to separate close cities.
+      zoom = clamp(0.48 / Math.acos(clamp(farthest, -1, 1)), zoom, 9.5);
+    }
     return { lon, lat, zoom };
   }
 
   function measure() {
     if (!active()) return;
-    const w = planet.clientWidth,
-      h = planet.clientHeight;
+    const w = pins.clientWidth,
+      h = pins.clientHeight;
     const phone = mobile.matches;
-    const left = phone ? 0 : panel.offsetLeft + panel.offsetWidth + 10;
-    const right = w - (phone ? 0 : Math.min(62, (w - left) * 0.052));
-    const top = phone && h > w * 0.62 ? $('worldHeader').getBoundingClientRect().bottom : 0;
-    const r = Math.max(1, Math.min((right - left) * 0.482, (h - top) * 0.475));
-    world.classList.toggle('compact', r < 275);
+    const left = phone ? 0 : $('worldList').getBoundingClientRect().right + 10;
+    const right = w - (phone ? 0 : Math.min(51, (w - left) * 0.05));
+    const top = (phone ? regions : $('worldHeader')).getBoundingClientRect().bottom;
+    const r = Math.max(1, Math.min((right - left) * 0.475, (h - top) * 0.472));
+    world.classList.toggle('compact', r < 290);
     const ratio = Math.min(2.5, devicePixelRatio || 1);
     if (canvas.width !== Math.round(w * ratio)) canvas.width = Math.round(w * ratio);
-    if (canvas.height !== Math.round(h * ratio)) canvas.height = Math.round(h * ratio);
+    const height = Math.round(planet.clientHeight * ratio);
+    if (canvas.height !== height) canvas.height = height;
     const style = getComputedStyle(pins);
     box = {
       w,
@@ -136,7 +169,7 @@ const cityPicker = (() => {
       ratio,
       size: parseFloat(style.getPropertyValue('--dot')),
       font: parseFloat(style.fontSize),
-      controls: [$('worldTools'), ...$$('#worldHeader > *')].map((el) => el.getBoundingClientRect()),
+      controls: [$('worldTools').getBoundingClientRect()],
     };
     planet.style.setProperty('--cx', box.cx + 'px');
     planet.style.setProperty('--cy', box.cy + 'px');
@@ -168,13 +201,12 @@ const cityPicker = (() => {
     const cull = Math.cos(Math.acos(limb) + 7.2 * rad);
     const tolerance = moving ? Math.min(5, 6 / zoom) : 0;
     const dark = isDark();
-    const sea = dark ? '#234564' : '#92d3fa';
-    const colors = dark
-      ? ['#405364', '#425f5c', sea, '#758490', '#6297b5']
-      : ['#f1f0ec', '#bee6bd', sea, '#ffffff', '#86ceff'];
+    const land = palettes[dark ? 'dark' : 'day'];
+    const sea = land.sea;
+    const colors = [land.paper, land.green, sea, land.street, dark ? '#36516a' : '#a7d8f7'];
 
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-    ctx.clearRect(0, 0, w, h);
+    ctx.clearRect(0, 0, w, canvas.height / ratio);
     ctx.save();
     ctx.beginPath();
     ctx.arc(cx, cy, radius, 0, 2 * Math.PI);
@@ -225,14 +257,14 @@ const cityPicker = (() => {
         ctx.fill(shape);
       } else {
         ctx.strokeStyle = colors[layer];
-        ctx.lineWidth = (layer === 3 ? 2 : 1.38) * clamp(radius / 370, 0.58, 1.3);
+        ctx.lineWidth = (layer === 3 ? 1.6 : 1.1) * clamp(radius / 370, 0.58, 1.3);
         ctx.stroke(shape);
       }
     }
     ctx.beginPath();
     ctx.arc(cx, cy, radius, 0, 2 * Math.PI);
-    ctx.strokeStyle = dark ? '#72beea66' : '#72c8ffd9';
-    ctx.lineWidth = clamp(radius / 100, 2, 6);
+    ctx.strokeStyle = dark ? '#7c9ab638' : '#629ac736';
+    ctx.lineWidth = 2;
     ctx.stroke();
     ctx.restore();
 
@@ -256,148 +288,80 @@ const cityPicker = (() => {
 
   const overlaps = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
 
-  // In a tight group, make room on both sides for names before separating
-  // individual dots. An isolated dot keeps its original position.
-  function spread(markers) {
-    const { size, font, left, w, top, h } = box;
-    const step = Math.max(size + 5, font * 1.45, 23);
-    const pending = new Set(markers);
-    for (const first of pending) {
-      const cluster = [first];
-      pending.delete(first);
-      for (const a of cluster) {
-        for (const b of pending) {
-          if (Math.hypot(a.x - b.x, a.y - b.y) > 1.7 * step) continue;
-          cluster.push(b);
-          pending.delete(b);
-        }
-      }
-      if (cluster.length < 3) continue;
-      // A slight tilt breaks ties between northwestern and southeastern dots.
-      cluster.sort((a, b) => a.x - b.x + (a.y - b.y) / 4);
-      const mid = Math.floor(cluster.length / 2);
-      const center = cluster.reduce((sum, p) => sum + p.x, 0) / cluster.length;
-      for (const side of [-1, 1]) {
-        const group = side < 0 ? cluster.slice(0, mid) : cluster.slice(mid);
-        group.sort((a, b) => a.y - b.y);
-        const mean = group.reduce((sum, p) => sum + p.y, 0) / group.length;
-        const gaps = group.map((a, i) =>
-          i ? Math.max(step, a.r + group[i - 1].r + 5 + (group[i - 1].current ? size * 0.3 : 0)) : 0
-        );
-        let y = mean - gaps.reduce((sum, n) => sum + n, 0) / 2;
-        for (const [i, a] of group.entries()) {
-          y += gaps[i];
-          a.y = clamp(y, top + a.r, h - a.r);
-          a.side = side;
-        }
-      }
-      // Only neighbors on the same line have to move for a long edge label.
-      for (const a of cluster) {
-        const edge = (b) => b.p.width + b.r * 2 + 9 - Math.max(0, Math.abs(b.y - a.y) - step) * 0.75;
-        const axis = clamp(
-          center,
-          left + Math.max(...cluster.slice(0, mid).map(edge)),
-          w - Math.max(...cluster.slice(mid).map(edge))
-        );
-        const offset = a.r + 3, margin = a.r + 6 + a.p.width;
-        a.x = a.side < 0 ? clamp(a.x, left + margin, axis - offset) : clamp(a.x, axis + offset, w - margin);
-      }
-    }
-  }
-
-  // Dots for cities a few kilometres apart need separate tap targets. Push only
-  // the colliding pairs apart in screen space. The geography never moves.
+  // Coordinates belong to the geography. Only the label is free to move.
+  // Try both sides of a dot and the space above and below a tight group.
   function layout(markers) {
-    const { w, h, left, top, size, font, controls } = box;
-    if (camera.zoom < 1.5) spread(markers);
-    // Bring the tip toward the anchor as space permits. In clusters,
-    // preserve relative directions (e.g. Kyoto stays northeast of Osaka).
-    const current = markers.find((p) => p.current);
-    if (current) {
-      const distance = Math.min(
-        ...markers.map((p) => (p === current ? Infinity : Math.hypot(p.x - current.x, p.y - current.y)))
-      );
-      current.y -= clamp((distance - 3 * size) / 3, 0, current.r * 1.18);
-    }
-    for (let pass = 0; pass < 9; pass++) {
-      for (const a of markers) {
-        a.dx = a.dy = 0;
-        for (const b of markers) {
-          if (a === b) continue;
-          const dx = a.x - b.x,
-            dy = a.y - b.y;
-          const d = Math.hypot(dx, dy);
-          const tail = (a.current && dy < 0) || (b.current && dy > 0);
-          const gap = Math.max(a.r + b.r + 4, font * 1.37, 23) + (tail ? size * 0.24 : 0);
-          if (d >= gap) continue;
-          const push = (gap - d) * 0.5;
-          a.dx += push * (d ? dx / d : a.p.id < b.p.id ? -1 : 1);
-          a.dy += push * (d ? dy / d : 0);
-        }
-      }
-      for (const a of markers) {
-        a.x = clamp(a.x + a.dx, left + a.r, w - a.r);
-        a.y = clamp(a.y + a.dy, top + a.r, h - a.r * (a.current ? 1.4 : 1));
-      }
-    }
-    const blocks = markers.map(({ x, y, r, current }) => ({
+    const { w, h, left, top, font, controls } = box;
+    const half = Math.ceil(font * 0.58);
+    const blocks = markers.map(({ x, y, r }) => ({
       left: x - r - 1,
       right: x + r + 1,
       top: y - r - 1,
-      bottom: y + r * (current ? 1.38 : 1) + 1,
+      bottom: y + r + 1,
     }));
-    // Try the sides first, then above/below and diagonals. Assign crowded
-    // labels first so a long name doesn't force its neighbor off the map.
     for (const a of markers) {
       const { x, y, r, p } = a;
       const d = r + 2,
-        half = Math.ceil(font * 0.575),
         u = p.width / 2;
-      const above = -d - half,
-        below = d + half + (a.current ? r * 0.4 : 0);
-      const offsets = [
-        [(a.side || 1) * (u + d), 0],
-        [-(a.side || 1) * (u + d), 0],
-        [0, above],
-        [0, below],
-        [u + d, -half],
-        [u + d, half],
-        [-u - d, -half],
-        [-u - d, half],
-        [u * 0.75, above],
-        [-u * 0.75, above],
-        [u * 0.75, below],
-        [-u * 0.75, below],
-        [0, above - half],
-        [0, below + half],
-      ];
-      for (const n of [1.35, 1.8]) {
-        for (const dy of [-half * n, half * n]) offsets.push([u + d, dy], [-u - d, dy]);
-      }
       a.choices = [];
-      for (const [dx, dy] of offsets) {
-        const l = Math.round(x + dx - u),
+      function candidate(dx, dy) {
+        const l = Math.round(clamp(x + dx - u, left + 1, w - p.width - 1)),
           t = Math.round(y + dy - half);
         const rect = { left: l, right: l + p.width, top: t, bottom: t + half * 2 };
-        if (l < left + 3 || rect.right > w - 3 || t < top + 2 || rect.bottom > h - 2) continue;
-        if (blocks.some((b) => overlaps(rect, b)) || controls.some((b) => overlaps(rect, b))) continue;
+        if (l < left || t < top + 2 || rect.bottom > h - 2) return;
+        if (blocks.some((b) => overlaps(rect, b)) || controls.some((b) => overlaps(rect, b))) return;
+        // Favor labels close to their own dot, especially in dense groups.
+        const dist = (b) => Math.hypot(clamp(b.x, l, rect.right) - b.x, clamp(b.y, t, rect.bottom) - b.y);
+        const distance = dist(a);
+        let closest = distance;
+        for (const b of markers) closest = Math.min(closest, dist(b));
+        rect.cost = distance + 0.35 * Math.abs(dy) + 2 * (distance - closest);
         a.choices.push(rect);
       }
-    }
-    markers.sort((a, b) => a.choices.length - b.choices.length || b.current - a.current);
-    let tries = 0;
-    function place(i) {
-      if (i === markers.length) return true;
-      const a = markers[i];
-      for (const rect of a.choices) {
-        if (markers.some((b) => b.label && overlaps(rect, b.label))) continue;
-        a.label = rect;
-        if (++tries > 100 || place(i + 1)) return true;
-        a.label = null;
+      for (const side of [1, -1]) {
+        for (const offset of [0, -1, 1, -2.3, 2.3, -3.4, 3.4]) {
+          for (const gap of [0, 5, 12]) candidate(side * (u + d + gap), offset * half);
+        }
+        for (const offset of [0, -0.7, 0.7, -1, 1]) {
+          for (const gap of [0, half, 2 * half + 2]) candidate(offset * u, side * (d + half + gap));
+        }
       }
-      return !a.choices.length && place(i + 1);
+      a.choices.sort((a, b) => a.cost - b.cost);
     }
-    place(0);
+    // Try nearby placements first. For each name, reserve its rectangle and
+    // continue with the city that has the fewest remaining alternatives.
+    let tries;
+    function place(todo) {
+      if (!todo.length) return true;
+      todo.sort((a, b) => a.choices.length - b.choices.length);
+      const [next, ...rest] = todo;
+      for (const label of next.choices) {
+        if (++tries > 100) return false;
+        const open = rest.map(({ city, choices }) => ({
+          city,
+          choices: choices.filter((r) => !overlaps(r, label)),
+        }));
+        if (open.every((b) => b.choices.length) && place(open)) {
+          next.city.label = label;
+          return true;
+        }
+      }
+      return false;
+    }
+    const named = markers.filter((a) => a.choices.length);
+    for (const limit of [17, 25, 36, Infinity]) {
+      tries = 0;
+      if (
+        place(
+          named.map((city) => ({
+            city,
+            choices: city.choices.filter((r) => r.cost <= limit),
+          }))
+        )
+      )
+        break;
+    }
+    markers.sort((a, b) => b.current - a.current || a.choices.length - b.choices.length);
     const shown = new Set();
     for (const a of markers) {
       const { p, x, y } = a;
@@ -469,7 +433,7 @@ const cityPicker = (() => {
   $('worldFit').onclick = () => move(fit(matches.length ? matches : entries));
   $('worldCenter').onclick = () => {
     const [lat, lon] = city.center;
-    if (input.value) filter('');
+    if (!matches.some((p) => p.id === code)) filter('', '', false);
     move({ lat, lon, zoom: Math.max(camera.zoom, 2.4) });
   };
   $('worldPlus').onclick = () => magnify(1.35);
@@ -516,13 +480,38 @@ const cityPicker = (() => {
   planet.addEventListener(
     'click',
     (e) => {
-      if (dragged && e.detail) e.stopPropagation();
+      if (dragged && e.detail) {
+        e.stopPropagation();
+        return;
+      }
+      // Neighboring cities can be less than a pixel apart on the globe.
+      // Names always open directly. Ambiguous taps on dots get a short list.
+      // Pointer capture can retarget mouse clicks to the enclosing button.
+      const dot = e.detail && document.elementFromPoint(e.clientX, e.clientY)?.closest('.world-pin i');
+      if (!dot) return;
+      const nearby = matches.filter((p) => {
+        if (p.pin.hidden) return false;
+        const point = p.pin.firstChild;
+        if (point === dot) return true;
+        const r = point.getBoundingClientRect();
+        const distance = Math.hypot(e.clientX - r.x - r.width / 2, e.clientY - r.y - r.height / 2);
+        return distance < r.width / 2 + 5;
+      });
+      if (nearby.length < 2) return;
+      e.stopPropagation();
+      showModal('sharedCities', 'Choose a city', '<div class="city-choices"></div>', { compact: true });
+      const list = dialog.querySelector('.city-choices');
+      for (const p of nearby) {
+        const row = p.row.cloneNode(true);
+        row.classList.remove('emphasis');
+        list.append(row);
+      }
     },
     true
   );
 
   function badge(id) {
-    // Crops of the same landmarks that appear in each guide's header.
+    // Center each landmark in a circular crop.
     const [color, x] = {
       am: ['#eb783a', 54],
       bc: ['#ed5375', 53],
@@ -554,6 +543,36 @@ const cityPicker = (() => {
     return '<span class="city-badge" style="--tint:' + color + '">' + art + '</span>';
   }
   function populate() {
+    for (const region of new Set(entries.map((p) => p.region).filter(Boolean))) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.region = button.textContent = region;
+      regions.append(button);
+    }
+    for (const button of $$('[data-region]', regions)) {
+      button.onclick = () => {
+        expand(false);
+        filter('', button.dataset.region);
+      };
+    }
+    for (const p of entries) {
+      const key = p.country || p.c.city;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(p);
+    }
+    for (const [name, members] of groups) {
+      const group = document.createElement('section');
+      group.className = 'country';
+      group.setAttribute('aria-label', name);
+      if (members.length > 1) {
+        group.classList.add('multi');
+        const heading = document.createElement('h3');
+        heading.textContent = name;
+        group.append(heading);
+      }
+      rows.append(group);
+      for (const p of members) p.group = group;
+    }
     for (const p of entries) {
       const row = document.createElement('button'),
         pin = document.createElement('button');
@@ -563,15 +582,20 @@ const cityPicker = (() => {
       row.dataset.city = pin.dataset.pinCity = p.id;
       row.title = p.c.native;
       pin.setAttribute('aria-label', p.c.city);
+      const inline = p.country && p.country !== p.c.city && groups.get(p.country).length === 1;
+      const essentials = p.c.rows.filter((place) => place.level === 'Essential').length;
       row.innerHTML =
         badge(p.id) +
-        '<strong>' +
+        '<span class="city-copy"><span><strong class="name">' +
         esc(p.c.city) +
         '</strong>' +
-        ico('check', 19) +
-        '<small>' +
+        (inline ? '<span class="city-country">' + esc(p.country) + '</span>' : '') +
+        '</span><small>' +
         counts(p.c.rows.length) +
-        '</small>';
+        '<span class="sep">·</span>' +
+        counts(essentials, 'Essential') +
+        '</small></span>' +
+        ico('check', 17);
       pin.innerHTML = '<i>' + ico('check') + '</i><span>' + esc(p.c.city) + '</span>';
       for (const el of [pin, row]) {
         const emphasize = (yes) => {
@@ -581,24 +605,33 @@ const cityPicker = (() => {
         el.onmouseenter = el.onfocus = () => emphasize(true);
         el.onmouseleave = el.onblur = () => emphasize(false);
       }
-      rows.append(row);
       pins.append(pin);
       p.row = row;
       p.pin = pin;
     }
   }
-  function filter(value) {
+  function filter(value, nextRegion = region, animate = true) {
+    region = nextRegion;
+    for (const button of $$('[data-region]', regions)) {
+      button.setAttribute('aria-pressed', button.dataset.region === region);
+    }
     input.value = value;
     $('worldClear').hidden = !value;
     const query = norm(value);
+    const scope = region ? entries.filter((p) => p.region === region) : entries;
     // 京都 means Kyoto, but it also appears at the end of 東京都 (Tokyo).
-    const exact = query ? entries.filter((p) => p.names.includes(query)) : [];
-    matches = exact.length ? exact : entries.filter((p) => p.names.some((s) => s.includes(query)));
+    const exact = query ? scope.filter((p) => p.names.includes(query)) : [];
+    matches = exact.length ? exact : scope.filter((p) => p.names.some((s) => s.includes(query)));
     for (const p of entries) p.row.hidden = !matches.includes(p);
+    for (const members of groups.values()) members[0].group.hidden = members.every((p) => p.row.hidden);
+    $('citiesCount').textContent = matches.length + (matches.length === 1 ? ' city' : ' cities');
+    $('worldCount').querySelector('button').disabled = matches.length < 2;
     $('noCities').hidden = !!matches.length;
+    rows.hidden = !matches.length;
     rows.scrollTop = 0;
-    if (matches.length) move(fit(matches));
-    redraw();
+    cancelAnimationFrame(flight);
+    if (animate && matches.length) move(fit(matches));
+    else redraw();
   }
   input.oninput = () => filter(input.value);
   input.onfocus = () => {
@@ -614,6 +647,10 @@ const cityPicker = (() => {
     grip.setAttribute('aria-expanded', yes);
     grip.setAttribute('aria-label', (yes ? 'Collapse' : 'Expand') + ' city list');
     planet.inert = yes && mobile.matches;
+  }
+  function positionRegions() {
+    if (mobile.matches) world.insertBefore(regions, panel);
+    else $('worldHeader').insertBefore(regions, $('worldHeader').querySelector('.world-actions'));
   }
   let grabY;
   grip.onpointerdown = (e) => {
@@ -637,12 +674,15 @@ const cityPicker = (() => {
   function open() {
     if (active()) return;
     dismiss();
+    entries.sort(byCountry);
     if (!geography) {
       geography = decode();
       populate();
     }
-    $('worldSkyline').innerHTML = skyline(code, 'world');
+    positionRegions();
     for (const p of entries) {
+      // Keep keyboard order and visual order together when the current city changes.
+      p.group.append(p.row);
       for (const el of [p.row, p.pin]) {
         el.hidden = false;
         el.classList.remove('emphasis');
@@ -650,15 +690,16 @@ const cityPicker = (() => {
         else el.removeAttribute('aria-current');
       }
     }
-    input.value = '';
-    $('worldClear').hidden = $('noCities').hidden = true;
-    matches = entries;
+    filter('', '', false);
     camera = fit(entries);
     expand(false);
     $('map').inert = $('panel').inert = true;
     world.hidden = false;
-    rows.scrollTop = 0;
     measure();
+    const current = entries.find((p) => p.id === code);
+    if (current.row.getBoundingClientRect().bottom > rows.getBoundingClientRect().bottom) {
+      rows.scrollTop = current.group.offsetTop;
+    }
     if (!motion.matches) {
       world.animate({ opacity: [0, 1] }, { duration: 170 });
       planet.animate({ transform: ['scale(1.14)', 'scale(1)'] }, { duration: 320, easing: 'ease-out' });
@@ -667,7 +708,10 @@ const cityPicker = (() => {
   }
   function close() {
     if (!active()) return;
+    if (activeModal === 'sharedCities') dismiss();
     cancelAnimationFrame(flight);
+    cancelAnimationFrame(frame);
+    frame = null;
     clearTimeout(settle);
     settle = null;
     contacts.clear();
@@ -716,6 +760,7 @@ const cityPicker = (() => {
       if (key === 'Enter' && e.target === input && matches.length) {
         e.preventDefault();
         if (matches.length === 1) select(matches[0].id);
+        else if (mobile.matches) expand(false);
         else matches[0].row.focus();
       } else if (key === 'ArrowDown' || key === 'ArrowUp') {
         e.preventDefault();
@@ -740,9 +785,13 @@ const cityPicker = (() => {
       shortcuts[key]();
     }
   }
-  new ResizeObserver(measure).observe(planet);
+  new ResizeObserver(measure).observe(pins);
   mobile.addEventListener('change', () => {
-    if (active()) expand(false);
+    if (!active()) return;
+    expand(false);
+    positionRegions();
+    measure();
   });
-  return { active, open, close, select, redraw, keydown };
+  const visibleCities = () => matches.map((p) => [p.id, p.c]);
+  return { active, open, close, select, redraw, keydown, visibleCities };
 })();

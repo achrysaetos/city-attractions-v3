@@ -1,5 +1,4 @@
-// Small original city sketches. Draw in one coordinate system so the skyline
-// can also be used as a compact city-picker thumbnail.
+// Original landmark drawings for the city picker badges.
 const landmarks = {
   pa: `<path fill-rule="evenodd" d="M77 84Q103 60 107 14h6q4 46 30 70h-12a22 20 0 0 0-42 0Zm20-23q9-14 13-35 4 21 13 35Z"/>
     <path d="M109 3h2v11h-2zM105 12h10v4h-10zM98 45h24v3H98zM89 60h42v5H89z"/>
@@ -146,42 +145,3 @@ const landmarks = {
   sg: `<path d="M42 83 51 34h10l-2 49Zm25 0 9-49h10l-2 49Zm25 0 9-49h10l-2 49ZM34 29q49-8 93-3l-6 6-78 4Z"/>
     <circle cx="157" cy="54" r="23" stroke="currentColor" stroke-width="2.2" fill="none"/><path d="M146 85l11-31 12 31zm-11-31h43m-21-23v46m-15-39 30 32m0-32-30 32" fill="none" stroke="currentColor" stroke-width="1.1"/>`,
 };
-function skyline(key, id, mini = false) {
-  const hills = ['ky', 'bj', 'tw', 'hk', 'se', 'bc', 'rm', 'zh'].includes(key);
-  const tint = {
-    sh: 211, ty: 227, ky: 164, os: 205, sz: 183, bj: 21, tw: 172, hk: 220, sg: 185,
-    bk: 19, se: 237, gz: 188, pa: 229, rm: 15, lo: 257, bc: 348, am: 23, cp: 194, zh: 171,
-  }[key] || 210;
-  const buildings = (seed, y, width, amount) =>
-    Array.from({ length: 43 }, (_, i) => {
-      const num = (Math.sin((seed + i) * 9.742) * Math.cos((seed * 3 + i) * 5.21) + 1) / 2;
-      const x = i * width - 68,
-        h = 3 + Math.round(num * amount),
-        w = width - 2 + Math.round(num * 6);
-      return '<path d="M' + x + ' ' + y + 'v-' + h + 'h' + w + 'v' + h + 'Z"/>';
-    }).join('');
-  // Leave space for longer city names and the circular buttons above the spires.
-  const inset = id === 'hero' && cities[key].city.length > 9;
-  const art = inset ? 'translate(242 57) scale(.85 .9)'
-    : ['pa', 'lo', 'bc', 'zh'].includes(key) ? 'translate(204 56) scale(1.04 .91)'
-    : 'translate(204 48) scale(1.04 1)';
-  const skyId = 'atSky' + id,
-    fade = 'atFade' + id;
-  return `<svg aria-hidden="true" viewBox="${mini ? '0 0 196 98' : '0 0 410 150'}" preserveAspectRatio="${mini ? 'xMidYMid meet' : 'none'}" style="color:hsl(${tint} 65% 53%)">
-    <defs><linearGradient id="${skyId}" x2=".86" y2=".67"><stop stop-color="currentColor" stop-opacity=".025"/><stop offset="1" stop-color="currentColor" stop-opacity=".21"/></linearGradient>
-    <linearGradient id="${fade}"><stop stop-color="#fff" stop-opacity="0"/><stop offset="${inset ? .625 : .51}" stop-color="#fff" stop-opacity="0"/><stop offset="${inset ? .75 : .675}" stop-color="#fff" stop-opacity=".76"/><stop offset=".93" stop-color="#fff"/></linearGradient>
-    <mask id="m${id}"><rect x="0" y="0" width="410" height="150" fill="url(#${fade})"/></mask></defs>
-    <rect x="-75" y="-18" width="490" height="170" fill="url(#${skyId})"/>
-    <g ${mini ? '' : 'mask="url(#m' + id + ')"'}><g transform="${mini ? '' : art}" fill="currentColor">
-      <circle cx="${hills ? 67 : 84}" cy="36" r="18" fill="#ffbf74" opacity=".85"/>
-      <path d="M-24 56h50q7-9 15-3 9-12 22 0l45 3-9 1H5ZM105 23l21-3h29q5-7 13-5 6-4 17 4l18 4Z" fill="#fff" opacity=".65"/>
-      ${hills ? '<path d="M-70 68Q28 24 66 55l46-19 26 11q22-20 139-14v55H-70Z" opacity=".18"/><path d="M-67 57Q38 68 101 56t115-9l44-5v42H-67Z" opacity=".13"/>' : ''}
-      <g opacity=".22">${buildings(7, 85, 8, hills ? 13 : 40)}</g>
-      <g opacity=".39">${buildings(1, 85, 8, hills ? 10 : 29)}</g>
-      <g opacity=".92">${landmarks[key] || ''}</g>
-      <g fill="hsl(${tint} 64% 39%)" opacity=".72">${buildings(2, 85, 9, 11)}</g>
-      <path d="M-68 84h338v34H-68z" opacity=".22"/>
-      <path d="M-76 85h350M65 89h22m13 4h27m-98-1h18m7 6h20m61-7h16m29 8h16" stroke="#fff" stroke-opacity=".72" stroke-width="1.6"/>
-      <path d="M13 40q3.5-1 6 2 1.5-5 5-5M32 30q3.5-2 6 1 1.5-5 5-5" stroke="currentColor" opacity=".75" stroke-width="1.35" fill="none" stroke-linecap="round"/>
-    </g></g></svg>`;
-}

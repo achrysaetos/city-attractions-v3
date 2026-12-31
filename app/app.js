@@ -237,6 +237,7 @@ const action = {
   address: () => copyText(selected.d || selected.l || selected.n),
   coords: () => copyText(selected.y + ', ' + selected.x),
   compare: () => comparison(),
+  compareVisible: () => comparison('', 'trip', true),
   about,
   balance: breakdown,
   changes: () => logDialog(),

@@ -5,6 +5,7 @@ import argparse
 import csv
 import io
 import json
+import math
 import shutil
 
 from playwright.sync_api import sync_playwright
@@ -413,15 +414,15 @@ def check_globe(page, phone, data):
     assert page.locator(".city-row[aria-current]").get_attribute("data-city") == "sh"
     assert page.locator(".world-pin[aria-current]").get_attribute("data-pin-city") == "sh"
     assert page.evaluate("$('map').inert && $('panel').inert")
-    # The current edition fits in a hemisphere. Check each dot and its
-    # label, including the tight groups in Europe, Japan and southern China.
+    # Names are direct targets even where the dots physically overlap.
     page.wait_for_function("""() => Object.keys(cities).every(id => {
         const pin = document.querySelector('[data-pin-city="' + id + '"]');
-        return Array.from(pin.children).every(el => {
-            const r = el.getBoundingClientRect();
-            return r.width && document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===pin;
-        });
+        const r = pin.querySelector('span').getBoundingClientRect();
+        return r.width && document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===pin;
     })""")
+    if "pa" in data["cities"]:
+        check_globe_coordinates(page, data)
+    check_city_list(page, press, data, phone)
     if phone:
         press("#worldGrip")
         assert page.locator("#worldGrip").get_attribute("aria-expanded") == "true"
@@ -449,9 +450,15 @@ def check_globe(page, phone, data):
     assert page.evaluate("!cityPicker.active() && filters.priority && !$('map').inert")
     assert page.evaluate("results.map(p=>p.i)") == prior
     press(opener)
-    press('[data-pin-city="ky"] i')
+    # A direct coordinate tap can land on either of two superimposed dots.
+    point = page.locator('[data-pin-city="ky"] i').bounding_box()
+    pointer = page.touchscreen.tap if phone else page.mouse.click
+    pointer(point["x"] + point["width"] / 2, point["y"] + point["height"] / 2)
+    assert page.locator('.city-choices [data-city="os"]').is_visible()
+    press('.city-choices [data-city="ky"]')
     assert page.evaluate("code==='ky' && !cityPicker.active() && !filters.priority")
     press(opener)
+    assert page.locator('.country[aria-label="Japan"] button').first.get_attribute("data-city") == "ky"
     page.locator("#cityQuery").fill("No such city")
     page.wait_for_selector("#noCities")
     press("#worldClear")
@@ -466,7 +473,7 @@ def check_globe(page, phone, data):
         press('[data-pin-city="pa"] span')
         assert page.evaluate("code==='pa' && !cityPicker.active()")
         press(opener)
-        press('[data-pin-city="am"] i')
+        press('[data-pin-city="am"] span')
         assert page.evaluate("code==='am' && !cityPicker.active()")
         press(opener)
         for term, key in [("København", "cp"), ("Kobenhavn", "cp"), ("Roma", "rm"),
@@ -478,7 +485,93 @@ def check_globe(page, phone, data):
     press(opener)
     press("#worldClose")
     assert page.evaluate("!cityPicker.active() && !$('panel').inert")
-    print("Checked globe targets, city search, switching and returning to a filtered list.")
+    print("Checked globe targets, countries, region filters, comparisons and switching cities.")
+
+
+def check_globe_coordinates(page, data):
+    # At zoom 1 the projection is orthographic. Compute it independently
+    # from the map centers, including pairs separated by less than a pixel.
+    points = {k: c["center"][:2] for k, c in data["cities"].items()}
+    latitudes, longitudes = zip(*points.values())
+    middle = (min(latitudes) + max(latitudes)) / 2
+    lat = math.radians((middle + sum(latitudes) / len(latitudes)) / 2)
+    lon = math.radians((min(longitudes) + max(longitudes)) / 2)
+    cx, cy, diameter = page.evaluate("""['--cx','--cy','--diameter'].map(name =>
+        parseFloat(getComputedStyle($('planet')).getPropertyValue(name)))""")
+    centers = page.evaluate("""() => Object.fromEntries($$('.world-pin').map(pin => {
+        const r = pin.querySelector('i').getBoundingClientRect();
+        return [pin.dataset.pinCity, [r.x + r.width/2, r.y + r.height/2]];
+    }))""")
+    for key, (y, x) in points.items():
+        delta, phi = math.radians(x) - lon, math.radians(y)
+        dx = math.cos(phi) * math.sin(delta)
+        dy = math.cos(phi) * math.cos(delta) * math.sin(lat) - math.sin(phi) * math.cos(lat)
+        expected = (cx + dx * diameter / 2, cy + dy * diameter / 2)
+        assert math.dist(centers[key], expected) < 0.1, (key, centers[key], expected)
+
+
+def check_city_list(page, press, data, phone):
+    cities = data["cities"]
+    rows = page.locator(".city-row:visible")
+    query = page.locator("#cityQuery")
+    counts = page.evaluate("""() => Object.fromEntries($$('.city-row').map(r => [
+        r.dataset.city, r.querySelector('small').textContent
+    ]))""")
+    for key, city in cities.items():
+        places = city["rows"]
+        essentials = sum(p["level"] == "Essential" for p in places)
+        assert counts[key] == f"{len(places)} places·{essentials} Essentials"
+    assert page.locator(".country h3").all_text_contents() == ["China", "Japan"]
+    assert page.locator(".country .city-row").count() == len(cities)
+    assert page.locator('[data-city="sg"] .city-country').count() == 0
+
+    def check_visible(keys):
+        assert set(rows.evaluate_all("rs => rs.map(r => r.dataset.city)")) == keys
+        assert page.locator("#citiesCount").inner_text() == ("1 city" if len(keys) == 1 else f"{len(keys)} cities")
+        assert page.locator("#worldCount button").is_enabled() == (len(keys) > 1)
+        assert page.evaluate("""$$('.country:not([hidden])').every(group =>
+            group.querySelector('.city-row:not([hidden])'))""")
+        page.wait_for_function("""ids => {
+            const pins = $$('.world-pin:not([hidden])');
+            return pins.length === ids.length && pins.every(p => ids.includes(p.dataset.pinCity));
+        }""", arg=list(keys))
+
+    check_visible(set(cities))
+    if "pa" in cities:
+        europe = {"cp", "pa", "rm", "am", "bc", "zh", "lo"}
+        assert page.locator('[data-city="pa"] .city-country').inner_text() == "France"
+        press('[data-region="Europe"]')
+        check_visible(europe)
+        query.fill("Japan")
+        check_visible(set())
+        assert page.locator("#noCities").is_visible()
+        press("#worldClear")
+        check_visible(europe)
+        query.fill("UK")
+        check_visible({"lo"})
+        press('[data-region="Asia"]')
+        assert query.input_value() == ""
+        check_visible(set(cities) - europe)
+    query.fill("中国")
+    check_visible({"sh", "bj", "gz", "hk", "sz"} & set(cities))
+    for name in ("日本", "Japan"):
+        query.fill(name)
+        check_visible({"ky", "os", "ty"})
+    query.press("Enter")
+    if phone:
+        assert page.locator("#worldGrip").get_attribute("aria-expanded") == "false"
+    else:
+        assert page.evaluate("document.activeElement.dataset.city") == "ky"
+    press("#worldCount button")
+    compared = page.locator("#sheet tbody th")
+    assert compared.all_text_contents() == ["Kyoto", "Osaka", "Tokyo"]
+    page.locator('[data-filter="compareCat"]').select_option("S")
+    press('[data-compare="changes"]')
+    assert compared.all_text_contents() == ["Kyoto", "Osaka", "Tokyo"]
+    press('#modal [data-act="dismiss"]')
+    assert query.input_value() == "Japan"
+    press('[data-region=""]')
+    check_visible(set(cities))
 
 
 def check_map(page, phone):

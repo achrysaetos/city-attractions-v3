@@ -1,13 +1,13 @@
 /* The world overview shares the city guide's panel, header, controls and search field. */
 #world {
   --btn: 44px;
-  --ocean-backdrop: #f2f7fd;
-  --globe-shadow: #509bce45;
-  --globe-shade: #2470aa0c 95%, #1967a436;
-  --pin-ink: #141e31;
+  --ocean-backdrop: #f4f7fa;
+  --globe-shadow: #27465d24;
+  --globe-shade: #7390ac03 89%, #213e5f25;
+  --pin-ink: #25334a;
   --halo: #fffe;
-  --pin-blue: #0879f8;
-  --dot: 22px;
+  --pin-blue: #0b72ec;
+  --dot: 14px;
   --world-bottom: 0px;
   position: absolute;
   inset: 0;
@@ -16,12 +16,12 @@
   background: var(--ocean-backdrop);
 }
 :root[data-theme='dark'] #world {
-  --ocean-backdrop: #151d2b;
-  --globe-shadow: #0009;
-  --globe-shade: #06152622 95%, #06152663;
-  --pin-ink: #fff;
-  --halo: #142339df;
-  --pin-blue: #1387ff;
+  --ocean-backdrop: #101720;
+  --globe-shadow: #0006;
+  --globe-shade: #05091912 88%, #08111d7a;
+  --pin-ink: #f4f6ff;
+  --halo: #17202dee;
+  --pin-blue: #2c93ff;
 }
 #map[inert],
 #panel[inert] {
@@ -30,7 +30,7 @@
 }
 #planet {
   position: absolute;
-  inset: 0 0 var(--world-bottom);
+  inset: 0;
   isolation: isolate;
   overflow: hidden;
   cursor: grab;
@@ -52,7 +52,9 @@
   pointer-events: none;
 }
 #planet::before {
-  box-shadow: 0 4px 24px var(--globe-shadow);
+  box-shadow:
+    0 6px 28px var(--globe-shadow),
+    0 0 0 1px #849db422;
 }
 #planet::after {
   background: radial-gradient(closest-side, transparent 84%, var(--globe-shade));
@@ -72,19 +74,22 @@
   outline-offset: -4px;
 }
 #cityPins {
+  bottom: var(--world-bottom);
+  height: auto;
   z-index: 1;
   pointer-events: none;
-  font-size: clamp(15px, 1.26vw, 21px);
+  font-size: clamp(14px, 1.06vw, 17px);
   line-height: 1.15;
-  font-weight: 670;
-  letter-spacing: -0.025em;
+  font-weight: 650;
+  letter-spacing: -0.28px;
   color: var(--pin-ink);
 }
 #world.compact {
-  --dot: 16px;
+  --dot: 11px;
 }
 #world.compact #cityPins {
-  font-size: 14px;
+  font-size: 13px;
+  letter-spacing: -0.22px;
 }
 .world-pin {
   pointer-events: auto;
@@ -100,7 +105,7 @@
 .world-pin span {
   /* Keep text tappable above another button's transparent hit area. */
   position: relative;
-  z-index: 2;
+  z-index: 3;
   -webkit-text-stroke: 0.15em var(--halo);
   paint-order: stroke fill;
   text-shadow:
@@ -127,10 +132,8 @@
   height: var(--dot);
   border-radius: 50%;
   background: var(--pin-blue);
-  border: 2.5px solid #fff;
-  box-shadow:
-    0 2px 5px #1d416f52,
-    0 0 1px #2e5c8c40;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px #1d416f45;
   transform: translate(-50%, -50%);
 }
 .world-pin i:after {
@@ -140,18 +143,19 @@
   border-radius: 50%;
 }
 .world-pin[aria-current] i {
+  z-index: 2;
   width: calc(var(--dot) * 1.65);
   height: calc(var(--dot) * 1.65);
-  border-radius: 52% 52% 52% 12%;
-  transform: translate(-50%, -50%) rotate(-45deg);
-  box-shadow: -2px 2px 5px #1d416f57;
+  box-shadow:
+    0 0 0 5px #057aff27,
+    0 2px 4px #23384c3a;
 }
 .world-pin[aria-current] .ico {
   width: 70%;
   height: 70%;
-  transform: rotate(45deg);
   color: white;
 }
+.world-pin[aria-current],
 .world-pin.emphasis,
 .world-pin:focus-visible {
   color: var(--link);
@@ -162,194 +166,430 @@
     0 0 0 5px #0879f83b,
     0 3px 9px #1d416f70;
 }
-#worldHeader,
+
+#worldPanel {
+  display: contents;
+}
 #worldTools {
   position: absolute;
-  right: var(--edge);
-}
-#worldHeader {
-  top: var(--edge);
-}
-#worldTools {
+  right: var(--right-inset);
   bottom: calc(var(--edge) + 17px);
   gap: 10px;
 }
-#world .round .ico,
-#world .zoom .ico {
+#worldTools .round {
+  width: var(--btn);
+  height: var(--btn);
+  border-radius: 16px;
+}
+#worldTools .zoom {
+  border-radius: 17px;
+}
+#worldTools .ico,
+.world-actions .round .ico {
   width: 22px;
   height: 22px;
 }
-#worldPanel .cover h1 {
-  font-size: clamp(29px, 2.2vw, 36px);
-  letter-spacing: -1.15px;
+#worldHeader {
+  gap: 20px;
+  padding-right: 16px;
 }
-#worldPanel .search {
-  width: 100%;
+#worldHeader h1 {
+  font-size: 25px;
+  font-weight: 705;
+  letter-spacing: -1.1px;
+  white-space: nowrap;
+  line-height: 1.1;
 }
-#worldPanel .search input {
-  font-size: clamp(16px, 1.13vw, 18px);
+#worldHeader .search-row {
+  max-width: clamp(263px, 21vw, 346px);
+  padding-right: 9px;
 }
-#cityRows {
-  --badge: clamp(32px, 7vh - 22px, 44px);
-  padding: 10px 12px 12px;
+.world-actions {
+  margin-left: auto;
+  gap: 9px;
+}
+#worldClose {
+  width: 32px;
+  height: 32px;
+}
+#regionBar {
   display: flex;
+  gap: 3px;
+  align-items: center;
+}
+#regionBar button {
+  font-size: 14.5px;
+  font-weight: 560;
+  letter-spacing: -0.28px;
+  color: var(--body);
+  border-radius: 12px;
+  padding: 0 17px;
+  height: 39px;
+  transition:
+    background 0.16s,
+    color 0.18s;
+  white-space: nowrap;
+}
+#regionBar .ico {
+  width: 18px;
+  height: 18px;
+}
+#regionBar button[aria-pressed='true'] {
+  background: var(--pale);
+  color: var(--link);
+  font-weight: 630;
+}
+@media (hover: hover) {
+  #regionBar button[aria-pressed='false']:hover {
+    background: var(--surface);
+  }
+}
+#worldList {
   flex-direction: column;
+}
+#worldCount {
+  margin: 0 var(--pad);
+  height: 64px;
+  flex-shrink: 0;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--hair);
+}
+#citiesCount {
+  font-size: 19px;
+  letter-spacing: -0.56px;
+  font-weight: 690;
+}
+#worldCount button {
+  height: 44px;
+  gap: 5px;
+}
+#worldCount .ico {
+  height: 16px;
+  width: 16px;
+}
+#cityRows,
+.city-choices {
+  --badge: 37px;
+  --gutter: 10px;
+  --row-gap: 12px;
+  --inset: calc(var(--pad) - var(--gutter));
+  padding: 0 var(--gutter) 16px;
+}
+.country h3 {
+  padding: 15px var(--inset) 7px;
+  font-size: 15.5px;
+  line-height: 1.25;
+  letter-spacing: -0.32px;
+  color: var(--body);
+  font-weight: 660;
+}
+.city-choices {
+  --pad: var(--gutter);
+  padding: 0;
+}
+.country:not([hidden]) ~ .country.multi {
+  border-top: 1px solid var(--hair);
+  margin-top: 5px;
+}
+.country.multi:has(+ .country:not([hidden], .multi)) {
+  border-bottom: 1px solid var(--hair);
+  margin-bottom: 7px;
+  padding-bottom: 7px;
 }
 .city-row {
   position: relative;
   width: 100%;
-  flex: 1 0 40px;
-  max-height: 64px;
-  padding: 0 calc(var(--gap) - 12px);
-  border-radius: 13px;
-  gap: 12px;
+  min-height: 65px;
+  border-radius: 14px;
+  gap: var(--row-gap);
+  justify-content: flex-start;
+  padding: 8px var(--inset);
+  outline-offset: -2px;
 }
-.city-row + .city-row:before {
+.city-row:not([hidden]) ~ .city-row::before,
+.country:not([hidden], .multi) ~ .country:not(.multi) .city-row::before {
   content: '';
   position: absolute;
   top: 0;
-  left: calc(var(--gap) + var(--badge));
-  right: calc(var(--gap) - 12px);
+  right: var(--inset);
+  left: calc(var(--inset) + var(--badge) + var(--row-gap));
   height: 1px;
   background: var(--hair);
-}
-.city-row:is(.emphasis, [aria-current], :focus-visible):before,
-.city-row:is(.emphasis, [aria-current], :focus-visible) + .city-row:before {
-  opacity: 0;
-}
-.city-row:is(.emphasis, :focus-visible) {
-  background: var(--surface);
 }
 .city-row[aria-current] {
   background: var(--pale);
 }
-.city-row strong {
-  letter-spacing: -0.42px;
-  font-size: clamp(17px, 1.26vw, 20px);
-  font-weight: 635;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+.city-row[aria-current]::before,
+.city-row[aria-current] + .city-row::before,
+.country:has([aria-current]) + .country .city-row:first-child::before {
+  visibility: hidden;
 }
-.city-row small {
-  margin-left: auto;
-  font-size: clamp(14px, 1.05vw, 17px);
-  letter-spacing: -0.22px;
-  white-space: nowrap;
-  color: var(--muted);
+.city-row.emphasis:not([aria-current]) {
+  background: var(--faint);
 }
 .city-row > .ico {
-  margin-left: -6px;
-  stroke-width: 2.8;
-  color: var(--blue);
+  color: var(--link);
+  stroke-width: 2.6;
+  margin-left: auto;
+}
+.city-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+}
+.city-copy small,
+.city-country {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.32;
+  letter-spacing: -0.17px;
+  font-weight: 430;
+}
+.city-country {
+  margin-left: 6px;
+  font-size: 13.5px;
+  letter-spacing: -0.23px;
+  font-weight: 450;
+}
+.city-copy .sep {
+  padding: 0 6px;
+  color: var(--soft);
 }
 .city-badge {
-  flex: none;
   display: grid;
   place-items: center;
-  height: var(--badge);
+  flex: none;
   width: var(--badge);
+  height: var(--badge);
   border-radius: 50%;
-  color: var(--tint);
-  background: color-mix(in srgb, var(--tint) 13%, var(--panel));
   overflow: hidden;
+  color: color-mix(in srgb, var(--tint) 90%, var(--ink));
+  background: color-mix(in srgb, var(--tint) 11%, var(--panel));
 }
 .city-badge svg {
+  width: 85%;
   height: 78%;
-  width: 88%;
   overflow: hidden;
 }
 #noCities {
-  margin: 22px 0 auto;
-  text-align: center;
+  margin: 18px auto auto;
   font-size: 15px;
-  font-weight: 500;
   color: var(--muted);
 }
-#cityRows:has(+ #noCities:not([hidden])) {
-  flex: none;
-  padding: 0;
+@media (max-width: 1149px) {
+  #worldHeader {
+    gap: 12px;
+  }
+  #worldHeader h1 {
+    font-size: 23px;
+  }
+  #regionBar button {
+    font-size: 14px;
+    padding-inline: 12px;
+  }
+  .world-actions {
+    gap: 6px;
+  }
+  .world-actions .saved-button {
+    width: 38px;
+  }
+  .world-actions .saved-button span {
+    display: none;
+  }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  #worldHeader {
+    gap: 9px;
+  }
+  #worldHeader h1 {
+    font-size: 21px;
+  }
+  #regionBar button {
+    padding-inline: 10px;
+  }
+  .world-actions .round {
+    width: 35px;
+  }
+  .world-actions .saved-button {
+    display: none;
+  }
 }
 @media (max-width: 760px) {
   #world {
-    --world-bottom: max(40%, calc(100% - 100vw - 70px - var(--st)));
+    --world-bottom: max(43%, 257px + var(--sheet-bottom), 100% - 100vw - var(--sp) - 63px);
   }
-  #worldHeader {
-    top: var(--sp);
-    left: var(--edge);
-    justify-content: space-between;
-    pointer-events: none;
-  }
-  #worldHeader .round {
-    pointer-events: auto;
-  }
-  #worldHeader .m-city {
-    align-items: center;
-    background: transparent;
-    box-shadow: none;
-    border: 0;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-    padding-left: 4px;
+  #world:has([data-region='Europe'][aria-pressed='true']),
+  #world:has(#cityQuery:not(:placeholder-shown)) {
+    --world-bottom: clamp(43%, 390px, 52%);
   }
   #worldTools {
-    bottom: calc(var(--world-bottom) + 8px);
+    bottom: calc(var(--world-bottom) + 12px);
+  }
+  #worldTools .round {
+    width: 41px;
+    height: 41px;
+    border-radius: 15px;
+  }
+  #worldTools .zoom {
+    display: none;
+  }
+  #regionBar {
+    position: absolute;
+    inset: var(--sp) var(--right-inset) auto var(--left-inset);
+    height: 51px;
+    box-shadow: var(--shadow);
+    padding: 6px;
+    gap: 4px;
+    border-radius: 18px;
+    background: var(--panel);
+  }
+  #regionBar button {
+    flex: 1 0 0;
+    min-width: 0;
+    padding: 0 3px;
+    font-size: 14px;
   }
   #worldPanel {
-    inset: auto 0 0;
-    width: 100%;
-    height: var(--world-bottom);
-    border-radius: var(--radius) var(--radius) 0 0;
-    padding-bottom: var(--sb);
-    transition: height 0.25s var(--ease);
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    inset: auto var(--right-inset) var(--sheet-bottom) var(--left-inset);
+    height: calc(var(--world-bottom) - var(--sheet-bottom));
+    max-height: calc(100% - var(--sheet-bottom) - var(--sp) - 62px);
+    border-radius: 24px;
+    background: var(--panel);
+    box-shadow: var(--deep);
+    overflow: hidden;
+    transition: height 0.24s var(--ease);
   }
   #world.expanded #worldPanel {
-    height: calc(100% - var(--sp) - 51px);
-    padding-bottom: max(var(--sb), var(--keyboard, 0px));
+    height: 100%;
+    padding-bottom: max(0px, var(--keyboard, 0px) - var(--sheet-bottom));
   }
-  #world.expanded #worldTools {
+  #world.expanded #worldTools,
+  #world.expanded #planet {
     visibility: hidden;
   }
   #worldGrip {
-    height: 26px;
+    height: 18px;
+    width: 100%;
+    cursor: grab;
     touch-action: none;
+    flex: none;
+    position: relative;
+    outline-offset: -4px;
+  }
+  #worldGrip::after {
+    content: '';
+    position: absolute;
+    inset: -5px 0;
   }
   #worldGrip span {
-    width: 40px;
+    width: 36px;
     height: 5px;
-    border-radius: 10px;
-    background: var(--line);
+    background: color-mix(in srgb, var(--ink) 16%, var(--surface));
+    border-radius: 8px;
   }
-  #worldPanel .head-controls {
-    padding-top: 0;
+  #worldHeader,
+  #worldList {
+    position: static;
+    width: 100%;
+    background: none;
   }
-  #cityRows {
-    --badge: 36px;
-    padding: 8px 10px 12px;
-  }
-  .city-row {
-    flex-basis: 50px;
-  }
-}
-@media (max-width: 374px) {
-  #world.compact #cityPins {
-    font-size: 13px;
-  }
-  .city-row {
+  #worldHeader {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    flex: none;
+    height: auto;
+    padding: 0 var(--pad);
     gap: 8px;
   }
-  .city-row strong {
+  #worldHeader h1 {
+    grid-area: 1/1;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    letter-spacing: -1px;
+  }
+  #worldHeader .search-row {
+    grid-area: 2/1/3/-1;
+    max-width: none;
+  }
+  .world-actions {
+    grid-area: 1/2;
+  }
+  #worldList {
+    flex: 1;
+    min-height: 0;
+  }
+  #worldCount {
+    height: 49px;
+  }
+  #citiesCount {
+    font-size: 16.5px;
+    letter-spacing: -0.45px;
+  }
+  #cityRows,
+  .city-choices {
+    --badge: 35px;
+    --gutter: 8px;
+    --row-gap: 11px;
+    scrollbar-width: none;
+  }
+  .country h3 {
+    padding-block: 14px 5px;
+    font-size: 15px;
+  }
+  .city-row {
+    min-height: 57px;
+    padding-block: 6px;
+  }
+  .city-copy .name {
     font-size: 16px;
   }
+  .city-copy small {
+    font-size: 12.75px;
+  }
+  .city-country {
+    font-size: 13px;
+  }
 }
-@media (max-width: 760px) and (max-height: 530px) {
-  #world {
-    --world-bottom: 78px;
+@media (max-width: 365px) {
+  #world.compact #cityPins {
+    font-size: 12px;
   }
-  #world:not(.expanded) #cityRows {
-    visibility: hidden;
+  #regionBar button {
+    font-size: 13px;
   }
-  #world.expanded #worldPanel {
-    padding-bottom: min(var(--keyboard, 0px), max(0px, 100dvh - 240px));
+}
+@media (max-height: 510px) and (max-width: 760px) {
+  #world:not(.expanded) {
+    --world-bottom: calc(118px + var(--sheet-bottom));
+  }
+  #world:not(.expanded) #worldList {
+    display: none;
+  }
+}
+@media (min-width: 525px) and (max-width: 760px) and (max-height: 510px) {
+  #world:not(.expanded) {
+    --world-bottom: calc(70px + var(--sheet-bottom));
+  }
+  #worldHeader {
+    grid-template-columns: auto 1fr auto;
+    gap: 12px;
+  }
+  #worldHeader h1 {
+    font-size: 20px;
+  }
+  #worldHeader .search-row {
+    grid-area: 1/2;
+  }
+  .world-actions {
+    grid-area: 1/3;
   }
 }
