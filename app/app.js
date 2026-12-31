@@ -36,30 +36,65 @@ function setCollapsed(hide) {
   if (city && city.rows[0].xy) resizeMap();
 }
 const shortScreen = matchMedia('(max-width:760px) and (max-height:500px)');
-function setSheet(value) {
+let sheetMotion;
+// The compact card fits its content, including long local names, safe areas and
+// larger system fonts. Keep the map centered in the space actually left over.
+function measureSheet() {
+  if (!mobile.matches || sheetMotion || root.classList.contains('dragging')) return;
+  const h = root.clientHeight - $('panel').offsetTop + 'px';
+  root.style.setProperty('--sheet-h', h);
+  // Keep the map bounds stable during search or while reading a full card.
+  // An expanded sheet should never filter results down to a sliver of map.
+  if (root.dataset.sheet !== 'full') root.style.setProperty('--map-bottom', h);
+}
+function setSheet(value, fromHeight = 0) {
+  sheetMotion?.cancel();
+  sheetMotion = null;
   if (shortScreen.matches && value === 'half') value = selected ? 'full' : 'peek';
   root.dataset.sheet = value;
   const full = value === 'full';
   $('grab').setAttribute('aria-expanded', full);
-  $('grab').setAttribute('aria-label', (full ? 'Collapse ' : 'Expand ') + (selected ? 'place details' : 'list'));
-  $('mapToggle').innerHTML = ico(full ? 'map' : 'list', 20);
-  $('mapToggle').setAttribute('aria-label', full ? 'Show map' : 'Expand list');
-  if (mobile.matches && city?.rows[0].xy) resizeMap();
+  $('grab').setAttribute(
+    'aria-label',
+    (full ? 'Collapse ' : 'Expand ') + (selected ? 'place details' : 'list')
+  );
+  $('grab').setAttribute('aria-controls', beforeDetail ? 'detail' : 'browse');
+  const sizeChoices = $('detail').querySelector('.choice-heading [data-act="size"]');
+  if (sizeChoices) sizeChoices.setAttribute('aria-label', full ? 'Collapse places' : 'Expand places');
+  if (mobile.matches && !full && selected) $('placeBody').scrollTop = 0;
+  measureSheet();
+  if (city?.rows[0].xy) resizeMap();
+  if (!fromHeight || motion.matches || !mobile.matches) return;
+  const panel = $('panel'),
+    toHeight = panel.offsetHeight;
+  if (Math.abs(fromHeight - toHeight) < 3) return;
+  // The map gets the final bounds once, rather than being reprojected on
+  // every frame as the sheet settles into its new position.
+  sheetMotion = panel.animate([{ height: fromHeight + 'px' }, { height: toHeight + 'px' }], {
+    duration: 245,
+    easing: 'cubic-bezier(.2,.76,.27,1)',
+  });
+  sheetMotion.onfinish = () => {
+    sheetMotion = null;
+    measureSheet();
+  };
 }
 function revealMap() {
   if (document.activeElement?.tagName === 'INPUT') document.activeElement.blur();
   if (mobile.matches) setSheet('peek');
   if (selected) {
     if (!mobile.matches) setCollapsed(true);
-    focusPlace(selected);
+    focusPlace(selected, { force: true });
   }
 }
-function updateFragment(id, addVisit = false) {
+function updateFragment(id, addVisit = false, replaceVisit = false) {
   // Only place visits create browser history. Panning and editing a search
   // should never require a dozen Back presses to leave a place.
   try {
     if (location.protocol === 'about:' || location.hash === '#' + id) return;
-    if (addVisit) history.pushState({ visit: id, parent: location.hash.slice(1) }, '', '#' + id);
+    if (replaceVisit)
+      history.replaceState({ visit: id, parent: history.state?.parent || code }, '', '#' + id);
+    else if (addVisit) history.pushState({ visit: id, parent: location.hash.slice(1) }, '', '#' + id);
     else history.replaceState(null, '', '#' + id);
   } catch {
     /* Some downloaded documents have an opaque origin. */
@@ -102,10 +137,11 @@ function openSavedCity(k) {
   fitPlaces();
 }
 function openSelected(id, el) {
-  const fromList = $('results').contains(el) || $('sheet').contains(el);
+  const fromList = $('panel').contains(el) || $('sheet').contains(el);
+  const fromGroup = !!$('placeChoices')?.contains(el);
   const prior = selected,
-    reopen = rememberDialog();
-  openPlace(id, { fromList });
+    reopen = fromGroup ? rememberGroup() : rememberDialog();
+  openPlace(id, { fromList, fromMap: fromGroup });
   if (reopen && prior !== selected) {
     const parent = detailStack.at(-1) || beforeDetail;
     if (parent) parent.reopen = reopen;
@@ -116,7 +152,7 @@ function applyFilter() {
   // Clearing the query should keep any filters explicitly applied during search.
   if (next.q) searchBefore = null;
   dismiss();
-  if (selected) closeDetail(false);
+  closeDetail(false);
   setFilters(next, true);
 }
 const action = {
@@ -130,7 +166,7 @@ const action = {
   dismiss,
   backModal: () => returnModal?.(),
   layers: () => layerDialog(activeModal === 'menu' ? menu : null),
-  position: () => positionDialog(),
+  position: () => positionDialog(activeModal === 'menu' ? menu : null),
   myLocation: locateOnce,
   forget: () => {
     dismiss();
@@ -147,14 +183,14 @@ const action = {
   expand: () => setCollapsed(false),
   center: () => {
     dismiss();
-    if (selected) closeDetail(false);
+    closeDetail(false);
     filters.area = false;
     cityCenter();
     $('areaButton').hidden = true;
     updateResults(false);
   },
   fit: () => {
-    if (selected) closeDetail(false);
+    closeDetail(false);
     fitPlaces();
     if (!filters.area) $('areaButton').hidden = true;
   },
@@ -182,18 +218,22 @@ const action = {
   size: () => {
     $('query').blur();
     const mode = root.dataset.sheet;
-    if (shortScreen.matches) setSheet(mode === 'full' ? 'peek' : 'full');
-    else setSheet(mode === 'full' ? 'half' : mode === 'half' ? 'full' : 'half');
-  },
-  viewMap: () => {
-    $('query').blur();
-    setSheet(shortScreen.matches ? 'peek' : 'half');
+    const next = shortScreen.matches
+      ? mode === 'full'
+        ? 'peek'
+        : 'full'
+      : mode === 'half'
+        ? 'full'
+        : 'half';
+    setSheet(next, $('panel').offsetHeight);
   },
   locate: revealMap,
   back: stepBack,
   share: sharePlace,
   directions,
   evidence: () => evidenceDialog(selected),
+  stops: stopDialog,
+  nearby: nearbyDialog,
   address: () => copyText(selected.d || selected.l || selected.n),
   coords: () => copyText(selected.y + ', ' + selected.x),
   compare: () => comparison(),
@@ -260,7 +300,11 @@ document.addEventListener('click', (e) => {
   if (d.category) {
     setCategory(d.category);
     if (mobile.matches)
-      btn.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: motion.matches ? 'instant' : 'smooth' });
+      btn.scrollIntoView({
+        block: 'nearest',
+        inline: 'nearest',
+        behavior: motion.matches ? 'instant' : 'smooth',
+      });
     return;
   }
   if (d.savedCity) {
@@ -316,8 +360,13 @@ dialog.addEventListener('click', (e) => {
 });
 $('priority').onchange = (e) => setPriority(e.target.checked);
 $('query').oninput = (e) => search(e.target.value);
+new ResizeObserver(([entry]) => {
+  $('query').placeholder = entry.contentRect.width < 105 ? 'Search' : 'Search places';
+}).observe($('query'));
 $('query').onfocus = () => {
+  closeDetail(true);
   if (mobile.matches) setSheet('full');
+  else if (root.classList.contains('collapsed')) setCollapsed(false);
 };
 $('query').onkeydown = (e) => {
   if (e.key === 'Enter' && !e.isComposing) {
@@ -353,7 +402,7 @@ document.addEventListener('keydown', (e) => {
   if (cityPicker.active()) return cityPicker.keydown(e);
   const input = ['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName);
   if (e.key === 'Escape') {
-    if (selected) stepBack();
+    if (beforeDetail) stepBack();
     else if (filters.q) {
       search('');
       $('query').blur();
@@ -364,11 +413,11 @@ document.addEventListener('keydown', (e) => {
     e.preventDefault();
   } else if (!input && (e.key === '/' || ((e.metaKey || e.ctrlKey) && e.key === 'k'))) {
     e.preventDefault();
-    if (selected) closeDetail(true);
+    closeDetail(true);
     setCollapsed(false);
     $('query').focus();
     $('query').select();
-  } else if (!input && e.target.matches('.open-place') && ['ArrowDown', 'ArrowUp'].includes(e.key)) {
+  } else if (!input && e.target.matches('#results .open-place') && ['ArrowDown', 'ArrowUp'].includes(e.key)) {
     const rows = $$('.open-place', $('results'));
     const i = rows.indexOf(e.target) + (e.key === 'ArrowUp' ? -1 : 1);
     e.preventDefault();
@@ -377,17 +426,21 @@ document.addEventListener('keydown', (e) => {
   }
 });
 function setupSheetGestures() {
-  const grab = $('grab'),
-    panel = $('panel');
+  const panel = $('panel');
+  new ResizeObserver(measureSheet).observe(panel);
   let start = null,
     ignore = false;
-  grab.addEventListener('pointerdown', (e) => {
-    if (!mobile.matches) return;
+  panel.addEventListener('pointerdown', (e) => {
+    if (!mobile.matches || !e.isPrimary) return;
+    const handle = e.target.closest('#grab, .detail-bar, .choice-heading, #mobileHeader, [data-sheet="half"] .detail-heading');
+    if (!handle || (handle.id !== 'grab' && e.target.closest('button'))) return;
     start = { y: e.clientY, h: panel.offsetHeight, stamp: e.timeStamp };
+    sheetMotion?.cancel();
+    sheetMotion = null;
     ignore = false;
-    grab.setPointerCapture(e.pointerId);
+    handle.setPointerCapture(e.pointerId);
   });
-  grab.addEventListener('pointermove', (e) => {
+  panel.addEventListener('pointermove', (e) => {
     if (!start) return;
     const delta = e.clientY - start.y;
     if (Math.abs(delta) > 5) ignore = true;
@@ -413,18 +466,19 @@ function setupSheetGestures() {
               ? 'peek'
               : 'half';
     }
+    const releaseHeight = panel.offsetHeight;
     start = null;
     panel.style.removeProperty('height');
     root.classList.remove('dragging');
     if (ignore) {
       $('query').blur();
-      setSheet(next);
+      setSheet(next, releaseHeight);
     }
   };
-  grab.addEventListener('pointerup', end);
-  grab.addEventListener('pointercancel', end);
-  grab.addEventListener('click', (e) => {
-    if (ignore) {
+  panel.addEventListener('pointerup', end);
+  panel.addEventListener('pointercancel', end);
+  $('grab').addEventListener('click', (e) => {
+    if (ignore && e.detail) {
       e.stopPropagation();
       ignore = false;
     }
@@ -434,23 +488,33 @@ $$('[data-icon]').forEach((el) => (el.innerHTML = ico(el.dataset.icon)));
 $('categories').innerHTML = Object.keys(cats)
   .map(
     (k) =>
-      '<button type="button" class="chip glass" style="--cat:' +
-      colors[k] +
+      '<button type="button" class="chip" style="' +
+      categoryStyle(k) +
       '" data-category="' +
       k +
       '">' +
-      ico(k, 20) +
+      ico(k, 18) +
+      '<span>' +
       esc(cats[k]) +
+      '</span>' +
       '</button>'
   )
   .join('');
+function placeCategories() {
+  // Use one group of controls. On phones it floats above the map and stays
+  // available when the results sheet is dragged down.
+  if (mobile.matches) $('map').append($('categories'));
+  else $('brandLine').before($('categories'));
+}
+placeCategories();
 // Safari can overlay the software keyboard without resizing the layout viewport.
 if (window.visualViewport) {
   const viewport = window.visualViewport;
   function reserveKeyboardSpace() {
     const editing = document.activeElement?.matches('input[type="search"],textarea');
     const covered = innerHeight - viewport.height - viewport.offsetTop;
-    const inset = mobile.matches && editing && viewport.scale <= 1.01 && covered > 70 ? Math.round(covered) : 0;
+    const inset =
+      mobile.matches && editing && viewport.scale <= 1.01 && covered > 70 ? Math.round(covered) : 0;
     document.documentElement.style.setProperty('--keyboard', inset + 'px');
   }
   viewport.addEventListener('resize', reserveKeyboardSpace);
@@ -462,10 +526,11 @@ shortScreen.addEventListener('change', () => {
   if (mobile.matches) setSheet('half');
 });
 mobile.addEventListener('change', () => {
+  placeCategories();
   setCollapsed(false);
   setSheet('half');
   resizeMap();
-  if (selected) focusPlace(selected, false);
+  if (selected) focusPlace(selected, { animate: false });
   else cityCenter(false);
 });
 window.addEventListener('hashchange', followFragment);
@@ -480,6 +545,8 @@ window.addEventListener('storage', (e) => {
   if (activeModal === 'saved') savedDialog(true);
   $$('#detail [data-save]').forEach((btn) => updateSaveUI(btn.dataset.save));
 });
+// Re-measure canvas text after the local typeface is ready on a cold load.
+document.fonts.ready.then(scheduleMap);
 setAppearance();
 followFragment();
 setupMapEvents();

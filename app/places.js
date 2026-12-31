@@ -145,25 +145,64 @@ function toggleSave(id) {
     stored && !adding ? id : ''
   );
 }
+// Treat a lower-case subtitle as a description. Keep branch names and other
+// proper nouns in the title so nearby places with similar names stay distinct.
+const shortTitle = (p) => p.n.split(/ · (?=\p{Ll})/u)[0];
+function preview(p) {
+  const subtitle = p.n.slice(shortTitle(p).length + 3);
+  if (subtitle) return subtitle[0].toUpperCase() + subtitle.slice(1);
+  // Prefer the place description to comparative or logistical advice.
+  // Keep the excerpt verbatim, letting the layout trim overlong sentences.
+  const sentences = p.w.split(/(?<=[?!.])\s+(?=[A-Z0-9])/);
+  const standalone = sentences.find(
+    (sentence) =>
+      sentence.length >= 22 &&
+      sentence.length <= 102 &&
+      !/^(It|This|That|There|They|Then|Its|Their|Also|I|If|Here|Use the|Check|Ask|Book|Arrive|Allow)\b/.test(
+        sentence
+      )
+  );
+  if (standalone) return standalone;
+  if (p.t?.length >= 10 && sentences[0].length > 102) return p.t;
+  return sentences[0] || p.t;
+}
+const bandNames = {
+  Essential: 'Essentials',
+  'Two weeks': 'More for two weeks',
+  'Four weeks': 'More for four weeks',
+  Optional: 'Optional',
+};
+const choiceNames = {
+  Essential: 'Essential',
+  'Two weeks': 'Two-week pick',
+  'Four weeks': 'Four-week pick',
+  Optional: 'Optional',
+};
+const ranked = () => filters.sort === 'rank' && !filters.q.trim();
+const numbered = (p) => ranked() && p.c === filters.category;
+const guideText = (p) => (p.guides?.length ? counts(p.guides.length, 'guide') : '');
+const meta = (...parts) => parts.filter(Boolean).join('<span class="sep" aria-hidden="true">·</span>');
 function scoreTag(p, long = false) {
   const r = p.r[0];
-  if (!r) return '<span class="rating edit">' + ico('book', 15) + 'Guide pick</span>';
+  if (!r) return '';
   const [source, rating, count] = r;
   const sign = r[5] ? '≈' : '';
+  const label = source + ' · ' + rating.toFixed(1) + ' out of 5 · ' + sign + fmt(count) + ' ratings';
   return (
     '<span title="' +
-    esc(source + ' · ' + rating.toFixed(1) + ' out of 5 · ' + sign + fmt(count) + ' ratings') +
+    esc(label) +
     '" class="rating">' +
-    ico('star', 15) +
+    ico('star', 13) +
+    '<strong>' +
     rating.toFixed(1) +
-    '<em> (' +
+    '</strong><em>(' +
     sign +
     (long ? fmt(count) : compactCount(count)) +
     ')</em></span>'
   );
 }
 function symbol(p, cls = 'thumb') {
-  return '<span class="' + cls + '" style="--cat:' + colors[p.c] + '">' + ico(p.c, 24) + '</span>';
+  return '<span class="' + cls + '" style="' + categoryStyle(p.c) + '">' + ico(p.c, 18) + '</span>';
 }
 function rowHTML(p, opts = {}) {
   const q = filters.q.trim(),
@@ -174,37 +213,56 @@ function rowHTML(p, opts = {}) {
     p.within.length &&
     !h.main.some((x) => x.includes(norm(q))) &&
     [...h.aliases, ...p.within.map(norm)].some((x) => x.includes(norm(q)));
-  const band = { Essential: 'Essential', 'Two weeks': '2 weeks', 'Four weeks': '4 weeks', Optional: 'Optional' }[
-    p.band
-  ];
-  const showBand = !opts.search || !filters.priority || filters.saved;
-  const distanceText =
-    opts.dist != null
-      ? '<span class="dist">' + niceDistance(opts.dist) + '</span>'
-      : showBand && band
-        ? '<span class="shortlist">' + band + '</span>'
-        : '';
+  const position = opts.search && numbered(p) ? '<span class="rank">' + p.cr + '</span>' : symbol(p);
+  const distanceText = opts.dist != null ? '<span class="dist">' + niceDistance(opts.dist) + '</span>' : '';
+  const place = stop ? 'Included stop' : !opts.search || !ranked() ? choiceNames[p.band] : p.z;
+  const current = !opts.search && selected === p;
+  const blurb = p.notice || preview(p);
   return (
-    '<div class="row"><button type="button" class="open-place" data-open="' +
+    '<div style="' +
+    categoryStyle(p.c) +
+    '" class="row' +
+    (current ? ' current' : '') +
+    '"><button type="button" class="open-place" data-open="' +
     p.i +
-    '" aria-label="' +
-    esc(p.n + ', ' + cats[p.c] + ', ' + p.z + ', ' + p.level) +
+    '"' +
+    (current ? ' aria-current="true"' : '') +
+    ' aria-label="' +
+    esc([p.n, cats[p.c], p.z, choiceNames[p.band], blurb].filter(Boolean).join(', ')) +
     '">' +
-    symbol(p) +
+    position +
     '<span class="copy"><span class="name">' +
-    esc(p.n) +
+    esc(shortTitle(p)) +
     '</span>' +
-    '<span class="meta">' +
-    esc(singular[p.c]) +
-    (p.z ? '<span class="sep">·</span>' + esc(p.z) : '') +
-    '</span>' +
-    '<span class="score-line">' +
-    scoreTag(p) +
-    (stop ? '<span class="dist">Included stop</span>' : distanceText) +
+    (p.notice ? '<span class="excerpt access">' + ico('info', 14) + ' ' : '<span class="excerpt">') +
+    esc(blurb) +
+    '</span><span class="score-line">' +
+    meta(
+      distanceText,
+      scoreTag(p),
+      guideText(p),
+      place ? '<span class="district">' + esc(place) + '</span>' : ''
+    ) +
     '</span></span></button>' +
     heart(p) +
     '</div>'
   );
+}
+function resultRows() {
+  const sections = new Map();
+  const origin = filters.sort === 'near' ? visibleCenter() : filters.sort === 'me' ? userPoint : null;
+  if (ranked() && !filters.priority && filters.stay !== 'ess') {
+    for (const p of results) sections.set(p.band, (sections.get(p.band) || 0) + 1);
+  }
+  return results
+    .map((p, i) => {
+      const heading =
+        sections.has(p.band) && results[i - 1]?.band !== p.band
+          ? '<h3 class="band">' + bandNames[p.band] + ' <span>' + sections.get(p.band) + '</span></h3>'
+          : '';
+      return heading + rowHTML(p, { search: true, dist: origin && distance(p.xy, origin) });
+    })
+    .join('');
 }
 function searchInfo(q) {
   if (!norm(q)) return null;
@@ -254,10 +312,11 @@ function matching(f) {
       if (!f.wide) rows = rows.filter((p) => scores.get(p) !== 6);
     }
   }
+  const center = visibleCenter();
   const contrast = {
     name: (p, r) => p.n.localeCompare(r.n, 'en'),
-    near: (p, r) => distance(V, p.xy) - distance(V, r.xy),
-    me: (p, r) => distance(userPoint || V, p.xy) - distance(userPoint || V, r.xy),
+    near: (p, r) => distance(center, p.xy) - distance(center, r.xy),
+    me: (p, r) => distance(userPoint || center, p.xy) - distance(userPoint || center, r.xy),
     reviews: (p, r) => (r.r[0]?.[2] || 0) - (p.r[0]?.[2] || 0),
     stars: (p, r) => (r.r[0]?.[1] || 0) - (p.r[0]?.[1] || 0),
     rank: (p, r) => (term ? scores.get(p) - scores.get(r) : p.rank - r.rank),
@@ -265,15 +324,10 @@ function matching(f) {
   rows.sort((a, b) => contrast(a, b) || a.rank - b.rank);
   return { rows, other };
 }
-function mapPlaces() {
-  if (selected) return [...results, ...nearby(selected).filter((x) => !results.includes(x))];
-  return results;
-}
 function nearby(p) {
   return cities[cityOf(p)].rows
     .filter((x) => x !== p && distance(x.xy, p.xy) < 2)
-    .sort((a, b) => distance(a.xy, p.xy) - distance(b.xy, p.xy))
-    .slice(0, 5);
+    .sort((a, b) => distance(a.xy, p.xy) - distance(b.xy, p.xy));
 }
 function blank(icon, title, reason, extra = '') {
   return (
@@ -346,7 +400,6 @@ function updateResults(top = true) {
     query = $('query');
   if (query.value !== f.q) query.value = f.q;
   const limited = f.stay !== 'all';
-  query.placeholder = limited ? 'Search' : filtered(f) ? 'Search this list' : 'Search ' + city.city;
   query.setAttribute('aria-label', 'Search places in ' + city.city);
   $$('[data-act=clearSearch]').forEach((el) => (el.hidden = !query.value));
   $('categories')
@@ -367,11 +420,18 @@ function updateResults(top = true) {
   tune.title = filterName;
   $('areaButton').innerHTML = f.area ? ico('x', 16) + ' Clear area' : ico('search', 16) + ' Search this area';
   $('areaButton').classList.toggle('on', f.area);
-  if (f.area && !selected) $('areaButton').hidden = false;
+  if (f.area && !beforeDetail) $('areaButton').hidden = false;
   $('priority').checked = f.priority;
   $('count').textContent = f.saved
     ? results.length + ' saved'
-    : counts(results.length, f.priority ? 'Essential' : 'place');
+    : counts(
+        results.length,
+        f.priority
+          ? 'Essential'
+          : f.category && f.category !== 'F'
+            ? singular[f.category].toLowerCase()
+            : 'place'
+      );
   const sortTitle = f.q && f.sort === 'rank' ? 'Relevance' : sortTitles[f.sort];
   $('sorting').textContent = f.sort === 'reviews' ? 'Reviews' : sortTitle;
   const compact = { near: 'Center', me: 'Nearby', reviews: 'Reviews' };
@@ -379,16 +439,8 @@ function updateResults(top = true) {
   const sortName = 'Sort by, ' + sortTitle;
   $('sortButton').setAttribute('aria-label', sortName);
   $('sortButton').title = sortName;
-  $('reset').hidden = !filtered(f) && !f.q && f.sort === 'rank';
-  let html = results
-    .map((p) =>
-      rowHTML(p, {
-        search: true,
-        dist:
-          f.sort === 'near' ? distance(p.xy, V) : f.sort === 'me' && userPoint ? distance(p.xy, userPoint) : null,
-      })
-    )
-    .join('');
+  $('reset').hidden = !menuFiltered(f) && !f.priority && !f.q && f.sort === 'rank';
+  let html = resultRows();
   if (!html) html = emptyResults();
   else if (r.other)
     html +=
@@ -396,7 +448,8 @@ function updateResults(top = true) {
       (f.wide ? 'Only exact phrases' : 'Show ' + r.other + ' more word matches') +
       '</button>';
   if (results.length && f.q && archiveMatches(f.q).length)
-    html += '<button class="foot-action" data-act="lookup">Also in the research ' + ico('chev', 15) + '</button>';
+    html +=
+      '<button class="foot-action" data-act="lookup">Also in the research ' + ico('chev', 15) + '</button>';
   const y = top ? 0 : $('results').scrollTop;
   $('results').innerHTML = html;
   $('results').scrollTop = y;
@@ -404,7 +457,8 @@ function updateResults(top = true) {
   scheduleMap();
 }
 function setFilters(change, refocus = false) {
-  if (selected) closeDetail(true);
+  closeDetail(true);
+  if (root.classList.contains('collapsed')) setCollapsed(false);
   Object.assign(filters, change);
   if ('area' in change) $('areaButton').hidden = !filters.area;
   updateResults();
@@ -414,6 +468,7 @@ function setFilters(change, refocus = false) {
   }
 }
 function search(q) {
+  closeDetail(true);
   if (q.trim() && !filters.q.trim()) {
     searchBefore = { filters: { ...filters }, view: viewState(), scroll: $('results').scrollTop };
     if (filtered(filters)) filters = { ...filters, sort: 'rank' };
@@ -435,7 +490,7 @@ function search(q) {
   setFilters({ q, wide: false }, true);
 }
 function reset() {
-  if (selected) closeDetail(false);
+  closeDetail(false);
   filters = defaultFilters();
   $('areaButton').hidden = true;
   searchBefore = null;
@@ -446,7 +501,7 @@ function chooseCity(id, options = {}) {
   if (!cities[id]) return;
   dismiss();
   cityPicker.close();
-  if (selected) closeDetail(false);
+  closeDetail(false);
   if (code !== id) clearPosition();
   searchBefore = null;
   detailStack = [];
@@ -454,10 +509,9 @@ function chooseCity(id, options = {}) {
   city = cities[id];
   filters = { ...defaultFilters(), ...options };
   root.dataset.city = code;
-  $('cityName').textContent = $('mCity').textContent = city.city;
+  $('cityName').textContent = city.city;
   $('cityButton').setAttribute('aria-label', 'Switch city, ' + city.city);
   $('cityButton').classList.toggle('long', city.city.length > 9);
-  $('skyline').innerHTML = skyline(code, 'hero');
   $('areaButton').hidden = true;
   setCollapsed(false);
   setSheet('half');
@@ -476,7 +530,7 @@ function setPriority(priority) {
   setFilters({ priority }, true);
 }
 function setCategory(k) {
-  if (selected) closeDetail(true);
+  closeDetail(true);
   const next = k === filters.category ? '' : k;
   setFilters({ category: next }, true);
   if (mobile.matches && root.dataset.sheet === 'peek') setSheet('half');
@@ -500,7 +554,8 @@ function rateLine(p) {
     )
     .join('');
   return (
-    rows || '<p>We have no comparable public rating for this visit. It qualified through independent guides.</p>'
+    rows ||
+    '<p>We have no comparable public rating for this visit. It qualified through independent guides.</p>'
   );
 }
 function evidenceLines(list) {
@@ -528,121 +583,19 @@ function evidenceLines(list) {
 }
 function evidenceDialog(p) {
   const method = {
-    Both: 'Both public reviews and independent recommendations cleared the selection thresholds.',
-    Reviews: 'Public reviews cleared the selection thresholds. Guide support was insufficient on its own.',
-    Editorial:
-      'Independent recommendations cleared the selection thresholds. Public reviews alone were insufficient.',
+    Both: 'Both public reviews and independent guides qualified this place.',
+    Reviews: 'This place qualified on public reviews. Guide support alone was insufficient.',
+    Editorial: 'This place qualified on independent guides. Public reviews alone were insufficient.',
   };
-  const t =
+  const credits = new Set(p.guides || []);
+  const guides = [...credits].map((i) => p.s[i]);
+  const other = p.s.filter((_, i) => !credits.has(i));
+  const content =
     '<div class="reading"><h3>' +
     esc(p.n) +
-    '</h3><p>' +
-    method[p.e] +
-    '</p><p>' +
-    esc(p.j) +
-    '</p><h3>Public reviews</h3>' +
-    rateLine(p) +
-    (p.rn ? '<p>' + esc(p.rn) + '</p>' : '') +
-    '<h3>Guides and references</h3>' +
-    (evidenceLines(p.s) || '<p>No individual guide citation is recorded for this place.</p>') +
-    '<p class="fine">Ratings and guide coverage reflect the research snapshot. They can change. Place ID ' +
-    esc(p.i) +
-    '.</p></div>';
-  showModal('evidence', 'Why it made the list', t);
-}
-
-function detailHTML(p) {
-  const loc = p.l && norm(p.l) !== norm(p.n) ? '<div class="local">' + esc(p.l) + '</div>' : '';
-  const alert = [p.notice, p.h, p.b].filter((x, i, xs) => x && xs.indexOf(x) === i && x !== 'None');
-  const extra = p.within.length
-    ? '<section><h3>Along the way</h3>' +
-      p.within.map((x) => '<p class="waypoint">' + esc(x) + '</p>').join('') +
-      '</section>'
-    : '';
-  const station = p.st
-    ? '<p class="info-line">' +
-      ico('train') +
-      '<span>' +
-      esc(p.st) +
-      (p.di > 0 ? ' · ' + niceDistance(p.di / 1000) + ' in a straight line' : '') +
-      '</span></p>'
-    : '';
-  const specific = p.pn && p.pn !== p.d ? '<p class="caption">' + esc(p.pn) + '</p>' : '';
-  const info = [ext('Visitor information', p.v), ext('Advisory', p.u), ext('Pin source', p.pu)]
-    .filter(Boolean)
-    .join('');
-  const closeBy = nearby(p);
-  const local = p.d || p.l || p.n;
-  const back = detailStack.length ? 'Back' : esc(city.city);
-  const support = !p.r.length
-    ? 'Why we picked it'
-    : p.e === 'Both'
-      ? 'Reviews & guides'
-      : p.e === 'Editorial'
-        ? 'Guides'
-        : 'Reviews';
-  return (
-    '<div class="detail-bar"><button type="button" class="back" data-act="back" aria-label="' +
-    (detailStack.length ? 'Back' : 'Back to ' + back) +
-    '">' +
-    ico('back') +
-    ' <span>' +
-    back +
-    '</span></button>' +
-    '<button type="button" class="place-tab" data-act="size"><span>' +
-    esc(p.n) +
-    '</span>' +
-    ico('chevDown') +
-    '</button>' +
-    '<div class="inline"><button type="button" data-act="viewMap" class="circle detail-map" aria-label="Show map">' +
-    ico('map', 18) +
-    '</button><button type="button" data-act="share" class="circle" title="Share or copy" aria-label="Share or copy">' +
-    ico('share', 18) +
-    '</button>' +
-    heart(p, 'circle') +
-    '</div></div>' +
-    '<div id="placeBody" class="scroll" tabindex="-1"><div class="detail-heading">' +
-    '<div class="eyebrow" style="--cat:' +
-    colors[p.c] +
-    '">' +
-    symbol(p, 'mini') +
-    esc(cats[p.c]) +
-    '<span>·</span>' +
-    esc(p.z) +
-    '</div>' +
-    '<h2>' +
-    esc(p.n) +
-    '</h2>' +
-    loc +
-    '<button type="button" class="detail-score" data-act="evidence">' +
-    scoreTag(p, true) +
-    '<span class="sep">·</span>' +
-    support +
-    ico('chev', 13) +
-    '</button></div>' +
-    '<div class="action-row"><button class="primary" data-act="directions">' +
-    ico('nav', 18) +
-    ' Directions</button><button class="secondary" data-act="locate">' +
-    ico('pin', 18) +
-    ' Show on map</button></div>' +
-    '<section class="opening"><p>' +
-    esc(p.w) +
-    '</p><p>' +
-    esc(p.p) +
-    '</p></section>' +
-    (alert.length
-      ? '<aside class="notice"><h4>' +
-        ico('info', 17) +
-        ' Before you go</h4>' +
-        alert.map((x) => '<p>' + esc(x) + '</p>').join('') +
-        '</aside>'
-      : '') +
-    extra +
-    '<section><h3>Why we picked it</h3><div class="pills"><span>' +
-    esc(p.level) +
-    '</span>' +
-    (p.level === 'Highly desirable' ? '<span>' + esc(p.two ? '2 and 4 weeks' : '4 weeks') + '</span>' : '') +
-    '<span>#' +
+    '</h3><div class="pills"><span>' +
+    esc(choiceNames[p.band]) +
+    '</span><span>#' +
     p.rank +
     ' in ' +
     esc(city.city) +
@@ -652,31 +605,280 @@ function detailHTML(p) {
     esc(cats[p.c]) +
     '</span></div><p>' +
     esc(p.reason) +
-    '</p></section>' +
-    '<section><h3>Getting there</h3><button class="address" data-act="address" title="Copy address">' +
-    ico('pin') +
+    '</p><p>' +
+    method[p.e] +
+    '</p>' +
+    (guides.length
+      ? '<h3>' + counts(guides.length, 'independent guide') + '</h3>' + evidenceLines(guides)
+      : '') +
+    '<h3>Public reviews</h3>' +
+    rateLine(p) +
+    (other.length
+      ? '<details class="references"' +
+        (guides.length ? '' : ' open') +
+        '><summary>' +
+        (guides.length ? 'Other references' : 'References') +
+        ' (' +
+        other.length +
+        ')</summary>' +
+        evidenceLines(other) +
+        '</details>'
+      : '') +
+    (p.j || p.rn
+      ? '<details class="references"><summary>Research notes</summary>' +
+        [p.j, p.rn]
+          .filter(Boolean)
+          .map((note) => '<p>' + esc(note) + '</p>')
+          .join('') +
+        '</details>'
+      : '') +
+    '<p class="fine">Ratings and sources reflect the research snapshot. Each rating comes from one platform. Place ID ' +
+    esc(p.i) +
+    '.</p></div>';
+  showModal('evidence', 'Why we picked it', content);
+}
+function stopDialog() {
+  const entries = selected.within
+    .map((item) => {
+      const [name, ...rest] = item.split(' · ');
+      // Some earlier visits have a paragraph instead of a separate stop name.
+      if (!rest.length) return '<li><p>' + esc(item) + '</p></li>';
+      return '<li><h3>' + esc(name) + '</h3>' + '<p>' + esc(rest.join(' · ')) + '</p>' + '</li>';
+    })
+    .join('');
+  showModal(
+    'stops',
+    'Included in this visit',
+    '<div class="reading"><p>' + esc(selected.n) + '</p><ul class="stops">' + entries + '</ul></div>'
+  );
+}
+function nearbyDialog() {
+  const p = selected;
+  showModal(
+    'nearby',
+    'Nearby',
+    '<p class="caption">Places within 2 km of ' +
+      esc(shortTitle(p)) +
+      ', by straight-line distance across the full city list.</p>' +
+      nearby(p)
+        .map((q) => rowHTML(q, { dist: distance(p.xy, q.xy) }))
+        .join('')
+  );
+}
+function nearSection(p) {
+  const rows = nearby(p);
+  if (!rows.length) return '';
+  return (
+    '<section class="nearby"><div class="near-head"><h3>Nearby</h3>' +
+    (rows.length > 3 ? '<button data-act="nearby">See all ' + ico('chev', 14) + '</button>' : '') +
+    '</div>' +
+    rows
+      .slice(0, 3)
+      .map(
+        (q) =>
+          '<button class="open-place" data-open="' +
+          q.i +
+          '">' +
+          symbol(q, 'mini') +
+          '<span class="name">' +
+          esc(shortTitle(q)) +
+          '</span><span class="dist">' +
+          niceDistance(distance(p.xy, q.xy)) +
+          '</span>' +
+          ico('chev', 14) +
+          '</button>'
+      )
+      .join('') +
+    '<p class="caption">Straight-line distances from this pin.</p></section>'
+  );
+}
+function tipHeading(p) {
+  if (p.c === 'A') {
+    if (/^(walk|start at|begin at|head north|follow)\b/i.test(p.p)) return 'Walking route';
+    if (/\b(dusk|morning|nightfall|afternoon|evening|sunset|sunrise)\b/i.test(p.p)) return 'When to go';
+  }
+  if (p.c === 'F' && /^(order|try|ask for|start with|go for)\b/i.test(p.p)) return 'What to order';
+  if (p.c === 'R' && /^(follow|look for|enter|find|take the lift|use the entrance)\b/i.test(p.p))
+    return 'Finding the store';
+  if (p.c === 'E' && /\bferry\b/i.test(p.n) && /^(board|take|use|catch)\b/i.test(p.p))
+    return 'Taking the ferry';
+  return 'Before you go';
+}
+function detailLink(key, icon, title) {
+  return (
+    '<button class="detail-link" data-act="' +
+    key +
+    '">' +
+    ico(icon, 19) +
     '<span>' +
-    esc(local) +
+    esc(title) +
     '</span>' +
-    ico('copy', 17) +
+    ico('chev', 15) +
+    '</button>'
+  );
+}
+function detailHTML(p) {
+  const title = shortTitle(p);
+  const loc =
+    p.l && norm(p.l) !== norm(title) && norm(p.l) !== norm(p.n)
+      ? '<div class="local">' + esc(p.l) + '</div>'
+      : '';
+  const notes = [p.b, p.h].filter(
+    (x, i, xs) => x && xs.indexOf(x) === i && x !== 'None' && x !== p.p && x !== p.notice
+  );
+  const station = p.st
+    ? '<div class="info-line" title="Straight-line distance from the pin">' +
+      ico('train', 18) +
+      '<span>' +
+      esc(p.st) +
+      (p.di > 0 ? ' · ' + niceDistance(p.di / 1000) + ' away' : '') +
+      '</span></div>'
+    : '';
+  const secondary = validURL(p.v)
+    ? '<a class="secondary" href="' +
+      esc(p.v) +
+      '" target="_blank" rel="noopener noreferrer">' +
+      ico('outgoing', 17) +
+      ' Visitor info</a>'
+    : '';
+  const extra = p.within.length
+    ? detailLink(
+        'stops',
+        'map',
+        p.within.length === 1
+          ? p.within[0].includes(' · ')
+            ? p.within[0].split(' · ')[0]
+            : 'Included in this visit'
+          : counts(p.within.length, 'stop') + ' along the way'
+      )
+    : '';
+  const byline = meta(
+    '<strong>' + ico(p.c, 16) + esc(cats[p.c]) + '</strong>',
+    '<span class="place-district" title="' +
+      esc(p.z || city.city) +
+      '">' +
+      esc(p.z || city.city) +
+      '</span><span class="place-city">' +
+      esc(city.city) +
+      '</span>'
+  );
+  const guide = guideText(p);
+  const facts = meta(
+    '<span class="desirability">' + esc(choiceNames[p.band]) + '</span>',
+    scoreTag(p, true),
+    guide && '<span class="guide-count">' + guide + ico('chev', 14) + '</span>'
+  );
+  const back = detailStack.length
+    ? 'Back to ' + esc(shortTitle(detailStack.at(-1).p))
+    : beforeDetail?.collapsed
+      ? 'Back to map'
+      : 'Back to places';
+  return (
+    '<div id="placeBody" class="scroll" tabindex="-1" aria-labelledby="placeName" style="' +
+    categoryStyle(p.c) +
+    '">' +
+    '<div class="detail-bar"><button type="button" class="circle" data-act="back" aria-label="' +
+    back +
+    '" title="' +
+    back +
+    '">' +
+    ico('back', 19) +
+    '</button><div class="eyebrow">' +
+    byline +
+    '</div><div class="inline">' +
+    heart(p, 'circle') +
+    '<button type="button" data-act="share" class="circle" title="Share or copy" aria-label="Share or copy">' +
+    ico('share', 18) +
+    '</button></div></div>' +
+    '<div class="detail-heading"><h2 id="placeName">' +
+    esc(title) +
+    '</h2>' +
+    loc +
+    '<button type="button" class="detail-score" data-act="evidence" title="See ratings and sources">' +
+    facts +
+    '</button>' +
+    (p.notice
+      ? '<aside class="notice access">' + ico('info', 17) + '<span>' + esc(p.notice) + '</span></aside>'
+      : '<p class="place-blurb">' + esc(preview(p)) + '</p>') +
+    '</div>' +
+    '<div class="action-row"><button class="primary" data-act="directions">' +
+    ico('nav', 17) +
+    ' Directions</button>' +
+    secondary +
+    '</div>' +
+    '<button class="place-tab" data-act="size" aria-label="Place details"><span class="tab-label">Place details</span><span class="peek-title">' +
+    esc(title) +
+    '</span>' +
+    ico('chevDown', 14) +
+    '</button>' +
+    '<div class="full-content"><section class="why"><h3>Why go</h3><p>' +
+    esc(p.w) +
+    '</p></section>' +
+    '<section class="visit"><h3>' +
+    tipHeading(p) +
+    '</h3><p>' +
+    esc(p.p) +
+    '</p>' +
+    notes
+      .map((text) => '<aside class="notice">' + ico('info', 17) + '<span>' + esc(text) + '</span></aside>')
+      .join('') +
+    ext('Advisory', p.u, 'advisory') +
+    '<div class="location"><button class="address" data-act="address" title="Copy ' +
+    (p.d ? 'address' : 'place name') +
+    '">' +
+    ico('pin', 18) +
+    '<span>' +
+    esc(p.d || p.l || p.n) +
+    '</span>' +
+    ico('copy', 16) +
     '</button>' +
     station +
-    specific +
-    '<div class="link-row">' +
-    info +
-    '</div></section>' +
-    '<button class="detail-link" data-act="evidence">' +
-    ico('book') +
-    ' Ratings and sources ' +
-    ico('chev', 16) +
-    '</button>' +
-    (closeBy.length
-      ? '<section class="nearby"><h3>Nearby</h3><p class="caption">From the full city list, by straight-line distance.</p>' +
-        closeBy.map((x) => rowHTML(x, { dist: distance(x.xy, p.xy) })).join('') +
-        '</section>'
-      : '') +
-    '</div>'
+    '</div></section><section class="learn">' +
+    extra +
+    detailLink('evidence', 'book', 'Why we picked it') +
+    '</section>' +
+    nearSection(p) +
+    '<button class="map-link" data-act="locate">' +
+    ico('locate', 17) +
+    ' Show on map</button></div></div>'
   );
+}
+// The main list, a shared pin's choices and a place all use the same frame.
+// Keep the original list state until the last step back to it.
+function openGuide(title) {
+  if (!beforeDetail) {
+    beforeDetail = {
+      scroll: $('results').scrollTop,
+      sheet: root.dataset.sheet,
+      collapsed: root.classList.contains('collapsed'),
+      hadArea: !$('areaButton').hidden,
+      focus: document.activeElement,
+    };
+  }
+  clearMapHover();
+  cancelAnimationFrame(glide);
+  zoomTarget = null;
+  root.classList.remove('pin-right');
+  root.classList.add('has-place');
+  setCollapsed(false);
+  $('areaButton').hidden = true;
+  $('browse').hidden = true;
+  $('detail').setAttribute('aria-label', title);
+  $('detail').hidden = false;
+}
+function positionGuide(pin, sheet, fromHeight) {
+  // Only change sides if the guide would cover the tapped point.
+  if (pin && !mobile.matches) {
+    const card = $('guide').getBoundingClientRect();
+    if (pin.x < V.w / 2 && (pin.x <= card.right + 23 || blocked(pin, mapObstacles(), 21)))
+      root.classList.add('pin-right');
+  }
+  setSheet(sheet, fromHeight);
+  if (
+    pin && mobile.matches && sheet !== 'full' &&
+    (shortScreen.matches || pin.y > viewBox().b - 22 || blocked(pin, mapObstacles(), 21))
+  )
+    setSheet('peek', fromHeight);
 }
 function openPlace(id, opts = {}) {
   const p = byId.get(id);
@@ -684,36 +886,38 @@ function openPlace(id, opts = {}) {
   if (cityOf(p) !== code) chooseCity(cityOf(p));
   dismiss();
   cityPicker.close();
-  clearMapHover();
-  if (!selected) {
-    beforeDetail = {
-      scroll: $('results').scrollTop,
-      view: viewState(),
-      sheet: root.dataset.sheet,
-      collapsed: root.classList.contains('collapsed'),
-      hadArea: !$('areaButton').hidden,
-      focus: document.activeElement,
-    };
-  } else if (selected !== p && opts.track !== false) {
-    detailStack.push({ p: selected, top: $('placeBody').scrollTop, view: viewState(), sheet: root.dataset.sheet });
+  const oldSheet = root.dataset.sheet;
+  const fromHeight = mobile.matches && (opts.fromMap || opts.fromList) ? $('panel').offsetHeight : 0;
+  const replace = !!selected && opts.sibling;
+  if (replace) {
+    detailStack = [];
+    beforeDetail.reopen = null;
+  } else if (selected && selected !== p && opts.track !== false) {
+    detailStack.push({
+      p: selected,
+      top: $('placeBody').scrollTop,
+      sheet: oldSheet,
+      fromMap: root.classList.contains('pin-right'),
+    });
     if (detailStack.length > 30) detailStack.shift();
   }
-  setCollapsed(false);
+  openGuide('Place details');
   selected = p;
-  $('areaButton').hidden = true;
-  $('browse').hidden = true;
+  beforeDetail.group = null;
   $('detail').innerHTML = detailHTML(p);
-  $('detail').hidden = false;
-  const oldSheet = root.dataset.sheet;
-  setSheet(opts.sheet || (mobile.matches && oldSheet === 'full' && opts.fromList ? 'full' : 'half'));
+  positionGuide(
+    opts.fromMap && screenXY(p.xy),
+    opts.sheet || (mobile.matches && oldSheet === 'full' && opts.fromList ? 'full' : 'half'),
+    fromHeight
+  );
   $('placeBody').scrollTop = opts.top || 0;
   if (!mobile.matches || oldSheet === 'full') $('placeBody').focus({ preventScroll: true });
-  if (opts.view) animateTo(opts.view);
-  else focusPlace(p);
+  if (!opts.fromMap) focusPlace(p);
   document.title = p.n + ' · ' + city.city + ' · City Atlas';
-  updateFragment(id, opts.record !== false && opts.track !== false);
+  updateFragment(id, opts.record !== false && opts.track !== false, replace);
 }
 function stepBack() {
+  if (!selected) return closeDetail();
   const parent = detailStack.at(-1)?.p.i || code;
   if (history.state?.visit === selected?.i && history.state?.parent === parent) {
     history.back();
@@ -724,12 +928,13 @@ function stepBack() {
 function restorePrevious() {
   const last = detailStack.pop();
   const reopen = (last || beforeDetail)?.reopen;
-  if (last) openPlace(last.p.i, { track: false, view: last.view, top: last.top, sheet: last.sheet });
+  if (last) openPlace(last.p.i, { track: false, fromMap: last.fromMap, top: last.top, sheet: last.sheet });
   else closeDetail(true);
   reopen?.();
 }
 function closeDetail(restore = true) {
-  if (!selected) return;
+  if (!beforeDetail) return;
+  const fromHeight = restore && mobile.matches ? $('panel').offsetHeight : 0;
   const prev = beforeDetail;
   selected = null;
   detailStack = [];
@@ -738,22 +943,46 @@ function closeDetail(restore = true) {
   $('detail').hidden = true;
   $('detail').replaceChildren();
   $('browse').hidden = false;
+  root.classList.remove('has-place', 'pin-right');
   setCollapsed(restore && !!prev?.collapsed);
-  setSheet(restore && prev ? prev.sheet : 'half');
+  setSheet(restore && prev ? prev.sheet : 'half', fromHeight);
   $('areaButton').hidden = !(filters.area || prev?.hadArea);
-  if (restore && prev) animateTo(prev.view);
-  else scheduleMap();
+  scheduleMap();
   if (filters.saved || filters.sort === 'near' || filters.area) updateResults(false);
   if (prev) {
     $('results').scrollTop = prev.scroll;
-    if (restore && prev.focus?.isConnected && prev.focus?.tagName === 'BUTTON')
+    if (
+      restore &&
+      document.activeElement !== $('query') &&
+      prev.focus?.isConnected &&
+      prev.focus?.tagName === 'BUTTON'
+    )
       prev.focus.focus({ preventScroll: true });
   }
   document.title = city.city + ' · City Atlas';
   updateFragment(code);
 }
-function showGroup(list) {
-  showModal('group', 'Places here', list.map((p) => rowHTML(p)).join(''));
+function showGroup(rows, top = 0, sheet = 'half') {
+  const height = mobile.matches ? $('panel').offsetHeight : 0;
+  if (selected) closeDetail();
+  openGuide('Places here');
+  beforeDetail.group = rows;
+  $('detail').innerHTML =
+    '<div class="choice-heading"><button type="button" class="circle" data-act="back" aria-label="' +
+    (beforeDetail.collapsed ? 'Back to map' : 'Back to places') +
+    '">' + ico('back', 19) + '</button><h2>Places here</h2>' +
+    '<button type="button" class="only-mobile" data-act="size" aria-label="Show places">' +
+    ico('chevDown', 16) + '</button></div>' +
+    '<div id="placeChoices" class="scroll" tabindex="-1" aria-label="Places here">' +
+    rows.map((p) => rowHTML(p)).join('') +
+    '</div>';
+  positionGuide(screenXY(rows[0].xy), sheet, height);
+  $('placeChoices').scrollTop = top;
+  if (!mobile.matches) $('detail').querySelector('[data-act="back"]').focus({ preventScroll: true });
+}
+function rememberGroup() {
+  const rows = beforeDetail.group, top = $('placeChoices').scrollTop, sheet = root.dataset.sheet;
+  return () => showGroup(rows, top, sheet);
 }
 function directions() {
   const p = selected;
@@ -773,12 +1002,13 @@ function directions() {
     '</h3><p>' +
     esc(p.d || name) +
     '</p><p class="caption">' +
-    esc(p.pn) +
+    esc(p.pn && p.pn !== p.d ? p.pn : '') +
     '</p><div class="link-stack">' +
     local +
     ext('Directions in Apple Maps', apple, 'menu-link') +
     ext('Directions in Google Maps', google, 'menu-link') +
     ext('Look up place', p.gg, 'menu-link') +
+    ext('Pin source', p.pu, 'menu-link') +
     '</div><button class="detail-link" data-act="address">' +
     ico('copy') +
     ' Copy ' +
@@ -791,11 +1021,17 @@ function directions() {
 function sharePlace() {
   const p = selected;
   const sameLink = location.protocol.startsWith('http') ? location.href.split('#')[0] + '#' + p.i : '';
-  const text = [p.n, p.l !== p.n ? p.l : '', city.city, p.d, p.gg || p.m, sameLink].filter(Boolean).join('\n');
+  const text = [p.n, p.l !== p.n ? p.l : '', city.city, p.d, p.gg || p.m, sameLink]
+    .filter(Boolean)
+    .join('\n');
   showModal(
     'share',
     'Share place',
-    '<div class="reading"><h3>' + esc(p.n) + '</h3><p>' + esc(p.d || p.z) + '</p></div><div id="shareMenu"></div>',
+    '<div class="reading"><h3>' +
+      esc(p.n) +
+      '</h3><p>' +
+      esc(p.d || p.z) +
+      '</p></div><div id="shareMenu"></div>',
     { compact: true }
   );
   const target = $('shareMenu');

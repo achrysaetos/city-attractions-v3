@@ -48,6 +48,7 @@ function menu() {
     menuItem('changes', 'Selection history', 'changes', 'Additions, removals and research in ' + city.city),
     menuItem('book', 'About City Atlas', 'about', 'How places were chosen and ranked'),
     menuItem('layers', 'Map appearance', 'layers', 'Colors and labels'),
+    menuItem('nav', 'Map position', 'position', 'My location or city center'),
     menuItem('download', 'Export places', 'export', 'CSV of the current list or your saved places'),
     menuItem('heart', 'Manage saved places', 'backup', 'Back up or import favorites', 'var(--heart)'),
   ];
@@ -484,10 +485,7 @@ function rememberDialog() {
         }
     };
   }
-  if (activeModal === 'group') {
-    const rows = $$('#sheet [data-open]').map((el) => byId.get(el.dataset.open));
-    reopen = () => showGroup(rows);
-  }
+  if (activeModal === 'nearby') reopen = nearbyDialog;
   if (activeModal === 'about') {
     const name = $('publisher')?.value;
     reopen = () => {
@@ -591,7 +589,8 @@ function about() {
           .join('') +
         '</details>'
       : '') +
-    '<h3>Using the map</h3><p>Pan or zoom, then choose Search this area to limit results to the visible map. Numbers on pins group places close together. Select a group to zoom in. Distances use straight lines between pins and can differ from a walking route.</p>' +
+    '<h3>Using the map</h3><p>Icons show place names wherever they fit. Tap an icon, dot or name to open a place at the current zoom. If several places share a dot, tap it to choose one from a list. Use the back arrow to return to your spot in the list.</p>' +
+    '<p>Pan or zoom, then choose Search this area to limit results to the visible map. Distances use straight lines between pins and can differ from a walking route.</p>' +
     '<p>Search includes local names and stops within a larger visit. Use / to search and Escape to go back. With the map focused, use the arrow keys to move and + or − to zoom.</p>' +
     (coverage ? '<h3>Where the guide ends</h3><p>' + coverage + '</p>' : '') +
     '<h3>About this edition</h3><p>' + editionDate +

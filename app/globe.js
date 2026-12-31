@@ -554,7 +554,6 @@ const cityPicker = (() => {
     return '<span class="city-badge" style="--tint:' + color + '">' + art + '</span>';
   }
   function populate() {
-    $('worldBrand').innerHTML = $('brandLine').innerHTML;
     for (const p of entries) {
       const row = document.createElement('button'),
         pin = document.createElement('button');

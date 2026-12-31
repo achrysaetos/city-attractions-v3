@@ -1,5 +1,8 @@
 // Drawn at a common 24-point grid. Glyphs in pins are filled for legibility on small screens.
 const glyph = {
+  moreCircle:
+    '<circle cx="12" cy="12" r="9.4" stroke-width="1.7"/><g fill="currentColor" stroke="none"><circle cx="7.4" cy="12" r="1.1"/><circle cx="12" cy="12" r="1.1"/><circle cx="16.6" cy="12" r="1.1"/></g>',
+  outgoing: '<path d="M14 4h6v6m0-6L10 14M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4"/>',
   search: '<circle cx="10.25" cy="10.25" r="6.85"/><path d="m15.5 15.5 5.55 5.55"/>',
   heart:
     '<path d="M20.45 5.15C18 2.63 14.4 3 12 5.77 9.6 3 6 2.63 3.55 5.15 1 7.77 1.7 11.24 3.6 13.65c1.78 2.26 5.04 5.06 7.56 6.76.53.36 1.15.36 1.68 0 2.52-1.7 5.78-4.5 7.56-6.76 1.9-2.41 2.6-5.88.05-8.5Z"/>',
@@ -99,7 +102,12 @@ const D = JSON.parse($('data').textContent),
   { cities, cats, layers } = D;
 $('data').remove();
 const root = $('atlas');
-const colors = { A: '#00a581', S: '#147aff', F: '#ee6a10', R: '#ed4e88', E: '#905bea' };
+const colors = { A: '#12876f', S: '#136fe4', F: '#dd651c', R: '#dc4b79', E: '#8556d7' };
+const categoryInk = { A: '#087763', S: '#095fd5', F: '#b44b0c', R: '#b43461', E: '#7240c2' };
+const categoryLight = { A: '#55dfbd', S: '#7cbbff', F: '#ffa769', R: '#ff8ab2', E: '#bd9aff' };
+function categoryStyle(k) {
+  return '--cat:' + colors[k] + ';--tint:' + categoryInk[k] + ';--bright:' + categoryLight[k];
+}
 const singular = { A: 'Area', S: 'Sight', F: 'Food & Drink', R: 'Shop', E: 'Experience' };
 const periods = { ess: 'Essentials', two: '2 weeks', four: '4 weeks', all: 'All places' };
 const isIn = (p, t) =>

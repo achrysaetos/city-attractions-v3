@@ -41,6 +41,9 @@ def check_catalog(page, data):
         assert page.evaluate("filters.stay==='all' && results.length===city.rows.length")
         assert page.locator("#tripLabel").is_hidden()
         assert page.locator("#reset").is_hidden()
+        bands = list(dict.fromkeys(p["band"] for p in city["rows"]))
+        assert page.locator("#results .band span").all_text_contents() == [
+            str(sum(p["band"] == band for p in city["rows"])) for band in bands]
         priority = page.get_by_role("checkbox", name="Best", exact=True)
         assert priority.is_visible() and not priority.is_checked()
         sets = page.evaluate("""() => {
@@ -83,9 +86,138 @@ def check_catalog(page, data):
         page.wait_for_function("!mapFrame")
         markers = page.evaluate("groups.flatMap(m=>m.rows.map(p=>p.i))")
         assert sorted(markers) == sorted(ids), (key, "map")
+        assert page.evaluate("groups.every(m => !m.behind)"), (key, "fitted pins")
+        check_markers(page)
         assert page.evaluate("results.every(inArea)"), (key, "map bounds")
-        assert not page.evaluate("""city.rows.some(p=>/NaN|undefined/.test(detailHTML(p)))""")
+        # Validate the rendered card against each record, including the places
+        # without a public rating, qualifying guides or a visitor URL.
+        invalid = page.evaluate("""() => {
+            const card = document.createElement('div');
+            const q = selector => card.querySelector(selector);
+            return city.rows.filter(p => {
+                card.innerHTML = detailHTML(p);
+                const guides = p.guides?.length || 0;
+                const link = q('a.secondary')?.getAttribute('href');
+                return /NaN|undefined/.test(card.textContent)
+                    || !p.n.startsWith(q('h2').textContent)
+                    || q('.why p').textContent !== p.w
+                    || q('.visit p').textContent !== p.p
+                    || !!q('.rating') !== !!p.r.length
+                    || (p.r.length && q('.rating strong').textContent !== p.r[0][1].toFixed(1))
+                    || (parseInt(q('.guide-count')?.textContent) || 0) !== guides
+                    || (link || '') !== (/^https?:/.test(p.v) ? p.v : '')
+                    || !!q('[data-act=stops]') !== !!p.within.length
+                    || !!q('.notice.access') !== !!p.notice;
+            }).map(p => p.i);
+        }""")
+        assert not invalid, invalid
     print(f"Checked {combinations} ranked lists and {len(data['cities'])} maps.")
+
+
+def check_markers(page):
+    page.wait_for_function("!mapFrame && groups.length")
+    # Counts and category ranks belong in the list. The map uses the same
+    # small dot for crowded places with or without an active category.
+    assert page.evaluate("""() => groups.every(m => {
+        const el = m.el;
+        if (el.textContent.trim() || el.querySelector('.badge')) return false;
+        if (m.rows.length > 1 && !m.dot) return false;
+        if (!m.dot) return !!el.querySelector('.drop svg');
+        return el.classList.contains('dot') && !el.querySelector('svg')
+            && el.querySelector('.drop').offsetWidth <= 10 && el.offsetWidth >= 40;
+    })""")
+    # Each displayed place name must be tappable and clear of every pin,
+    # other name, map control and the visible edge of the guide.
+    assert page.evaluate("""() => {
+        const b = viewBox(), obstacles = mapObstacles();
+        const named = groups.filter(m => m.label);
+        return named.every(m => {
+            const {x,y,w,h} = m.label;
+            const under = document.elementFromPoint(x,y);
+            if (namedPlace(x,y) !== m || (under !== canvas && !under?.closest('.marker'))) return false;
+            if (x-w/2 < b.l || x+w/2 > b.r || y-h/2 < b.t || y+h/2 > b.b) return false;
+            if (obstacles.some(box => overlaps(box,x,y,w/2,h/2))) return false;
+            if (named.some(q => q !== m && Math.abs(q.label.x-x) < (w+q.label.w)/2 &&
+                Math.abs(q.label.y-y) < (h+q.label.h)/2)) return false;
+            return groups.every(q => {
+                const radius = q.selected ? 18 : q.dot ? 4.5 : mobile.matches ? 13 : 15;
+                return q.behind || Math.abs(x-q.x) >= w/2+radius || Math.abs(y-q.y) >= h/2+radius;
+            });
+        });
+    }"""), "Unreachable or overlapping map label"
+
+
+def check_place_design(page, phone):
+    def press(selector):
+        target = page.locator(selector).first
+        target.tap() if phone else target.click()
+
+    page.evaluate("chooseCity('sh')")
+    press('[data-category=A]')
+    check_markers(page)
+    guide = page.locator('#guide')
+    frame = guide.bounding_box() if not phone else None
+    assert page.evaluate("""() => results.every((p,i) =>
+        Number($('results').querySelectorAll('.rank')[i].textContent) === p.cr)""")
+    press('#results [data-open]')
+    page.wait_for_selector('.marker.active .drop svg')
+    check_markers(page)
+    assert page.locator('#browse').is_hidden()
+    assert page.locator('#detail [data-act=back]').get_attribute('aria-label') == 'Back to places'
+    assert page.locator('#detail .detail-score .rating').is_visible()
+    if phone:
+        assert page.locator('.place-blurb').is_visible()
+        assert page.locator('.full-content').is_hidden()
+        press('.place-tab')
+    else:
+        assert guide.bounding_box() == frame
+    assert page.locator('.why p').is_visible()
+    press('.detail-score')
+    assert page.evaluate("""() =>
+      $$('#sheet .source').length===selected.s.length &&
+      $$('#sheet .review').length===selected.r.length &&
+      (selected.guides || []).every((i,n) => $$('#sheet .reading > .source')[n]
+            .querySelector('strong').textContent === selected.s[i][1])
+    """)
+    press('#modal [data-act=dismiss]')
+    press('#detail [data-act=nearby]')
+    assert page.evaluate("""() => {
+        const rows=$$('#sheet [data-open]').map(el=>byId.get(el.dataset.open));
+        return rows.length>3 && rows.every((p,i) =>
+            distance(selected.xy,p.xy)<2 && (!i || distance(selected.xy,p.xy)>=distance(selected.xy,rows[i-1].xy)));
+    }""")
+    press('#sheet [data-open]')
+    press('#detail [data-act=back]')
+    page.wait_for_function("activeModal==='nearby'")
+    press('#modal [data-act=dismiss]')
+    press('#detail [data-act=back]')
+    page.wait_for_function("!selected")
+    assert page.evaluate("filters.category==='A'")
+    # Detail navigation must preserve a scrolled, filtered list, even after
+    # the user scrolls inside the place card.
+    row = page.locator('#results [data-open]').nth(10)
+    row.evaluate("el => el.scrollIntoView({block:'center'})")
+    top = page.locator('#results').evaluate("el => el.scrollTop")
+    assert top > 0
+    row.tap() if phone else row.click()
+    assert page.locator('#browse').is_hidden()
+    assert page.evaluate("selected === results[10] && !detailStack.length")
+    if phone:
+        press('.place-tab')
+    page.locator('#placeBody').evaluate('el => el.scrollTop = el.scrollHeight')
+    press('#detail [data-act=back]')
+    page.wait_for_selector('#browse')
+    assert page.locator('#detail').is_hidden()
+    assert page.evaluate("filters.category==='A' && $('results').scrollTop") == top
+    if not phone:
+        assert guide.bounding_box() == frame
+    page.evaluate("openPlace([...byId.values()].find(p=>p.within.length).i)")
+    if phone:
+        press('.place-tab')
+    press('#detail [data-act=stops]')
+    assert page.evaluate("$$('#sheet .stops li').length===selected.within.length")
+    press('#modal [data-act=dismiss]')
+    print("Checked category ranks, sources, named stops, nearby places and Back.")
 
 
 def check_search(page, data):
@@ -213,6 +345,10 @@ def check_visits(page, phone):
     action("evidence")
     assert page.locator("#sheet .source").count()
     action("dismiss")
+    if phone:
+        press(".place-tab")
+        assert page.locator("#atlas").get_attribute("data-sheet") == "full"
+    assert page.locator("#browse").is_hidden()
     press(".nearby .open-place")
     assert page.locator("#placeBody h2").inner_text() != "The Bund"
     action("back")
@@ -234,6 +370,7 @@ def check_visits(page, phone):
     press("#announce button")
     assert page.locator("#results .row").count() == 1
     action("reset")
+    action("menu")
     action("layers")
     press('[data-theme-option="moon"]')
     press('[data-labels="quiet"]')
@@ -346,24 +483,117 @@ def check_globe(page, phone, data):
 
 def check_map(page, phone):
     page.evaluate("chooseCity('sh')")
+    check_markers(page)
+    def camera():
+        page.wait_for_function("!mapFrame")
+        return page.evaluate("[viewState(), screenXY(city.rows[0].xy)]")
+
+    # Opening or resizing the floating panel must not move the map under it.
+    start = camera()
+    if phone:
+        page.locator('#grab').tap()
+        assert page.evaluate("root.dataset.sheet === 'full'")
+        assert camera() == start
+        page.locator('#grab').tap()
+    else:
+        page.locator('#fullMap').click()
+        assert camera() == start
+        page.locator('#showPanel').click()
+    assert camera() == start
     page.wait_for_function("!mapFrame && groups.some(m => m.label)")
+    assert page.evaluate("""() => {
+        const icons = groups.filter(m => !m.dot);
+        return icons.length > 1 && icons.filter(m => m.label).length >= icons.length / 3;
+    }"""), "Isolated icons should have names"
     point = page.evaluate("groups.find(m => m.label && m.rows[0].rank === 1)?.label")
     assert point, "Missing top place label"
     tap = page.touchscreen.tap if phone else page.mouse.click
     tap(point["x"], point["y"])
     page.wait_for_selector('#placeBody h2:text-is("The Bund")')
+    assert page.locator('#browse').is_hidden()
+    assert camera() == start
+    page.wait_for_selector(".marker.active")
     page.go_back()
-    page.wait_for_selector("#results .open-place")
-    assert page.evaluate("!selected && code==='sh'")
+    page.wait_for_function("!selected && code==='sh'")
+    assert page.locator('#browse').is_visible()
+    assert camera() == start
     group = page.evaluate("""() => {
-        const m = groups.find(m => m.rows.length > 1 &&
-            document.elementFromPoint(m.x,m.y-20)?.closest('.marker') === m.el);
-        return {x:m.x, y:m.y-20, zoom:V.z};
+        const m = groups.find(m => m.dot && m.rows.length > 1 &&
+            document.elementFromPoint(m.x,m.y)?.closest('.marker') === m.el);
+        return {x:m.x, y:m.y, ids:m.rows.map(p=>p.i)};
     }""")
     tap(group["x"], group["y"])
-    page.wait_for_function("zoom=>V.z>zoom || activeModal==='group'", arg=group["zoom"])
-    assert page.evaluate("selected===null")
-    print("Checked map labels, Back and pin groups.")
+    page.wait_for_selector("#placeChoices")
+    assert page.evaluate("!dialog.open && !selected && $('browse').hidden")
+    assert camera() == start
+    choices = page.locator("#placeChoices [data-open]")
+    assert choices.evaluate_all("els => els.map(el => el.dataset.open)") == group["ids"]
+    choices.first.tap() if phone else choices.first.click()
+    page.wait_for_function("id => selected?.i === id", arg=group["ids"][0])
+    assert camera() == start
+    page.go_back()
+    page.wait_for_selector("#placeChoices")
+    assert choices.evaluate_all("els => els.map(el => el.dataset.open)") == group["ids"]
+    back = page.locator('#detail [data-act="back"]')
+    back.tap() if phone else back.click()
+    page.wait_for_selector("#browse")
+    assert camera() == start
+    page.evaluate("chooseCity('sh'); setCategory('S')")
+    check_markers(page)
+    start = camera()
+    for dot in (True, False):
+        pin = page.evaluate("""dot => {
+            const m = groups.find(m => m.dot === dot && m.rows.length === 1 &&
+                document.elementFromPoint(m.x,m.y)?.closest('.marker') === m.el);
+            return {x:m.x, y:m.y, id:m.rows[0].i};
+        }""", dot)
+        tap(pin["x"], pin["y"])
+        page.wait_for_function("id => selected?.i === id && !mapFrame", arg=pin["id"])
+        page.wait_for_selector('.marker.active .drop svg')
+        assert camera() == start
+        assert page.evaluate("""({x,y}) => document.elementFromPoint(x,y)?.closest('.marker')
+            ?.classList.contains('active')""", pin)
+        page.go_back()
+        page.wait_for_function("!selected && filters.category === 'S'")
+        assert camera() == start
+    # Two restaurants at the same pin must both be reachable at full zoom.
+    shared = page.evaluate("""() => {
+        setCategory('F');
+        const p = results.find(a => results.some(b => a !== b && a.x === b.x && a.y === b.y));
+        animateTo(centeredView(p.xy,V.max), false);
+        return {...screenXY(p.xy), ids:results.filter(q => q.x === p.x && q.y === p.y).map(q => q.i)};
+    }""")
+    check_markers(page)
+    tap(shared["x"], shared["y"])
+    page.wait_for_selector("#placeChoices")
+    options = page.locator("#placeChoices [data-open]").evaluate_all("els => els.map(el => el.dataset.open)")
+    assert set(shared["ids"]) <= set(options)
+    page.keyboard.press("Escape")
+    assert page.locator("#browse").is_visible()
+    # A user can pan and zoom after opening a card. Closing it must leave
+    # the new view intact, including when it came from the expanded map.
+    page.evaluate("""() => {
+        chooseCity('sh');
+        if (mobile.matches) setSheet('peek'); else setCollapsed(true);
+    }""")
+    start = camera()
+    edge = page.evaluate("""() => {
+        const m = groups.filter(m => !m.behind && m.rows.length === 1)
+            .sort((a,b) => mobile.matches ? b.y-a.y : b.x-a.x)[0];
+        return {x:m.x, y:m.y, id:m.rows[0].i};
+    }""")
+    tap(edge["x"], edge["y"])
+    page.wait_for_function("id=>selected?.i===id", arg=edge["id"])
+    assert camera() == start
+    assert page.evaluate("""({x,y}) => document.elementFromPoint(x,y)?.closest('.marker')
+        ?.classList.contains('active')""", edge)
+    page.evaluate("zoomBy(1.5); animateTo({...viewState(),x:V.x+0.15},false)")
+    moved = camera()
+    assert moved != start
+    page.go_back()
+    page.wait_for_function("!selected")
+    assert camera() == moved
+    print("Checked stationary map, panel controls, labels, icons, single and shared dots and Back.")
 
 
 def check_position(page):
@@ -378,13 +608,15 @@ def check_position(page):
             }
         }});
     }""")
-    page.locator('[data-act="position"]').click()
+    page.locator('#brandLine [data-act="menu"]').click()
+    page.locator('#sheet [data-act="position"]').click()
     assert page.evaluate("window.readings===0 && !userPoint")
     page.locator('[data-act="myLocation"]').click()
     page.wait_for_function("activeModal==='positionError'")
     page.locator('[data-act="useCenter"]').click()
     assert page.evaluate("filters.sort==='near' && !userPoint")
-    page.locator('[data-act="position"]').click()
+    page.locator('#brandLine [data-act="menu"]').click()
+    page.locator('#sheet [data-act="position"]').click()
     page.locator('[data-act="myLocation"]').click()
     assert page.evaluate("!!userPoint && filters.sort==='me' && results[0].n==='The Bund'")
     page.evaluate("chooseCity('tw')")
@@ -436,6 +668,7 @@ def main():
                 check_search(page, data)
             check_globe(page, phone, data)
             check_map(page, phone)
+            check_place_design(page, phone)
             check_visits(page, phone)
             if not phone:
                 check_files(page, data)

@@ -31,38 +31,6 @@
         ></canvas>
         <div id="pins" role="group" aria-label="Map markers"></div>
         <div id="tip" hidden></div>
-        <div class="m-header only-mobile" id="mobileHeader">
-          <button type="button" class="m-city glass" data-act="city" aria-controls="world">
-            <span class="brand-mark" data-icon="compass"></span>
-            <strong id="mCity"></strong>
-            <i data-icon="chevDown"></i>
-          </button>
-          <button
-            type="button"
-            class="glass round"
-            aria-label="Saved places"
-            data-act="saved"
-            data-icon="heart"
-          ></button>
-          <button
-            type="button"
-            class="glass round"
-            aria-label="More options"
-            data-act="menu"
-            data-icon="more"
-          ></button>
-        </div>
-        <div id="categories" role="group" aria-label="Categories"></div>
-        <div class="stack" id="mapOptions">
-          <button
-            type="button"
-            class="glass round"
-            aria-label="Map appearance"
-            title="Map appearance"
-            data-act="layers"
-            data-icon="layers"
-          ></button>
-        </div>
         <div id="controls" class="stack">
           <button
             type="button"
@@ -107,8 +75,8 @@
           id="fullMap"
           class="glass round only-wide"
           data-act="collapse"
-          title="Hide list"
-          aria-label="Hide list"
+          title="Expand map"
+          aria-label="Expand map"
           data-icon="sidebar"
         ></button>
         <span id="scale"></span>
@@ -122,118 +90,65 @@
         </a>
       </section>
       <section id="panel" aria-label="City guide">
-        <button
-          id="grab"
-          class="only-mobile"
-          type="button"
-          data-act="size"
-          aria-label="Expand list"
-          aria-expanded="false"
-        >
-          <span></span>
+        <button id="grab" class="only-mobile" type="button" data-act="size"
+                aria-label="Expand list" aria-expanded="false" aria-controls="browse">
+          <span id="mapToggle"></span>
         </button>
-        <div id="browse">
-          <div id="cover" class="cover">
-            <div id="skyline" class="skyline" aria-hidden="true"></div>
-            <div id="brandLine" class="brand-line">
-              <div class="brand">
-                <span class="brand-mark" data-icon="compass"></span>
-                City Atlas
-              </div>
-              <div class="inline">
-                <button
-                  type="button"
-                  class="round over"
-                  data-act="saved"
-                  title="Saved places"
-                  aria-label="Saved places"
-                  data-icon="heart"
-                ></button>
-                <button
-                  type="button"
-                  class="round over"
-                  data-act="menu"
-                  title="More options"
-                  aria-label="More options"
-                  data-icon="more"
-                ></button>
-              </div>
-            </div>
-            <h1>
-              <button type="button" id="cityButton" data-act="city" aria-controls="world">
+        <header id="toolbar">
+          <div class="bar-start">
+            <h1 id="mobileHeader">
+              <button type="button" id="cityButton" class="m-city" data-act="city" aria-controls="world">
                 <span id="cityName"></span>
-                <span class="down" data-icon="chevDown"></span>
+                <i class="down" data-icon="chevDown"></i>
               </button>
             </h1>
-          </div>
-          <div class="head-controls">
-            <div class="search-row">
+            <div class="search-row" role="search">
               <label class="search">
                 <i data-icon="search"></i>
-                <input
-                  id="query"
-                  type="search"
-                  placeholder="Search places"
-                  autocomplete="off"
-                  autocorrect="off"
-                  spellcheck="false"
-                  aria-label="Search the city"
-                  enterkeyhint="search"
-                />
-                <button
-                  type="button"
-                  data-act="clearSearch"
-                  class="reset-query"
-                  aria-label="Clear search"
-                  hidden
-                  data-icon="clear"
-                ></button>
-                <kbd id="hotkey">/</kbd>
+                <input id="query" type="search" placeholder="Search places" autocomplete="off"
+                       autocorrect="off" spellcheck="false" aria-label="Search the city" enterkeyhint="search" />
               </label>
-              <button
-                type="button"
-                class="tune"
-                data-act="filters"
-                aria-label="Filters"
-                title="Filters"
-                aria-haspopup="dialog"
-                aria-controls="modal"
-              >
-                <i data-icon="tune"></i>
-                <span id="tripLabel" hidden></span>
-              </button>
-              <button
-                type="button"
-                id="mapToggle"
-                class="only-mobile"
-                data-act="size"
-                aria-label="Expand list"
-                data-icon="list"
-              ></button>
-            </div>
-          </div>
-          <div id="resultBar">
-            <div class="inline">
-              <h2 id="count" aria-live="polite"></h2>
-              <button type="button" id="reset" class="txt" data-act="reset" hidden>Reset</button>
-            </div>
-            <div class="list-options">
-              <label class="priority" title="Show only Essentials">
-                <input type="checkbox" id="priority" aria-describedby="priorityHint" />
-                Best
-              </label>
-              <span id="priorityHint" hidden>Show only Essentials</span>
-              <button type="button" id="sortButton" data-act="sort" aria-haspopup="dialog" aria-controls="modal">
-                <i data-icon="sort"></i>
-                <span id="sorting"></span>
-                <span id="shortSort"></span>
-                <i data-icon="chevDown"></i>
+              <button type="button" data-act="clearSearch" class="reset-query"
+                      aria-label="Clear search" hidden data-icon="clear"></button>
+              <button type="button" class="tune" data-act="filters" aria-label="Filters" title="Filters"
+                      aria-haspopup="dialog" aria-controls="modal">
+                <i data-icon="tune"></i><span id="tripLabel" hidden></span>
               </button>
             </div>
           </div>
-          <div id="results" role="region" class="scroll" tabindex="-1" aria-label="Places"></div>
+          <div id="categories" role="group" aria-label="Categories"></div>
+          <div id="brandLine" class="inline">
+            <button type="button" class="saved-button" data-act="saved" aria-label="Saved places" title="Saved places">
+              <i data-icon="heart"></i><span>Saved</span>
+            </button>
+            <button type="button" class="round" data-act="menu" title="More options" aria-label="More options"
+                    data-icon="moreCircle" aria-haspopup="dialog"></button>
+          </div>
+        </header>
+        <div id="guide">
+          <div id="browse">
+            <div id="resultBar">
+              <div class="inline">
+                <h2 id="count" aria-live="polite"></h2>
+                <button type="button" id="reset" class="txt" data-act="reset" hidden>Reset</button>
+              </div>
+              <div class="list-options">
+                <label class="priority" title="Show only Essentials">
+                  <input type="checkbox" id="priority" aria-describedby="priorityHint" />
+                  Best
+                </label>
+                <span id="priorityHint" hidden>Show only Essentials</span>
+                <button type="button" id="sortButton" data-act="sort" aria-haspopup="dialog" aria-controls="modal">
+                  <span id="sorting"></span>
+                  <span id="shortSort"></span>
+                  <i data-icon="chevDown"></i>
+                </button>
+              </div>
+            </div>
+            <div id="results" role="region" class="scroll" tabindex="-1" aria-label="Places"></div>
+          </div>
+          <article id="detail" hidden aria-label="Place details"></article>
         </div>
-        <article id="detail" hidden aria-label="Place details"></article>
       </section>
       <section id="world" aria-label="Choose a city" hidden>
         <div id="planet">
@@ -265,7 +180,13 @@
         <section id="worldPanel" aria-label="Cities">
           <div class="cover only-wide">
             <div class="skyline" id="worldSkyline" aria-hidden="true"></div>
-            <div class="brand-line" id="worldBrand"></div>
+            <div class="brand-line" id="worldBrand">
+              <div class="brand"><span class="brand-mark" data-icon="compass"></span>City Atlas</div>
+              <div class="inline">
+                <button class="round over" data-act="saved" aria-label="Saved places" data-icon="heart"></button>
+                <button class="round over" data-act="menu" aria-label="More options" data-icon="moreCircle"></button>
+              </div>
+            </div>
             <h1>Choose a city</h1>
           </div>
           <button type="button" id="worldGrip" class="only-mobile" aria-label="Expand city list"

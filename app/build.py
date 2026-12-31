@@ -50,6 +50,17 @@ def validate(data):
                 raise ValueError(f"Invalid coordinates at {uid}")
             if not ((item["level"] == "Essential") <= item["two"] <= item["four"]):
                 raise ValueError(f"Trip lists must be cumulative at {uid}")
+            if "guides" in item:
+                picks = item["guides"]
+                if (
+                    not isinstance(picks, list)
+                    or any(type(i) is not int or not 0 <= i < len(item["s"]) for i in picks)
+                    or len(set(picks)) != len(picks)
+                    or len(picks) == 1
+                    or any(item["s"][i][0] not in ("A", "B") for i in picks)
+                    or bool(picks) != (item["e"] != "Reviews")
+                ):
+                    raise ValueError(f"Invalid guide references at {uid}")
         for key, name in data["cats"].items():
             if city["balance"][name]["total"] != categories[key]:
                 raise ValueError(f"Category count mismatch for {code} {name}")
@@ -68,8 +79,14 @@ def render(data):
     if "</script" in code.lower():
         raise ValueError("Inline script contains an HTML end tag.")
     output = (APP / "index.html").read_text(encoding="utf-8")
+    css = "\n".join((APP / name).read_text(encoding="utf-8") for name in ("style.css", "globe.css"))
+    # The same typography works on Pages and when the downloaded file is opened offline.
+    assets = APP.parent / "data"
+    inter = base64.b64encode((assets / "inter.woff2").read_bytes()).decode("ascii")
+    css = css.replace("./data/inter.woff2", "data:font/woff2;base64," + inter)
+    css += "\n/* " + (assets / "Inter-OFL.txt").read_text(encoding="utf-8") + " */"
     for key, value in [
-        ("CSS", "\n".join((APP / name).read_text(encoding="utf-8") for name in ("style.css", "globe.css"))),
+        ("CSS", css),
         ("CLIENT", code),
         ("DATA", raw.replace("<", r"\u003c")),
     ]:

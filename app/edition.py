@@ -19,6 +19,27 @@ def _fields(text):
     return text.split(" | ") if text else []
 
 
+def _guide_credits(db, city, visits):
+    """Keep one citation per qualifying origin, including for embedded historical rows."""
+    by_id = defaultdict(list)
+    for row in db.execute("""
+        SELECT case_id, grade, url, origin_family, in_valid_pair
+        FROM atlas_evidence WHERE city=? AND selected=1 ORDER BY case_id, position
+    """, (city,)):
+        by_id[row["case_id"]].append(row)
+    for visit in visits:
+        chosen = {}
+        evidence = zip(visit["s"], by_id[visit["i"]], strict=True)
+        for i, (ref, row) in enumerate(evidence):
+            if ref[0] != row["grade"] or ref[4] != _url(row["url"]):
+                raise ValueError(f"Unexpected citation order at {visit['i']}")
+            if row["in_valid_pair"]:
+                chosen.setdefault(row["origin_family"], i)
+        if (len(chosen) >= 2) != (visit["e"] != "Reviews"):
+            raise ValueError(f"Guide qualification mismatch at {visit['i']}")
+        visit["guides"] = list(chosen.values())
+
+
 def _subjects(db, city, codes):
     """Load each one-to-many relationship separately so ratings never multiply."""
     def query(sql):
@@ -123,6 +144,7 @@ def read_database(path: Path):
                     p["level"], p["two"], p["four"], p["e"],
                 ):
                     raise ValueError(f"Map and ranking disagree on {row['visit_id']}")
+            _guide_credits(db, city, item["rows"])
             data["cities"][record["code"]] = item
         if len(data["cities"]) != db.execute("SELECT count(*) FROM atlas_rollup").fetchone()[0]:
             raise ValueError("Missing city map")
