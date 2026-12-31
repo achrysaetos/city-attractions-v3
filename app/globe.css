@@ -106,6 +106,9 @@
   /* Keep text tappable above another button's transparent hit area. */
   position: relative;
   z-index: 3;
+  transition:
+    opacity 100ms,
+    visibility 100ms;
   -webkit-text-stroke: 0.15em var(--halo);
   paint-order: stroke fill;
   text-shadow:
@@ -116,6 +119,7 @@
   pointer-events: none;
 }
 .world-pin.dot-only span {
+  opacity: 0;
   visibility: hidden;
 }
 .world-pin.dot-only i {

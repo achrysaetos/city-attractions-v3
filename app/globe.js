@@ -174,7 +174,10 @@ const cityPicker = (() => {
     planet.style.setProperty('--cx', box.cx + 'px');
     planet.style.setProperty('--cy', box.cy + 'px');
     for (const p of entries) p.pin.hidden = false;
-    for (const p of entries) p.width = p.pin.offsetWidth;
+    for (const p of entries) {
+      p.width = p.pin.offsetWidth;
+      p.offset = null;
+    }
     draw();
   }
 
@@ -281,16 +284,51 @@ const cityPicker = (() => {
       if (px < box.left + r || px > w - r || py < box.top + r || py > h - r) continue;
       visible.push({ p, x: px, y: py, current, r });
     }
-    layout(visible);
+    layout(visible, moving);
     $('worldMinus').disabled = zoom <= 1;
     $('worldPlus').disabled = zoom >= 10;
   }
 
   const overlaps = (a, b) => a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
 
+  // Keep a name attached to the same side of its dot. If a neighboring
+  // dot closes the gap, try sliding just enough to clear its edge.
+  function followDot(a, blocks, half) {
+    const { x, y, r, p } = a;
+    const { left, top, w, h } = box;
+    const l = x + p.offset.dx,
+      t = y + p.offset.dy - half;
+    let label,
+      best = 6;
+    function tryAt(x1, y1) {
+      x1 = clamp(x1, left + 1, w - p.width - 1);
+      y1 = clamp(y1, top + 2, h - 2 * half - 2);
+      const shift = Math.hypot(x1 - l, y1 - t);
+      if (shift > best) return;
+      const right = x1 + p.width,
+        bottom = y1 + 2 * half;
+      // Let existing names use the spare room inside the button padding.
+      const ink = { left: x1 + 2.5, right: right - 2.5, top: y1 + 0.4, bottom: bottom - 0.4 };
+      if (blocks.some((b) => overlaps(ink, b))) return;
+      if (shift && Math.hypot(x - clamp(x, x1, right), y - clamp(y, y1, bottom)) > r + 16) return;
+      label = { left: x1, right, top: y1, bottom };
+      best = shift;
+    }
+    tryAt(l, t);
+    if (!label) {
+      for (const b of blocks) {
+        tryAt(b.left - p.width, t);
+        tryAt(b.right, t);
+        tryAt(l, b.top - 2 * half);
+        tryAt(l, b.bottom);
+      }
+    }
+    return label;
+  }
+
   // Coordinates belong to the geography. Only the label is free to move.
   // Try both sides of a dot and the space above and below a tight group.
-  function layout(markers) {
+  function layout(markers, moving) {
     const { w, h, left, top, font, controls } = box;
     const half = Math.ceil(font * 0.58);
     const blocks = markers.map(({ x, y, r }) => ({
@@ -299,17 +337,32 @@ const cityPicker = (() => {
       top: y - r - 1,
       bottom: y + r + 1,
     }));
+    blocks.push(...controls);
+    const now = performance.now();
+    for (const a of markers) {
+      a.choices = [];
+      const { p } = a;
+      if (!p.offset || p.offset.retryAt) continue;
+      const label = followDot(a, blocks, half);
+      if (label) {
+        a.label = label;
+        blocks.push(label);
+      } else if (moving) {
+        // Finish fading out the old name before revealing it elsewhere.
+        p.offset.retryAt = now + 110;
+      }
+    }
     for (const a of markers) {
       const { x, y, r, p } = a;
+      if (a.label || (moving && p.offset?.retryAt > now)) continue;
       const d = r + 2,
         u = p.width / 2;
-      a.choices = [];
       function candidate(dx, dy) {
         const l = Math.round(clamp(x + dx - u, left + 1, w - p.width - 1)),
           t = Math.round(y + dy - half);
         const rect = { left: l, right: l + p.width, top: t, bottom: t + half * 2 };
         if (l < left || t < top + 2 || rect.bottom > h - 2) return;
-        if (blocks.some((b) => overlaps(rect, b)) || controls.some((b) => overlaps(rect, b))) return;
+        if (blocks.some((b) => overlaps(rect, b))) return;
         // Favor labels close to their own dot, especially in dense groups.
         const dist = (b) => Math.hypot(clamp(b.x, l, rect.right) - b.x, clamp(b.y, t, rect.bottom) - b.y);
         const distance = dist(a);
@@ -368,8 +421,11 @@ const cityPicker = (() => {
       const btn = p.pin;
       const label = a.label || a.choices.find((r) => !markers.some((b) => b.label && overlaps(r, b.label)));
       a.label = label;
-      const l = label ? label.left : x,
-        t = label ? (label.top + label.bottom) / 2 - 16 : y;
+      if (label) {
+        p.offset = { dx: label.left - x, dy: label.top + half - y };
+      }
+      const l = x + (p.offset?.dx || 0),
+        t = y + (p.offset?.dy || 0) - 16;
       btn.hidden = false;
       btn.classList.toggle('dot-only', !label);
       if (!label) btn.title = p.c.city;
@@ -380,7 +436,12 @@ const cityPicker = (() => {
       btn.firstChild.style.top = y - t + 'px';
       shown.add(p);
     }
-    for (const p of entries) if (!shown.has(p)) p.pin.hidden = true;
+    for (const p of entries) {
+      if (!shown.has(p)) {
+        p.pin.hidden = true;
+        p.offset = null;
+      }
+    }
   }
 
   function redraw() {
@@ -392,7 +453,13 @@ const cityPicker = (() => {
   }
   function move(target) {
     cancelAnimationFrame(flight);
+    // A requested view (Fit, region or search) has a repeatable layout
+    // independent of where the globe was rotated before it.
+    function arrive() {
+      for (const p of entries) p.offset = null;
+    }
     if (motion.matches) {
+      arrive();
       camera = target;
       redraw();
       return;
@@ -406,6 +473,7 @@ const cityPicker = (() => {
         lon: wrap(from.lon + t * wrap(target.lon - from.lon)),
         zoom: from.zoom + t * (target.zoom - from.zoom),
       };
+      if (t === 1) arrive();
       draw(t < 1);
       if (t < 1) flight = requestAnimationFrame(step);
     }

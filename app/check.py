@@ -422,6 +422,7 @@ def check_globe(page, phone, data):
     })""")
     if "pa" in data["cities"]:
         check_globe_coordinates(page, data)
+        check_globe_motion(page, press)
     check_city_list(page, press, data, phone)
     if phone:
         press("#worldGrip")
@@ -508,6 +509,39 @@ def check_globe_coordinates(page, data):
         dy = math.cos(phi) * math.cos(delta) * math.sin(lat) - math.sin(phi) * math.cos(lat)
         expected = (cx + dx * diameter / 2, cy + dy * diameter / 2)
         assert math.dist(centers[key], expected) < 0.1, (key, centers[key], expected)
+
+
+def check_globe_motion(page, press):
+    # A one-pixel drag used to flip names from one side of a dot to the other.
+    # Measure their movement relative to the dots, including densely packed cities.
+    def positions():
+        return page.evaluate("""() => new Promise(resolve => requestAnimationFrame(() => {
+            const pins = $$('.world-pin:not([hidden]):not(.dot-only)');
+            resolve(Object.fromEntries(pins.map(pin => {
+                const dot = pin.querySelector('i').getBoundingClientRect();
+                const name = pin.querySelector('span').getBoundingClientRect();
+                return [pin.dataset.pinCity, [dot.x, name.x - dot.x, name.y - dot.y]];
+            })));
+        }))""")
+
+    x, y = page.evaluate("""['--cx','--cy'].map(name =>
+        parseFloat(getComputedStyle($('planet')).getPropertyValue(name)))""")
+    first = previous = positions()
+    page.mouse.move(x, y)
+    page.mouse.down()
+    try:
+        for dx in range(5, 21):
+            page.mouse.move(x + dx, y)
+            current = positions()
+            assert len(current) >= len(first) - 3
+            for key in previous.keys() & current.keys():
+                shift = math.dist(previous[key][1:], current[key][1:])
+                assert shift < 8, (key, dx, shift)
+            previous = current
+        assert abs(previous["sh"][0] - first["sh"][0]) > 4
+    finally:
+        page.mouse.up()
+    press("#worldFit")
 
 
 def check_city_list(page, press, data, phone):
