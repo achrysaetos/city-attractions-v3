@@ -1,6 +1,7 @@
 # GitHub Pages compiles the homepage from the app sources. Serve it with data/atlas.bin.
 exclude:
   - app
+  - docs
   - outputs
   - README.md
   - ADDING-A-CITY.md
