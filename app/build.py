@@ -14,7 +14,7 @@ from collections import Counter
 APP = Path(__file__).resolve().parent
 INDEX = '<script id="data" type="application/json">'
 CLIENT = ("icons.js", "skylines.js", "map.js", "guide.js", "places.js",
-          "world-data.js", "globe.js", "app.js")
+          "world-data.js", "globe.js", "routing.js", "walk-map.js", "walks.js", "app.js")
 
 
 def read_tag(text, start=INDEX):
@@ -79,13 +79,15 @@ def render(data):
     if "</script" in code.lower():
         raise ValueError("Inline script contains an HTML end tag.")
     output = (APP / "index.html").read_text(encoding="utf-8")
-    css = "\n".join((APP / name).read_text(encoding="utf-8") for name in ("style.css", "globe.css"))
+    css = "\n".join((APP / name).read_text(encoding="utf-8") for name in ("style.css", "globe.css", "walks.css"))
     # The same typography works on Pages and when the downloaded file is opened offline.
     assets = APP.parent / "data"
     inter = base64.b64encode((assets / "inter.woff2").read_bytes()).decode("ascii")
     css = css.replace("./data/inter.woff2", "data:font/woff2;base64," + inter)
     css += "\n/* " + (assets / "Inter-OFL.txt").read_text(encoding="utf-8") + " */"
+    walks = gzip.decompress((assets / "walks-sh.bin").read_bytes()).decode("utf-8")
     for key, value in [
+        ("WALKS", walks.replace("<", r"\u003c")),
         ("CSS", css),
         ("CLIENT", code),
         ("DATA", raw.replace("<", r"\u003c")),

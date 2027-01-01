@@ -1,10 +1,12 @@
-# GitHub Pages compiles the homepage from the app sources. Serve it with data/atlas.bin.
+# GitHub Pages compiles the homepage from the app sources. Serve data/atlas.bin and the optional data/walks-sh.bin alongside it.
 exclude:
   - app
+  - walks
   - docs
   - outputs
   - README.md
   - ADDING-A-CITY.md
+  - ADDING-WALKS.md
   - atlas.py
   - queries.sql
   - __pycache__

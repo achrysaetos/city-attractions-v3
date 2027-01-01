@@ -1,0 +1,1358 @@
+// Walks shares the atlas map and panel. A visit is left in place underneath
+// so returning to the guide restores the camera, scroll position and filters.
+const walkUI = (() => {
+  const panel = $('walkPanel'), layer = walkMap();
+  const checksum = '588f73d7397603a1fcdcb2b1c423150f19355ed684a3848e210ff23a4fa22d68';
+  const base = 'sh/walks', store = 'atlas.walks.sh.1';
+  const active = () => !!origin;
+  const local = loadLocal(store, {});
+  const hearts = new Set(Array.isArray(local?.walks) ? local.walks : []);
+  const bookmarks = Array.isArray(local?.plans) ? local.plans.filter(p => p && typeof p.id==='string') : [];
+  const source = $('walkData');
+  let origin, network, loading, walks, stops, entries, places, approaches, retry;
+  let page = '', feature = null, pick = null, pending = 0, view = { paths:[], marks:[] };
+  let query = '', filter = '', visible = [], hover = '', section = -1, libraryTop = 0, libraryView;
+  let draft = blankDraft(), prepared, estimate, chosen, alternate, sides = [], stretches = [], ideas = [], budget = 45;
+  const point = node => network.points[node];
+  const clock = m => m < 60 ? m + ' min' : Math.floor(m/60) + ' hr' + (m%60 ? ' ' + m%60 + ' min' : '');
+  const km = m => m < 1000 ? Math.max(1,Math.round(m)) + ' m' : (m/1000).toFixed(2) + ' km';
+  const short = s => s.split(' · ')[0];
+  const metresAway = entry => entry.gap ? km(entry.gap) + ' from pin' : '';
+  const press = (cmd, content, cls = '', label = '', other = '') =>
+    `<button type="button" class="${cls}" data-walk="${esc(cmd)}" ${label ? 'aria-label="'+esc(label)+'" title="'+esc(label)+'"' : ''} ${other}>${content}</button>`;
+  const circle = (cmd, icon, name) => press(cmd, ico(icon,19), 'circle', name);
+  const minor = (cmd, icon, title) => press(cmd,ico(icon,17) + esc(title),'txt');
+  const tag = (title, body) => `<section class="walk-block"><h3>${esc(title)}</h3>${body}</section>`;
+  const hint = (text, warn = false) =>
+    `<p class="walk-note${warn ? ' warning' : ''}">${ico('info',16)}<span>${esc(text)}</span></p>`;
+  const summary = r => `<div class="walk-metrics">${ico('walk',18)}${meta(clock(r.minutes), km(r.metres), r.loop && 'Loop')}</div>`;
+  const placeLink = p => press('destination:' + p.i, ico('walk',19) + 'Plan a walk here' + ico('chev',13),'walk-link');
+  function blankDraft() { return { stops:[null,null], source:'', id:'', selected:null }; }
+
+  function load() {
+    if (network) return Promise.resolve();
+    if (loading) return loading;
+    loading = (async () => {
+      const raw = source.textContent || await publishedData('walks-sh',checksum);
+      const data = JSON.parse(raw);
+      if (data.city !== 'sh') throw Error('Wrong city in walking file');
+      // Project against Shanghai even if the reader switched cities mid-download.
+      const [lat,lon] = cities.sh.center, factor = Math.cos(lat*Math.PI/180)*111.195;
+      const xy = (y,x) => ({ x:(x-lon)*factor, y:(lat-y)*111.195 });
+      const net = walkingNetwork(data,xy);
+      const first = ['garden','bund','creek','sinan','ring','nanjing','wuyuan','west','bazaar','duolun','anfu'];
+      const order = id => first.includes(id) ? first.indexOf(id) : first.length;
+      walks = [...net.featured.values()].sort((a,b) => order(a.id)-order(b.id));
+      places = new Map(cities.sh.rows.map(p => {
+        const match = net.nearest(xy(p.y,p.x),160,p.i);
+        return [p.i,{ ...match, id:p.i, name:shortTitle(p), wait:0,
+          search:norm([p.n,p.l,p.z,p.d,...p.aliases].join(' ')) }];
+      }));
+      const points = new Map();
+      for (const o of net.ends) {
+        const book = net.featured.get(o.walk);
+        if (!points.has(o.node)) points.set(o.node, {
+          ...o, gap:0, wait:0, search:norm(o.name), area:book.area,
+        });
+        const entry = points.get(o.node);
+        entry.search += norm([book.title,book.area,o.name].join(' '));
+      }
+      entries = [...points.values()];
+      approaches = new Map(Object.entries(data.alternate || {}).filter(([id]) => places.has(id)).map(([id,s]) => {
+        const p = byId.get(id), main = places.get(id);
+        const gap = Math.round(net.gap(net.points[s.node],xy(p.y,p.x)));
+        return [id,{ ...main,...s,gap, search:norm(s.name) }];
+      }));
+      stops = [...places.values(),...approaches.values(),...entries];
+      for (const w of walks) {
+        w.search = norm([w.title,w.area,w.start,w.why,...w.legs.flatMap(s => [s.title,s.end]),
+          ...w.places.flatMap(i => [byId.get(i)?.n,byId.get(i)?.l])].join(' '));
+        w.mini = thumbnail(w.points);
+        w.info = net.describe(w.path);
+      }
+      network = net;
+      source.remove();
+    })().finally(() => { loading = null; });
+    return loading;
+  }
+
+  function enter() {
+    if (active()) return;
+    origin = {
+      camera:viewState(), sheet:root.dataset.sheet, focus:document.activeElement,
+      title:document.title, parent:selected?.i || 'sh', side:root.classList.contains('pin-right'),
+      hidden:root.classList.contains('collapsed'), top:$('results').scrollTop,
+      scroll:$('placeBody')?.scrollTop || 0, area:$('areaButton').hidden,
+    };
+    clearMapHover();
+    cancelAnimationFrame(glide);
+    clearTimeout(boundsTimer);
+    zoomTarget = null;
+    root.classList.remove('pin-right');
+    root.classList.add('walking');
+    panel.hidden = false;
+    $('panel').setAttribute('aria-label','Shanghai walks');
+    const fitButton=document.querySelector('[data-act=fit]');
+    fitButton.title = 'Show entire walk';
+    fitButton.setAttribute('aria-label','Show entire walk');
+    $('areaButton').hidden = true;
+    setCollapsed(false);
+    setSheet('half');
+    libraryView = null;
+  }
+  function close(restore = true) {
+    if (!active()) return;
+    const prev = origin;
+    ++pending;
+    dismiss();
+    pick = origin = null;
+    page = hover = '';
+    panel.replaceChildren();
+    panel.hidden = true;
+    root.classList.remove('walking','walk-picking');
+    root.classList.toggle('pin-right',prev.side);
+    $('panel').setAttribute('aria-label','City guide');
+    const fitButton=document.querySelector('[data-act=fit]');
+    fitButton.title = 'Fit results';
+    fitButton.setAttribute('aria-label','Show all results on map');
+    $('areaButton').hidden = prev.area;
+    canvas.style.cursor = '';
+    document.title = prev.title;
+    setCollapsed(prev.hidden);
+    setSheet(prev.sheet);
+    if (restore) {
+      animateTo(prev.camera,false);
+      $('results').scrollTop = prev.top;
+      if ($('placeBody')) $('placeBody').scrollTop = prev.scroll;
+      if (prev.focus?.isConnected && prev.focus.tagName === 'BUTTON') prev.focus.focus({ preventScroll:true });
+    }
+    view = { paths:[], marks:[] };
+    scheduleMap();
+  }
+  function follow(hash) {
+    if (hash === base || hash.startsWith(base + '/')) {
+      if (code !== 'sh') chooseCity('sh',{},false);
+      open(hash.slice(base.length+1),false);
+      return true;
+    }
+    if (!active()) return false;
+    const here = origin.parent === hash;
+    close(here);
+    return here;
+  }
+  function changeURL(to, record) {
+    if (location.protocol === 'about:') return;
+    try {
+      const hash = base + (to ? '/' + to : '');
+      if (location.hash === '#' + hash) return;
+      if (record) history.pushState({ walk:hash, parent:location.hash.slice(1) },'','#'+hash);
+      else history.replaceState(null,'','#'+hash);
+    } catch { /* Local documents can disable history. */ }
+  }
+  function back() {
+    if (pick) return cancelPick();
+    if (root.classList.contains('collapsed')) return setCollapsed(false);
+    if (page==='plan' && draft.browse) {
+      const { stops,index } = draft.browse;
+      draft = { ...blankDraft(), stops };
+      if (mobile.matches) setSheet('half');
+      return redrawPlan({ rebuild:true,refit:true,focus:'idea:'+index });
+    }
+    if (history.state?.walk === location.hash.slice(1)) {
+      history.back();
+      return;
+    }
+    if (page) return open(page === 'plan' ? draft.source : '',false);
+    const parent = origin.parent;
+    close();
+    updateFragment(parent);
+  }
+  function head(title, actions = '', backText = 'Back to walks') {
+    const parent = history.state?.parent;
+    if (page === 'plan' && !pick && parent === origin?.parent && parent !== 'sh') backText = 'Back to place';
+    if (page === 'plan' && !pick && parent?.startsWith(base + '/')) backText = 'Back to walk';
+    if (page === 'plan' && !pick && draft.browse) backText = 'Back to walk ideas';
+    return `<header class="walk-head">${circle('back','back',backText)}<h2>${esc(title)}</h2>
+      <div class="inline">${actions}</div></header>`;
+  }
+  function layout(markup,top = 0,focus = false) {
+    panel.innerHTML = markup;
+    if ($('walkScroll')) $('walkScroll').scrollTop = top;
+    if (focus) panel.querySelector('.walk-head button')?.focus({ preventScroll:true });
+    measureSheet();
+    scheduleMap();
+  }
+  async function open(to = '', record = true, setup = null) {
+    if (code !== 'sh') return;
+    const token = ++pending;
+    retry = null;
+    dismiss();
+    if (active() && !page && $('walkList')) {
+      libraryTop = $('walkScroll').scrollTop;
+      libraryView = viewState();
+    }
+    enter();
+    pick = null;
+    root.classList.remove('walk-picking');
+    page = to;
+    section = -1;
+    hover = '';
+    if (!network) {
+      layout(head('Walks','','Back to Shanghai') + '<div class="blank" role="status">Opening walks…</div>');
+      try { await load(); }
+      catch (e) {
+        if (token !== pending) return;
+        page = '';
+        retry = () => open(to,record,setup);
+        layout(head('Walks','','Back to Shanghai') + '<div class="blank" role="alert"><h3>Walks couldn’t load</h3>' +
+          '<p>Check your connection or use the offline edition.</p>' + press('retry','Try again','primary') + '</div>');
+        return;
+      }
+    }
+    if (token !== pending || !active()) return;
+    feature = network.featured.get(to) || null;
+    if (!feature && to !== 'plan') page = '';
+    if (setup && setup() === false) return;
+    changeURL(page, record);
+    document.title = (feature?.title || (page ? 'Plan a walk' : 'Walks')) + ' · Shanghai · City Atlas';
+    setCollapsed(false);
+    setSheet('half');
+    if (feature) detail();
+    else if (page === 'plan') planner(true);
+    else library();
+    resizeMap();
+    if (!page && libraryView) animateTo(libraryView);
+    else fit();
+  }
+  function keydown(e) {
+    if (e.key === 'Escape') {
+      if (document.activeElement === $('walkQuery') && query) resetLibrary();
+      else if (mobile.matches && root.dataset.sheet === 'full' && !pick) setSheet('half');
+      else back();
+      e.preventDefault();
+    } else if (e.key === '/' && $('walkQuery') && e.target.tagName !== 'INPUT') {
+      e.preventDefault();
+      $('walkQuery').focus();
+    } else if (pick && e.target === canvas && e.key === 'Enter') {
+      e.preventDefault();
+      tap(viewBox().cx,viewBox().cy);
+    }
+  }
+  // These small route outlines share their geometry and orientation with the map.
+  function thumbnail(points) {
+    const xs = points.map(p => p.x), ys = points.map(p => p.y);
+    const l = Math.min(...xs), r = Math.max(...xs), t = Math.min(...ys), b = Math.max(...ys);
+    const z = 35/Math.max(r-l,b-t,.01);
+    const px = points.map(p => [(25+(p.x-(l+r)/2)*z).toFixed(1),(25+(p.y-(t+b)/2)*z).toFixed(1)]);
+    const dot = ([x,y],fill) => `<circle cx="${x}" cy="${y}" r="3.1" fill="${fill}"/>`;
+    return `<svg class="walk-mini" viewBox="0 0 50 50" aria-hidden="true" fill="none" stroke="currentColor"
+      stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M${px.map(a => a.join(' ')).join('L')}"/>${dot(px.at(-1),'currentColor')}${dot(px[0],'var(--panel)')}</svg>`;
+  }
+  function library() {
+    const filters = [['','All'],['short','≤ 20 min'],['loop','Loops'],['saved','Saved']];
+    layout(head('Walks',press('start',ico('plus',16) + 'Plan a walk','walk-start'),'Back to Shanghai') +
+      `<div class="walk-tools">
+        <label class="search">${ico('search',18)}<input id="walkQuery" type="search" value="${esc(query)}"
+          aria-label="Search walks" placeholder="Search walks, streets or places" autocomplete="off" enterkeyhint="search" /></label>
+        <div class="walk-options" role="group" aria-label="Filter walks">
+          ${filters.map(([key,name]) => press('filter:'+key,esc(name),'','','aria-pressed="'+(filter === key)+'"')).join('')}
+        </div>
+      </div><div id="walkScroll" class="scroll" role="region" aria-label="Walks" tabindex="-1">
+        <div id="walkList"></div>
+        <div class="walk-tail">${minor('about','info','About Shanghai walks')}</div>
+      </div>`,0,true);
+    $('walkQuery').oninput = e => { query = e.target.value; filterList(true); };
+    $('walkQuery').onkeydown = e => {
+      if (e.isComposing) return;
+      if (e.key === 'Enter' && $('walkList').querySelectorAll('.walk-card').length === 1) {
+        e.preventDefault();
+        $('walkList').querySelector('.walk-card').click();
+      } else if (e.key === 'Enter' || e.key === 'ArrowDown') {
+        e.preventDefault();
+        $('walkList').querySelector('button')?.focus();
+      }
+    };
+    $('walkQuery').onfocus = () => { if (mobile.matches) setSheet('full'); };
+    filterList(false);
+    $('walkScroll').scrollTop = libraryTop;
+  }
+  function card(w) {
+    const heart = hearts.has(w.id) ? ico('heart',14,'walk-loved') : '';
+    return press('show:'+w.id, w.mini +
+      `<span class="walk-name"><strong>${esc(w.title)} ${heart}</strong>
+       <small>${meta(esc(w.area),km(w.metres),w.loop && 'Loop')}</small></span>
+       <span class="walk-time">${clock(w.minutes)}</span>${ico('chev',13)}`,'walk-card');
+  }
+  function filterList(refit) {
+    const q = norm(query);
+    visible = walks.filter(w => (!q || w.search.includes(q)) &&
+      (!filter || (filter === 'short' && w.minutes<=20) ||
+        (filter === 'saved' && hearts.has(w.id)) || (filter === 'loop' && w.loop)));
+    const mine = filter === 'saved' ? bookmarks.filter(s =>
+      norm(s.title).includes(q) || s.stops?.some?.(p => norm(p?.name).includes(q))) : [];
+    const savedLines = [];
+    const personal = mine.map(s => {
+      const action = 'restore:'+s.id;
+      let icon = `<span class="walk-custom">${ico('path')}</span>`;
+      if (intact(s)) {
+        const points = network.line(s.path);
+        savedLines.push({ id:action,action,points,title:s.title });
+        icon = thumbnail(points);
+      }
+      return press(action,icon+`<span class="walk-name"><strong>${esc(s.title)}</strong>
+        <small>${meta('My walk',clock(s.time)+' available')}</small></span>${ico('chev',14)}`,'walk-card');
+    }).join('');
+    const empty = `<div class="blank"><h3>${filter === 'saved' && !q ? 'No saved walks' : 'No matching walks'}</h3>
+      <p>${filter === 'saved' && !q ? 'Tap the heart on a walk to keep it here on this device.' :
+        'Try a street, neighborhood or another duration.'}</p>${minor('reset','loop','Show all walks')}</div>`;
+    $('walkList').innerHTML = (personal + visible.map(card).join('')) || empty;
+    visible = savedLines.concat(visible);
+    $$('.walk-options button',panel).forEach(el =>
+      el.setAttribute('aria-pressed',el.dataset.walk === 'filter:'+filter));
+    hover = '';
+    overview();
+    if (refit) {
+      $('walkScroll').scrollTop = 0;
+      fit(false);
+    }
+  }
+  function resetLibrary() {
+    query = filter = '';
+    $('walkQuery').value = '';
+    filterList(true);
+  }
+  function overview() {
+    const paths = [];
+    const shortNames = { garden:'Wukang Road', bund:'The Bund', creek:'Suzhou Creek', sinan:'Sinan Road',
+      ring:'Lujiazui', nanjing:'East Nanjing Rd', anfu:'Anfu Road', west:'West Bund', bazaar:'Yu Garden',
+      wuyuan:'Wuyuan Road',north:'North Bund', duolun:'Duolun Road', julu:'Julu Road',fuxing:'Fuxing Park',
+      tilanqiao:'Tilanqiao',rockbund:'Rockbund', xintiandi:'Xintiandi',people:'People’s Square',jingan:'Jing’an Temple',
+      columbia:'Columbia Circle',wall:'Old city wall',century:'Century Square',writers:'Shanyin Road',
+      coffee:'Yongkang Road',hengshan:'Hengshan Road',huaihai:'Huaihai Road',expo:'Expo Park',fuzhou:'Fuzhou Road',
+      yongjia:'Yongjia Road',yuyuan:'Yuyuan Road',daxue:'Daxue Road',moganshan:'Moganshan Road',pudong:'Pudong riverside' };
+    for (const w of visible.slice().reverse()) {
+      if (hover === w.id) continue;
+      paths.push({ kind:'overview', points:w.points, action:w.action || 'show:'+w.id, label:shortNames[w.id] || w.title,
+        priority:!hover && visible.length>10 && visible.indexOf(w)<3 });
+    }
+    const w = hover && visible.find(s => s.id===hover);
+    if (w) paths.push({ kind:'path', points:w.points, action:w.action || 'show:'+w.id, label:w.title });
+    view = { paths, marks:[] };
+    scheduleMap();
+  }
+  function star(on) {
+    return press('save',ico('heart',19),'circle walk-save',on?'Remove from saved walks':'Save walk',
+      'aria-pressed="'+on+'"');
+  }
+  function related(ids) {
+    return ids.map(id => byId.get(id)).filter(Boolean);
+  }
+  function placeRows(near) {
+    return near.map(entry => {
+      const p = byId.get(entry.id);
+      const sub = Number.isFinite(entry.extra) ? (entry.extra < 10 ? 'On the route' :
+        km(entry.extra)+' off the route') : p.z;
+      return `<div class="walk-place">${press('place:'+p.i, symbol(p)+
+        `<span><strong>${esc(shortTitle(p))}</strong><small>${meta(esc(singular[p.c]),esc(sub))}</small></span>`)}
+        ${heart(p)}</div>`;
+    }).join('');
+  }
+  function nearbyMarks(near) {
+    return near.map(entry => {
+      const p = byId.get(entry.id);
+      return { type:'place', point:p.xy, label:shortTitle(p), action:'place:'+p.i, color:colors[p.c] };
+    });
+  }
+  function endMark(node,name,type,action = '') {
+    const label = type === 'loop' ? 'Start & finish' : short(name);
+    return { point:point(node), label, short:type === 'finish' ? 'Finish' : type === 'stop' ? 'Stop' : type==='loop' ? 'Loop' : 'Start', type, action };
+  }
+  function endpoints(w) {
+    return [ { node:w.a,name:w.start,gap:0,wait:0 },
+      ...w.legs.map(l => ({ node:network.to(l.path.at(-1)),name:l.end,gap:0,wait:0 })) ];
+  }
+  function featuredMap() {
+    const w = feature;
+    const marks = [endMark(w.a,w.start,w.loop?'loop':'start','leg:0')];
+    if (!w.loop) marks.push(endMark(w.b,w.finish,'finish','leg:'+(w.legs.length-1)));
+    for (const [i,s] of w.legs.entries()) {
+      if (i < w.legs.length-1) marks.push({ type:'via', point:point(network.to(s.path.at(-1))),
+        label:short(s.end), action:'leg:'+i });
+    }
+    const paths = w.legs.map((s,i) => ({ kind:section<0 ? 'path' : i===section ? 'leg' : 'dim',
+      points:network.line(s.path), action:'leg:'+i }));
+    if (section>=0) paths.push(paths.splice(section,1)[0]);
+    view = { paths, marks:[...marks, ...nearbyMarks(sides)] };
+    scheduleMap();
+  }
+  function detail() {
+    const w = feature;
+    const links = related(w.places);
+    const linked = links.map(p => places.get(p.i));
+    const near = network.nearby(w.path,linked.filter(s => s.node != null),1100);
+    sides = linked.map(s => near.find(t => t.id === s.id) || s);
+    const sequence = w.legs.map((s,i) =>
+      press('leg:'+i,`<span class="leg-line"><strong>${esc(s.title)}</strong>
+        <small>${km(network.distance(s.path))}</small></span><span class="leg-text">${esc(s.detail)}</span>`,
+        'walk-leg','', 'aria-pressed="false"')).join('');
+    layout(head('Shanghai walks', star(hearts.has(w.id)) + circle('share','share','Share or export')) +
+      `<div class="scroll walk-body" tabindex="-1" id="walkScroll">
+        <div class="walk-intro"><h3>${esc(w.title)}</h3>${summary(w)}
+          <p>${esc(w.why)}</p></div>
+        <div class="walk-actions">${press('custom',ico('path',18)+'Customize','primary')}
+          ${press('fit',ico('fit',18)+'Show route','secondary')}</div>
+        <div class="walk-advice">${esc(w.note)}</div>
+        <section class="walk-block"><h3>Along the way</h3>
+          <div class="walk-sequence">${press('at:0',esc(w.start),'walk-terminal')}
+            ${sequence}${press('at:'+w.legs.length,esc(w.loop ? 'Return to '+w.finish : w.finish),'walk-terminal finish')}
+          </div>
+        </section>
+        ${sides.length ? tag('Places to explore',placeRows(sides)) : ''}
+        ${hint('Walking time only. Allow extra for crossings and visits. Check local access before setting out.')}
+        <div class="walk-tail">${minor('about','book','Sources and route notes')}</div>
+      </div>`,0,true);
+    featuredMap();
+  }
+  function chooseSection(i,fromMap) {
+    section = section === i ? -1 : i;
+    const buttons = $$('.walk-leg',panel);
+    buttons.forEach((el,j) => el.setAttribute('aria-pressed',j === section));
+    if (mobile.matches && root.dataset.sheet === 'full') setSheet('half');
+    if (fromMap && section >= 0) {
+      setCollapsed(false);
+      if (mobile.matches && root.dataset.sheet === 'peek') setSheet('half');
+      buttons[i].scrollIntoView({ block:'center',behavior:motion.matches?'instant':'smooth' });
+    }
+    featuredMap();
+    if (!fromMap) fit();
+  }
+  function showPlace(id) {
+    const p = byId.get(id);
+    if (!p) return;
+    const used = feature ? [feature.a,feature.b] : draft.stops.map(s => s?.node);
+    const on = used.includes(places.get(id)?.node);
+    const stop = sides.find(s => s.id === id);
+    const possible = Number.isInteger(places.get(id)?.node);
+    const where = stop && Number.isFinite(stop.extra) ? hint(
+      (on ? 'Your walk already reaches this street approach.' :
+        stop.extra < 10 ? 'The street approach is on this route.' :
+        'A return to the route adds about '+km(stop.extra*2)+' of walking.') +
+        (stop.gap ? ' The pin is '+km(stop.gap)+' from the approach.' : '')) : '';
+    const add = !on && possible ? press('include:'+id,ico('plus',17)+'Add to walk','primary') : '';
+    showModal('walkPlace', 'Place details',
+      `<div class="reading"><div class="walk-modal-title"><h3>${esc(p.n)}</h3>${heart(p,'circle')}</div>
+        <p class="fine">${meta(esc(p.l),esc(p.z),esc(cats[p.c]))}</p>
+        <p>${esc(p.w)}</p><p>${esc(p.p)}</p>${p.notice ? hint(p.notice,true) : ''}
+        ${where}<p class="fine">${esc(p.d)}</p>
+        ${ext('Open in maps',p.m || p.gg,'menu-link')}</div>`,
+      { footer:press('pin:'+id,ico('locate',17)+'Show pin','secondary') + add });
+  }
+  // A draft has an ordered set of required street approaches. A dwell time
+  // belongs to the stop, so it follows the stop when the route is reversed.
+  function customize(w) {
+    const all = endpoints(w);
+    draft = { ...blankDraft(), source:w.id, reference:w.path,
+      stops:[all[0],...(w.loop ? [all[Math.floor(all.length/2)]] : []),all.at(-1)] };
+    budget = Math.max(30,Math.ceil((w.minutes+w.buffer)/15)*15);
+  }
+  const totalWait = () => draft.stops.reduce((sum,s) => sum + (s?.wait || 0),0);
+  const usedTime = p => p.minutes + p.buffer + totalWait();
+  const routeKey = p => p.path.join(',');
+  function calculate(rebuild) {
+    ideas = [];
+    if (draft.stops.length === 2 && draft.stops.filter(Boolean).length===1) {
+      const [first,last] = draft.stops;
+      ideas = network.suggest((first || last).node,budget-totalWait(),!!last);
+    }
+    if (rebuild) {
+      chosen = estimate = null;
+      const ns = draft.stops.map(s => s?.node);
+      prepared = ns.includes(undefined) ? null : network.prepare(ns);
+      alternate = network.alternative(draft.stops,prepared);
+      if (!prepared || prepared.error) return;
+      prepared.reference = network.split(draft.reference,ns);
+    }
+    if (!prepared || prepared.error) return;
+    estimate = network.select(prepared,budget,totalWait());
+    const ref = prepared.reference;
+    const choices = estimate.choices;
+    if (ref && usedTime(ref) <= budget && !choices.some(p => routeKey(p) === routeKey(ref))) {
+      // A saved or suggested line uses one of the comparison slots.
+      // Keep the best fit, the direct path and any explicit selection.
+      if (choices.length===4) choices.splice(routeKey(choices[2])===draft.selected ? 1 : 2,1);
+      choices.splice(1,0,ref);
+    }
+    // A manually selected route is allowed to be different from the default.
+    // An explicit change of time asks for a fresh recommendation.
+    const key = draft.selected ?? (ref && routeKey(ref));
+    chosen = estimate.choices.find(p => routeKey(p) === key) || estimate.best;
+  }
+  function redrawPlan({ rebuild = false, refit = false, reset = false, focus = '' } = {}) {
+    section = -1;
+    if (rebuild || reset) calculate(rebuild);
+    const top = $('walkScroll')?.scrollTop || 0;
+    const html = head('Plan a walk',
+      (chosen ? star(!!draft.id) + circle('share','share','Share or export') :
+        circle('about','info','About walking routes'))) +
+      `<div id="walkScroll" class="scroll walk-body" tabindex="-1">
+      <div class="plan-inputs">${inputRows()}</div>
+      <div class="plan-bar">${!draft.stops[0] ? minor('locate-start','nav','My location') :
+          draft.stops.length < 8 ? minor('add','plus','Add stop') : ''}
+        ${press('time',ico('clock',16)+clock(budget)+' available'+ico('chevDown',13),'txt','Change time available')}</div>
+      <div id="planAnswer" aria-live="polite">${answer()}${accessNote()}</div>
+      <div id="planDetails">${details()}</div>
+      <div class="walk-tail">${minor('about','info','How routes work')}
+      ${draft.stops.some(Boolean) ? minor('clear','loop','Start over') : ''}</div>
+      </div>`;
+    layout(html,reset || rebuild ? 0 : top);
+    if (focus) panel.querySelector('[data-walk="'+focus+'"]')?.focus({ preventScroll:true });
+    planMap();
+    if (refit) fit();
+  }
+  function planner(focus = false) {
+    redrawPlan({ rebuild:true });
+    if (focus) panel.querySelector('.walk-head button')?.focus({ preventScroll:true });
+  }
+  function inputRows() {
+    const rows = draft.stops;
+    return rows.map((s,i) => {
+      const last = i === rows.length-1;
+      const role = !i ? 'Start' : last ? 'Finish' : 'Stop';
+      const name = s?.name || (!i ? 'Choose start' : 'Choose finish (optional)');
+      const value = s?.gap > 0 ? `<small>${esc(metresAway(s))}</small>` : '';
+      const picker = press('pick:'+i,`<i class="route-dot"></i>
+        <span class="plan-value"><strong>${esc(name)}</strong>${value}</span>`,
+        'plan-pick' + (!s ? ' empty' : ''),role + ', ' + name);
+      const actions = !i ? circle('reverse','sort','Reverse route') : last ? '' :
+        press('wait:'+i,s?.wait ? clock(s.wait) : ico('clock',16),'plan-wait','Visit time at '+name) +
+        circle('remove:'+i,'x','Remove '+name);
+      return `<div class="plan-row">${picker}${actions}</div>`;
+    }).join('');
+  }
+  // Identify the street that makes this option different. The longest
+  // street on a walk is often an approach shared by every alternative.
+  function distinctStreet(p) {
+    const other = new Set(estimate.choices.filter(q => q!==p).flatMap(q => q.path.map(Math.abs)));
+    const scores = new Map();
+    let j = 0;
+    p.path.forEach((id,i) => {
+      while (p.highlights[j]?.end<=i) j++;
+      const part = p.highlights[j]?.index<=i && p.highlights[j];
+      const road = part?.street || network.road(id);
+      if (!road) return;
+      const weight = (part ? 1 : .45)*(other.has(Math.abs(id)) ? .08 : 1);
+      scores.set(road,(scores.get(road)||0)+network.length(id)*weight);
+    });
+    return [...scores.keys()].sort((a,b) => scores.get(b)-scores.get(a))[0] || '';
+  }
+  function character(p) {
+    const names = {
+      river:'waterfront views', architecture:'architecture', villas:'garden houses',
+      shops:'shopfronts', food:'food stops', park:'park paths', books:'bookshops',
+      lanes:'side streets', arts:'arts venues', market:'markets', history:'historic sites',
+      industry:'industrial buildings', skyline:'skyline views',
+    };
+    const change = p.changes[0];
+    if (!change || !names[change.from] || !names[change.to]) return '';
+    return 'From '+names[change.from]+' to '+names[change.to];
+  }
+  function optionLabel(p) {
+    if (p === estimate.direct) return 'Direct';
+    const street = distinctStreet(p).replace(/^(East|West|South|North|Middle) /,'')
+      .replace(/ (Road|Street|Avenue|Bridge|Lane|Boulevard)$/,'');
+    if (street && street.length<=12) return street;
+    if (prepared.reference && routeKey(p)===routeKey(prepared.reference)) return 'Original';
+    return p === estimate.best ? 'Best fit' : 'Scenic';
+  }
+  function routeName(p) {
+    if (draft.idea && prepared.reference && routeKey(p)===routeKey(prepared.reference)) return draft.idea;
+    const exact = walks.find(w => w.path.length === p.path.length &&
+      w.path.every((id,i) => id===p.path[i]));
+    if (exact) return exact.title;
+    if (p !== estimate.direct && distinctStreet(p)) return 'Via '+distinctStreet(p).replace(/^The /,'the ');
+    const streets = new Map();
+    const shortest = new Set(estimate.direct.path.map(Math.abs));
+    for (const id of p.path) {
+      const name = network.road(id);
+      if (name && (p === estimate.direct || !shortest.has(Math.abs(id))))
+        streets.set(name,(streets.get(name)||0)+network.length(id));
+    }
+    const street = [...streets.keys()].sort((a,b) => streets.get(b)-streets.get(a))[0];
+    if (street) return 'Via ' + street;
+    return p.highlights[0]?.name || (p === estimate.direct ? 'Direct walk' : 'Alternate walk');
+  }
+  function accessNote() {
+    const active = draft.stops.find(s => s && approaches.get(s.id)?.node===s.node);
+    if (active) return hint(approaches.get(active.id).note);
+    if (!alternate) return '';
+    const { index,other,saving } = alternate;
+    const name = other.name.split(' · ').at(-1);
+    const label = (index ? 'Finish at ' : 'Start at ') + name;
+    const note = (saving ? 'About '+clock(saving)+' less walking. ' : '') + other.note;
+    return `<div class="plan-short">${hint(note)}${press('approach',esc(label),'txt')}</div>`;
+  }
+  function answer() {
+    if (!prepared) {
+      const first = draft.stops[0], last = draft.stops.at(-1);
+      const example = press('example',network.featured.get('garden').mini +
+        '<span><strong>Try the Wukang walk</strong><small>Compare the avenue with the garden streets.</small></span>' +
+        ico('chev',14),'walk-card walk-example');
+      const savedLinks = citySaves('sh').filter(p => places.get(p.i)?.node != null &&
+        !draft.stops.some(s => s?.id === p.i)).slice(0,5);
+      if (ideas.length) {
+        const list = ideas.map((idea,i) => {
+          const end = idea.via ? 'Loop back here' : (first ? 'To ' : 'From ')+short(idea.other.name);
+          return press('idea:'+i, thumbnail(network.line(idea.path))+
+            `<span class="walk-name"><strong>${esc(end)}</strong>
+              <small>${meta(esc(idea.title),km(idea.metres).replace(' ','&nbsp;'))}</small></span>
+              <span class="walk-time">${clock(idea.minutes)}</span>${ico('chev',13)}`,'walk-card');
+        }).join('');
+        return `<div class="walk-block walk-ideas"><h3>${first ? 'Walks from here' : 'Walks ending here'}</h3>
+          <p class="walk-fine">All fit your time with room for crossings.</p>
+          ${list}</div>`;
+      }
+      const suggestions = first || last ? walks.filter(w => w.places.includes((first || last).id)).slice(0,4) : [];
+      return `<p class="plan-help">${first || last ? 'No suggested walk fits here yet. Try more time or choose the other end.' :
+        'Pick a starting point or tap the map for walk ideas. Add a finish to compare routes.'}</p>
+        ${!first && !last ? example : ''}
+        ${suggestions.length ? tag('Walks around here',suggestions.map(card).join('')) : ''}
+        ${savedLinks.length ? tag('Saved places',savedLinks.map(p => press('use:'+p.i,
+          symbol(p)+'<strong>'+esc(shortTitle(p))+'</strong>'+ico('plus',17),'plan-saved')).join('')) : ''}`;
+    }
+    if (prepared.error) {
+      if (alternate) return '';
+      const before = draft.stops[prepared.leg-1], after = draft.stops[prepared.leg];
+      const message = {
+        same:'Both places use the same street approach. Choose another point or add a stop between them.',
+        separate:'These points are on separate walking networks. Try the same bank or town, or split the trip around a transit ride.',
+        gap:'The mapped walk would require a large diversion. Try a closer street, or split the walk.',
+      }[prepared.error] || 'There’s no mapped walk here. Try another street.';
+      return `<div class="plan-message"><strong>${esc(before?.name)} → ${esc(after?.name)}</strong>${hint(message,true)}</div>`;
+    }
+    const d = estimate.direct, p = chosen;
+    const remaining = budget - usedTime(p), extra = p.minutes - d.minutes;
+    const why = extra>0 ? '+'+extra+' min vs direct' : p !== d ? 'Same walking time' :
+      (estimate.choices.length>1 ? 'Direct' : 'Most direct');
+    const current = prepared.reference && routeKey(p) === routeKey(prepared.reference);
+    const caption = p === d ? 'Direct' : p === estimate.best ? 'Recommended' : current ? 'Your walk' : 'Alternative';
+    const spare = remaining >= 0 ? (remaining ? clock(remaining)+' spare' : 'Fits your time') :
+      clock(-remaining)+' over';
+    let time = '';
+    if (estimate.shortfall) {
+      const allow = Math.ceil(usedTime(d)/5)*5;
+      time = `<div class="plan-short">${hint('The shortest mapped walk needs '+clock(usedTime(d))+
+        ' including the allowance. Your stops are unchanged.',true)}
+        <div>${press('extend:'+allow,'Allow '+clock(allow),'secondary')}
+          ${draft.stops.length>2 ? press('earlier','Finish at a stop','txt') : ''}</div></div>`;
+    }
+    if (!estimate.shortfall && prepared.reference && usedTime(prepared.reference)>budget) {
+      const needed = usedTime(prepared.reference);
+      time = `<div class="plan-short">${hint('We shortened your walk to fit the time. Your stops are unchanged.')}
+        ${press('original:'+needed,'Keep original with '+clock(needed),'txt')}</div>`;
+    }
+    const compare = estimate.choices.length > 1 ? `<div class="plan-compare" role="group" aria-label="Compare walks">
+      ${estimate.choices.map((alt,i) => press('option:'+i,
+        `<strong>${clock(alt.minutes)}</strong><small>${esc(optionLabel(alt))}</small>`,
+        '',routeName(alt)+', '+clock(alt.minutes),'aria-pressed="'+(alt===p)+'"')).join('')}</div>` : '';
+    const tip = estimate.choices.length===1 && !time ?
+      prepared.options.map(usedTime).filter(m => m>budget).sort((a,b) => a-b)[0] : 0;
+    return `<div class="plan-summary">
+      <div class="leg-line"><span class="plan-status">${esc(estimate.shortfall ? 'More time needed' : caption)}</span>
+      <span class="plan-free${remaining<0 ? ' over' : ''}">${esc(spare)}</span></div>
+      <h3>${esc(routeName(p))}</h3>
+      ${character(p) ? '<p class="walk-character">'+esc(character(p))+'</p>' : ''}${summary(p)}
+      <p>${meta(p!==d && why,clock(p.buffer)+' for crossings',estimate.stops && clock(estimate.stops)+' at stops')}</p>
+      ${time}${compare}
+      ${tip ? press('extend:'+tip,ico('path',16)+'See another route with '+clock(tip),'txt plan-more') : ''}
+      </div>`;
+  }
+  function directionsList(p) {
+    const rows = [];
+    for (const [i,leg] of p.legs.entries()) {
+      if (!i) rows.push('<li class="street-point">'+esc(draft.stops[0].name)+'</li>');
+      const streets = [];
+      for (const id of leg.path) {
+        const attr = network.flags(id);
+        const name = network.road(id) || (attr & 2 ? 'Steps' : attr & 16 ? 'Crossing' : attr & 8 ? 'Bridge' : 'Footpath');
+        if (streets.at(-1)?.name !== name) streets.push({ name,metres:0 });
+        streets.at(-1).metres += network.length(id);
+      }
+      for (const s of streets)
+        rows.push(`<li>${esc(s.name)}<small>${km(s.metres)}</small></li>`);
+      rows.push(`<li class="street-point">${esc(draft.stops[i+1].name)}</li>`);
+    }
+    return `<details class="street-list"><summary>${ico('list',18)}Street by street${ico('chevDown',14)}</summary>
+      <ol>${rows.join('')}</ol></details>`;
+  }
+  function details() {
+    sides = [];
+    stretches = [];
+    if (!chosen) return '';
+    const p = chosen;
+    // Adjacent observations of one road should focus as one line. Keep
+    // the underlying sections intact for citations and comparisons.
+    for (const h of p.highlights) {
+      const last = stretches.at(-1);
+      if (last && last.end===h.index && last.name===h.name) {
+        last.end = h.end;
+        last.metres += h.metres;
+        last.look ||= h.look;
+      } else stretches.push({ ...h });
+    }
+    // Prefer genuinely close, distinctive places or a saved place. Each
+    // proposed detour has to connect back to the selected route on foot.
+    const candidates = [...places.values()].filter(s => s.gap <= 110 &&
+      !draft.stops.some(t => t?.id === s.id || t?.node === s.node));
+    const merit = s => (saved.has(s.id) ? 400 : 0) + (byId.get(s.id).level === 'Essential' ? 90 : 0) -
+      byId.get(s.id).rank * .6 - s.extra - s.gap * .6;
+    sides = network.nearby(p.path,candidates,230)
+      .sort((a,b) => merit(b)-merit(a)).slice(0,6).sort((a,b) => a.offset-b.offset);
+    const notices = [];
+    if (prepared.indirect) notices.push('The mapped route makes a long diversion. Check the local crossings and entrances.');
+    if (p.steps) notices.push('This route includes mapped steps.');
+    if (p.repeated>=35) notices.push('This order retraces '+km(p.repeated)+' of the walk.');
+    if (draft.stops.some(s => s.gap))
+      notices.push('Distances end at street approaches. Allow extra time to reach the pins.');
+    const along = stretches.map((h,i) => '<li>' + press('stretch:'+i,
+      `<span><strong>${esc(h.name)}</strong>${h.look ? '<span class="leg-text">'+esc(h.look)+'</span>' : ''}</span>
+        <small>${km(h.metres)}${ico('chev',12)}</small>`,
+      '', 'Show '+h.name+' on map', 'aria-pressed="false"') + '</li>').join('');
+    const note = !along && !estimate.shortfall && !prepared.options.length ?
+      '<p class="plan-help">No detour here adds enough of a featured street to recommend it.</p>' : '';
+    return `${note}${notices.length ? hint(notices.join(' ')) : ''}
+      ${along ? tag('Along this route','<ul class="plan-highlights">'+along+'</ul>') : ''}
+      ${directionsList(p)}
+      ${sides.length ? tag('Places along the way',placeRows(sides)) : ''}
+      <p class="walk-fine">Estimated street distances for planning. Check crossings, access and opening hours locally.</p>`;
+  }
+  // Label the longest part unique to each route. A time badge on a shared
+  // street can otherwise look like it belongs to the wrong alternative.
+  function uniquePoint(p,other) {
+    const common = new Set(other.path.map(Math.abs));
+    let section = [], longest = [], m=0, max=0;
+    for (const id of p.path) {
+      if (common.has(Math.abs(id))) { section=[];m=0;continue; }
+      m += network.length(id);
+      section.push(id);
+      if (m>max) { longest=section;max=m; }
+    }
+    let d = max/2;
+    for (const id of longest) {
+      const a = point(network.from(id)), b = point(network.to(id)), t = d/network.length(id);
+      if (t<=1) return { x:a.x+t*(b.x-a.x), y:a.y+t*(b.y-a.y) };
+      d -= network.length(id);
+    }
+  }
+  function planMap() {
+    if (!network || page !== 'plan') return;
+    const paths = [], marks = [], rows = draft.stops;
+    const loop = rows[0] && rows[0].node === rows.at(-1)?.node;
+    const part = !pick && stretches[section];
+    if (part) {
+      const path = chosen.path.slice(part.index,part.end);
+      paths.push({ kind:'dim', points:network.line(chosen.path) });
+      paths.push({ kind:'leg', points:network.line(path), action:'stretch:'+section });
+      marks.push({ type:'via', point:point(network.from(path[0])), label:part.name, action:'stretch:'+section });
+    } else if (chosen) {
+      const other = chosen === estimate.direct ? estimate.choices.find(p => p!==chosen) || chosen : estimate.direct;
+      if (other !== chosen) paths.push({ kind:'alt',action:'option:'+estimate.choices.indexOf(other),
+        points:network.line(other.path), tag:uniquePoint(other,chosen), label:clock(other.minutes) });
+      paths.push({ kind:'path', points:network.line(chosen.path),
+        tag:other!==chosen && uniquePoint(chosen,other), label:other!==chosen && clock(chosen.minutes) });
+    }
+    rows.forEach((s,i) => {
+      if (!s || (i===rows.length-1 && loop)) return;
+      const kind = !i ? (loop ? 'loop' : 'start') : i===rows.length-1 ? 'finish' : 'stop';
+      marks.push(endMark(s.node,s.name,kind,'pick:'+i));
+    });
+    if (ideas.length && !pick) {
+      for (let i=ideas.length-1; i>=0; i--) {
+        const item = ideas[i];
+        paths.push({ kind:i ? 'overview' : 'path', action:'idea:'+i, points:network.line(item.path),
+          label:clock(item.minutes) });
+      }
+      ideas.forEach((idea,i) => {
+        const end = idea.via || idea.other;
+        marks.push({ type:'via', point:point(end.node), label:short(end.name),action:'idea:'+i });
+      });
+    } else if (pick || !chosen) {
+      for (const p of city.rows) {
+        const stop = places.get(p.i);
+        if (stop?.node == null || rows.some(s => s?.id === p.i)) continue;
+        marks.push({ point:p.xy, type:'place', color:colors[p.c], label:mapName(p), action:'use:'+p.i });
+      }
+    } else marks.push(...nearbyMarks(sides));
+    view = { paths, marks };
+    scheduleMap();
+  }
+  function stretch(i) {
+    section = section===i ? -1 : i;
+    $$('.plan-highlights button',panel).forEach((el,j) => el.setAttribute('aria-pressed',j===section));
+    if (mobile.matches && root.dataset.sheet==='full') setSheet('half');
+    planMap();
+    fit();
+  }
+  function modified(reference = null) {
+    draft.id = '';
+    draft.selected = null;
+    draft.reference = reference;
+    draft.idea = '';
+    if (!reference) draft.browse = null;
+    setCollapsed(false);
+    if (mobile.matches) setSheet('half');
+    redrawPlan({ rebuild:true,refit:true });
+  }
+  function chooseRoute(i) {
+    const alternative = estimate?.choices[i];
+    if (!alternative || chosen === alternative) return;
+    chosen = alternative;
+    draft.selected = routeKey(chosen);
+    draft.id = '';
+    redrawPlan({ focus:'option:'+i });
+  }
+  function setBudget(m, original = false) {
+    dismiss();
+    budget = m;
+    draft.id = '';
+    const loop = !!prepared?.reference && draft.stops[0].node === draft.stops.at(-1).node;
+    draft.selected = original || loop ? routeKey(prepared.reference) : '';
+    redrawPlan({ reset:true, refit:true });
+  }
+  function timePicker(i = -1) {
+    const visit = i >= 0, m = visit ? draft.stops[i].wait : budget;
+    const choices = visit ? [0,5,10,15,30,45,60,90] : [15,20,30,45,60,90,120,180];
+    const description = visit ? 'Time to spend at '+draft.stops[i].name+'.' :
+      'Include walking, time at stops and an allowance for crossings.';
+    showModal('walkTime',visit?'Time at stop':'Time available',
+      `<p class="fine">${esc(description)}</p>
+        <div class="walk-times">${choices.map(t => press('minutes:'+t, t ? clock(t) : 'Pass by',
+          '','','aria-pressed="'+(m===t)+'"')).join('')}</div>
+        <form id="walkClock"><label>Minutes<input type="number" id="walkMinutes" required
+          inputmode="numeric" max="1440" min="${visit ? 0 : 1}" value="${m}" step="1"></label>
+          <button class="primary" type="submit">Apply</button></form>`,{compact:true});
+    const apply = t => {
+      if (!visit) return setBudget(t);
+      dismiss();
+      draft.stops[i].wait = t;
+      draft.id = '';
+      redrawPlan({ reset:true,refit:true });
+    };
+    $('walkClock').onsubmit = e => { e.preventDefault(); apply($('walkMinutes').valueAsNumber); };
+    for (const btn of $$('.walk-times button',dialog)) btn.onclick = () => apply(+btn.dataset.walk.split(':')[1]);
+  }
+  function earlier() {
+    const rows = draft.stops;
+    const choices = rows.slice(1,-1).map((s,i) => {
+      const part = network.describe(estimate.direct.legs.slice(0,i+1).flatMap(l => l.path));
+      const needed = part.minutes + part.buffer + rows.slice(0,i+2).reduce((m,o) => m+o.wait,0);
+      return press('finish:'+ (i+1),`<span><strong>${esc(s.name)}</strong><small>${clock(needed)}
+        ${needed>budget ? ' · '+clock(needed-budget)+' over' : ' · Fits your time'}</small></span>${ico('chev',14)}`,'walk-card');
+    });
+    showModal('walkEarlier','Finish at a stop',
+      '<p class="fine">Choosing an earlier finish removes all later stops and the current destination. Times include your visits and the crossing allowance.</p>' +
+      choices.join(''),{compact:true});
+  }
+  // The point picker accepts place names, local names, saved items and the
+  // named junctions used in the route book. Uncovered results stay visible.
+  let chooser, matches;
+  function destination(id) {
+    const s = places.get(id);
+    draft = blankDraft();
+    budget = 45;
+    if (!Number.isInteger(s.node)) {
+      close();
+      outside(s.name);
+      return false;
+    }
+    draft.stops[1] = { ...s };
+  }
+  function outside(name) {
+    showModal('walkOutside','Outside walking coverage',
+      '<div class="reading"><h3>'+esc(name)+'</h3><p>No nearby walking approach is mapped here. Try a different point, or use Directions on the place card.</p></div>',
+      { compact:true });
+  }
+  function nextEmpty() {
+    const index = draft.stops.indexOf(null);
+    return index>=0 ? { index,insert:false } : { index:draft.stops.length-1,insert:true };
+  }
+  function pickTitle(choice) {
+    return choice.insert ? 'Add a stop' : !choice.index ? 'Choose start' :
+      choice.index===draft.stops.length-1 ? 'Choose finish' : 'Change stop';
+  }
+  function picker(choice) {
+    if (choice.insert && draft.stops.length >= 8) return announce('This walk has six stops already.');
+    chooser = choice;
+    const current = !choice.insert && draft.stops[choice.index];
+    const middle = current && choice.index>0 && choice.index<draft.stops.length-1;
+    const reorder = middle && draft.stops.length>3 ?
+      `<div class="walk-move">
+        ${choice.index>1 ? minor('earlier-stop','sort','Move earlier') : ''}
+        ${choice.index<draft.stops.length-2 ? minor('later-stop','sort','Move later') : ''}
+      </div>` : '';
+    showModal('walkPick',pickTitle(choice),
+      `<div class="walk-find"><label class="search">${ico('search',17)}
+        <input type="search" id="walkFind" aria-label="Search places or streets" placeholder="Search places or streets"
+          enterkeyhint="search" autocomplete="off"></label>
+        <div id="walkLoc">${minor('map','pin','Use map')}${minor('here','nav','My location')}
+        ${current ? minor('remove:'+choice.index,'x','Clear') : ''}</div>${reorder}</div>
+        <div id="walkMatches"></div>`,
+      { focus:mobile.matches ? null : 'walkFind' });
+    $('walkFind').oninput = find;
+    $('walkFind').onkeydown = e => {
+      if (e.isComposing) return;
+      if (e.key === 'Enter' || e.key === 'ArrowDown') {
+        e.preventDefault();
+        const first = $('walkMatches').querySelector('button');
+        if (e.key==='Enter') first?.click();
+        else first?.focus();
+      }
+    };
+    find();
+  }
+  function find() {
+    const q = norm($('walkFind').value);
+    const score = s => {
+      const name = norm(s.name), local = norm(byId.get(s.id)?.l);
+      if (name === q || (local && local === q)) return 0;
+      if (name.startsWith(q) || local.startsWith(q)) return 1;
+      if (name.includes(q) || local.includes(q)) return 2;
+      if (s.search.includes(q)) return 3;
+      return 4;
+    };
+    const section = (title,list) => {
+      if (!list.length) return '';
+      return `<div class="pick-set"><h3>${esc(title)}</h3>${list.map(s => {
+        const i = matches.push(s)-1, p = byId.get(s.id);
+        const text = s.note ? 'Alternate walking approach' : p ? meta(esc(p.l),esc(p.z)) : esc(s.area);
+        return press('choose:'+i,(p ? symbol(p) : '<span class="walk-pin">'+ico('path',17)+'</span>')+
+          `<span><strong>${esc(s.name)}</strong><small>${Number.isInteger(s.node) ? text : 'Outside walking coverage'}</small></span>
+          ${s.id && saved.has(s.id) ? ico('heart',15,'walk-loved') : ''}`,'pick-option');
+      }).join('')}</div>`;
+    };
+    matches = [];
+    let body = '';
+    if (q) {
+      const ranked = stops.filter(s => score(s)<4).sort((a,b) => score(a)-score(b) ||
+        Number(saved.has(b.id))-Number(saved.has(a.id)));
+      body = section('Matches',ranked);
+    } else {
+      const favorites = citySaves('sh').map(p => places.get(p.i));
+      const nearby = sides.map(s => places.get(s.id)).filter(s => !saved.has(s.id));
+      const other = [...places.values()].filter(s => !saved.has(s.id) && !nearby.includes(s));
+      body = section('Saved places',favorites) + section('Along the way',nearby) +
+        section('Shanghai',other.slice(0,10)) + section('Streets and junctions',entries) +
+        section('More places',other.slice(10));
+    }
+    $('walkMatches').innerHTML = body || '<div class="blank"><h3>No matching place</h3><p>Try a shorter name or choose a point on the map.</p></div>';
+    $('sheet').scrollTop = 0;
+  }
+  function applyStop(s, choice = pick || nextEmpty()) {
+    if (!Number.isInteger(s?.node)) return outside(s?.name || 'This point');
+    if (choice.insert && draft.stops.length >= 8) return announce('This walk has six stops already.');
+    const stop = { name:s.name,node:s.node,gap:s.gap||0,id:s.id,wait:s.wait||0 };
+    dismiss();
+    pick = null;
+    root.classList.remove('walk-picking');
+    if (choice.insert) draft.stops.splice(choice.index,0,stop);
+    else draft.stops[choice.index] = stop;
+    modified();
+  }
+  function include(id) {
+    const s = places.get(id), book = feature, old = book || chosen;
+    const add = () => {
+      if (book) customize(book);
+      if (draft.stops.length>=8) return;
+      const near = sides.find(entry => entry.id===id);
+      // Insert at the closest part of the existing line. Keep a visit off
+      // the line as a short out-and-back, even when the original is a loop.
+      const stops = draft.stops;
+      const line = book ? network.split(old.path,stops.map(t => t.node)) : chosen;
+      const j = stops.findIndex(t => t.node === s.node);
+      let index = stops.length-1, count = 0;
+      if (near?.branch && line) {
+        const i = line.legs.findIndex(leg => (count+=leg.path.length) >= near.index);
+        if (i !== -1) index = i+1;
+      }
+      if (j < 0) stops.splice(index,0,{ ...s });
+      else if (!stops[j].id) stops[j] = { ...s,wait:stops[j].wait };
+      draft.reference = near?.branch ? [
+        ...old.path.slice(0,near.index), ...near.branch,
+        ...network.reverse(near.branch), ...old.path.slice(near.index),
+      ] : null;
+      draft.selected = null;
+      draft.id = '';
+    };
+    if (feature) return open('plan',true,add);
+    if (draft.stops.length>=8) return announce('This walk has six stops already.');
+    dismiss();
+    add();
+    redrawPlan({ rebuild:true,refit:true });
+  }
+
+  function mapPicker() {
+    dismiss();
+    pick = chooser;
+    root.classList.add('walk-picking');
+    setCollapsed(false);
+    layout(head(pickTitle(pick),minor('cancel','x','Cancel'),'Back to planner')+
+      '<p class="walk-prompt">Tap a pin or street on the map.</p>');
+    setSheet('half');
+    planMap();
+    if (!mobile.matches) canvas.focus({preventScroll:true});
+  }
+  function cancelPick() {
+    pick = null;
+    root.classList.remove('walk-picking');
+    setSheet('half');
+    redrawPlan({ refit:true });
+  }
+  function tap(x,y) {
+    const action = layer.hit(x,y);
+    if (pick || (page==='plan' && !chosen && !prepared && !action)) {
+      if (action?.startsWith('use:')) return applyStop(places.get(action.slice(4)));
+      const xy = { x:V.x+(x-V.ox)/V.z, y:V.y+(y-V.oy)/V.z };
+      const stop = network.nearest(xy,100);
+      if (!stop) return announce('No mapped approach within 100 m. Try a nearby street.');
+      applyStop({ ...stop, name:'Map point' });
+    } else if (action) run(action,true);
+    else if (mobile.matches && root.dataset.sheet === 'half') setSheet('peek');
+  }
+  function cursor(x,y) {
+    return layer.hit(x,y) ? 'pointer' : pick || (page === 'plan' && !prepared) ? 'crosshair' : '';
+  }
+
+  function position(use = false) {
+    if (pick && !use) { chooser = pick; use = true; }
+    const token = pending;
+    const problem = message => {
+      if (!active() || token !== pending || activeModal !== 'walkHere') return;
+      showModal('walkHere','Location unavailable',
+        '<p class="fine">'+esc(message)+' Choose a street or pin instead.</p>',{compact:true});
+    };
+    if (!use) {
+      chooser = null;
+      const clear = userPoint ? minor('forget','x','Clear my location') : '';
+      return showModal('walkPosition','Map position',
+        `<div class="reading"><p>Show your current position on this map. The browser takes one reading.</p></div>
+        ${press('position',ico('nav',17)+'Show my location','detail-link')}${clear}`,{compact:true});
+    }
+    showModal('walkHere','Finding your location',
+      '<p class="fine">Waiting for a single reading from your browser.</p>',{compact:true});
+    if (!navigator.geolocation) return problem('This browser does not provide a location.');
+    navigator.geolocation.getCurrentPosition(({coords}) => {
+      if (!active() || token !== pending || activeModal !== 'walkHere') return;
+      const xy = project(coords.latitude,coords.longitude), stop = network.nearest(xy);
+      if (!stop) return problem('Your position is outside the walking network.');
+      if (!Number.isFinite(coords.accuracy) || coords.accuracy > 150)
+        return problem('The reading is too imprecise for this walk.');
+      userPoint = { ...xy, accuracy:coords.accuracy/1000,
+        time:new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}) };
+      document.querySelector('[data-act=position]').classList.add('positioned');
+      dismiss();
+      if (chooser) applyStop({ ...stop, name:'My location' },chooser);
+      else animateTo(centeredView(userPoint,Math.max(V.z,250)));
+    },() => problem('Couldn’t get a reading.'),{ maximumAge:30000,timeout:10000 });
+  }
+  function storeWalks(added) {
+    try {
+      localStorage.setItem(store,JSON.stringify({ walks:[...hearts],plans:bookmarks }));
+      announce(added?'Saved to Walks on this device':'Removed from saved walks');
+    } catch { announce('Walks are saved for this session only'); }
+    const button = panel.querySelector('[data-walk=save]');
+    if (button) button.outerHTML = star(added);
+  }
+  // Include the actual street geometry. A copy edit in the walk book
+  // changes the file digest, but need not invalidate a saved route.
+  function coordinate(node) {
+    const { base,nodes } = network.data;
+    return [Math.round(base[0]*1e5)+nodes[node*2],Math.round(base[1]*1e5)+nodes[node*2+1]];
+  }
+  const trace = path => [network.from(path[0]),...path.map(network.to)].map(coordinate);
+  function saveWalk() {
+    if (feature) {
+      const add = !hearts.has(feature.id);
+      if (add) hearts.add(feature.id);
+      else hearts.delete(feature.id);
+      storeWalks(add);
+    } else if (draft.id) {
+      const i = bookmarks.findIndex(b => b.id === draft.id);
+      if (i>=0) bookmarks.splice(i,1);
+      draft.id = '';
+      storeWalks(false);
+    } else if (chosen) {
+      const first = draft.stops[0], last = draft.stops.at(-1);
+      const name = first.node === last.node ? 'Loop from '+short(first.name) :
+        short(first.name)+' to '+short(last.name);
+      const locate = draft.stops.some(s => s.name==='My location');
+      showModal('walkSave','Save walk',
+        `<form id="savePlan"><label>Walk name<input type="text" id="planTitle" value="${esc(name)}"
+          required maxlength="180" autocomplete="off"></label>
+          <p class="fine">Saved in this browser on this device.${locate ?
+            ' This includes the street point closest to your location.' : ''}</p>
+          <button class="primary" type="submit">Save walk</button></form>`,{ compact:true });
+      $('savePlan').onsubmit = e => {
+        e.preventDefault();
+        draft.id = Date.now().toString(36);
+        bookmarks.unshift({ id:draft.id,title:$('planTitle').value.trim() || name,time:budget,checksum,
+          stops:draft.stops.map(({node,name,gap,id,wait}) => ({ node,name,gap,id,wait,at:coordinate(node) })),
+          path:chosen.path, trace:trace(chosen.path) });
+        dismiss();
+        storeWalks(true);
+      };
+    }
+  }
+  function intact(b) {
+    if (!b || !Array.isArray(b.stops) || b.stops.length<2 || b.stops.length>8 ||
+        !Number.isInteger(b.time) || b.time<1 || b.time>1440 ||
+        !Array.isArray(b.path) || !b.path.length ||
+        !b.stops.every(s => s && point(s.node) && typeof s.name==='string' && Number.isInteger(s.wait)) ||
+        !b.path.every(id => Number.isInteger(id) && id && Math.abs(id)<=network.data.edges.length/4))
+      return false;
+    return (b.checksum===checksum || JSON.stringify(b.trace)===JSON.stringify(trace(b.path))) &&
+      !!network.split(b.path,b.stops.map(s => s.node));
+  }
+  function restore(id) {
+    const b = bookmarks.find(e => e.id===id);
+    if (!intact(b)) return b ? changedWalk(b) : announce('Walk unavailable');
+    open('plan',true,() => {
+      draft = { ...blankDraft(),id:b.id,stops:b.stops.map(s => ({ ...s })),reference:b.path };
+      budget = b.time;
+    });
+  }
+  function changedWalk(b) {
+    const recovered = Array.isArray(b.stops) && b.stops.length>=2 && b.stops.length<=8 &&
+      b.stops.map(s => {
+        if (!Array.isArray(s?.at) || typeof s.name!=='string' || !Number.isInteger(s.wait)) return null;
+        const p = project(s.at[1]/1e5,s.at[0]/1e5);
+        const now = network.nearest(p,25);
+        if (!now) return null;
+        const pin = byId.get(s.id)?.xy;
+        const gap = pin ? Math.round(network.gap(pin,point(now.node))) : (s.gap||0)+now.gap;
+        if (gap>160) return null;
+        return { ...s,node:now.node,gap };
+      });
+    const canOpen = recovered && recovered.every(Boolean) && Number.isInteger(b.time) && b.time>=1 && b.time<=1440;
+    showModal('walkChanged','Walking map updated',
+      '<div class="reading"><h3>'+esc(b.title)+'</h3><p>The saved line is from an older map. ' +
+      (canOpen ? 'You can plan again from the same stops. The route may change.' :
+        'Some stops no longer have a matching street approach.') + '</p></div>' +
+      (canOpen ? press('replan','Plan from saved stops','detail-link') : '') +
+      press('discard','Remove saved walk','detail-link'),{ compact:true });
+    if (canOpen) dialog.querySelector('[data-walk=replan]').onclick = () => open('plan',true,() => {
+      draft = { ...blankDraft(),stops:recovered };
+      budget = b.time;
+    });
+    dialog.querySelector('[data-walk=discard]').onclick = () => {
+      bookmarks.splice(bookmarks.indexOf(b),1);
+      dismiss();
+      storeWalks(false);
+      filterList(false);
+    };
+  }
+  function share() {
+    const p = feature || chosen;
+    if (!p) return;
+    const title = feature ? feature.title : routeName(p);
+    const route = feature ? endpoints(feature) : draft.stops;
+    const text = ['Shanghai · '+title,km(p.metres)+' · '+clock(p.minutes)+' walking',
+      route.map(s => s.name+(s.wait ? ' ('+clock(s.wait)+')' : '')).join(' → '),
+      feature?.why,feature?.note,
+      feature && location.protocol.startsWith('http') ? location.href.split('#')[0]+'#'+base+'/'+feature.id : ''
+    ].filter(Boolean).join('\n');
+    showModal('walkShare','Share walk',
+      `<div class="reading"><h3>${esc(title)}</h3><p>${esc(route[0].name)} → ${esc(route.at(-1).name)}</p>
+      <p class="fine">The GPX file includes the full planned line and street approaches. Check access locally.</p>
+      </div>${press('copy',ico('copy',18)+(feature && location.protocol.startsWith('http') ?
+        'Copy walk and link' : 'Copy walk summary'),'detail-link')}
+      ${press('gpx',ico('download',18)+'Download GPX','detail-link')}`,{ compact:true });
+    dialog.querySelector('[data-walk=copy]').onclick = () => copyText(text);
+    dialog.querySelector('[data-walk=gpx]').onclick = () => {
+      const data = network.data;
+      const position = u => 'lat="'+(data.base[1]+data.nodes[2*u+1]/1e5).toFixed(5)+
+        '" lon="'+(data.base[0]+data.nodes[2*u]/1e5).toFixed(5)+'"';
+      const names = route.map(s => '<wpt '+position(s.node)+'><name>'+esc(s.name)+'</name></wpt>');
+      const track = [network.from(p.path[0]),...p.path.map(network.to)];
+      download('<?xml version="1.0" encoding="UTF-8"?>\n' +
+        '<gpx version="1.1" creator="City Atlas" xmlns="http://www.topografix.com/GPX/1/1">' +
+        '<metadata><name>'+esc(title)+'</name><desc>'+esc(data.attribution+' · '+data.license)+'</desc></metadata>' +
+        names.join('')+'<trk><name>'+esc(title)+'</name><trkseg>'+
+        track.map(u => '<trkpt '+position(u)+'/>').join('')+'</trkseg></trk></gpx>',
+        'Shanghai-'+(feature?.id || 'walk')+'.gpx','application/gpx+xml');
+      dismiss();
+    };
+  }
+  function about() {
+    const refs = feature?.refs || [...new Set((chosen?.highlights || []).flatMap(h =>
+      network.sources.get(h.walk)))];
+    const links = refs.map(ref => {
+      const [publisher,title,url] = network.data.references[ref];
+      return ext(publisher+' · '+title,url,'menu-link');
+    }).join('');
+    showModal('walkAbout',feature ? 'Sources and route notes' : 'About Shanghai walks',
+      `<div class="reading">
+       <h3>${esc(feature?.title || 'Walking in Shanghai')}</h3>
+       <p>These walks follow streets selected for what you can see along the way. Guides inform the selection. The atlas connects the sections on an OpenStreetMap street network.</p>
+       <p>Choose a start or a finish for ideas. A walk can follow several routes and the smaller streets between them. With both ends set, the planner compares the shortest path with alternatives, looking for long stretches worth walking and natural changes of scene. Your stops stay in order.</p>
+       <p>Times assume 70 metres per minute. The planner allows another 15% for crossings, with a minimum of three minutes. Add visit time separately. Ideas with one end open include up to 90 minutes of walking. Set both ends to plan a longer walk.</p>
+       <p>Coverage includes central Shanghai on each bank, plus Qibao, Zhujiajiao and Nanxiang. We keep the banks and outlying towns separate. A pin may be up to 160 metres from a mapped approach. Check the actual entrance.</p>
+       <p>Use for planning. Street lines can represent a road rather than a particular sidewalk. Routes have not been checked on foot. Check access, hours, stairs, crossings and closures locally. Follow public paths and respect private entrances.</p>
+       ${links ? '<h3>Further reading</h3>'+links : ''}
+       <p class="fine">${ext('© OpenStreetMap contributors','https://www.openstreetmap.org/copyright')}
+        · ${ext('ODbL 1.0','https://opendatacommons.org/licenses/odbl/1-0/')}</p></div>`);
+  }
+  function fit(animate = true) {
+    if (!network) return;
+    resizeMap();
+    let points = [];
+    if (!page) {
+      // Outlying towns are shown in the list. Including them in the initial
+      // camera would reduce every central Shanghai walk to a few pixels.
+      if (!visible.length) return cityCenter(animate);
+      if (visible.length>10) {
+        const {w,h} = viewBox();
+        const zoom = Math.min(w/(mobile.matches ? 7.8 : 9.1),h/6.6,155);
+        return animateTo(centeredView(project(31.226,121.470),zoom),animate);
+      }
+      points = visible.flatMap(w => w.points);
+    } else if (feature) {
+      points = section>=0 ? network.line(feature.legs[section].path) : feature.points;
+    } else {
+      const part = stretches[section];
+      points = part ? network.line(chosen.path.slice(part.index,part.end)) :
+        estimate?.choices.length ? estimate.choices.flatMap(r => network.line(r.path)) :
+        view.paths.flatMap(r => r.points);
+      if (!points.length) points = draft.stops.filter(Boolean).map(s => point(s.node));
+    }
+    if (!points.length) cityCenter(animate);
+    else fitPlaces(points.map(xy => ({ xy })),animate,points.length===1 ? 166 : V.max);
+  }
+  function showAll() {
+    if (mobile.matches && root.dataset.sheet==='full') setSheet('half');
+    if (section >= 0) {
+      if (feature) return chooseSection(section,false);
+      if (chosen) return stretch(section);
+    }
+    fit();
+  }
+  function run(command,fromMap = false) {
+    const [name,key] = command.split(':'), i = Number(key);
+    switch (name) {
+      case 'back': return back();
+      case 'retry': return retry?.();
+      case 'show': return open(key);
+      case 'filter':
+        filter = key;
+        return filterList(true);
+      case 'reset': return resetLibrary();
+      case 'start':
+        return open('plan',true,() => { draft=blankDraft();budget=45; });
+      case 'destination': return open('plan',true,() => destination(key));
+      case 'restore': return restore(key);
+      case 'clear':
+        draft=blankDraft();
+        return modified();
+      case 'idea': {
+        const item=ideas[i], [first,last]=draft.stops;
+        if (!item) return;
+        draft.browse = { stops:draft.stops.map(s => s && { ...s }),index:i };
+        draft.stops = item.via ? [first || { ...last,wait:0 },item.via,last || { ...first,wait:0 }] :
+          [first || item.other,last || item.other];
+        draft.reference=item.path;
+        draft.idea=item.title;
+        draft.selected = null;
+        draft.id='';
+        setCollapsed(false);
+        if (mobile.matches) setSheet('half');
+        return redrawPlan({ rebuild:true, refit:true });
+      }
+      case 'example':
+        customize(network.featured.get('garden'));
+        return modified();
+      case 'custom': {
+        const book = feature;
+        return open('plan',true,() => customize(book));
+      }
+      case 'save': return saveWalk();
+      case 'share': return share();
+      case 'about': return about();
+      case 'place': return showPlace(key);
+      case 'include': return include(key);
+      case 'pin':
+        dismiss();
+        if (mobile.matches) setSheet('half');
+        return animateTo(centeredView(byId.get(key).xy,Math.max(V.z,330)));
+      case 'leg': return chooseSection(i,fromMap);
+      case 'at':
+        if (mobile.matches) setSheet('half');
+        return animateTo(centeredView(point(endpoints(feature)[i].node), Math.max(430,V.z)));
+      case 'fit':
+        if (mobile.matches) setSheet('half');
+        section=-1;
+        for (const btn of $$('.walk-leg',panel)) btn.setAttribute('aria-pressed','false');
+        featuredMap();
+        return fit();
+      case 'approach':
+        return applyStop(approaches.get(draft.stops[alternate.index].id),{ index:alternate.index,insert:false });
+      case 'option': return chooseRoute(i);
+      case 'stretch': return stretch(i);
+      case 'time': return timePicker();
+      case 'wait': return timePicker(i);
+      case 'extend': return setBudget(i);
+      case 'original': return setBudget(i,true);
+      case 'earlier': return earlier();
+      case 'finish':
+        dismiss();
+        draft.stops.splice(i+1);
+        return modified();
+      case 'reverse':
+        draft.stops.reverse();
+        return modified(chosen && network.reverse(chosen.path));
+      case 'add': return picker({ index:draft.stops.length-1,insert:true });
+      case 'pick': return picker({ index:i,insert:false });
+      case 'choose': return applyStop(matches[i],chooser);
+      case 'use': return applyStop(places.get(key));
+      case 'remove':
+        dismiss();
+        if (i>0 && i<draft.stops.length-1) draft.stops.splice(i,1);
+        else draft.stops[i] = null;
+        return modified();
+      case 'earlier-stop':
+      case 'later-stop': {
+        const j = chooser.index, k = j + (name==='earlier-stop' ? -1 : 1);
+        dismiss();
+        [draft.stops[j],draft.stops[k]] = [draft.stops[k],draft.stops[j]];
+        return modified();
+      }
+      case 'map': return mapPicker();
+      case 'cancel': return cancelPick();
+      case 'locate-start':
+        chooser = { index:0,insert:false };
+        return position(true);
+      case 'here':
+      case 'position': return position(true);
+      case 'forget':
+        dismiss();
+        clearPosition();
+        scheduleMap();
+        announce('Location cleared');
+        return;
+    }
+  }
+  document.addEventListener('click',e => {
+    const btn = e.target.closest('button[data-walk]');
+    if (btn && !btn.disabled) run(btn.dataset.walk);
+  });
+  function previewWalk(e) {
+    if (!active() || page || !network || mobile.matches) return;
+    const card = e.target.closest('.walk-card');
+    const id = card && !['focusout','pointerleave'].includes(e.type)
+      ? card.dataset.walk.replace(/^show:/,'') : '';
+    if (id === hover) return;
+    hover = id;
+    overview();
+  }
+  for (const event of ['pointerover','pointerleave','focusin','focusout']) panel.addEventListener(event,previewWalk);
+  return { active,open,follow,close,keydown,placeLink,fit,showAll,tap,cursor,position,
+    draw:boxes => layer.draw(view,boxes) };
+})();

@@ -497,8 +497,9 @@ function reset() {
   updateResults();
   cityCenter();
 }
-function chooseCity(id, options = {}) {
+function chooseCity(id, options = {}, record = true) {
   if (!cities[id]) return;
+  if (walkUI.active()) walkUI.close(false);
   dismiss();
   cityPicker.close();
   closeDetail(false);
@@ -509,6 +510,7 @@ function chooseCity(id, options = {}) {
   city = cities[id];
   filters = { ...defaultFilters(), ...options };
   root.dataset.city = code;
+  $('walkButton').hidden = code !== 'sh';
   $('cityName').textContent = city.city;
   $('cityButton').setAttribute('aria-label', 'Switch city, ' + city.city);
   $('cityButton').classList.toggle('long', city.city.length > 9);
@@ -520,7 +522,7 @@ function chooseCity(id, options = {}) {
   updateResults();
   updateSaveUI();
   document.title = city.city + ' · City Atlas';
-  updateFragment(id);
+  if (record) updateFragment(id);
 }
 function setPriority(priority) {
   if (searchBefore) {
@@ -811,7 +813,9 @@ function detailHTML(p) {
     '</span>' +
     ico('chevDown', 14) +
     '</button>' +
-    '<div class="full-content"><section class="why"><h3>Why go</h3><p>' +
+    '<div class="full-content">' +
+    (cityOf(p) === 'sh' ? walkUI.placeLink(p) : '') +
+    '<section class="why"><h3>Why go</h3><p>' +
     esc(p.w) +
     '</p></section>' +
     '<section class="visit"><h3>' +
@@ -1003,7 +1007,9 @@ function directions() {
     esc(p.d || name) +
     '</p><p class="caption">' +
     esc(p.pn && p.pn !== p.d ? p.pn : '') +
-    '</p><div class="link-stack">' +
+    '</p>' +
+    (cityOf(p) === 'sh' ? walkUI.placeLink(p) : '') +
+    '<div class="link-stack">' +
     local +
     ext('Directions in Apple Maps', apple, 'menu-link') +
     ext('Directions in Google Maps', google, 'menu-link') +

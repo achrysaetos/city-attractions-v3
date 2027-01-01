@@ -26,13 +26,27 @@ One floating panel shows the list or the selected place. Use the back arrow to r
 
 Press **Escape** to go back. The **More options** menu includes map appearance, location, city comparisons, selection history and CSV export.
 
+## Walk Shanghai
+
+In Shanghai, select the walking figure in the toolbar or **Plan a walk here** on a place card. The walks take over the same panel. Back returns to the previous place or list. Other cities keep the regular guide.
+
+- **Browse** the 44 walks by name, street or nearby place. The short filter means 20 minutes of walking or less. Choose **Loops** to get back to the start. Select a section to find it on the map. Use the fit button to see the whole route again.
+- **Choose one end** in **Plan a walk**. Use **My location** for one reading or pick a place, a street junction or a point on the map. Leave the finish open and set the time available for up to three ideas. **Loop back here** appears when a good circuit fits. You can also start with a finish to get ideas ending there. Open an idea to see the streets, then use **Back** to compare it with the others.
+- **Compare** the recommended line with the shortest mapped option. A route can follow parts of several walks. The planner favors long, interesting stretches and changes of scene that justify the extra time. When the direct street is already a good walk, it can be the first choice. Tap a time, the gray line or its badge. Blue marks the selected walk. **Along this route** describes the sections you’ll actually follow. **Street by street** lists the mapped roads and paths in order.
+- **Edit** with **Add stop**, or choose a place along the route. Up to six intermediate stops stay in your chosen order. Use a stop’s clock for visit time. With two or more stops, tap a name to move it earlier or later. If the shortest route won’t fit, you can allow more time or explicitly choose an earlier finish. Reversing a walk also reverses the order of visits.
+- **Save** with the heart. Open **Walks → Saved** to return to the walk on this device. Walks are separate from the saved-place backup. A saved plan stores street points and its path, including a nearby point if you used your location. Use **Share → Download GPX** to keep a portable track. Sharing that file reveals these points. Featured walks also have links, such as `#sh/walks/bund`. Personal stops stay out of URLs. After a map update, if the saved line no longer matches, you can replan using any matching stops or remove the walk.
+
+**Coverage.** The first edition includes central Shanghai, each bank of the Huangpu separately, and three separate networks in Qibao, Zhujiajiao and Nanxiang. Of the 183 Shanghai places, 157 have a mapped approach within 160 metres. A pin and a public street entrance can differ. The planner shows the gap and measures from street to street. Where the East Nanjing crossing is a better approach to the Bund, you can choose it explicitly. Look for the last steps to the raised promenade on site. Split a trip across the river around a ferry or metro ride.
+
+**Time and access.** Times assume 4.2 km/h. The planner adds 15% for crossings, rounded up to at least three minutes, plus any visit times. The walk library and idea cards show walking time alone. Ideas fit the budget including crossings, with up to 90 minutes on foot. You can plan longer trips by setting both ends. Street lines may represent road centers. Check entrances, opening hours, crossings, stairs and closures locally. These are planning suggestions without live navigation or a step-free guarantee. [Sources, routing and tests](../walks/README.md)
+
 ## Saved places and location
 
-Saved hearts and display preferences use browser storage. Before changing browsers or moving the file, use **Saved places → Manage saved places → Back up saved places**. Importing a backup merges matching IDs. **Map position → Use my location** is optional and requests one reading. The app keeps it in memory until you clear it, change cities, or reload. You can also pan and sort by the map center. Directions and source websites require a connection.
+Saved hearts and display preferences use browser storage. Before changing browsers or moving the file, use **Saved places → Manage saved places → Back up saved places**. Importing a backup merges matching IDs. **Map position → Use my location** is optional and requests one reading. The map keeps this reading in memory until you clear it, change cities or reload. When you choose it as a walking stop, the planner retains the nearby street point in your draft. You can also pan and sort by the map center. Directions and source websites require a connection.
 
 ## Build the offline map
 
-Run the build from the repository root with Python 3.10 or newer. It uses the standard library and works offline. The compressed web data contains all 19 maps, the selected visits, sources and comparison notes. The full research database is optional for this step.
+Run the build from the repository root with Python 3.10 or newer. It uses the standard library and works offline. The compressed web data contains all 19 maps, the selected visits, sources and comparison notes. The full research database is optional for this step. The builder embeds the separate [walking network](../data/walks-sh.bin) in the same HTML file.
 
 ```sh
 python3 app/build.py data/atlas.bin --csv outputs/City-Atlas.csv
@@ -48,7 +62,7 @@ Open `outputs/City-Atlas.html` directly in a browser. The CSV contains one row p
 
 ## Publish on GitHub Pages
 
-GitHub Pages uses **Deploy from a branch → main → / (root)**. Jekyll assembles [index.html](../index.html) from the same app sources. The [web loader](../app/pages.js) downloads [data/atlas.bin](../data/atlas.bin) from the same site, checks the SHA-256 digest of its uncompressed JSON and caches the verified copy when permitted. For a new edition, put the digest printed by the builder in `app/pages.js` and commit both files together. Keep the generated HTML, CSV and large database outside Git.
+GitHub Pages uses **Deploy from a branch → main → / (root)**. Jekyll assembles [index.html](../index.html) from the same app sources. The [web loader](../app/pages.js) downloads [data/atlas.bin](../data/atlas.bin) from the same site, checks the SHA-256 digest of its uncompressed JSON and caches the verified copy when permitted. For a new edition, put the digest printed by the builder in `app/pages.js` and commit both files together. The Shanghai network downloads only when a user opens Walks, including through a direct link. Update its [own checksum](../app/walks.js) when rebuilding [the walking data](../walks/README.md#rebuild-the-walking-network). Keep the generated HTML, CSV and large database outside Git.
 
 ## Test the app
 
@@ -56,9 +70,10 @@ With [Playwright for Python](https://playwright.dev/python/) and Chromium instal
 
 ```sh
 python3 app/check.py outputs/City-Atlas.html
+node walks/check.js
 ```
 
-Pass `--browser /path/to/chromium` to select an executable. Generated maps belong in release assets. The build leaves the original HTML and database unchanged.
+Pass `--browser /path/to/chromium` to select an executable. The browser tests include desktop and phone planning, GPX and saving. The second check needs Node 18 or newer. Use `node walks/check.js --audit` to exercise every nearby pair of Shanghai approaches. Generated maps belong in release assets. The build leaves the original HTML and database unchanged.
 
 ## Maps and type
 

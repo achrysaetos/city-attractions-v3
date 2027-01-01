@@ -7,6 +7,7 @@ import io
 import json
 import math
 import shutil
+import xml.etree.ElementTree as ET
 
 from playwright.sync_api import sync_playwright
 from build import INDEX, read_tag, validate
@@ -777,6 +778,121 @@ def check_files(page, data):
     print("Checked complete CSV and saved-place export and import.")
 
 
+def check_walks(page, phone, book):
+    """Drive the same planner on phones and desktop with the network disabled."""
+    def press(key):
+        target = page.locator(key if key.startswith(("#", "[")) else f'[data-walk="{key}"]')
+        target.tap() if phone else target.click()
+
+    def track():
+        press("share")
+        with page.expect_download() as result:
+            press("gpx")
+        file = result.value
+        doc = ET.parse(file.path())
+        file.delete()
+        points = [p.attrib for p in doc.findall(".//{*}trkpt")]
+        stops = [p.attrib for p in doc.findall(".//{*}wpt")]
+        assert points[0] == stops[0] and points[-1] == stops[-1]
+        assert all(s in points for s in stops)
+        return points
+
+    page.evaluate("chooseCity('ty')")
+    assert page.locator('#walkButton').is_hidden()
+    page.evaluate("chooseCity('sh')")
+    press("#walkButton")
+    page.wait_for_selector('#walkList .walk-card')
+    assert page.locator('#walkList .walk-card').count() == len(book["walks"])
+    press("filter:loop")
+    assert page.locator(".walk-card").count() >= 1
+    press("filter:")
+    press("show:garden")
+    assert page.url.endswith("#sh/walks/garden")
+    press("leg:0")
+    assert page.locator('[data-walk="leg:0"]').get_attribute("aria-pressed") == "true"
+    original = track()
+    press("place:sh-d3276134")
+    press("include:sh-d3276134")
+    added = track()
+    assert len(added) > len(original)
+    it = iter(added)
+    assert all(pt in it for pt in original), "Adding a nearby stop lost the chosen walk"
+    press("reverse")
+    assert track() == added[::-1]
+    press("wait:1")
+    press("minutes:10")
+    assert "10 min at stops" in page.locator("#planAnswer").inner_text()
+    press('[data-walk^="original:"]')
+    assert track() == added[::-1]
+    press("clear")
+    press("example")
+    for minutes, name in [(20, "17 min"), (30, "Wuyuan"), (45, "The long way via Anfu")]:
+        press("time")
+        press(f"minutes:{minutes}")
+        assert name in page.locator("#planAnswer").inner_text()
+    press("stretch:0")
+    assert page.locator('[data-walk="stretch:0"]').get_attribute("aria-pressed") == "true"
+    press('[data-act=fit]')
+    assert page.locator('[data-walk="stretch:0"]').get_attribute("aria-pressed") == "false"
+    press("save")
+    page.fill("#planTitle", "Test walk")
+    press("#savePlan button")
+    press("back")
+    page.wait_for_selector(".walk-intro")
+    press("back")
+    page.wait_for_selector("#walkList")
+    press("filter:saved")
+    page.fill("#walkQuery", "Wukang Mansion")
+    assert page.locator('[data-walk^="restore:"] .walk-mini').count() == 1
+    press('[data-walk^="restore:"]')
+    assert "The long way via Anfu" in page.locator("#planAnswer").inner_text()
+    press("clear")
+    # Start at one pin. The return walk uses both Rockbund and the
+    # building side of the Bund. Opening it must preserve the line.
+    press("pick:0")
+    page.fill("#walkFind", "Da Hu Chun, Middle Sichuan Road")
+    press("choose:0")
+    cards = page.locator('[data-walk^="idea:"]')
+    ideas = cards.all_inner_texts()
+    assert len(ideas) >= 2
+    loop = cards.filter(has_text="Loop back here")
+    press(loop.get_attribute("data-walk"))
+    assert "Yuanmingyuan" in page.locator("#planDetails").inner_text()
+    assert "The clock and the dome" in page.locator("#planDetails").inner_text()
+    circuit = track()
+    assert circuit[0] == circuit[-1] and len(circuit)>20
+    press("reverse")
+    assert track() == circuit[::-1]
+    press("back")
+    assert cards.all_inner_texts() == ideas
+    press("clear")
+    press("pick:0")
+    page.fill("#walkFind", "Shanghai K11 Art Mall")
+    press("choose:0")
+    press(loop.get_attribute("data-walk"))
+    options = page.locator(".plan-compare button")
+    assert 2 <= options.count() <= 4
+    assert "Direct" in options.last.inner_text()
+    assert "36 min" in page.locator('.plan-compare button[aria-pressed="true"]').inner_text()
+    press("clear")
+    press("pick:0")
+    page.fill("#walkFind", "外滩")
+    press("choose:0")
+    assert page.locator('[data-walk^="idea:"]').count()
+    press("pick:1")
+    page.fill("#walkFind", "Top of Shanghai Observatory")
+    press("choose:0")
+    assert "separate walking networks" in page.locator("#planAnswer").inner_text()
+    press("pick:1")
+    page.fill("#walkFind", "Peace Hotel corner")
+    press("choose:0")
+    press("approach")
+    assert "East Nanjing crossing" in page.locator(".plan-inputs").inner_text()
+    assert "last steps" in page.locator("#planAnswer").inner_text()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    print("Checked walks, time budgets, exact GPX reversals, saved routes and river crossings.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("html", type=Path)
@@ -784,6 +900,7 @@ def main():
     args = parser.parse_args()
     html = args.html.read_text(encoding="utf-8")
     data = read_tag(html, INDEX)
+    book = read_tag(html, '<script id="walkData" type="application/json">')
     validate(data)
     errors = []
     with sync_playwright() as playwright:
@@ -800,6 +917,7 @@ def main():
             if not phone:
                 check_files(page, data)
                 check_position(page)
+            check_walks(page, phone, book)
             page.context.close()
         browser.close()
     assert not errors, errors

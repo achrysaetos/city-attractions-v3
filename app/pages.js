@@ -1,8 +1,7 @@
 // GitHub Pages serves this data alongside the application at any project path.
 // Verify the uncompressed JSON so gzip metadata can vary between build hosts.
-async function publishedData() {
-  const checksum = 'b4fee4ea871de574a333a691748dcfc8972250b6b5979ac3768163538d633426';
-  const source = new URL('./data/atlas.bin?v=' + checksum.slice(0, 16), document.baseURI).href;
+async function publishedData(file = 'atlas', checksum = 'b4fee4ea871de574a333a691748dcfc8972250b6b5979ac3768163538d633426') {
+  const source = new URL('./data/' + file + '.bin?v=' + checksum.slice(0, 16), document.baseURI).href;
 
   async function extract(bytes) {
     if (new Uint8Array(bytes)[0] === 0x1f) {

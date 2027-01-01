@@ -2,7 +2,7 @@
 
 An interactive guide to **2,982 places in 19 cities** across Asia and Europe. Find a place worth planning a day around, see what’s nearby and save your picks on the map.
 
-**[Open City Atlas](https://achrysaetos.github.io/city-attractions-v3/)** · [Choose a city](#choose-a-city) · [Offline map and data](#offline-map-and-data) · [How places are chosen](#how-places-are-chosen)
+**[Open City Atlas](https://achrysaetos.github.io/city-attractions-v3/)** · [Shanghai walks](#walk-shanghai) · [Choose a city](#choose-a-city) · [Offline map and data](#offline-map-and-data) · [How places are chosen](#how-places-are-chosen)
 
 [![Shanghai on desktop, with a ranked list of 183 places beside a map of both banks of the Huangpu](docs/screenshots/shanghai.png)](https://achrysaetos.github.io/city-attractions-v3/#sh)
 
@@ -20,6 +20,20 @@ Start at [The Bund](https://achrysaetos.github.io/city-attractions-v3/#sh-c75611
   <img src="docs/screenshots/dongjin-ferry.png" width="31%" alt="The Dongjin ferry selected on the Shanghai Experiences map, with its local name and directions">
   <img src="docs/screenshots/tower-of-london.png" width="31%" alt="Tower of London visitor tips, booking advice, nearest station and nearby sights">
 </p>
+
+## Walk Shanghai
+
+Open **Walks** in Shanghai for 44 walks, from the river at dusk to the bookshops near Fudan. Select a line or a title to see the streets, what to look for and where you could stop.
+
+**Have 45 minutes after breakfast?** Choose **Plan a walk** and start at **Da Hu Chun, Middle Sichuan Road**. Leave the finish open. **Loop back here** takes you through Rockbund on Yuanmingyuan Road, turns by Suzhou Creek and brings you back along the building side of the Bund. Allow 38 minutes on foot plus six for crossings.
+
+**Try a comparison.** Choose **Plan a walk → Try the Wukang walk**. With 20 minutes available, take the direct route. With 25, follow the garden houses on Wukang Road. With 45, continue to the theatre on Anfu Road and the grocers on Middle Wulumuqi. Both ends stay fixed. Tap a time to compare or a street to find it on the map.
+
+![Comparing a 30-minute walk via Anfu Road with the 17-minute direct route, both starting at Wukang Mansion](docs/screenshots/shanghai-walks.jpg)
+
+The planner can follow several walks in a row, turn onto a connecting street or take the direct route. Add visits and set aside time at each stop. It works offline in the [current build](#rebuild-the-map-app). Use it to plan and check access on site. [Walking coverage and controls](docs/APP.md#walk-shanghai) · [How we choose streets](walks/README.md)
+
+**Adding walks to another city?** [Try the interactive guide](https://achrysaetos.github.io/city-attractions-v3/adding-walks.html) to compare routes, see how walks share streets and download the research templates. You can also [read the guide on GitHub](ADDING-WALKS.md).
 
 ## Choose a city
 
@@ -57,7 +71,7 @@ We then weigh each place against other ways to spend the same walk, meal or even
 
 ## Offline map and data
 
-The [30 December 2026 release](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.30) covers all 19 cities. Its offline map uses the previous interface. The [live atlas](https://achrysaetos.github.io/city-attractions-v3/) and the [local build](#rebuild-the-map-app) match the screenshots above.
+The [30 December 2026 release](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.30) covers all 19 cities. Its offline map predates Shanghai walks and uses the previous interface. The [local build](#rebuild-the-map-app) includes the latest features.
 
 | Download | What you get |
 | --- | --- |

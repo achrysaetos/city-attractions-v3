@@ -19,7 +19,7 @@ The worked examples come from the nine-city selection of **29 December 2026**. T
 | 7 | [Challenge the shortlist](#challenge-the-shortlist) in both directions | Likely mistakes, fixes and remaining uncertainty |
 | 8 | [Build and verify the edition](#build-and-verify-the-edition) | One research database, an offline map, a CSV and a change record |
 
-Keep the [worked examples](#worked-examples), [review thresholds](#review-thresholds) and [copyable city brief](#copyable-city-brief) handy.
+Keep the [worked examples](#worked-examples), [review thresholds](#review-thresholds) and [copyable city brief](#copyable-city-brief) handy. To research walking routes between visits, use the companion guide [How to add walks to a city](ADDING-WALKS.md).
 
 **The admission rule.** Every ranked visit needs a verified identity, a usable location inside the boundary, a feasible visit, at least one qualifying evidence route, no applicable review veto and a strong reason to spend the time. The final comparison can still cut it. **500 is a ceiling per city** across all five categories and all tiers. Stop at the last compelling visit. There are no quotas for categories, districts, publishers or evidence routes.
 

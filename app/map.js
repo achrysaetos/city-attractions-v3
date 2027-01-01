@@ -190,7 +190,7 @@ function resizeMap() {
   // Allow every outlying pin to fit with the same padding as the Fit button.
   V.min = Math.min(2.8, V.z, fitScale(dx, dy));
   scheduleMap();
-  if (changed && (filters.area || filters.sort === 'near') && !beforeDetail) refreshBounds();
+  if (!walkUI.active() && changed && (filters.area || filters.sort === 'near') && !beforeDetail) refreshBounds();
 }
 function inArea(p) {
   const q = screenXY(p.xy),
@@ -204,7 +204,7 @@ function animateTo(target, animate = true) {
   cancelAnimationFrame(glide);
   clearMapHover();
   zoomTarget = null;
-  if (!beforeDetail && (filters.area || filters.sort === 'near')) refreshBounds(animate);
+  if (!walkUI.active() && !beforeDetail && (filters.area || filters.sort === 'near')) refreshBounds(animate);
   const from = viewState(),
     z = clamp(target.z, V.min, V.max);
   const t0 = performance.now();
@@ -270,13 +270,13 @@ function refreshBounds(smooth = false) {
   clearTimeout(boundsTimer);
   boundsTimer = setTimeout(
     () => {
-      if (!beforeDetail && (filters.area || filters.sort === 'near')) updateResults(false);
+      if (!walkUI.active() && !beforeDetail && (filters.area || filters.sort === 'near')) updateResults(false);
     },
     smooth && !motion.matches ? 380 : 115
   );
 }
 function cameraChanged(smooth = false) {
-  if (!beforeDetail) {
+  if (!walkUI.active() && !beforeDetail) {
     $('areaButton').hidden = false;
     if (filters.area || filters.sort === 'near') refreshBounds(smooth);
   }
@@ -886,7 +886,8 @@ function drawMap() {
   ctx.setTransform(V.ratio, 0, 0, V.ratio, 0, 0);
   paintTerrain();
   ctx.clearRect(0, 0, V.w, V.h);
-  groups = makeGroups(obstacles);
+  groups = walkUI.active() ? [] : makeGroups(obstacles);
+  if (walkUI.active()) walkUI.draw(obstacles);
   mapLabels(obstacles);
   const next = new Map(groups.map(markerPart));
   for (const [k, el] of drawn) if (!next.has(k)) el.remove();
@@ -973,6 +974,10 @@ function setupMapEvents() {
   const surface = $('map');
   surface.addEventListener('pointermove', (e) => {
     if (drag || e.pointerType === 'touch') return;
+    if (walkUI.active()) {
+      canvas.style.cursor = walkUI.cursor(e.clientX, e.clientY);
+      return;
+    }
     const label = namedPlace(e.clientX, e.clientY);
     canvas.style.cursor = label ? 'pointer' : '';
     const hit = !label && nearestMarker(e);
@@ -1024,6 +1029,7 @@ function setupMapEvents() {
     const { marker, label, moved } = drag;
     drag = null;
     if (moved || e.type !== 'pointerup') return;
+    if (walkUI.active()) return walkUI.tap(e.clientX, e.clientY);
     if (label) openPlace(label.rows[0].i, { sibling: true, fromMap: true });
     else if (marker) openMarker(marker);
     else if (beforeDetail) closeDetail(true);
@@ -1054,7 +1060,9 @@ function setupMapEvents() {
     },
     { passive: false }
   );
-  canvas.addEventListener('dblclick', (e) => zoomBy(1.8, e.clientX, e.clientY));
+  canvas.addEventListener('dblclick', (e) => {
+    if (!walkUI.active() || !walkUI.cursor(e.clientX, e.clientY)) zoomBy(1.8, e.clientX, e.clientY);
+  });
   canvas.addEventListener('keydown', (e) => {
     const k = e.key;
     if (k === '+' || k === '=') zoomBy(1.5);

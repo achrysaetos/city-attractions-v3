@@ -1,5 +1,9 @@
 // Drawn at a common 24-point grid. Glyphs in pins are filled for legibility on small screens.
 const glyph = {
+  walk: '<circle cx="13.9" cy="3.35" r="2.1" fill="currentColor" stroke="none"/><path stroke-width="2.25" d="m5 12 1.5-3.9 5-1.9 3.9 4.3 3.7 1M11.6 6.5l-1.5 6.3 4.4 3 2 5.4M10 13l-1.5 4.5-4 3.7"/>',
+  path: '<circle cx="5" cy="18.5" r="2.6"/><circle cx="19" cy="5.5" r="2.6"/><path d="M8 18.5h9a3.25 3.25 0 0 0 0-6.5H7a3.25 3.25 0 0 1 0-6.5h9"/>',
+  clock: '<circle cx="12" cy="12" r="9.25"/><path d="M12 6.8V12l3.8 2.2"/>',
+  loop: '<path d="M20.5 12a8.5 8.5 0 1 1-3.1-6.5l2.3 2M14 8h6V2"/>',
   moreCircle:
     '<circle cx="12" cy="12" r="9.4" stroke-width="1.7"/><g fill="currentColor" stroke="none"><circle cx="7.4" cy="12" r="1.1"/><circle cx="12" cy="12" r="1.1"/><circle cx="16.6" cy="12" r="1.1"/></g>',
   outgoing: '<path d="M14 4h6v6m0-6L10 14M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4"/>',

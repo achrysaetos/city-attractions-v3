@@ -32,7 +32,7 @@ function setCollapsed(hide) {
   root.classList.toggle('collapsed', yes);
   $('fullMap').hidden = yes;
   $('showPanel').hidden = !yes;
-  $('showPanel').lastChild.textContent = selected ? ' Show details' : ' Show list';
+  $('showPanel').lastChild.textContent = walkUI.active() ? ' Show walk' : selected ? ' Show details' : ' Show list';
   if (city && city.rows[0].xy) resizeMap();
 }
 const shortScreen = matchMedia('(max-width:760px) and (max-height:500px)');
@@ -50,18 +50,18 @@ function measureSheet() {
 function setSheet(value, fromHeight = 0) {
   sheetMotion?.cancel();
   sheetMotion = null;
-  if (shortScreen.matches && value === 'half') value = selected ? 'full' : 'peek';
+  if (shortScreen.matches && value === 'half') value = selected && !walkUI.active() ? 'full' : 'peek';
   root.dataset.sheet = value;
   const full = value === 'full';
   $('grab').setAttribute('aria-expanded', full);
   $('grab').setAttribute(
     'aria-label',
-    (full ? 'Collapse ' : 'Expand ') + (selected ? 'place details' : 'list')
+    (full ? 'Collapse ' : 'Expand ') + (walkUI.active() ? 'walks' : selected ? 'place details' : 'list')
   );
-  $('grab').setAttribute('aria-controls', beforeDetail ? 'detail' : 'browse');
+  $('grab').setAttribute('aria-controls', walkUI.active() ? 'walkPanel' : beforeDetail ? 'detail' : 'browse');
   const sizeChoices = $('detail').querySelector('.choice-heading [data-act="size"]');
   if (sizeChoices) sizeChoices.setAttribute('aria-label', full ? 'Collapse places' : 'Expand places');
-  if (mobile.matches && !full && selected) $('placeBody').scrollTop = 0;
+  if (!walkUI.active() && mobile.matches && !full && selected) $('placeBody').scrollTop = 0;
   measureSheet();
   if (city?.rows[0].xy) resizeMap();
   if (!fromHeight || motion.matches || !mobile.matches) return;
@@ -88,7 +88,7 @@ function revealMap() {
   }
 }
 function updateFragment(id, addVisit = false, replaceVisit = false) {
-  // Only place visits create browser history. Panning and editing a search
+  // Place visits and walk screens create history. Panning and editing a search
   // should never require a dozen Back presses to leave a place.
   try {
     if (location.protocol === 'about:' || location.hash === '#' + id) return;
@@ -104,6 +104,7 @@ function followFragment() {
   cityPicker.close();
   const key = location.hash.slice(1),
     which = key.slice(0, 2);
+  if (walkUI.follow(key)) return;
   if (!Object.hasOwn(cities, which)) {
     chooseCity('sh');
     return;
@@ -157,6 +158,7 @@ function applyFilter() {
 }
 const action = {
   menu,
+  walks: () => walkUI.open(),
   city: cityPicker.open,
   sort: sortDialog,
   filters: () => filterDialog(),
@@ -166,7 +168,7 @@ const action = {
   dismiss,
   backModal: () => returnModal?.(),
   layers: () => layerDialog(activeModal === 'menu' ? menu : null),
-  position: () => positionDialog(activeModal === 'menu' ? menu : null),
+  position: () => walkUI.active() ? walkUI.position() : positionDialog(activeModal === 'menu' ? menu : null),
   myLocation: locateOnce,
   forget: () => {
     dismiss();
@@ -190,6 +192,7 @@ const action = {
     updateResults(false);
   },
   fit: () => {
+    if (walkUI.active()) return walkUI.showAll();
     closeDetail(false);
     fitPlaces();
     if (!filters.area) $('areaButton').hidden = true;
@@ -401,6 +404,7 @@ $('results').addEventListener('scroll', clearMapHover, { passive: true });
 document.addEventListener('keydown', (e) => {
   if (dialog.open || e.isComposing) return;
   if (cityPicker.active()) return cityPicker.keydown(e);
+  if (walkUI.active()) return walkUI.keydown(e);
   const input = ['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName);
   if (e.key === 'Escape') {
     if (beforeDetail) stepBack();
@@ -433,7 +437,7 @@ function setupSheetGestures() {
     ignore = false;
   panel.addEventListener('pointerdown', (e) => {
     if (!mobile.matches || !e.isPrimary) return;
-    const handle = e.target.closest('#grab, .detail-bar, .choice-heading, #mobileHeader, [data-sheet="half"] .detail-heading');
+    const handle = e.target.closest('#grab, .walk-head, .detail-bar, .choice-heading, #mobileHeader, [data-sheet="half"] .detail-heading');
     if (!handle || (handle.id !== 'grab' && e.target.closest('button'))) return;
     start = { y: e.clientY, h: panel.offsetHeight, stamp: e.timeStamp };
     sheetMotion?.cancel();
@@ -531,7 +535,8 @@ mobile.addEventListener('change', () => {
   setCollapsed(false);
   setSheet('half');
   resizeMap();
-  if (selected) focusPlace(selected, { animate: false });
+  if (walkUI.active()) walkUI.fit(false);
+  else if (selected) focusPlace(selected, { animate: false });
   else cityCenter(false);
 });
 window.addEventListener('hashchange', followFragment);

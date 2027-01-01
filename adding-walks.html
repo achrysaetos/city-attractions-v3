@@ -1,0 +1,1232 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A City Atlas field guide to researching, mapping and testing walking routes, with two interactive examples from Shanghai.">
+<title>How to add walks to a city · City Atlas</title><style>:root{--ink:#183930;--dim:#4a675e;--green:#006453;--pine:#0e3b32;--sky:#d9efe5;--paper:#fbfbf7;--white:#fff;--line:#cfddd4;--soft:#eef4ef;--warm:#f8efdf;--amber:#764617;--sun:#f2cf95;--serif:Georgia,"Iowan Old Style",serif;--body:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--code:ui-monospace,"SFMono-Regular",Consolas,monospace;font:16px/1.66 var(--body);color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:25px}
+body,h1,h2,h3,p,ol,ul,pre,figure,blockquote{margin:0}
+img{max-width:100%}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:#86aca1}
+a:hover{color:var(--amber);text-decoration-color:currentColor}
+button,a,select,input,textarea,summary{touch-action:manipulation}
+a:focus-visible,select:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #c57830;outline-offset:3px}
+[hidden]{display:none!important}
+.skip{position:fixed;top:-150px;left:10px;background:white;padding:7px;z-index:40}.skip:focus{top:10px}
+strong,b{font-weight:665;color:var(--pine)}
+.bounds{max-width:1190px;padding-inline:48px;margin:auto}
+.hero{background:var(--pine);color:#fffdf4}
+.brandbar,.brand,.jumpbar,.snippet,.snippet div,.checkprog,.controls,.mobile{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.brandbar{padding:22px 0 15px;border-bottom:1px solid #ffffff45;font-size:13px;font-weight:510;color:#d8ebe5}
+.brandbar i{padding:0 5px;color:var(--sun)}
+.brand{font:normal 28px/1.15 var(--serif);letter-spacing:-1px;color:inherit;gap:10px;color:#fffdf4;text-decoration:none}
+.brand:hover{color:var(--sun)}
+.headline{padding:33px 0 24px;max-width:860px}
+.overline,.navlabel{font-size:11px;line-height:1.5;font-weight:740;color:var(--green);letter-spacing:1.7px;text-transform:uppercase}
+.hero .overline{color:var(--sun)}
+h1,h2{font-weight:400;font-family:var(--serif);line-height:1.06;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(42px,6.8vw,70px);margin:12px 0 17px}
+.headline p{color:#e0eee8;max-width:750px}
+.headline .opening{font-size:clamp(18px,1.8vw,21px);line-height:1.48;margin-bottom:10px;color:white;max-width:860px;font-weight:545;letter-spacing:-.25px}
+.jumpbar{padding-bottom:32px;justify-content:flex-start;gap:10px;flex-wrap:wrap}
+button,.jumpbar a,.inlinejump{font:620 14px/1.4 var(--body);background:var(--green);color:white;border:1px solid transparent;padding:9px 13px;border-radius:6px;cursor:pointer;display:inline-block;text-decoration:none}
+button:hover{background:#124a40}
+button:disabled{opacity:.5;cursor:default}
+.jumpbar button,.jumpbar a{background:transparent;border:1px solid #90aa9e;color:#f7fffd;font-size:13px}
+.jumpbar a:first-child{background:var(--sun);border-color:var(--sun);color:var(--pine)}
+.jumpbar a:hover,.jumpbar button:hover{background:var(--white);border-color:var(--white);color:var(--pine)}
+.shell{display:grid;grid-template-columns:224px minmax(0,1fr);gap:clamp(38px,5.4vw,81px);align-items:start}
+nav{position:sticky;top:8px}
+.contents{padding-top:20px;max-height:calc(100vh - 16px);overflow:auto;scrollbar-width:thin;scrollbar-color:#98b9aa transparent}
+.navlabel{font-size:10px;letter-spacing:1.55px;padding:15px 10px 5px;color:var(--dim)}
+.contents a{display:flex;align-items:baseline;gap:6px;text-decoration:none;color:#314f46;line-height:1.32;font-size:14px;font-weight:530;border-left:2px solid transparent;padding:7px 10px}
+.contents a span{display:inline-block;width:25px;color:#607f72;font-size:12px}
+.contents a:hover{background:#f1f5ee;color:var(--green)}
+.contents a[aria-current]{background:#e3eee7;border-color:var(--green);font-weight:660;color:#064a3b}
+.contents a[aria-current] span{color:var(--green)}
+.contents .totop{font-size:13px;margin:12px 0 6px}
+.mobile{display:none}
+main{min-width:0;max-width:818px;overflow-wrap:break-word}
+.level2{padding:45px 0;border-top:1px solid #b8cdc2}
+.level2:first-of-type{border-top:0;padding-top:37px}
+h2{font-size:clamp(32px,3.7vw,42px);line-height:1.15;color:var(--pine);margin:5px 0 18px}
+h3{font-size:21px;letter-spacing:-.45px;line-height:1.32;margin:32px 0 12px;color:#133f35}
+main p,main ol,main ul{max-width:76ch;margin:14px 0}
+main section>:last-child{margin-bottom:0}
+ol,ul{padding-left:23px}li{padding-left:5px;margin-block:10px}li::marker{color:var(--green);font-weight:650}li ul li{margin-block:5px}
+.aside{padding:16px 20px;background:var(--soft);border-left:3px solid #438978;margin:22px 0 0;max-width:none}
+.aside.amber{background:var(--warm);border-color:#c6893b}
+.aside.amber strong{color:var(--amber)}
+.level2 .level3+.level3 h3{margin-top:30px}
+#the-workflow>p:first-of-type{font-size:15px;color:var(--dim)}
+#apply-the-five-category-tests .level3,#worked-examples .level3{border-top:1px dotted #b3c6b9;margin-top:26px}
+#apply-the-five-category-tests .level3 h3,#worked-examples .level3 h3{margin-top:18px}
+#apply-the-five-category-tests .level3 h3{font:normal 28px var(--serif);letter-spacing:-.6px}
+#apply-the-five-category-tests .level3 p{margin-block:8px}
+.tablewrap{margin:18px 0;max-width:100%;overflow:auto;scrollbar-width:thin}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.49;text-align:left;overflow-wrap:anywhere}
+td,th{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+:where(thead) th{font-size:12px;background:#e7f0ea;border-block:1px solid #c5d7ce}
+th{color:var(--pine);font-weight:690}
+tbody td:first-child{font-weight:615}
+#the-workflow tbody td:nth-child(1){width:7%;color:var(--green);font-size:15px}
+#the-workflow tbody td:nth-child(2){width:40%;font-weight:535}
+#preserve-the-research tbody td:first-child{width:18%}
+#test-editorial-support>div.tablewrap tbody td:last-child{width:19%}
+#review-thresholds th,#review-thresholds td{padding:9px 10px;white-space:nowrap}
+#review-thresholds tr:nth-child(4n+1) td{border-top:2px solid #91aba0}
+#review-thresholds tr:nth-child(n+5):nth-child(-n+8),#review-thresholds tr:nth-child(n+13):nth-child(-n+16){background:#f1f5ef}
+#review-thresholds .tablewrap{border:1px solid #d0ddd3}
+code{font:92% var(--code);background:#e9f1ec;border-radius:4px;padding:1px 4px;overflow-wrap:anywhere}
+td code{font-size:12px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eff4ee;border:1px solid #d9e5db;border-top:0;border-radius:0 0 7px 7px;padding:15px 19px;font:13px/1.58 var(--code)}
+pre code{font:inherit;padding:0;background:none}
+.snippet,.checkprog{margin-top:18px;font-size:13px;font-weight:650;padding:8px 12px 8px 18px;border:1px solid #cddfd0;background:#e1ede5;border-radius:7px 7px 0 0}
+.snippet div{gap:5px}
+.snippet button,.checkprog button{font-size:12px;color:var(--green);background:#fbfdf9;border:1px solid #bcd0c2;padding:6px 10px}
+.snippet button:hover,.checkprog button:hover{border-color:var(--green)}
+.checkprog{border-radius:7px}
+.tiny, #samples p,.panel details p,#caseComment{font-size:13px;color:var(--dim);line-height:1.53}
+#message{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:5;background:var(--pine);padding:12px 18px;color:white;border-radius:8px;font-size:14px}
+#message:empty{display:none}
+.inlinejump{font-size:14px;background:none;padding:1px 0 2px;color:var(--green);border-bottom:1px solid #85a89a;border-radius:0}
+.inlinejump:hover{color:var(--amber);border-color:transparent transparent var(--amber)}
+.task-list{list-style:none;padding:0}
+.task-list li{margin:0;padding:0;border-bottom:1px solid var(--line)}
+.task-list label,.checkline{display:flex;gap:12px;align-items:flex-start;font-size:15px;padding:13px 2px;line-height:1.6;cursor:pointer}
+.task-list label:has(:checked){color:#4e6d5d;background:#f1f6ee}
+input[type=checkbox]{accent-color:var(--green);flex:0 0 auto;width:18px;height:18px;margin:3px 0 0;cursor:pointer}
+footer.bounds{border-top:1px solid #b3c8bc;padding-block:25px 40px;font-size:13px;color:var(--dim)}
+footer div+div{margin-bottom:7px}
+
+@media(max-width:900px){
+html{scroll-padding-top:80px}
+.mobile{display:flex;position:sticky;top:0;z-index:4;background:#fbfbf7;border-bottom:1px solid #c6d6cc;font-size:13px;font-weight:600;gap:12px;padding:11px 30px}
+.mobile label,.mobile a{flex-shrink:0}
+.mobile select{flex:1;width:1px;font-size:14px}
+.shell{display:block}.bounds{max-width:810px}
+nav{display:none}main{max-width:none}
+.level2{padding:37px 0}
+}
+@media(max-width:680px){
+:root{font-size:15.5px;line-height:1.62}
+.bounds{padding-inline:19px}
+.mobile{padding:9px 18px}
+.brand{font-size:24px;gap:7px}.brand svg{width:24px}
+.brandbar{font-size:11.5px;padding:18px 0 13px}
+.brandbar span{font-size:0}.brandbar time{font-size:12px}
+.headline{padding-top:25px;padding-bottom:21px}
+.headline p{font-size:14.5px}
+.jumpbar{padding-bottom:24px;gap:7px}
+.jumpbar button,.jumpbar a{font-size:12px;letter-spacing:-.2px;padding:9px 10px}
+h1{font-size:44px;line-height:1.05;margin:12px 0 14px}
+h2{font-size:32px}h3{font-size:19px}
+.overline{font-size:10.5px}
+.level2{padding:30px 0}
+.level2:first-of-type{padding-top:26px}
+main ol,main ul{padding-left:19px}
+main .task-list{padding:0}
+td,th{padding:9px 8px}
+table{font-size:13px}
+.aside{padding:13px 15px}
+.header th{font-size:12px}
+pre{padding:12px;font-size:12px}
+.snippet,.checkprog{padding:7px 9px 7px 12px;gap:5px;font-size:12px}
+.snippet button,.checkprog button{padding:6px 8px}
+}
+/* Guide-specific reading layout and diagrams */
+:root{line-height:1.64}
+.hero .bounds{overflow:hidden}
+.openingline{display:grid;align-items:center;grid-template-columns: minmax(0,1.98fr) minmax(280px,1fr);gap:22px}
+.headline{padding:32px 0 22px}
+h1{font-size:clamp(45px,5.3vw,60px);letter-spacing:-.037em}
+.headline .opening{font-size:clamp(17px,1.6vw,20px)}
+.jumpbar{padding:0 0 29px}
+.hero-line{width:100%;max-height:334px;opacity:.96;overflow:hidden;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.hero-street{stroke:#73948a;stroke-width:1.9;opacity:.37}
+.hero-direct{stroke:#aec1b1;stroke-width:3.3;stroke-dasharray:6 8}
+.hero-current{stroke:#f4d092;stroke-width:5.5}
+.hero-line .hero-dot{fill:#0d3c32;stroke:#fff3d2;stroke-width:3.5}
+.contents a{padding:8px 8px}
+.contents .subjump{font-size:13px;color:var(--green);padding-left:35px}
+.subhead{font-size:13px;color:var(--dim)}
+.tablewrap{border-radius:3px}
+#the-method-at-a-glance table td:first-child{width:27%}
+#compare-four-walks th:not(:nth-child(2)){white-space:nowrap}
+#compare-four-walks td:first-child{width:15%}
+#make-comparisons-fair table tbody td:first-child{width:55%}
+main section p a{overflow-wrap:anywhere}
+#working-sheets code{color:#2a423b}
+#working-sheets h3{margin-top:29px}
+#technical-reference{overflow-wrap:anywhere}
+#technical-reference:target{border-color:#70a394}
+.task-list li label{padding-inline:9px}
+.kit{display:flex;gap:14px;align-items:center;margin:15px 0;flex-wrap:wrap}
+.kit em{font-size:13px;color:var(--dim);font-style:normal}
+.filepath{display:inline-block;max-width:100%;font-size:.88em}
+#build-and-hand-off td .filepath{margin-block:2px}
+#build-and-hand-off code{overflow-wrap:anywhere}
+.implementation{border:1px solid var(--line);border-radius:7px;background:#f2f6ef;margin-top:24px;padding:12px 16px}
+.implementation summary{font-weight:635;color:var(--green);cursor:pointer}
+.implementation p{font-size:14.5px}
+.implementation pre{border-block:1px solid var(--line)}
+#the-method-at-a-glance .aside{margin-top:14px}
+.smallnav{display:flex;gap:16px;font-size:14px;flex-wrap:wrap}
+.smallnav a{font-weight:620}
+.ref{font-size:13px;margin-block:12px;color:var(--dim)}
+.lab{border:1px solid #c9d9cd;border-radius:14px;background:white;overflow:hidden;margin:24px 0 20px;break-inside:avoid}
+.labbody{display:grid;grid-template-columns:1.1fr 1fr;align-items:stretch}
+.labtools{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;flex-wrap:wrap;border-bottom:1px solid #dce3d9}
+.timepreset{display:flex;align-items:center;gap:4px;flex-wrap:wrap;border-radius:10px;padding:4px;background:#edf2ec}
+.timepreset button,.partbtn,.whole{background:transparent;color:var(--green);border:1px solid transparent;line-height:1.3;padding:9px 13px;border-radius:7px;text-align:center}
+.timepreset button[aria-pressed=true],.whole[aria-pressed=true]{background:var(--pine);color:white}
+.timepreset button:hover,.partbtn:hover,.whole:hover{border-color:#89aa98}
+.reserve{display:flex;align-items:center;font-weight:550;gap:9px;cursor:pointer;font-size:14px}
+.reserve input{margin:0}
+.lab figure{position:relative;background:#eaf0e8;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.lab figcaption{font-size:11px;letter-spacing:.01em;line-height:1.3;text-align:center;padding:6px 5px 12px;color:var(--dim)}
+.streetmap{display:block;width:100%;height:auto;max-width:100%;stroke-linecap:round;stroke-linejoin:round;overflow:hidden}
+.streetmap path[class*="map"]{fill:none;stroke:#fffffaf7;stroke-width:1.6}
+.streetmap path.mappark{fill:#d3e6d3;fill-rule:evenodd;stroke:none}
+.streetmap path.mapwater{fill:#bfdbe5;fill-rule:evenodd;stroke:none}
+.streetmap path.mapriver{stroke:#bfdbe5;stroke-width:6}
+.streetmap path.mapstreet{stroke:#fafbf7;stroke-width:1.4}
+.streetmap path.mapsmall{stroke-width:2.6}
+.streetmap path.mapmid,.streetmap path.mapmain{stroke-width:3.5}
+.streetmap path.mapmajor{stroke-width:6}
+.streetmap text{font-family:var(--body);letter-spacing:-.12px;fill:#415d55;paint-order:stroke;stroke-width:3.6px;stroke:#f3f7eff2}
+.streetmap .roadtext{font-size:12px;font-weight:550}
+.streetmap .compass text,.streetmap .scalebar text{font-size:10.5px;font-weight:640}
+.streetmap .watertext{font-family:var(--serif);font-size:15px;font-style:italic;fill:#286078;stroke:#c6e0e8;letter-spacing:.34px}
+.streetmap .pointText{font-size:13px;font-weight:730;fill:#163e33;stroke-width:4px;stroke:#fffffaff}
+.baseRoute,.directRoute,.route,.excerpt{stroke-width:6;fill:none;stroke:#057559}
+.baseRoute{stroke:#fff;stroke-width:9}
+.directRoute,.route.shortfall{stroke:#708384;stroke-width:4.3;stroke-dasharray:5 7}
+.route.shortfall{stroke:#a65d21}
+.mapdot{fill:#0e4438;stroke:#fff;stroke-width:3.4}
+.mapdot.end{fill:#bf6322}
+.mapdot.turn{fill:#fff;stroke:#0c694f;stroke-width:2.8}
+.excerpt{stroke:#bd5f16;stroke-width:6;opacity:0}
+.route.subdued{stroke:#7fa99a;stroke-width:4}
+.labexplain{padding:22px 20px;display:flex;justify-content:center;flex-direction:column;min-width:0}
+.labexplain h4{font:normal 28px/1.15 var(--serif);color:var(--pine);letter-spacing:-.5px;margin:8px 0 6px}
+.labexplain p{line-height:1.5;font-size:14px;margin:6px 0}
+.labexplain .tiny{font-size:12.8px;color:var(--dim)}
+.labexplain .overline{font-size:10px;letter-spacing:1.4px}
+#explanation{margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}
+#r-metrics{font-weight:660;color:var(--green);margin-bottom:9px}
+#r-budget{font-size:13px;color:var(--dim);margin:12px 0 2px}
+#r-spare{font-weight:645;margin:2px 0 0}
+.too-long #verdict,.too-long #r-spare{color:var(--amber)}
+#budget{width:100%;margin:5px 0 0;accent-color:var(--green);cursor:pointer;min-height:28px}
+.pairhead{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;font-weight:640}
+.pairhead output{font-weight:675;color:var(--green);font-size:17px}
+.lab .legend{display:flex;gap:20px;flex-wrap:wrap;font-size:12px;color:var(--dim);padding:13px 20px;margin:0;max-width:100%;border-top:1px solid var(--line)}
+.legend>span{display:flex;gap:7px;align-items:center}
+.legend>span:last-child{margin-left:auto}
+.legend i{display:inline-block;width:17px;border-top:4px solid #057559}
+#legend-direct i{border-top:3px dashed #708384}
+#legend-current.failed i{border-top:3px dashed #a65d21}
+.partbtn{display:flex;gap:10px;width:100%;padding:8px 4px;text-align:left;font-size:14px}
+.partbtn>span:first-child{border-radius:50%;background:#e5f0ea;width:24px;height:24px;line-height:24px;text-align:center;font-size:12px;flex-shrink:0}
+.partbtn b{display:block;font-size:14px;line-height:1.34}
+.partbtn small{display:block;margin-top:3px;color:var(--dim);font-weight:450;font-size:13px;line-height:1.39}
+.partbtn[aria-pressed=true]{background:#fff7e9;border-color:#f1cc96}
+.partbtn[aria-pressed=true]>span:first-child{background:#9d4c12;color:white}
+.whole{font-size:13px;padding:7px 12px;margin-top:8px;border:1px solid var(--line)}
+@media(max-width:1080px){
+ .bounds{padding-inline:32px}.shell{grid-template-columns:208px minmax(0,1fr);gap:32px}
+ .labexplain{padding:15px}
+ .labbody{grid-template-columns:1fr 1fr}
+ .timepreset button{padding-inline:10px}
+ .labtools{gap:10px;padding:12px}
+}
+@media(max-width:900px){
+ .bounds{padding-inline:26px}
+ .openingline{grid-template-columns:1fr;gap:0}
+ .hero-line{display:none}
+ .hero h1{font-size:clamp(40px,6.5vw,51px)}
+ .mobile select{border:1px solid #abc1b2;border-radius:7px;min-height:40px;color:var(--ink);background:#fff;padding:5px 9px;font-family:var(--body)}
+ .jumpbar button,.jumpbar a,.snippet button,.checkprog button,.whole{min-height:41px}
+}
+@media(max-width:680px){
+ .bounds{padding-inline:19px}
+ .labtools{padding:11px 13px;gap:8px}
+ .labexplain{padding:18px}
+ .labbody{display:flex;flex-direction:column}
+ .lab figure svg{max-height:380px}
+ .timepreset{width:100%;flex-wrap:nowrap}
+ .timepreset button{flex:1;min-height:40px;padding:10px 4px;white-space:nowrap;font-size:13px}
+ .reserve{font-size:13.5px;min-height:34px}
+ .lab .legend{gap:12px;padding:10px 15px}
+ .legend>span:last-child{display:none}
+ .checkprog,.snippet{flex-wrap:wrap;gap:7px}
+ .kit{gap:9px}
+ .partbtn{min-height:54px;padding:12px 6px}
+ .jumpbar a,.jumpbar button{padding:10px;letter-spacing:0}
+ #message{width:max-content;max-width:85vw;text-align:center}
+}
+@media(max-width:575px){
+ .tablewrap.wide :is(table,tbody,tr,td){display:block}
+ .tablewrap.wide thead{position:absolute;overflow:hidden;height:1px;width:1px;clip-path:inset(50%)}
+ .tablewrap.wide tr{padding:11px 0;border-bottom:1px solid var(--line)}
+ .tablewrap.wide td,.tablewrap.wide th,#the-method-at-a-glance table tbody td:first-child,#make-comparisons-fair table tbody td:first-child,#compare-four-walks table tbody td:first-child{width:auto;padding:3px 0;border:none;text-align:left!important;font-size:14px}
+ .tablewrap.wide tbody td:first-child{font-weight:670;font-size:15px}
+ .tablewrap.wide td:not(:first-child):before{content:attr(data-lab) "  ";display:inline;color:var(--dim);font-size:12px;font-weight:610;margin-right:5px}
+ #the-method-at-a-glance .wide td:nth-child(2):before,#check-in-both-directions .wide td:nth-child(2):before{display:none}
+ .jumpbar{gap:8px}
+ .mobile{padding-inline:14px;gap:8px}
+ .hero h1{font-size:39px}
+ .lab .legend{font-size:11.5px}
+ #trial .labexplain{padding-top:13px}
+ .kit em{max-width:95%}
+ .reserve{font-size:13px}
+}
+@media print {
+ @page{margin:16mm 15mm}
+ :root{font-size:10.5pt;background:white;color:black}
+ .bounds{padding:0;max-width:none}
+ .shell{display:block}
+ nav,.hero-line,.jumpbar,.mobile,.overline,.checkprog,.kit,.labtools,.pairhead,#budget,#b-hint,.whole,button:not(.partbtn),#message,.skip,.checklistinfo{display:none!important}
+ .hero,.headline p,.brand,.hero .opening,.brandbar{color:var(--ink);background:white}
+ .brandbar{padding:0;border-bottom:1px solid var(--line)}
+ .brand svg{display:none}
+ .openingline{display:block}
+ main{max-width:none}
+ .level2{padding:16px 0 9px}
+ .headline{padding:12px 0}
+ h1,h2,h3,h4,.snippet,summary{break-after:avoid}
+ .hero h1{font-size:30pt}h2{font-size:22pt}h3{font-size:14pt}
+ tr,.lab,pre,figure,.task-list li{break-inside:avoid}
+ .labbody{display:grid;grid-template-columns:1fr 1fr}
+ .labexplain{padding:13px}
+ .partbtn,.partbtn small,.labexplain p,td,th,table,pre code{font-size:9pt}
+ .task-list label{font-size:10pt}
+ code{color:black}
+ p,li{widows:2;orphans:2}
+ .lab{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head>
+<body id="start">
+<a class="skip" href="#the-method-at-a-glance">Skip to the guide</a>
+<header class="hero"><div class="bounds">
+<div class="brandbar"><a class="brand" href="#start"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 30 26" width="29" height="26"><path d="M1.8 5.5 10 2l10 3.5L28.3 2v18.5L20 24 10 20.5 1.8 24zM10 2v18.5M20 5.5V24"></path><path d="M2 19 10 10l10 5 8-7" stroke="#f6cc91" stroke-width="2"></path></svg>City Atlas</a><span>Research handbook <i>·</i> <time datetime="2027-01-01">1 Jan 2027</time></span></div>
+<div class="openingline">
+<div><div class="headline"><div class="overline">Walking routes · Field guide</div>
+<h1>How to add walks to a city</h1><p class="opening">If you were taking a good friend for a walk here, which streets would you choose, in what order, and what would you point out?</p><p>Start with the walk you would happily take together. Trace where it gets good, where it changes and where you would turn off. Then make those decisions useful to a stranger who has a different starting point, a different appointment or just half an hour to spare.</p>
+</div>
+<div class="jumpbar"><a href="#compare-four-walks">Try a walk</a><a href="#working-sheets">Working sheets</a><button type="button" id="download">Save Markdown</button></div>
+</div><svg aria-hidden="true" class="hero-line" viewBox="0 0 380 356"><defs><radialGradient id="backdrop"><stop offset="0.59" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient><mask id="fade"><rect width="380" height="356" fill="url(#backdrop)"/></mask></defs><g mask="url(#fade)"><path class="hero-street" d="M-26 44L4 123L-1 135L-15 150M-15 264L10 339L39 381M26 -8L-25 35M-23 42L9 19M39 373L11 336L-10 272M-19 162L3 132L7 121L-23 42M9 19L83 -43M9 19L42 -14" /><path class="hero-street" d="M-15 354L-4 362M332 378L391 341M63 -87L110 24L121 34M318 140L100 129L84 121L77 111M228 -21L257 36L297 158L315 187L375 429" /><path class="hero-street" d="M50 342L2 371M29 361L50 342M0 138L24 123M24 123L3 128M24 123L68 116L85 105L103 87L117 63L127 3L134 -16M318 140L50 342M364 136L366 166L352 189L130 536M207 422L367 166L367 136L356 83M356 83L339 36L319 -31M318 -29L337 37L355 85M364 136L318 140M355 85L318 140M355 85L364 136M575 -30L367 73L356 83M613 59L364 136" /><path class="hero-street" d="M-40 88L19 53M143 198L75 194L45 196L-26 210M-10 357L-1 349L3 358L-2 364M19 53L-8 33M-7 290L36 275L117 256M-1 365L19 354M18 12L34 29L13 49M23 56L19 53M23 56L104 7M57 119L32 76L23 56M86 315L67 252L36 171L24 123M62 238L137 217M75 194L71 180L76 169L120 130M239 279L210 317L173 351L79 413M79 413L86 315M143 198L134 228L98 288L86 315M86 315L123 385M109 195L98 180L88 158M116 195L96 151M121 36L91 55L97 64M97 64L108 81M97 64L115 68M129 196L112 137M117 63L136 70M121 34L223 9L324 -11M331 7L265 34L173 57L136 70M136 70L155 103L159 116L158 132L143 198M206 420L136 278M195 203L184 196L176 194L143 198M152 63L155 78L174 80M158 109L273 83L345 53M179 194L165 164M239 369L221 334L185 283L175 249M182 104L183 93L180 84M224 94L229 140L212 156L202 172L195 203M195 203L213 221L264 334L290 401M204 168L262 156L257 138M227 117L279 99M228 43L245 89M257 2L257 -15M257 68L246 72L250 88M262 85L252 58M253 55L262 52M266 325L269 325L311 309L419 259M282 235L278 232L274 238M286 241L282 236M307 252L293 243L291 244M295 285L304 289L311 309M299 21L302 27L299 28L314 66M301 247L314 226M320 230L305 253M309 310L322 381M399 180L366 166L334 168L310 179M312 67L321 90L314 92L326 129M315 187L355 189L385 194M337 37L396 13M364 74L355 78M388 62L370 23L355 -23" /></g><path class="hero-direct" d="M86 315L100 305L106 301L106 300L136 278L169 254L175 249L202 228L210 223L213 220L224 213L233 206L235 204L245 197L257 188L279 172L281 170L285 166L297 158L290 139" /><path class="hero-current" d="M86 315L88 309L92 302L98 288L117 256L120 250L126 241L133 228L137 217L143 198L144 196L151 162L156 143L159 132L159 127L159 116L158 109L157 108L155 102L150 93L148 89L139 73L136 70L140 67L145 65L151 63L173 57L225 44L227 44L229 43L233 42L236 42L245 39L256 37L262 52L273 83L279 100L281 105L286 123L290 139" /><circle cx="86" cy="315" r="8" class="mapdot hero-dot"/><circle cx="290" cy="139" r="8" class="mapdot hero-dot"/></svg>
+</div></div></header>
+<div class="mobile"><label for="jump">Jump to</label><select id="jump"><option value="start">Top of guide</option><option value="the-method-at-a-glance">Workflow</option><option value="set-the-scope">Set the scope</option><option value="discover-streets">Discover streets</option><option value="grade-each-stretch">Grade each stretch</option><option value="trace-the-public-way">Trace public paths</option><option value="compose-complete-walks">Compose walks</option><option value="choose-a-route">Choose a route</option><option value="circuit">· Rockbund circuit</option><option value="compare-four-walks">· Wukang comparison</option><option value="challenge-the-result">Challenge the result</option><option value="build-and-hand-off">Build and hand off</option><option value="release-checklist">Release checklist</option><option value="working-sheets">Working sheets</option></select><a href="#working-sheets">Sheets</a></div>
+<div class="bounds shell"><nav aria-label="Guide chapters"><div class="contents"><div class="navlabel">Start here</div><a href="#the-method-at-a-glance"><span>·</span>Workflow</a><div class="navlabel">Method</div><a href="#set-the-scope"><span>01</span>Set the scope</a><a href="#discover-streets"><span>02</span>Discover streets</a><a href="#grade-each-stretch"><span>03</span>Grade each stretch</a><a href="#trace-the-public-way"><span>04</span>Trace public paths</a><a href="#compose-complete-walks"><span>05</span>Compose walks</a><a href="#choose-a-route"><span>06</span>Choose a route</a><a class="subjump" href="#circuit">Rockbund circuit</a><a class="subjump" href="#compare-four-walks">Wukang comparison</a><a href="#challenge-the-result"><span>07</span>Challenge the result</a><a href="#build-and-hand-off"><span>08</span>Build and hand off</a><div class="navlabel">Field tools</div><a href="#release-checklist"><span>·</span>Release checklist</a><a href="#working-sheets"><span>·</span>Working sheets</a><a class="totop" href="#start"><span>↑</span>Back to top</a></div></nav>
+<main><section id="how-to-add-walks-to-a-city" class="level1">
+<section id="the-method-at-a-glance" class="level2">
+<div class="overline">Overview</div><h2>The method at a glance</h2>
+<p class="subhead"><a href="https://github.com/achrysaetos/city-attractions-v3/blob/main/ADDING-A-CITY.md" target="_blank" rel="noopener noreferrer">How to add a city</a> covers the places worth visiting. This guide covers the streets between them. Shanghai is the only city currently supported by Walks. Its examples come from the planner and desk research. We have yet to walk them end to end. The guide also describes how to check them on the ground.</p>
+<p>A good edition gives a traveler three ways to explore.</p>
+<ul>
+<li><strong>“Show me a great walk.”</strong> Offer an edited collection with a reason to choose each walk, a sensible start and finish, and specific things to notice.</li>
+<li><strong>“I’m going there anyway.”</strong> Hold the traveler’s destinations and stop order fixed. Compare the shortest mapped walk with worthwhile variations that fit the time.</li>
+<li><strong>“I have an hour here.”</strong> Start from one known point. Find a rewarding direction, a genuine circuit home or a walk ending at the appointment. A good answer can leave time unused.</li>
+</ul>
+<div class="tablewrap wide" role="region" aria-label="The method at a glance"><table>
+<thead>
+<tr class="header">
+<th scope="col">Stage</th>
+<th scope="col">Decision</th>
+<th scope="col">Keep</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Stage">1. <a href="#set-the-scope">Set the scope</a></td>
+<td data-lab="Decision">Which journeys matter most here?</td>
+<td data-lab="Keep">Boundary, walking conditions, coverage map and test trips</td>
+</tr>
+<tr class="even">
+<td data-lab="Stage">2. <a href="#discover-streets">Discover streets</a></td>
+<td data-lab="Decision">Where is walking itself a reason to go?</td>
+<td data-lab="Keep">Independent leads, competing streets and open questions</td>
+</tr>
+<tr class="odd">
+<td data-lab="Stage">3. <a href="#grade-each-stretch">Grade each stretch</a></td>
+<td data-lab="Decision">Exactly where does the experience start and stop?</td>
+<td data-lab="Keep">Endpoints, observations, grade, evidence and doubts</td>
+</tr>
+<tr class="even">
+<td data-lab="Stage">4. <a href="#trace-the-public-way">Trace the public way</a></td>
+<td data-lab="Decision">Can someone actually follow that line?</td>
+<td data-lab="Keep">Mapped junctions, entrances, barriers and warnings</td>
+</tr>
+<tr class="odd">
+<td data-lab="Stage">5. <a href="#compose-complete-walks">Compose complete walks</a></td>
+<td data-lab="Decision">Does each walk earn its place in the collection?</td>
+<td data-lab="Keep">Walks, cross streets, optional visits and descriptions</td>
+</tr>
+<tr class="even">
+<td data-lab="Stage">6. <a href="#choose-a-route">Choose a route</a></td>
+<td data-lab="Decision">Which variation deserves the extra minutes?</td>
+<td data-lab="Keep">Direct route, alternatives and ideas from a single point</td>
+</tr>
+<tr class="odd">
+<td data-lab="Stage">7. <a href="#challenge-the-result">Challenge the result</a></td>
+<td data-lab="Decision">What did we miss or overrate?</td>
+<td data-lab="Keep">Before-and-after trips, failures, fixes and remaining gaps</td>
+</tr>
+<tr class="even">
+<td data-lab="Stage">8. <a href="#build-and-hand-off">Build and hand off</a></td>
+<td data-lab="Decision">Can the next editor reproduce and maintain it?</td>
+<td data-lab="Keep">Versioned inputs, app checks and an honest coverage note</td>
+</tr>
+</tbody>
+</table>
+</div><p>Start with the <a href="#working-sheets">copyable working sheets</a>. Use <a href="#compare-four-walks">the Wukang example</a> to calibrate judgment and the <a href="#release-checklist">release checklist</a> to decide when to stop.</p>
+<p class="aside"><strong>First working session.</strong> Choose one neighborhood with a clear reason to explore. Draw the walk you would take, the shortest plausible rival and an appealing way back. Mark one block you would defend, one you would cut and one connection you need to verify. Use these as your first test cases, then repeat across the city. Once this works, try a district with different walking conditions before settling on rules for the city.</p>
+</section>
+<section id="set-the-scope" class="level2">
+<div class="overline">Step 01</div><h2>Set the scope</h2>
+<p>Use the same curious traveler as the place atlas. They have two to four weeks to explore the city. Today they might be walking from breakfast to a museum, looking for a pleasant hour near their hotel or willing to cross town for a special promenade. Design for each of those decisions.</p>
+<ol type="1">
+<li><strong>Draw the area you can responsibly cover.</strong> Record the city boundary, continuous walking areas, separate towns and islands, rivers, rail cuts, hills and major roads. Allow a margin around the study area so the map edge does not cut a real connection. Name any places that will need transit between walks.</li>
+<li><strong>List what the city does especially well on foot.</strong> Include ordinary local life, the most recognizable views, and quieter streets worth a deliberate journey. Ask where the experience changes by time of day, weather or season. Write this first list before consulting atlas ranks.</li>
+<li><strong>Choose difficult examples early.</strong> Include a popular pair on an already wonderful road, a parallel street worth a small diversion, a landmark with several entrances, an unknown start, a return to a hotel, a mixed-use neighborhood and a tempting false crossing. Reserve a few examples for the last review.</li>
+<li><strong>Build a coverage table.</strong> Use one row per district or walking area. Add the kinds of walk that matter locally, nearby traveler starts, the strongest competing streets, language coverage and a next action. Record “searched, no compelling walk” separately from “insufficient evidence.”</li>
+</ol>
+<div class="tablewrap" role="region" aria-label="Set the scope"><table>
+<thead>
+<tr class="header">
+<th scope="col">Geography</th>
+<th scope="col">Question to settle locally</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Geography">Canal district</td>
+<td data-lab="Question to settle locally">Which bank has the view and a continuous path? Which bridges can a pedestrian actually use?</td>
+</tr>
+<tr class="even">
+<td data-lab="Geography">Hilly old town</td>
+<td data-lab="Question to settle locally">Is the downhill version better? How many steps, steep climbs or heat-exposed stretches change the choice?</td>
+</tr>
+<tr class="odd">
+<td data-lab="Geography">Dense shopping district</td>
+<td data-lab="Question to settle locally">Where does a pleasant pedestrian street turn into a traffic corridor, a queue or a closed arcade?</td>
+</tr>
+<tr class="even">
+<td data-lab="Geography">Waterfront or former port</td>
+<td data-lab="Question to settle locally">Can the public reach the water, switch levels and leave at the advertised end?</td>
+</tr>
+<tr class="odd">
+<td data-lab="Geography">Large, dispersed city</td>
+<td data-lab="Question to settle locally">Which neighborhoods deserve separate walks linked by transit? Would joining them on foot waste the visitor’s afternoon?</td>
+</tr>
+<tr class="even">
+<td data-lab="Geography">Hot or rainy city</td>
+<td data-lab="Question to settle locally">Which shaded arcades and covered routes stay public outside shop hours? When does the same walk become unpleasant?</td>
+</tr>
+</tbody>
+</table>
+</div><p class="aside amber"><strong>Spend effort where the decision can change.</strong> First investigate missing signature experiences, likely mistakes at busy approaches, and small connections that would improve several walks. A gap on the map deserves investigation. It need not earn a walk. Neither the size of Shanghai’s collection nor the atlas limit of 500 places per city sets a target for walks.</p>
+</section>
+<section id="discover-streets" class="level2">
+<div class="overline">Step 02</div><h2>Discover streets</h2>
+<section id="make-two-lists-before-comparing-them" class="level3">
+<h3>Make two lists before comparing them</h3>
+<p><strong>Start with streets.</strong> Search in the local language and in languages used by visitors. Read neighborhood walks, heritage surveys, local journalism, architecture guides, parks and river authorities, and specialist writing on food, books, crafts and everyday shopping. Trace the actual sequence in a described walk. A broad recommendation for a neighborhood is a lead until you can identify a particular block.</p>
+<p><strong>Start again with the map.</strong> Hide the first list. Trace plausible walks from stations, crossings, market gates, hotels, ferry landings and important atlas places. Follow continuous frontages, gardens, waterways and changes in scale. Inspect the next street over in both directions. Look for good streets with few pins and passages that might join two strong areas. A current public map can suggest a route before you know if it is worth taking.</p>
+<p>Then compare the lists by the stretches they share. Two accounts of the same avenue may describe opposite ends. A promenade may change names halfway. An editor working alone can save two dated drafts and record what they already knew. For a stronger test in a new city, reserve an independent local publication or a knowledgeable walker’s suggestions until the first collection is fixed. Identify reused material. Do not present a familiar source as a blind check.</p>
+<div class="tablewrap" role="region" aria-label="Make two lists before comparing them"><table>
+<thead>
+<tr class="header">
+<th scope="col">What turned up</th>
+<th scope="col">Next move</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="What turned up">Both searches chose the street</td>
+<td data-lab="Next move">Confirm the exact limits, public access, direction and strongest nearby substitute.</td>
+</tr>
+<tr class="even">
+<td data-lab="What turned up">Only the writing chose it</td>
+<td data-lab="Next move">Look for a renamed road, a vanished attraction, a seasonal experience or a missing link on the map.</td>
+</tr>
+<tr class="odd">
+<td data-lab="What turned up">Only the map chose it</td>
+<td data-lab="Next move">Seek specific observations from local sources or a field walk. Keep a useful public connection even if the street itself earns no grade for interest.</td>
+</tr>
+<tr class="even">
+<td data-lab="What turned up">Neither explains a conspicuous gap</td>
+<td data-lab="Next move">Ask a different question, in a different language or about the reverse journey. Log the gap if it remains unresolved.</td>
+</tr>
+</tbody>
+</table>
+</div></section>
+<section id="ask-for-the-next-turn" class="level3">
+<h3>Ask for the next turn</h3>
+<p>Combine a district, local street name or landmark with a walking term, a reason to be there and a practical constraint. Follow names of small streets, former names, landmarks, gates and intersections inside the best sources.</p>
+<ul>
+<li>For a Shanghai-style search, try <code>武康路 复兴西路 建筑 漫步</code> for a walk among buildings and <code>苏州河 步道 贯通 开放时间</code> for continuity and hours along the creek.</li>
+<li>For a new canal district, search both banks by name, then bridge names, towpath closures, public entrances and the view from the opposite side. Ask which bank a local itinerary actually follows.</li>
+<li>For a shopping street, search specialist lists for clusters of shops, then street-level accounts for the walk between them. Check the same stretch when the shops are shut.</li>
+</ul>
+<p>These are example queries. Keep the successful terms and the unsuccessful ones that explain a gap.</p>
+</section>
+<section id="weigh-evidence-by-the-question" class="level3">
+<h3>Weigh evidence by the question</h3>
+<div class="tablewrap wide" role="region" aria-label="Weigh evidence by the question"><table>
+<thead>
+<tr class="header">
+<th scope="col">Claim</th>
+<th scope="col">Prefer</th>
+<th scope="col">Common trap</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Claim">Public access, hours, closures</td>
+<td data-lab="Prefer">Current managing authority, posted restrictions, recent site inspection</td>
+<td data-lab="Common trap">An old itinerary crosses a gate that now closes early.</td>
+</tr>
+<tr class="even">
+<td data-lab="Claim">What makes this particular block special</td>
+<td data-lab="Prefer">Local reporting, a route with named turns, a specialist account, firsthand observation</td>
+<td data-lab="Common trap">A roundup recommends an entire district on the strength of one landmark.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Claim">How the walk feels today</td>
+<td data-lab="Prefer">Recent independent walker reports, dated street imagery and field notes at comparable hours</td>
+<td data-lab="Common trap">A single photograph hides a long wall or fast road behind the photographer.</td>
+</tr>
+<tr class="even">
+<td data-lab="Claim">Physical connection</td>
+<td data-lab="Prefer">Mapped pedestrian junctions, levels and entrances checked against local evidence</td>
+<td data-lab="Common trap">Two lines meet on screen but one is elevated.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Claim">Demand for an outing</td>
+<td data-lab="Prefer">Atlas selections, public ratings, review volume and likely trip pairs</td>
+<td data-lab="Common trap">Busy destinations lend an unearned reputation to the roads around them.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Trace syndicated pieces and translations back to their origin. Prefer a precise, credible description over a pile of repeated recommendations. Older sources can still explain a façade. Find current evidence for a fragile claim about a business, shortcut or gate. A closed gate overrides a beautiful description. With unresolved access, withhold the affected connection or end the walk before it.</p>
+<p>Keep publisher, author or source family, title, URL, date observed, date published when known, and the exact fact supported. A source may justify the choice of street while telling you nothing about the crossing. Preserve rejected serious candidates with the reason and the evidence that would change the decision.</p>
+</section>
+</section>
+<section id="grade-each-stretch" class="level2">
+<div class="overline">Step 03</div><h2>Grade each stretch</h2>
+<p>A street name is too coarse. Mark two recognizable ends, which side or level matters, and what can be seen between them. Split the line at a <strong>change in experience, access or direction</strong>. A name change alone may mean nothing. The same avenue might have an exceptional block, three ordinary ones and a second worthwhile section.</p>
+<section id="make-the-choice-against-a-real-alternative" class="level3">
+<h3>Make the choice against a real alternative</h3>
+<p>Imagine the destination is closed. Would you still recommend walking this way? Compare it with the nearest plausible substitute at the same hour. Describe the gain and the cost in ordinary language before assigning a grade.</p>
+<div class="tablewrap wide" role="region" aria-label="Make the choice against a real alternative"><table>
+<thead>
+<tr class="header">
+<th scope="col">Grade</th>
+<th scope="col">Judgment</th>
+<th scope="col">Example from Shanghai</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Grade"><strong>3 · Exceptional</strong></td>
+<td data-lab="Judgment">I would take a friend out of their way for this stretch. Its defining experience lasts long enough to justify the diversion.</td>
+<td data-lab="Example from Shanghai">Wukang Road from Wukang Mansion toward West Fuxing Road, with garden houses, balconies and Ferguson Lane</td>
+</tr>
+<tr class="even">
+<td data-lab="Grade"><strong>2 · Worthwhile</strong></td>
+<td data-lab="Judgment">I would choose this street over a similar approach or make a modest diversion.</td>
+<td data-lab="Example from Shanghai">Yongfu Road between Wuyuan and West Fuxing, where cafés and dining rooms occupy older houses</td>
+</tr>
+<tr class="odd">
+<td data-lab="Grade"><strong>1 · Connection</strong></td>
+<td data-lab="Judgment">I need this particular public link to make another part of the walk work. It earns no scenic credit.</td>
+<td data-lab="Example from Shanghai">Haimen Road closes a short circuit around the refugee quarter in Tilanqiao.</td>
+</tr>
+<tr class="even">
+<td data-lab="Grade"><strong>Ungraded</strong></td>
+<td data-lab="Judgment">The street remains available for ordinary routing. There is too little reason or evidence to promote it.</td>
+<td data-lab="Example from Shanghai">Most of the mapped network</td>
+</tr>
+<tr class="odd">
+<td data-lab="Grade"><strong>Withheld</strong></td>
+<td data-lab="Judgment">A restriction or unresolved access problem makes the connection unsuitable. Remove or avoid the affected link in routing.</td>
+<td data-lab="Example from Shanghai">An inferred connection between different street levels at the Bund</td>
+</tr>
+</tbody>
+</table>
+</div><p>Keep <strong>confidence</strong> separate from <strong>desirability</strong> in the research notes. A potentially exceptional passage with doubtful access belongs in the investigation list. Lowering its grade cannot make it publicly walkable. For a grade 3, seek independent corroboration or a direct observation, and test the best nearby rival. Explain any exception. Counting links alone cannot settle the choice.</p>
+</section>
+<section id="one-actual-decision" class="level3">
+<h3>One actual decision</h3>
+<p>Follow the example of Wukang Road, from Wukang Mansion to West Fuxing Road, in the <span>walk book<span class="filepath"> (<code>walks/shanghai.py</code>)</span></span>. The <a href="https://www.smartshanghai.com/articles/travel-and-sightseeing/shanghai-on-foot-6-good-places-to-start-wandering" target="_blank" rel="noopener noreferrer">local walking guide</a>, <a href="https://www.citynewsservice.cn/articles/cns/lifestyle/my-hood/a-neighborhood-of-heritage-villas-caf%C3%A9s-and-hidden-jazz-clubs-5nq5v58n" target="_blank" rel="noopener noreferrer">neighborhood reporting</a> and <a href="https://www.travelchinaguide.com/attraction/shanghai/wukang-road.htm" target="_blank" rel="noopener noreferrer">street guide</a> are leads for the district and the street. Check the exact line separately.</p>
+<div class="tablewrap" role="region" aria-label="One actual decision"><table>
+<thead>
+<tr class="header">
+<th scope="col">Decision</th>
+<th scope="col">Record</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Decision">Extent</td>
+<td data-lab="Record">Start at OSM node <code>105253431</code>. Follow the street via <code>6340981045</code> to <code>603891416</code>, approximately 822 m.</td>
+</tr>
+<tr class="even">
+<td data-lab="Decision">Evidence</td>
+<td data-lab="Record">The walk cites <code>G607</code>, <code>C298</code>, <code>G515</code> and <code>G180</code> in the <span>source index<span class="filepath"> (<code>walks/sources.json</code>)</span></span>. The district pieces give context. A street guide can narrow the investigation to an address. None of these citations guarantees access.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Decision">What carries the walk</td>
+<td data-lab="Record">A sustained sequence of garden houses. Mark the scene <code>villas</code> and use grade 3.</td>
+</tr>
+<tr class="even">
+<td data-lab="Decision">What the walker can recognize</td>
+<td data-lab="Record">Old balconies and the courtyard at Ferguson Lane, No. 376. Keep observation on the public street.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Decision">What it replaces</td>
+<td data-lab="Record">The broad Middle Huaihai approach. For the same finish, the garden-house variation adds three walking minutes.</td>
+</tr>
+<tr class="even">
+<td data-lab="Decision">Where the judgment ends</td>
+<td data-lab="Record">Reassess the next block. A later turn toward the Anfu shops has its own grade.</td>
+</tr>
+</tbody>
+</table>
+</div><p>If several sources describe the same stretch, keep all useful evidence and give the physical street one contribution. Resolve contradictory grades before compiling. The current engine takes the strongest grade on a shared edge, so one inflated grade can influence many trips.</p>
+</section>
+<section id="try-the-decision-in-another-city" class="level3">
+<h3>Try the decision in another city</h3>
+<p>Imagine a canal market. Local writers recommend walking through its covered hall. On the map, a towpath on the opposite bank looks unremarkable. A traveler has 25 minutes to get from the station to the museum.</p>
+<ul>
+<li><strong>Trace the obvious choice.</strong> The 18-minute route uses a gate marked for traders only. Exclude the shortcut. Keep the market as an optional visit through its public entrance.</li>
+<li><strong>Establish the real comparison.</strong> The shortest public route takes 21 minutes. Most of it follows a busy road. The towpath takes 24 minutes, including both bridge crossings.</li>
+<li><strong>Investigate the quieter candidate.</strong> On a site visit you find a continuous view of the market façades across the canal. The towpath loses its appeal after the second bridge. Grade just that stretch 2, record where to leave it and use the ordinary bridge as a grade 1 connection.</li>
+<li><strong>Test the decision.</strong> At 25 minutes offer the towpath. At 22 take the busy road. At 20 report the shortfall. If the second bridge closes, remove the connection and test again. If the view actually lasts only a few steps, reconsider the detour.</li>
+</ul>
+<p>These are illustrative timings. The judgment turns on what someone can enjoy from the public path and what they give up to get there.</p>
+</section>
+</section>
+<section id="trace-the-public-way" class="level2">
+<div class="overline">Step 04</div><h2>Trace the public way</h2>
+<ol type="1">
+<li><strong>Freeze the map input.</strong> Obtain a dated pedestrian street extract, such as a regional OpenStreetMap PBF from <a href="https://download.geofabrik.de/" target="_blank" rel="noopener noreferrer">Geofabrik</a>. Record its origin, revision time, checksum, license, bounds and filtering decisions. Verify a few known intersections against the place coordinates. Resolve coordinate systems and latitude/longitude order before matching pins.</li>
+<li><strong>Decide which paths are usable.</strong> Review local pedestrian rules, barriers, hours, stairs, crossings, construction, private lanes, tunnels, elevated paths and road types. Keep an explicit list of uncertain connections. A street centerline is weak evidence for the location of a sidewalk or a safe crossing.</li>
+<li><strong>Inspect the separate networks.</strong> Confirm which islands, banks and outlying areas actually connect on foot. Investigate a missing public bridge and an implausible connection with equal care. A ferry or metro ride can be a sensible break between walks. Never draw a walking line to fill the gap.</li>
+<li><strong>Anchor the route.</strong> Choose public junctions for the start, each leg end and the finish. Add intermediate nodes wherever the shortest path between anchors would choose the wrong bank, branch, parallel road or side of a block. Inspect every resulting turn at street scale and check the reverse direction.</li>
+<li><strong>Match each place to a usable approach.</strong> Inspect high-demand pins and every suspicious match. A museum entrance can be across the block from its centroid. Prefer the public gate. Expose the gap to the pin. Where two usable approaches give different journeys, offer the traveler a choice and keep the two points distinct.</li>
+<li><strong>Test a failure deliberately.</strong> Route between a riverside terrace and a lower street, opposite sides of a rail line, two entrances to a closed compound or an island and the mainland. Confirm a legal detour, an honest warning or no route. Check that a path through the back of a building cannot quietly win.</li>
+</ol>
+<p><strong>How to choose an anchor.</strong> Inspect the nodes of the pedestrian way in the same map extract you plan to compile. At a turn, verify that the incoming and outgoing paths share a node or a real crossing between nodes. Record the OSM node ID, a recognizable name and the order of travel. Save any intermediate nodes with the leg they guide. The compiler finds the shortest connection between each pair. If it leaves the intended street, add a node on the missing stretch and trace it again. The signed edge numbers in a compiled path belong to that build. Use the original node IDs for edits.</p>
+<p class="aside amber"><strong>Two Shanghai corrections.</strong> In Pudong the pedestrian path passes closer to the water than the nearby avenue. Extra anchors keep the walk on that path. At the Bund, the East Nanjing crossing reaches the river side of the road, but the last steps onto the raised promenade are missing from the graph. The planner offers that crossing separately and tells the traveler where its directions end.</p>
+<p>The pilot accepts walking in both directions on each retained edge. It excludes several kinds of path, including indoor ways, tunnels and explicitly time-restricted links. A city with public underpasses, hillside escalators or essential covered passages may need a different model. Add support for direction and time restrictions before relying on such links. Otherwise keep them out of automatic routes and document the lost coverage.</p>
+</section>
+<section id="compose-complete-walks" class="level2">
+<div class="overline">Step 05</div><h2>Compose complete walks</h2>
+<section id="give-each-walk-a-reason-to-exist" class="level3">
+<h3>Give each walk a reason to exist</h3>
+<p>Start with one sentence that answers “Why this way?” Choose an easy meeting point, a first stretch that rewards setting out, a natural progression and a finish where the traveler can stop or continue. A short walk that ends well is a complete walk.</p>
+<ul>
+<li><strong>Share the best street freely.</strong> Two walks can follow the same first ten minutes if the most rewarding continuations differ. Merge variants when they make the same promise and differ only at a minor turn.</li>
+<li><strong>Read the transitions.</strong> Describe what changes between one block and the next. Garden walls giving way to a theatre and shop windows can be satisfying. A quiet stretch along one river can be equally good. Variety earns its place when it occurs naturally.</li>
+<li><strong>Check the ordinary minutes.</strong> For every dull transfer, try the next parallel street, the opposite bank, a cross street, the reverse direction and an earlier finish. If only the endpoints are good, separate the walks.</li>
+<li><strong>Make a circuit earn the return.</strong> Find a different way back with a worthwhile second half. A short ordinary link can complete an excellent loop. Do not send a traveler around extra blocks just to get a circular shape.</li>
+<li><strong>Use short sections independently.</strong> A block can improve many journeys without deserving a named walk. Put it in the connecting street collection. Record what a new link unlocks and which alternatives it displaces.</li>
+</ul>
+</section>
+<section id="attach-places-after-choosing-the-line" class="level3">
+<h3>Attach places after choosing the line</h3>
+<p>Treat a traveler’s requested stops as commitments. Leave other visits optional. For each of the five atlas categories, ask what is gained by stopping and how much of the walk depends on entering.</p>
+<div class="tablewrap" role="region" aria-label="Attach places after choosing the line"><table>
+<thead>
+<tr class="header">
+<th scope="col">Category</th>
+<th scope="col">Decision on foot</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Category">Areas</td>
+<td data-lab="Decision on foot">Identify the walkable part of the market, neighborhood or promenade, including a useful entrance and exit.</td>
+</tr>
+<tr class="even">
+<td data-lab="Category">Sights</td>
+<td data-lab="Decision on foot">Separate a public view of the building from a timed or ticketed visit.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Category">Food &amp; Drink</td>
+<td data-lab="Decision on foot">Suggest a branch along the way, with a realistic approach and room for the meal or queue.</td>
+</tr>
+<tr class="even">
+<td data-lab="Category">Shops</td>
+<td data-lab="Decision on foot">Judge the run of shopfronts and the effect of shutters. A single destination store can be an optional stop.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Category">Experiences</td>
+<td data-lab="Decision on foot">Respect fixed start times and the correct entrance. A show, workshop or boat trip can mark the end of the walk.</td>
+</tr>
+</tbody>
+</table>
+</div><p>Check the distance along connected streets from the route to the public approach. Count the walk back if a side visit requires it. A restaurant across a canal may look close while adding twenty minutes. If the traveler explicitly chooses it, recompute the walk and keep the stop.</p>
+</section>
+<section id="write-for-someone-standing-at-the-corner" class="level3">
+<h3>Write for someone standing at the corner</h3>
+<p>Give the walk a title, area, reason, best conditions, access caveats, named ends and source references. For each leg, write a <strong>directional instruction</strong> for the authored walk and a <strong>reversible observation</strong> for a planner that might use only that section from the other end.</p>
+<ul>
+<li><strong>Instruction</strong> — “Follow Anfu Road east to Middle Wulumuqi. Pass the courtyard at No. 322 and the theatre.”</li>
+<li><strong>Observation</strong> — “The courtyard at No. 322 and the theatre break up a street of small shops.”</li>
+</ul>
+<p>Check that the line actually passes the detail. Split a section if the only interesting feature sits at its far edge. Record the common street name and local spelling for research and search. Mention stairs, hours, crowds, weather, missing approaches and private entrances when they affect the choice. Avoid promises about what will be open.</p>
+</section>
+</section>
+<section id="choose-a-route" class="level2">
+<div class="overline">Step 06</div><h2>Choose a route</h2>
+<section id="when-the-traveler-has-a-destination" class="level3">
+<h3>When the traveler has a destination</h3>
+<ol type="1">
+<li>Fix the chosen start, finish and ordered stops. Compute the shortest mapped public route for each leg. Keep it available. It is the comparison for every diversion.</li>
+<li>Search again from each end, giving lower travel costs to worthwhile and exceptional sections. At real junctions, try combinations of interesting sections and shortest approaches. Try whole sections and whole walks in either direction. A connection halfway along an authored leg is valid.</li>
+<li>Read the resulting line from beginning to end. Favor its longest continuous interesting stretch, the quality of its streets and its strongest changes of scene. Charge for long gaps, distance, needless turns, repeated ground and ordinary busy roads. A small detour has more to offer when it replaces a long ordinary block.</li>
+<li>Compare each contender with a shorter rival. Ask how much of the extra walking actually earns its keep. Look for a large swing away from the finish, even when the route repeats no edges. Compare with the movement the direct path already requires around water or a barrier.</li>
+<li>Keep a candidate whenever it beats all faster candidates. This preserves options that can win at a tighter deadline. Only then apply the available time, including visits. Remove near-duplicates from the displayed options. Show which street distinguishes each remaining route, its time and the direct alternative.</li>
+<li>If the shortest plan is too long, show the shortfall. Let the traveler choose whether to allow more time or change the finish. A requested stop may require a return along the same street. Keep it and make the retracing visible.</li>
+</ol>
+<p>The search considers several paths and a bounded set of combinations through stops. It cannot guarantee the best of all possible routes. In the Shanghai pilot, keeping only the five highest-scoring alternatives too early hid a good 38-minute walk from Fotografiska along Suzhou Creek. Every higher-ranked choice needed more time. Keeping the best candidate at shorter deadlines recovered it.</p>
+</section>
+<section id="when-the-traveler-has-one-point-and-an-hour" class="level3">
+<h3>When the traveler has one point and an hour</h3>
+<p>Find a short walking approach to the nearest reachable part of each promising route. Explore the union of the traced streets in both directions. Change walks freely at mapped junctions. End at a recognizable place, or look for a different way home. If it takes twenty ordinary minutes to reach a fleeting river view, try another direction.</p>
+<p>Rank the strongest idea first. For the other slots, look for genuinely different streets, a shorter option and a return circuit. Shared beginnings are fine. Put an editable point near the far side of a loop so adding a visit need not collapse it into a zero-length trip. Test the opposite request, ending at the chosen point. Offer no idea when the only options waste the visitor’s time.</p>
+<p><strong>A circuit from breakfast.</strong> Start at Da Hu Chun on Middle Sichuan Road. Go through Rockbund along Yuanmingyuan Road, turn at Zhapu Road Bridge, follow the creek and come home along the building side of the Bund. It takes about 38 minutes on foot plus six for crossings. This 2.62 km circuit combines parts of three walks and repeats no street segment. The restaurant works as a meeting point even if the traveler skips breakfast.</p>
+<div class="lab" id="circuit"><div class="labbody">
+<figure><svg class="streetmap" role="img" aria-labelledby="title-second desc-second" viewbox="0 0 380 356" xmlns="http://www.w3.org/2000/svg">
+<title id="title-second">Rockbund and the Bund</title><desc id="desc-second">A 2.62 kilometre loop from Da Hu Chun north to Zhapu Road Bridge and back along the building side of the Bund. Three walk descriptions contribute to one circuit.</desc><rect width="380" height="356" fill="#eaf0e8"></rect><path class="mappark" d="M101 49L103 53L139 45L123 43ZM202 77L206 93L219 89L218 78L207 74ZM220 -8L220 -8L219 6L237 -6L235 -8ZM208 131L217 134L228 101L225 98L227 93L236 91L237 85L231 79L222 85L223 79L200 71ZM209 104L214 121L221 120L223 113L216 99ZM165 31L178 33L176 37L185 40L186 36L199 41L185 42ZM114 236L122 235L125 251L106 257L105 253L118 249ZM20 94L3 80L9 78L12 82L16 79ZM-8 121L-8 119L8 106ZM158 104L154 78L158 77L163 66L170 64L186 81L196 100ZM155 94L159 97L160 103L194 99L196 97L192 93L182 98L181 90L177 88L165 93L165 99L162 94L163 91L159 88ZM158 86L155 85L155 74L161 75L163 70L167 75L177 69L192 87L189 90L183 81L176 77L163 81ZM168 52L189 61L197 69L195 75L190 77ZM210 129L208 105L213 120ZM214 119L210 105L215 100L222 112L222 118ZM208 92L203 80L209 76L216 80L217 88ZM332 190L336 168L350 153L339 174L339 180L344 184ZM388 164L359 179L369 200L373 201L388 192ZM382 198L384 203L370 211L372 204ZM353 218L358 227L366 222L367 212L364 210ZM98 -8L98 -6L109 -8ZM319 189L323 232L326 240L332 237L335 243L328 249L340 247L346 267L361 283L388 310L388 260L379 243L375 250L361 257L357 253L351 255L343 241L329 196L334 166L386 120L381 111L341 142L322 178ZM388 108L388 108L388 108Z"></path><path class="mapwater" d="M-8 128L4 119L63 53L93 33L117 24L152 26L150 29L167 32L175 39L199 42L209 49L228 55L219 77L197 69L185 59L145 44L106 45L84 55L62 71L19 123L-8 142ZM388 -8L388 109L355 129L341 142L322 178L319 189L323 232L326 240L332 237L335 243L327 248L335 246L340 261L343 259L346 267L340 268L364 299L370 294L388 313L388 364L281 364L268 349L244 308L223 257L216 220L217 161L232 97L226 94L233 93L238 87L231 79L222 85L223 79L219 77L228 55L264 55L324 13L325 1L337 2L358 -8ZM325 1L322 -8L328 -8L330 0Z"></path><path class="mapriver" d="M472 467L334 351L313 323L283 273L272 232L268 178L280 132L315 88L469 5M-24 145L4 129L63 61L88 43L120 32L154 36L241 71L315 88M359 65L324 -7"></path><path class="mapstreet" d="M-6 144L8 134L72 71L99 57M126 152L101 162L25 179L-20 195M143 192L93 209L-36 267M-32 308L63 269L126 253M198 168L142 162L-83 247M8 -9L-81 6M-35 20L11 16M-20 135L17 99L30 84L25 76L19 49L17 45M-5 181L34 280M-2 252L6 269M50 36L42 24L39 11L35 -89M36 201L25 179L8 134M14 46L13 51L25 91M24 69L37 60L35 50L47 38M35 108L44 132L48 136M36 279L46 311M50 136L50 131L39 104M91 -16L39 11M52 391L45 358M55 226L63 269L68 322L82 386M57 1L60 13M60 13L92 -5M60 13L65 24M99 313L68 322M126 253L123 228L72 71M77 88L104 76L151 71M107 334L144 326M148 204L118 214M146 -8L146 22L143 45L138 51L135 59L135 130M143 192L126 152L121 131M126 253L162 244M157 374L126 253M139 226L131 199M143 192L170 184L197 179M152 163L156 133L158 126L151 70L151 64L154 55M162 244L205 234M201 208L156 221L162 244M162 244L187 334L193 351L206 371M216 287L200 294L177 301M183 33L188 -10M184 -9L180 32L183 33M183 33L210 39L239 39L265 21L310 -6M214 6L186 4M200 91L197 89L197 92M227 40L232 8L230 2L251 31M231 -16L244 -3L263 23M233 344L235 340L231 339M291 5L269 -39M336 219L352 214L370 204L409 180M341 260L341 267M351 249L378 237M377 235L351 249M388 120L343 156L335 166L330 198L332 208L344 242L351 249M366 138L387 156M389 160L356 179L370 204L368 215L377 235M377 235L393 267"></path><path class="mapsmall" d="M3 326L-32 265M3 326L-17 335M210 270L98 295L3 326M19 361L3 326M19 361L109 348L227 302M143 192L156 221L84 243M99 57L142 51L172 63L186 78M186 78L197 92M186 78L197 78L216 -11M435 205L377 235M378 237L446 204"></path><path class="mapmid" d="M14 46L-117 61M-108 62L7 50L14 46M-67 176L5 150L48 138M82 243L26 260L-49 294M-8 -60L9 -4L14 46M17 45L10 -9M94 8L78 -117M14 46L23 82L48 138M94 8L70 20L47 37L17 45M51 137L25 80L17 45M48 138L82 243M51 137L121 131M84 243L77 214L51 137M82 243L114 388M118 389L105 326L84 243M178 -9L94 8M121 131L100 60L94 8M121 131L204 131M206 131L206 114L197 78L195 89L203 109L204 131M204 131L197 179L206 260L210 275L242 340M242 335L213 278L208 260L199 179L206 131M212 10L230 2L259 -18"></path><path class="mapmain" d="M183 377L217 352L242 340M245 339L242 335L218 344L185 365M228 300L236 324L233 339L182 371M185 371L237 339L239 324L231 297M211 -18L213 6M216 6L214 -17M224 -18L213 6M213 6L195 71L207 112L200 178L207 233L213 268L228 300M216 6L225 -17M272 369L245 327L221 274L213 247L206 196L205 166L212 114L202 73L209 46L209 34L216 6M228 300L262 361M242 340L319 428M327 429L245 339"></path><path class="mapmajor" d="M389 199L373 207L333 241L239 349L141 398M184 396L248 349L361 241L387 224"></path>
+<g class="compass"><path d="M352 41L357 23L362 41L357 37Z" fill="#466357"></path><text x="357" y="19" text-anchor="middle">N</text></g><path class="baseRoute" d="M175 293L171 279L163 249L162 244L160 236L158 229L155 221L154 217L153 215L152 211L149 206L148 204L145 196L143 192L142 189L141 187L138 181L132 165L140 162L141 162L142 162L152 163L153 148L154 142L154 141L155 136L156 133L156 131L157 131L157 130L158 129L158 128L158 127L158 126L158 117L157 114L155 104L153 91L151 76L151 71L135 72L135 64L135 59L136 56L137 53L137 52L138 51L138 51L140 51L142 51L145 51L147 52L154 55L157 56L156 58L169 63L171 65L174 66L176 68L181 74L185 80L186 80L189 84L191 87L193 91L195 95L196 97L197 100L198 103L199 107L200 111L200 116L201 119L201 123L201 125L200 128L200 131L200 135L199 142L198 147L197 152L194 168L194 174L192 177L192 180L192 182L193 185L193 188L196 205L196 209L197 212L200 232L200 234L201 244L203 257L204 267L205 270L205 271L206 275L208 279L209 280L213 288L221 302L222 304L183 319L179 308L177 300L175 293"></path><path class="route" d="M175 293L171 279L163 249L162 244L160 236L158 229L155 221L154 217L153 215L152 211L149 206L148 204L145 196L143 192L142 189L141 187L138 181L132 165L140 162L141 162L142 162L152 163L153 148L154 142L154 141L155 136L156 133L156 131L157 131L157 130L158 129L158 128L158 127L158 126L158 117L157 114L155 104L153 91L151 76L151 71L135 72L135 64L135 59L136 56L137 53L137 52L138 51L138 51L140 51L142 51L145 51L147 52L154 55L157 56L156 58L169 63L171 65L174 66L176 68L181 74L185 80L186 80L189 84L191 87L193 91L195 95L196 97L197 100L198 103L199 107L200 111L200 116L201 119L201 123L201 125L200 128L200 131L200 135L199 142L198 147L197 152L194 168L194 174L192 177L192 180L192 182L193 185L193 188L196 205L196 209L197 212L200 232L200 234L201 244L203 257L204 267L205 270L205 271L206 275L208 279L209 280L213 288L221 302L222 304L183 319L179 308L177 300L175 293" id="ring"></path><path class="excerpt" d="M143 192L142 189L141 187L138 181L132 165L140 162L141 162L142 162L152 163M152 163L153 148L154 142L154 141L155 136L156 133L156 131L157 131L157 130L158 129L158 128L158 127L158 126L158 117L157 114L155 104L153 91L151 76L151 71M151 71L135 72L135 64L135 59L136 56L137 53L137 52L138 51L138 51" id="part0"></path><path class="excerpt" d="M138 51L140 51L142 51L145 51L147 52L154 55L157 56" id="part1"></path><path class="excerpt" d="M171 279L163 249L162 244L160 236L158 229L155 221L154 217L153 215L152 211L149 206L148 204L145 196L143 192M157 56L156 58L169 63L171 65L174 66L176 68L181 74L185 80L186 80L189 84L191 87L193 91L195 95L196 97L197 100L198 103L199 107L200 111L200 116L201 119L201 123L201 125L200 128L200 131M200 131L200 135L199 142L198 147L197 152L194 168L194 174L192 177L192 180M192 180L192 182L193 185L193 188L196 205L196 209L197 212L200 232L200 234M200 234L201 244L203 257L204 267L205 270L205 271L206 275L208 279L209 280L213 288L221 302L222 304M222 304L183 319L179 308L177 300L175 293" id="part2"></path><g aria-hidden="true" fill="none" stroke="white" stroke-width="1.5"><path transform="translate(154 220) rotate(-20)" d="M-2 2.1L0 -1.8L2 2.1"></path><path transform="translate(198 218) rotate(172)" d="M-2 2.1L0 -1.8L2 2.1"></path></g><text x="121" y="112" text-anchor="middle" class="roadtext" transform="rotate(-92 121 112)">Yuanmingyuan Rd</text><text x="219" y="171" text-anchor="middle" class="roadtext" transform="rotate(91 219 171)">The Bund</text><text x="306" y="163" text-anchor="middle" class="watertext" transform="rotate(83 306 163)">Huangpu River</text><text x="237" y="61" text-anchor="middle" class="watertext" transform="rotate(21 237 61)">Suzhou Creek</text><text x="121" y="245" text-anchor="middle" class="roadtext" transform="rotate(73 121 245)">Middle Sichuan Rd</text><circle cx="175" cy="293" r="7" class="mapdot begin"></circle><circle cx="138" cy="51" r="5" class="mapdot turn"></circle><text x="138" y="30" text-anchor="middle" class="pointText" transform="rotate(0 138 30)">Zhapu Road Bridge</text><text x="166" y="333" text-anchor="end" class="pointText" transform="rotate(0 166 333)">Da Hu Chun</text><g class="scalebar"><path stroke="#4f645f" stroke-width="1.5" fill="none" d="M308 328v5h50v-5"></path><text x="333" y="324" text-anchor="middle">200 m</text></g></svg><figcaption>Street geometry © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a></figcaption></figure>
+<div class="labexplain">
+<div class="overline">One circuit · Three walks</div>
+<h4>Where the walks meet</h4>
+<p class="tiny">Choose a walk to see which sections it contributes.</p>
+<div role="group" aria-label="Highlight sections of the circuit"><button type="button" class="partbtn" data-part="0" aria-pressed="false"><span>1</span><span><b>Behind the Bund</b><small>Follow the brick façades past Rockbund Art Museum to the creek.</small></span></button><button type="button" class="partbtn" data-part="1" aria-pressed="false"><span>2</span><span><b>Bridges of Suzhou Creek</b><small>A short turn by the water connects Rockbund to the Bund.</small></span></button><button type="button" class="partbtn" data-part="2" aria-pressed="false"><span>3</span><span><b>The Bund at street level</b><small>The route borrows Middle Sichuan Road on the way out and the old banks on the return.</small></span></button>
+<button type="button" class="whole" data-part="all" aria-pressed="true">Whole circuit</button></div>
+</div></div></div></section>
+<section id="compare-four-walks" class="level3">
+<h3>Compare four walks</h3>
+<p>Use Wukang Mansion and the corner of West Fuxing and Middle Wulumuqi roads as fixed endpoints. Change only the time available. In the app, choose <strong>Walks → Plan a walk → Try the Wukang walk</strong>.</p>
+<div class="lab" id="trial">
+<div class="labtools">
+<div class="timepreset" role="group" aria-label="Example budgets"><button type="button" data-min="20" aria-pressed="false">20 min</button><button type="button" data-min="25" aria-pressed="false">25 min</button><button type="button" data-min="30" aria-pressed="false">30 min</button><button type="button" data-min="45" aria-pressed="true">45 min</button></div>
+<label class="reserve"><input type="checkbox" id="reserve"> Allow 10 min for a visit</label>
+</div>
+<div class="labbody">
+<figure><svg class="streetmap" role="img" aria-labelledby="title-first desc-first" viewbox="0 0 380 356" xmlns="http://www.w3.org/2000/svg">
+<title id="title-first">Four walking routes in Xuhui</title><desc id="desc-first">From Wukang Mansion northeast to West Fuxing and Middle Wulumuqi roads. The chosen route changes with the available time.</desc><rect width="380" height="356" fill="#eaf0e8"></rect><path class="mappark" d="M-4 166L-5 156L6 145L23 150L27 161L23 166L18 165L15 161L18 160L18 155L9 150L4 151L2 158L7 160ZM7 169L10 180L20 174L18 167ZM12 180L33 172L37 180L31 180L32 184L21 185L23 191L18 194ZM-4 178L6 176L6 173L9 186L6 183L-3 185ZM-3 204L-4 199L-2 198L7 201L14 198L13 193L22 194L21 185L32 184L31 180L37 180L35 174L44 195ZM196 -8L177 -8L179 5L198 -1ZM-8 37L-6 36L1 42L-4 47L-3 52L-8 55ZM297 154L294 141L313 141ZM311 179L319 175L323 184L316 186ZM72 79L84 76L85 87L93 84L94 87L86 95L76 89ZM320 175L324 185L350 187L363 167L335 169ZM41 184L60 180L63 177L61 170L67 168L71 184L61 187L63 194L45 195ZM388 116L388 127L367 134L366 119L387 113ZM297 161L287 168L299 214L320 210L314 187ZM274 179L257 191L273 229L286 226ZM321 208L332 204L335 214L326 228Z"></path><path class="mapstreet" d="M-40 88L19 53M143 198L75 194L45 196L-26 210M-10 357L-1 349L3 358L-2 364M19 53L-8 33M-7 290L36 275L117 256M-1 365L19 354M18 12L34 29L13 49M23 56L19 53M23 56L104 7M57 119L32 76L23 56M86 315L67 252L36 171L24 123M62 238L137 217M75 194L71 180L76 169L120 130M239 279L210 317L173 351L79 413M79 413L86 315M143 198L134 228L98 288L86 315M86 315L123 385M109 195L98 180L88 158M116 195L96 151M121 36L91 55L97 64M97 64L108 81M97 64L115 68M129 196L112 137M117 63L136 70M121 34L223 9L324 -11M331 7L265 34L173 57L136 70M136 70L155 103L159 116L158 132L143 198M206 420L136 278M195 203L184 196L176 194L143 198M152 63L155 78L174 80M158 109L273 83L345 53M179 194L165 164M239 369L221 334L185 283L175 249M182 104L183 93L180 84M224 94L229 140L212 156L202 172L195 203M195 203L213 221L264 334L290 401M204 168L262 156L257 138M227 117L279 99M228 43L245 89M257 2L257 -15M257 68L246 72L250 88M262 85L252 58M253 55L262 52M266 325L269 325L311 309L419 259M282 235L278 232L274 238M286 241L282 236M307 252L293 243L291 244M295 285L304 289L311 309M299 21L302 27L299 28L314 66M301 247L314 226M320 230L305 253M309 310L322 381M399 180L366 166L334 168L310 179M312 67L321 90L314 92L326 129M315 187L355 189L385 194M337 37L396 13M364 74L355 78M388 62L370 23L355 -23"></path><path class="mapsmall" d="M-15 354L-4 362M332 378L391 341M63 -87L110 24L121 34M318 140L100 129L84 121L77 111M228 -21L257 36L297 158L315 187L375 429"></path><path class="mapmid" d="M50 342L2 371M29 361L50 342M0 138L24 123M24 123L3 128M24 123L68 116L85 105L103 87L117 63L127 3L134 -16M318 140L50 342M364 136L366 166L352 189L130 536M207 422L367 166L367 136L356 83M356 83L339 36L319 -31M318 -29L337 37L355 85M364 136L318 140M355 85L318 140M355 85L364 136M575 -30L367 73L356 83M613 59L364 136"></path><path class="mapmain" d="M-26 44L4 123L-1 135L-15 150M-15 264L10 339L39 381M26 -8L-25 35M-23 42L9 19M39 373L11 336L-10 272M-19 162L3 132L7 121L-23 42M9 19L83 -43M9 19L42 -14"></path><path class="mapmajor" d="M30 -10L-5 25M-64 64L-4 27L44 -18"></path>
+<g class="compass"><path d="M352 41L357 23L362 41L357 37Z" fill="#466357"></path><text x="357" y="19" text-anchor="middle">N</text></g><path class="baseRoute" d="M86 315L100 305L106 301L106 300L136 278L169 254L175 249L202 228L210 223L213 220L224 213L233 206L235 204L245 197L257 188L279 172L281 170L285 166L297 158L290 139"></path><path class="directRoute" d="M86 315L100 305L106 301L106 300L136 278L169 254L175 249L202 228L210 223L213 220L224 213L233 206L235 204L245 197L257 188L279 172L281 170L285 166L297 158L290 139" id="w-shortest"></path><path class="baseRoute" d="M86 315L88 309L92 302L98 288L117 256L120 250L126 241L133 228L137 217L143 198L144 196L151 162L156 143L159 132L159 127L159 116L158 109L157 108L155 102L150 93L148 89L139 73L136 70L140 67L145 65L151 63L173 57L225 44L227 44L229 43L233 42L236 42L245 39L256 37L262 52L273 83L279 100L281 105L286 123L290 139" id="w-base"></path><path class="route" d="M86 315L88 309L92 302L98 288L117 256L120 250L126 241L133 228L137 217L143 198L144 196L151 162L156 143L159 132L159 127L159 116L158 109L157 108L155 102L150 93L148 89L139 73L136 70L140 67L145 65L151 63L173 57L225 44L227 44L229 43L233 42L236 42L245 39L256 37L262 52L273 83L279 100L281 105L286 123L290 139" id="w-chosen"></path><text x="217" y="239" text-anchor="middle" class="roadtext" transform="rotate(-36 217 239)">Middle Huaihai Rd</text><text x="110" y="210" text-anchor="middle" class="roadtext" transform="rotate(-68 110 210)">Wukang Rd</text><text x="184" y="42" text-anchor="middle" class="roadtext" transform="rotate(-15 184 42)">Anfu Rd</text><text x="196" y="89" text-anchor="middle" class="roadtext" transform="rotate(-14 196 89)">Wuyuan Rd</text><text x="208" y="155" text-anchor="middle" class="roadtext" transform="rotate(3 208 155)">West Fuxing Rd</text><text x="237" y="108" text-anchor="middle" class="roadtext" transform="rotate(83 237 108)">Yongfu</text><text x="308" y="79" text-anchor="middle" class="roadtext" transform="rotate(70 308 79)">Middle Wulumuqi</text><circle cx="86" cy="315" r="7" class="mapdot begin"></circle><circle cx="290" cy="139" r="7" class="mapdot end"></circle><text x="86" y="337" text-anchor="middle" class="pointText" transform="rotate(0 86 337)">Wukang Mansion</text><text x="305" y="144" text-anchor="start" class="pointText" transform="rotate(0 305 144)">Finish</text><g class="scalebar"><path stroke="#4f645f" stroke-width="1.5" fill="none" d="M308 328v5h48v-5"></path><text x="333" y="324" text-anchor="middle">200 m</text></g></svg><figcaption>Street geometry © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a></figcaption></figure>
+<div class="labexplain">
+<div class="pairhead"><label for="budget">Time available</label><output for="budget" id="amount">45 min</output></div>
+<input id="budget" min="20" max="60" step="1" type="range" value="45" aria-describedby="b-hint">
+<p id="b-hint" class="tiny">Try 27 minutes, then 28. Watch where the route turns.</p>
+<div role="status" aria-atomic="true" id="explanation">
+<div class="overline" id="verdict">Recommended</div>
+<h4 id="r-title">The long way via Anfu</h4>
+<p id="r-metrics">30 min on foot · 2.07 km</p>
+<p id="r-description">Walk up Wukang to the theatre and shop windows on Anfu. Turn south past the everyday food shops.</p>
+<div id="r-budget">30 min walking + 5 min for crossings</div>
+<p id="r-spare">10 min spare</p>
+</div>
+</div>
+</div>
+<p class="legend"><span id="legend-current"><i></i><span id="legend-label">Recommended</span></span><span id="legend-direct"><i></i>Direct</span><span>Same start and finish</span></p>
+</div><div class="tablewrap wide" role="region" aria-label="Compare four walks"><table>
+<thead>
+<tr class="header">
+<th scope="col">Budget</th>
+<th scope="col">Recommended line</th>
+<th style="text-align: right;" scope="col">Walking</th>
+<th style="text-align: right;" scope="col">Crossings</th>
+<th style="text-align: right;" scope="col">Spare</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Budget">20 min</td>
+<td data-lab="Recommended line">Middle Huaihai, the direct route</td>
+<td style="text-align: right;" data-lab="Walking">17 min</td>
+<td style="text-align: right;" data-lab="Crossings">3 min</td>
+<td style="text-align: right;" data-lab="Spare">0 min</td>
+</tr>
+<tr class="even">
+<td data-lab="Budget">25 min</td>
+<td data-lab="Recommended line">Wukang and West Fuxing, past the garden houses</td>
+<td style="text-align: right;" data-lab="Walking">20 min</td>
+<td style="text-align: right;" data-lab="Crossings">3 min</td>
+<td style="text-align: right;" data-lab="Spare">2 min</td>
+</tr>
+<tr class="odd">
+<td data-lab="Budget">30 min</td>
+<td data-lab="Recommended line">Wukang, Wuyuan and the short stretch of Yongfu</td>
+<td style="text-align: right;" data-lab="Walking">24 min</td>
+<td style="text-align: right;" data-lab="Crossings">4 min</td>
+<td style="text-align: right;" data-lab="Spare">2 min</td>
+</tr>
+<tr class="even">
+<td data-lab="Budget">45 min</td>
+<td data-lab="Recommended line">Wukang, the Anfu shops and the grocers on Middle Wulumuqi</td>
+<td style="text-align: right;" data-lab="Walking">30 min</td>
+<td style="text-align: right;" data-lab="Crossings">5 min</td>
+<td style="text-align: right;" data-lab="Spare">10 min</td>
+</tr>
+</tbody>
+</table>
+</div><p>For these two endpoints with no visits, the first feasible walk needs 20 minutes. The next three choices become available at 23, 28 and 35 minutes. Test just below and just above each change.</p>
+<p>The direct route covers about 99 m of highlighted streets. Three extra walking minutes replace much of the avenue with approximately 1.37 km of garden houses and residential streets. The longest variation earns its time through a different sequence. The planner leaves ten minutes free. Reserve ten minutes for a visit in the 30-minute plan and only the direct walk still fits.</p>
+</section>
+<section id="shanghai-settings-to-test-locally" class="level3">
+<h3>Shanghai settings to test locally</h3>
+<p>These are the current pilot’s operating choices. Use the <span>routing code<span class="filepath"> (<code>app/routing.js</code>)</span></span> for the precise scoring and <a href="#technical-reference">Shanghai notes</a> for the audit. In another city, check the assumptions against observed walks and local constraints before changing a number.</p>
+<div class="tablewrap" role="region" aria-label="Shanghai settings to test locally"><table>
+<thead>
+<tr class="header">
+<th scope="col">Decision</th>
+<th scope="col">Shanghai starting point</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Decision">Time</td>
+<td data-lab="Shanghai starting point">Round walking minutes up at 70 m/min. Add the greater of three minutes or 15% of walking minutes rounded up, then add visit time. Allow separately for any gap between pin and public approach.</td>
+</tr>
+<tr class="even">
+<td data-lab="Decision">Place access</td>
+<td data-lab="Shanghai starting point">Look for a street approach within 160 m. For optional visits, show up to six with a walk of at most 230 m off the route and a pin gap of at most 110 m.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Decision">Searching for alternatives</td>
+<td data-lab="Shanghai starting point">Count each metre at 1 on ordinary streets and grade 1 links, 0.64 on grade 2 and 0.40 on grade 3. Add 8 to the search cost for each edge with stairs. These weights help find candidates. Always use the real distance for time.</td>
+</tr>
+<tr class="even">
+<td data-lab="Decision">Meaningful exposure</td>
+<td data-lab="Shanghai starting point">A graded overlap needs at least the smaller of 72 m or 64% of that section. Show the specific observation only after covering at least 80% of the section.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Decision">Continuity</td>
+<td data-lab="Shanghai starting point">An ordinary gap of up to 85 m can keep two highlighted stretches together. Count only the highlighted metres. A repeated edge earns no second credit.</td>
+</tr>
+<tr class="even">
+<td data-lab="Decision">Variety</td>
+<td data-lab="Shanghai starting point">Each side of a change needs at least 145 m of the scene, with at most 115 m between. Full strength starts at 210 m on each side. Reward the best two changes. Cumulative exposure to one theme has diminishing returns beyond 840 m.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Decision">Detour</td>
+<td data-lab="Shanghai starting point">For a single leg the maximum extra distance is the smaller of 1,500 m or 83% of its shortest distance plus 140 m. Cap the entire plan’s extra distance at 1,500 m. These are search limits. A diversion still has to justify itself.</td>
+</tr>
+<tr class="even">
+<td data-lab="Decision">Which alternatives to show</td>
+<td data-lab="Shanghai starting point">Keep the direct walk available. Show up to three feasible alternatives, skipping any that share over 82% of the longer path with an alternative already shown. Recommend a diversion only if its final score beats the direct option by more than 45 points on this planner’s scale.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Decision">One-point ideas</td>
+<td data-lab="Shanghai starting point">Offer up to three, with at most 90 minutes on foot. Require at least 245 m highlighted, at least 51% of the walk highlighted and a continuous stretch of at least 225 highlighted metres. Other checks can reject a walk that passes those minima.</td>
+</tr>
+<tr class="even">
+<td data-lab="Decision">Return circuits</td>
+<td data-lab="Shanghai starting point">A different short way home may close the loop if the approaches together use at most 450 m and at most a quarter of the full circuit. A shared access spur is limited to 125 m and 13% of the loop itself.</td>
+</tr>
+</tbody>
+</table>
+</div><p>A hill, an infrequent crossing or a complex station may invalidate the time estimate. Check a few timed walks in contrasting settings. If local conditions demand different assumptions, record the before-and-after effect on the same trips. A change to the shared engine also needs regression checks in existing cities.</p>
+</section>
+</section>
+<section id="challenge-the-result" class="level2">
+<div class="overline">Step 07</div><h2>Challenge the result</h2>
+<section id="check-in-both-directions" class="level3">
+<h3>Check in both directions</h3>
+<p>Freeze the first collection and a set of test journeys. Review a mix of central and less-covered districts, short and long trips, approaches to high-demand places and walks with few pins. Include map taps away from destinations. For a fair taste test, compare routes with the same endpoints and budget. Hide the ratings and which version proposed each one. Read the streets and observations in order, choose a favorite and name the turn that decided it. Reveal the scores and investigate disagreements.</p>
+<div class="tablewrap wide" role="region" aria-label="Check in both directions"><table>
+<thead>
+<tr class="header">
+<th scope="col">Suspected mistake</th>
+<th scope="col">Test</th>
+<th scope="col">Useful response</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Suspected mistake"><strong>False positive</strong> · Attractive title, ordinary middle</td>
+<td data-lab="Test">Hide the title and pins. Read the longest dull stretch aloud.</td>
+<td data-lab="Useful response">Shorten the walk, split its grade or take a better parallel road.</td>
+</tr>
+<tr class="even">
+<td data-lab="Suspected mistake"><strong>False positive</strong> · Scenery inflation</td>
+<td data-lab="Test">Trace every return, hairpin and change of street name. Would you make those turns without a score?</td>
+<td data-lab="Useful response">Count a shared edge once. Remove artificial changes of scene. Reduce needless retreat.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Suspected mistake"><strong>False positive</strong> · Implausible shortcut</td>
+<td data-lab="Test">Check both ends of every door, bridge, stair, underpass or park crossing against actual access.</td>
+<td data-lab="Useful response">Correct the graph, move the approach or withhold the link.</td>
+</tr>
+<tr class="even">
+<td data-lab="Suspected mistake"><strong>False negative</strong> · A great street has no pins</td>
+<td data-lab="Test">Open the reserved local sources. Compare their strongest stretches with the graded network.</td>
+<td data-lab="Useful response">Trace the missing section even if it never becomes a named walk.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Suspected mistake"><strong>False negative</strong> · Good streets almost meet</td>
+<td data-lab="Test">Inspect the shortest public cross streets, both sides of a square and the return approach from nearby starts.</td>
+<td data-lab="Useful response">Add a useful connection at grade 1. Retest several journeys through it.</td>
+</tr>
+<tr class="even">
+<td data-lab="Suspected mistake"><strong>False negative</strong> · A better walk fits but never appears</td>
+<td data-lab="Test">Try a minute either side of a deadline, add a visit, reverse the trip and inspect alternatives discarded earlier.</td>
+<td data-lab="Useful response">Fix candidate generation or pruning before altering a street’s grade.</td>
+</tr>
+</tbody>
+</table>
+</div><p>When a result disappoints, locate the cause in order. <strong>Is the street known? Is it connected? Was the route considered? Did it fit? Did it lose the comparison? Was it shown clearly?</strong> Each answer points to different work. A missing bridge needs a map check. Changing the scenic score will never create it.</p>
+</section>
+<section id="test-the-expensive-mistakes-first" class="level3">
+<h3>Test the expensive mistakes first</h3>
+<ul>
+<li><strong>Protect the walk people will actually take.</strong> Check the strongest outings, routes between Essentials, the first and last minutes, every uncertain barrier and all substantial diversions. A wrong gate can ruin a walk that scores beautifully.</li>
+<li><strong>Inspect the losses.</strong> Sort changed trips by the largest decline in interesting distance at the same or greater time, by extra minutes and by longest dull interval. Losing 1 km of interesting street while saving 17 minutes may be a good trade. Losing it at the same time deserves an explanation.</li>
+<li><strong>Test the apparent wins.</strong> Look for a route that won by collecting brief fragments, an attractive but closed lane, or a renamed road counted twice. Evaluate both directions. A day walk may be a poor evening recommendation.</li>
+<li><strong>Walk a sample when possible.</strong> Record actual elapsed time, waiting at crossings, the first awkward turn, stairs, noise, shade, public access and where attention dropped. Ask a local reviewer which turn they would change. If no field review took place, say so.</li>
+</ul>
+</section>
+<section id="make-comparisons-fair" class="level3">
+<h3>Make comparisons fair</h3>
+<p>Save the baseline paths, map revision, endpoints, stop times and budgets before revising. Compare the same eligible journeys. Report how many could not be served and why. If the street grades changed, score <strong>both sets of paths on the same final descriptions</strong>. If the underlying graph changed, match the old geometry carefully or report those journeys separately. Edge numbers can change between extracts.</p>
+<p>Count highlighted metres once per physical edge. Divide by walking distance for each trip, then average the trip shares. Also record the longest continuous highlighted stretch, longest ordinary gap, detour minutes relative to the shortest feasible path, repeated metres, number of usable starts and availability of genuine loops. Keep district results alongside the overall figures so dense downtown pairs do not mask a neglected neighborhood.</p>
+<p class="aside"><strong>What Shanghai taught us.</strong> Its 44 walks contain 170 legs. Another 33 short paths help join them, 18 of them ordinary connections. Counting shared stretches once, about 70.7 km earned grade 2 or 3. The source index has 111 entries, some drawing on the same reporting.</p>
+<p>We tested 8,028 unordered pairs of mapped approaches within 5 km at 20, 30, 45, 60 and 90 minutes. With default approaches, 1,219 pairs were on separate networks, 11 shared a node and 2 required an excessive diversion. Of 6,796 connected pairs, 2,669 fit 45 minutes. The new planner kept the direct route for 783 and recommended a detour for 1,886. The comparison below uses those same 2,669 trips and the same final street descriptions for both versions.</p>
+<div class="tablewrap wide" role="region" aria-label="Make comparisons fair"><table>
+<thead>
+<tr class="header">
+<th scope="col">Measure at 45 minutes</th>
+<th style="text-align: right;" scope="col">First pilot</th>
+<th style="text-align: right;" scope="col">Revised</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Measure at 45 minutes">Mean share of a walk on selected streets</td>
+<td style="text-align: right;" data-lab="First pilot">48.8%</td>
+<td style="text-align: right;" data-lab="Revised">54.5%</td>
+</tr>
+<tr class="even">
+<td data-lab="Measure at 45 minutes">Mean longest continuous highlighted stretch</td>
+<td style="text-align: right;" data-lab="First pilot">750 m</td>
+<td style="text-align: right;" data-lab="Revised">863 m</td>
+</tr>
+<tr class="odd">
+<td data-lab="Measure at 45 minutes">Trips without a selected stretch</td>
+<td style="text-align: right;" data-lab="First pilot">253</td>
+<td style="text-align: right;" data-lab="Revised">185</td>
+</tr>
+<tr class="even">
+<td data-lab="Measure at 45 minutes">Trips adding at least ten walking minutes</td>
+<td style="text-align: right;" data-lab="First pilot">116</td>
+<td style="text-align: right;" data-lab="Revised">87</td>
+</tr>
+<tr class="odd">
+<td data-lab="Measure at 45 minutes">Mean extra walking versus direct</td>
+<td style="text-align: right;" data-lab="First pilot">2.20 min</td>
+<td style="text-align: right;" data-lab="Revised">2.65 min</td>
+</tr>
+</tbody>
+</table>
+</div><p>Using the old descriptions, the original paths scored only 41.3%. Finding more streets explained a substantial part of the apparent gain. Rerouting improved the rest, at an average cost of about 27 seconds. The route tests are internal diagnostics. The same editorial judgments help both choose and evaluate the paths. A walk can gain highlighted metres and still feel worse.</p>
+<p>Test one-point ideas separately. In Shanghai, 157 of 183 atlas places had a mapped approach. At 45 minutes, 141 of those 157 had an idea, and 45 offered a return circuit, up from four. The remaining 16 mapped starts can still support destination-based planning. Keep the 26 places without approaches visible in the coverage report.</p>
+</section>
+<section id="know-when-to-stop" class="level3">
+<h3>Know when to stop</h3>
+<p>Continue while a new source family reveals a missed signature street, a feasible connection rescues important trips or inspection keeps finding consequential mistakes. After each pass, record which recommendations actually changed and why. When fresh checks mostly confirm the strongest streets or produce near-duplicates, shift effort to the weakest remaining district or the most costly unresolved decision.</p>
+<p>Finish when the important omissions have a recorded outcome, the remaining blind spots are explicit, and a fresh comparison no longer changes which walk you would recommend to your friend. Leave unresolved access out of automatic routing. No count of references, kilometres or walks proves completeness.</p>
+</section>
+</section>
+<section id="build-and-hand-off" class="level2">
+<div class="overline">Step 08</div><h2>Build and hand off</h2>
+<section id="translate-the-research-into-data" class="level3">
+<h3>Translate the research into data</h3>
+<p>Keep one editable source for the decisions and a reproducible process for building the street network. Store the working notes with the research, including exclusions and uncertainty. Keep the compact published network separate from the place database. Street records use stable place IDs when they refer to the atlas. A street need not become another ranked place.</p>
+<div class="tablewrap wide" role="region" aria-label="Translate the research into data"><table>
+<thead>
+<tr class="header">
+<th scope="col">Input</th>
+<th scope="col">What to prepare</th>
+<th scope="col">Shanghai reference</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-lab="Input">Walk book</td>
+<td data-lab="What to prepare">Stable ID, title, area, reason to go, access note, references, named start and ordered legs</td>
+<td data-lab="Shanghai reference"><span><code>walk</code> and <code>leg</code><span class="filepath"> (<code>walks/shanghai.py</code>)</span></span></td>
+</tr>
+<tr class="even">
+<td data-lab="Input">Each leg</td>
+<td data-lab="What to prepare">Grade, title, reversible observation, directional instruction, end label and ordered OSM nodes. The final node is the leg end.</td>
+<td data-lab="Shanghai reference"><code>WUKANG</code> is reused in <code>garden</code> and <code>anfu</code>.</td>
+</tr>
+<tr class="odd">
+<td data-lab="Input">Experience and names</td>
+<td data-lab="What to prepare">One scene per leg in order. Give connectors the scene <code>link</code>. Supply a public street name when map labels are poor.</td>
+<td data-lab="Shanghai reference"><code>SCENES</code> and <code>PATH_NAMES</code></td>
+</tr>
+<tr class="even">
+<td data-lab="Input">Additional stretches</td>
+<td data-lab="What to prepare">Sourced, graded streets and plain connections between walks. Give each its own ID.</td>
+<td data-lab="Shanghai reference"><span><code>street</code> and <code>link</code><span class="filepath"> (<code>walks/passages.py</code>)</span></span></td>
+</tr>
+<tr class="odd">
+<td data-lab="Input">Places and entrances</td>
+<td data-lab="What to prepare">Relevant place IDs for each walk, corrected approaches, optional alternative nodes and traveler-facing notes</td>
+<td data-lab="Shanghai reference"><code>ALONG</code>, <code>APPROACHES</code> and <code>OTHER_APPROACHES</code></td>
+</tr>
+<tr class="even">
+<td data-lab="Input">Evidence</td>
+<td data-lab="What to prepare">Stable reference ID mapped to publisher, title and URL. Preserve claim-level notes and dates separately.</td>
+<td data-lab="Shanghai reference"><span>Source index<span class="filepath"> (<code>walks/sources.json</code>)</span></span></td>
+</tr>
+<tr class="odd">
+<td data-lab="Input">Graph</td>
+<td data-lab="What to prepare">Filtered public ways, junctions, names, distances, stairs, crossing and bridge flags, bounds and map revision</td>
+<td data-lab="Shanghai reference"><span>Street filters<span class="filepath"> (<code>walks/streets.py</code>)</span></span> and <span>compiler<span class="filepath"> (<code>walks/compile.py</code>)</span></span></td>
+</tr>
+</tbody>
+</table>
+</div><p class="aside"><strong>Start with a small working edition.</strong> Include a continuous great street, a pair of walks sharing a stretch, a circuit that needs a connecting block and a tempting invalid crossing. Make these work from the map through export before tracing the entire city. Early tests expose local mapping conventions and bad assumptions while they are cheap to fix.</p>
+<p><strong>Grow from that first edition.</strong> Test short trips from both ends and the middle of each new walk. Then run the whole set of test journeys. Map the places with no suggestions, long ordinary transfers and walks that almost join. Look for missing approaches, overlong detours and good streets the first searches overlooked. Feed those findings back into discovery. Preserve an unchanged set of journeys for comparison when adding new ones.</p>
+</section>
+<section id="adapt-the-shanghai-implementation" class="level3">
+<h3>Adapt the Shanghai implementation</h3>
+<p>The current compiler, app and tests have explicit Shanghai assumptions. There is no general <code>--city</code> switch. A second city needs the following engineering work.</p>
+<ol type="1">
+<li><strong>Isolate city inputs.</strong> Use a city-specific book, source index, passages, approaches, bounds, coordinate origin and extraction policy. Parameterize the imports, atlas key, ID prefix, filenames and city metadata in the compiler. Review the Shanghai bridge exceptions and the number of connected components retained. Check each component on a map.</li>
+<li><strong>Compile separately.</strong> Keep the Shanghai file intact. Produce a separate compressed network for the new city. Preserve the <a href="#technical-reference">network format and attribution</a>, validate all IDs and references, trace each leg between its anchors and inspect the compiled geometry. Rebuild without stale caches. Record the SHA-256 of the uncompressed JSON.</li>
+<li><strong>Make city selection explicit.</strong> Configure the file, digest, local names, map projection, library order, example, coverage text and storage key by city. Review the Shanghai spelling aliases in <span>routing<span class="filepath"> (<code>app/routing.js</code>)</span></span>, city checks in <span>place cards<span class="filepath"> (<code>app/places.js</code>)</span></span>, and labels, links, saved walks and GPX names in the <span>walk controls<span class="filepath"> (<code>app/walks.js</code>)</span></span>. A late download must not put the wrong city on screen.</li>
+<li><strong>Support both builds.</strong> Update the <span>offline builder<span class="filepath"> (<code>app/build.py</code>)</span></span>, <span>app shell<span class="filepath"> (<code>app/index.html</code>)</span></span> and <span>web entry<span class="filepath"> (<code>index.html</code>)</span></span> so the correct network is available. The <span>web loader<span class="filepath"> (<code>app/pages.js</code>)</span></span> should fetch it only when needed and verify its digest. Check that unsupported cities still work without a walk download. Preserve existing Shanghai bookmarks and links.</li>
+<li><strong>Move assertions to city-specific cases.</strong> Reuse the structural checks in <span>the walking tests<span class="filepath"> (<code>walks/check.js</code>)</span></span>. Replace Shanghai-specific examples and counts for the new city. Add desktop and phone scenarios to <span>the browser tests<span class="filepath"> (<code>app/check.py</code>)</span></span>. Run the existing city checks as well.</li>
+</ol>
+</section>
+<section id="reproduce-the-reference-checks" class="level3">
+<h3>Reproduce the reference checks</h3>
+<p>Run from the repository root with Node.js 18+, Python 3.10+ and the <a href="#technical-reference">browser test prerequisites</a>. The bundled network is sufficient for these commands. They exercise the current edition. They cannot validate a new city until its data and tests have been connected.</p>
+<div class="snippet"><span>Reference checks</span><div><button type="button" data-copy="block0" aria-label="Copy reference checks">Copy</button></div></div><pre class="sh" id="block0"><code>node walks/check.js
+node walks/check.js --audit
+python3 app/build.py data/atlas.bin
+python3 app/check.py outputs/City-Atlas.html</code></pre>
+<p>For a fresh street extract, follow the <a href="#technical-reference">Shanghai network rebuild</a>. A new map revision can change node IDs and shortest paths. Recheck directions, observations, restrictions and saved tracks even if the compiler succeeds.</p>
+<details class="implementation" id="technical-reference"><summary>Shanghai reference files and rebuild notes</summary><p>File names in this guide are paths from the City Atlas repository root. The app check uses Playwright for Python with a Chromium executable. Pass <code>--browser /path/to/chromium</code> to <code>app/check.py</code> if needed. To reproduce the walking data, use the dated street extract and matching compiler below.</p><p>The <span>compressed network</span> is independent of the place catalog and SQLite research database. Both the web and offline builds consume the same file. Ordinary app builds require no OpenStreetMap tools.</p>
+<p>For this edition the <a href="https://download.geofabrik.de/asia/china/shanghai.html" target="_blank" rel="noopener noreferrer">Geofabrik Shanghai extract</a> has replication time <code>2026-12-25T21:21:35Z</code> and SHA-256 <code>8aa4b25911d087ae701ae74be0d9d08f5bf5936ce42557c8a6abbde07b014930</code>. The current download changes over time. On a new extract recheck the anchor IDs, entrances, text, directions and route tests before replacing the file.</p>
+<p>From the repository root, use Python 3.10+ with <code>osmium</code> and Node.js 18+.</p>
+<pre class="sh"><code>python3 -m pip install osmium==4.4.0
+python3 walks/compile.py /path/to/shanghai.osm.pbf</code></pre>
+<p>Copy the uncompressed SHA-256 printed by the compiler into <code>checksum</code> in <span>app/walks.js</span>. For repeated editorial changes you can pass <code>--cache PATH</code> with a new empty directory. Change directories or omit the cache after changing the source extract, bounds or filters in <span>streets.py</span>.</p>
+<p>The optional audit tests both one-end directions and every unordered pair of mapped atlas approaches within 5 km at 20, 30, 45, 60 and 90 minutes. It checks continuity, ordered stops, budgets and whether a suggested detour beats the direct score. The output separates same-node pairs, disconnected networks and rejected diversions. These tests cannot verify real-world safety, access or the appeal of a street.</p>
+<p>Street geometry and the derived walking network are © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0</a>. The data is a gzip-compressed JSON file. Coordinates are longitude and latitude offsets from <code>base</code> in 0.00001° units. Each edge records the zero-based endpoints, decimetres, and a name index shifted left five bits with path, stairs, arterial, bridge and crossing flags in the low bits. Paths use signed one-based edge IDs, negative for reverse travel.</p>
+</details></section>
+</section>
+<section id="release-checklist" class="level2">
+<div class="overline">Review</div><h2>Release checklist</h2>
+<div class="checkprog"><span id="checkcount" aria-live="polite">Release checklist</span><button type="button" id="savechecks">Save checklist</button></div><p class="tiny checklistinfo">Save a text copy to keep your checks. A fresh page starts with an empty list.</p><ul class="task-list">
+<li><label><input type="checkbox">Every important walking area has a decision, including places where evidence is thin or transit is needed.</label></li>
+<li><label><input type="checkbox">Each published walk has a distinctive reason to go, a useful finish, traceable support and a line someone has reviewed turn by turn.</label></li>
+<li><label><input type="checkbox">Shared streets receive credit once. Connection-only streets receive none. A connection with unresolved access is excluded from automatic routes.</label></li>
+<li><label><input type="checkbox">The strongest omitted streets, weakest inclusions, best nearby rivals and worst before-and-after losses have been examined.</label></li>
+<li><label><input type="checkbox">The published walks and test routes are continuous. Pins, public approaches, separate levels, barriers, stairs and the reverse direction have been checked.</label></li>
+<li><label><input type="checkbox">Direct, short detour, long detour, already-beautiful direct walk, infeasible budget, ordered stops and one-point circuits behave as intended.</label></li>
+<li><label><input type="checkbox">Time and warnings include crossings, visit time, any required retracing and the limits of street-to-pin measurement.</label></li>
+<li><label><input type="checkbox">On desktop and phone, compare routes, select a stretch, add a stop, reverse, save, reopen and export. Verify that the GPX follows the chosen line.</label></li>
+<li><label><input type="checkbox">Test a direct link, city switching during a download, unavailable location, damaged network data, offline use and an older saved walk.</label></li>
+<li><label><input type="checkbox">Archive the evidence, map revision, checksums, decisions, test results, coverage gaps and field-review status. Publish only what the evidence supports.</label></li>
+</ul>
+</section>
+<section id="working-sheets" class="level2">
+<div class="overline">Templates</div><h2>Working sheets</h2>
+<p>Copy the brief once per city. Use a row for each serious street decision and a note for each walk or disputed comparison. Use the same street ID across sheets. Keep one row per source and claim, even when several claims share a URL. In CSV files, quote fields that contain commas. These are working templates, separate from the compiler input.</p>
+<div class="kit"><button id="sheetpack" type="button">Download working sheets</button><em>ZIP · 4 CSV sheets, 3 briefs and the checklist</em></div><section id="city-brief" class="level3">
+<h3>City brief</h3>
+<div class="snippet"><span>City brief</span><div><button type="button" data-copy="block1" aria-label="Copy city brief">Copy</button><button type="button" data-block="block1" data-file="city-brief.txt" aria-label="Download city-brief.txt">Download</button></div></div><pre class="text" id="block1"><code>City and atlas code
+Study date, boundary, separate networks and transit breaks
+Traveler, seasons, walking conditions and access limits
+Local names, languages and useful search terms
+Defining experiences on foot
+Most important traveler journeys
+Street sources and map sources to search separately
+Reserved sources or independent reviewer
+Districts with weak evidence and next question
+Frozen test trips and baseline version
+Highest-impact unresolved decision</code></pre>
+</section>
+<section id="coverage-and-street-decisions" class="level3">
+<h3>Coverage and street decisions</h3>
+<div class="snippet"><span>Coverage sheet</span><div><button type="button" data-copy="block2" aria-label="Copy coverage sheet">Copy</button><button type="button" data-block="block2" data-file="coverage.csv" aria-label="Download coverage.csv">Download</button></div></div><pre class="csv" id="block2"><code>area,walk_type,traveler_start,local_search,source_families,strongest_stretch,closest_rival,status,blind_spot,next_check</code></pre>
+<div class="snippet"><span>Street decisions</span><div><button type="button" data-copy="block3" aria-label="Copy street decisions">Copy</button><button type="button" data-block="block3" data-file="streets.csv" aria-label="Download streets.csv">Download</button></div></div><pre class="csv" id="block3"><code>street_id,area,local_name,public_name,from_node,to_node,via_nodes,side_or_level,scene,observation,access,grade,confidence,source_ids,closest_rival,decision,reason,recheck_trigger</code></pre>
+<div class="snippet"><span>Source register</span><div><button type="button" data-copy="block4" aria-label="Copy source register">Copy</button><button type="button" data-block="block4" data-file="sources.csv" aria-label="Download sources.csv">Download</button></div></div><pre class="csv" id="block4"><code>source_id,source_family,publisher,author,title,url,language,published,checked,street_or_walk_id,claim_supported,limits</code></pre>
+</section>
+<section id="walk-review" class="level3">
+<h3>Walk review</h3>
+<div class="snippet"><span>Walk review</span><div><button type="button" data-copy="block5" aria-label="Copy walk review">Copy</button><button type="button" data-block="block5" data-file="walk-review.txt" aria-label="Download walk-review.txt">Download</button></div></div><pre class="text" id="block5"><code>Walk ID, title and area
+Why take this walk instead of its closest substitute?
+Best time, conditions, steps, private boundaries and exit options
+Start, finish and any intended return
+Ordered legs with anchors, grades and scenes
+What to do at each turn and what to notice in either direction
+Shared stretches and why they belong in each walk
+Longest ordinary transfer and the alternative tested
+Optional atlas stops, real approach distances and visit times
+Direction or hour in which the recommendation fails
+Sources, open questions and decision</code></pre>
+</section>
+<section id="route-comparison" class="level3">
+<h3>Route comparison</h3>
+<div class="snippet"><span>Route comparison</span><div><button type="button" data-copy="block6" aria-label="Copy route comparison">Copy</button><button type="button" data-block="block6" data-file="route-comparisons.csv" aria-label="Download route-comparisons.csv">Download</button></div></div><pre class="csv" id="block6"><code>case_id,city,map_revision,planner_version,street_grades_version,start,ordered_stops,finish,budget_min,visit_min,path_id,direct_min,walking_min,crossing_min,highlighted_m,total_m,longest_run_m,longest_gap_m,repeated_m,access_issue,preferred_path,reason,next_action</code></pre>
+</section>
+<section id="handoff-note" class="level3">
+<h3>Handoff note</h3>
+<div class="snippet"><span>Handoff note</span><div><button type="button" data-copy="block7" aria-label="Copy handoff note">Copy</button><button type="button" data-block="block7" data-file="handoff.txt" aria-label="Download handoff.txt">Download</button></div></div><pre class="text" id="block7"><code>Coverage and omissions, including disconnected areas
+Strongest walks and which traveler decision each serves
+Approaches found / places tested
+Starts with an idea and starts with a loop / eligible starts, by time
+Test pairs, exclusions and feasible pairs, by time
+Same-map comparison, biggest gains and unresolved losses
+Known issues with access, weather, stairs, timing or source coverage
+What was walked in person, by whom and when
+Input revisions, outputs, tests passed and checks still outstanding
+One next investigation most likely to change a recommendation</code></pre>
+<p>The final question for each walk is simple. <strong>If your friend gave you these minutes, would you spend them together on these exact streets?</strong></p>
+</section>
+</section>
+</section></main></div>
+<footer class="bounds"><div>City Atlas · Walking routes · Shanghai reference edition</div>
+<div>Works offline. External sources require a connection. Maps © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></div>
+<a href="#start">Back to top ↑</a></footer>
+<div id="message" role="status"></div>
+<script type="application/json" id="original">"# How to add walks to a city\n\n**If you were taking a good friend for a walk here, which streets would you choose, in what order, and what would you point out?**\n\nStart with the walk you would happily take together. Trace where it gets good, where it changes and where you would turn off. Then make those decisions useful to a stranger who has a different starting point, a different appointment or just half an hour to spare.\n\n[How to add a city](ADDING-A-CITY.md) covers the places worth visiting. This guide covers the streets between them. Shanghai is the only city currently supported by Walks. Its examples come from the planner and desk research. We have yet to walk them end to end. The guide also describes how to check them on the ground.\n\n## The method at a glance\n\nA good edition gives a traveler three ways to explore.\n\n- **“Show me a great walk.”** Offer an edited collection with a reason to choose each walk, a sensible start and finish, and specific things to notice.\n- **“I’m going there anyway.”** Hold the traveler’s destinations and stop order fixed. Compare the shortest mapped walk with worthwhile variations that fit the time.\n- **“I have an hour here.”** Start from one known point. Find a rewarding direction, a genuine circuit home or a walk ending at the appointment. A good answer can leave time unused.\n\n| Stage | Decision | Keep |\n| --- | --- | --- |\n| 1. [Set the scope](#set-the-scope) | Which journeys matter most here? | Boundary, walking conditions, coverage map and test trips |\n| 2. [Discover streets](#discover-streets) | Where is walking itself a reason to go? | Independent leads, competing streets and open questions |\n| 3. [Grade each stretch](#grade-each-stretch) | Exactly where does the experience start and stop? | Endpoints, observations, grade, evidence and doubts |\n| 4. [Trace the public way](#trace-the-public-way) | Can someone actually follow that line? | Mapped junctions, entrances, barriers and warnings |\n| 5. [Compose complete walks](#compose-complete-walks) | Does each walk earn its place in the collection? | Walks, cross streets, optional visits and descriptions |\n| 6. [Choose a route](#choose-a-route) | Which variation deserves the extra minutes? | Direct route, alternatives and ideas from a single point |\n| 7. [Challenge the result](#challenge-the-result) | What did we miss or overrate? | Before-and-after trips, failures, fixes and remaining gaps |\n| 8. [Build and hand off](#build-and-hand-off) | Can the next editor reproduce and maintain it? | Versioned inputs, app checks and an honest coverage note |\n\nStart with the [copyable working sheets](#working-sheets). Use [the Wukang example](#compare-four-walks) to calibrate judgment and the [release checklist](#release-checklist) to decide when to stop.\n\n**First working session.** Choose one neighborhood with a clear reason to explore. Draw the walk you would take, the shortest plausible rival and an appealing way back. Mark one block you would defend, one you would cut and one connection you need to verify. Use these as your first test cases, then repeat across the city. Once this works, try a district with different walking conditions before settling on rules for the city.\n\n## Set the scope\n\nUse the same curious traveler as the place atlas. They have two to four weeks to explore the city. Today they might be walking from breakfast to a museum, looking for a pleasant hour near their hotel or willing to cross town for a special promenade. Design for each of those decisions.\n\n1. **Draw the area you can responsibly cover.** Record the city boundary, continuous walking areas, separate towns and islands, rivers, rail cuts, hills and major roads. Allow a margin around the study area so the map edge does not cut a real connection. Name any places that will need transit between walks.\n2. **List what the city does especially well on foot.** Include ordinary local life, the most recognizable views, and quieter streets worth a deliberate journey. Ask where the experience changes by time of day, weather or season. Write this first list before consulting atlas ranks.\n3. **Choose difficult examples early.** Include a popular pair on an already wonderful road, a parallel street worth a small diversion, a landmark with several entrances, an unknown start, a return to a hotel, a mixed-use neighborhood and a tempting false crossing. Reserve a few examples for the last review.\n4. **Build a coverage table.** Use one row per district or walking area. Add the kinds of walk that matter locally, nearby traveler starts, the strongest competing streets, language coverage and a next action. Record “searched, no compelling walk” separately from “insufficient evidence.”\n\n| Geography | Question to settle locally |\n| --- | --- |\n| Canal district | Which bank has the view and a continuous path? Which bridges can a pedestrian actually use? |\n| Hilly old town | Is the downhill version better? How many steps, steep climbs or heat-exposed stretches change the choice? |\n| Dense shopping district | Where does a pleasant pedestrian street turn into a traffic corridor, a queue or a closed arcade? |\n| Waterfront or former port | Can the public reach the water, switch levels and leave at the advertised end? |\n| Large, dispersed city | Which neighborhoods deserve separate walks linked by transit? Would joining them on foot waste the visitor’s afternoon? |\n| Hot or rainy city | Which shaded arcades and covered routes stay public outside shop hours? When does the same walk become unpleasant? |\n\n**Spend effort where the decision can change.** First investigate missing signature experiences, likely mistakes at busy approaches, and small connections that would improve several walks. A gap on the map deserves investigation. It need not earn a walk. Neither the size of Shanghai’s collection nor the atlas limit of 500 places per city sets a target for walks.\n\n## Discover streets\n\n### Make two lists before comparing them\n\n**Start with streets.** Search in the local language and in languages used by visitors. Read neighborhood walks, heritage surveys, local journalism, architecture guides, parks and river authorities, and specialist writing on food, books, crafts and everyday shopping. Trace the actual sequence in a described walk. A broad recommendation for a neighborhood is a lead until you can identify a particular block.\n\n**Start again with the map.** Hide the first list. Trace plausible walks from stations, crossings, market gates, hotels, ferry landings and important atlas places. Follow continuous frontages, gardens, waterways and changes in scale. Inspect the next street over in both directions. Look for good streets with few pins and passages that might join two strong areas. A current public map can suggest a route before you know if it is worth taking.\n\nThen compare the lists by the stretches they share. Two accounts of the same avenue may describe opposite ends. A promenade may change names halfway. An editor working alone can save two dated drafts and record what they already knew. For a stronger test in a new city, reserve an independent local publication or a knowledgeable walker’s suggestions until the first collection is fixed. Identify reused material. Do not present a familiar source as a blind check.\n\n| What turned up | Next move |\n| --- | --- |\n| Both searches chose the street | Confirm the exact limits, public access, direction and strongest nearby substitute. |\n| Only the writing chose it | Look for a renamed road, a vanished attraction, a seasonal experience or a missing link on the map. |\n| Only the map chose it | Seek specific observations from local sources or a field walk. Keep a useful public connection even if the street itself earns no grade for interest. |\n| Neither explains a conspicuous gap | Ask a different question, in a different language or about the reverse journey. Log the gap if it remains unresolved. |\n\n### Ask for the next turn\n\nCombine a district, local street name or landmark with a walking term, a reason to be there and a practical constraint. Follow names of small streets, former names, landmarks, gates and intersections inside the best sources.\n\n- For a Shanghai-style search, try `武康路 复兴西路 建筑 漫步` for a walk among buildings and `苏州河 步道 贯通 开放时间` for continuity and hours along the creek.\n- For a new canal district, search both banks by name, then bridge names, towpath closures, public entrances and the view from the opposite side. Ask which bank a local itinerary actually follows.\n- For a shopping street, search specialist lists for clusters of shops, then street-level accounts for the walk between them. Check the same stretch when the shops are shut.\n\nThese are example queries. Keep the successful terms and the unsuccessful ones that explain a gap.\n\n### Weigh evidence by the question\n\n| Claim | Prefer | Common trap |\n| --- | --- | --- |\n| Public access, hours, closures | Current managing authority, posted restrictions, recent site inspection | An old itinerary crosses a gate that now closes early. |\n| What makes this particular block special | Local reporting, a route with named turns, a specialist account, firsthand observation | A roundup recommends an entire district on the strength of one landmark. |\n| How the walk feels today | Recent independent walker reports, dated street imagery and field notes at comparable hours | A single photograph hides a long wall or fast road behind the photographer. |\n| Physical connection | Mapped pedestrian junctions, levels and entrances checked against local evidence | Two lines meet on screen but one is elevated. |\n| Demand for an outing | Atlas selections, public ratings, review volume and likely trip pairs | Busy destinations lend an unearned reputation to the roads around them. |\n\nTrace syndicated pieces and translations back to their origin. Prefer a precise, credible description over a pile of repeated recommendations. Older sources can still explain a façade. Find current evidence for a fragile claim about a business, shortcut or gate. A closed gate overrides a beautiful description. With unresolved access, withhold the affected connection or end the walk before it.\n\nKeep publisher, author or source family, title, URL, date observed, date published when known, and the exact fact supported. A source may justify the choice of street while telling you nothing about the crossing. Preserve rejected serious candidates with the reason and the evidence that would change the decision.\n\n## Grade each stretch\n\nA street name is too coarse. Mark two recognizable ends, which side or level matters, and what can be seen between them. Split the line at a **change in experience, access or direction**. A name change alone may mean nothing. The same avenue might have an exceptional block, three ordinary ones and a second worthwhile section.\n\n### Make the choice against a real alternative\n\nImagine the destination is closed. Would you still recommend walking this way? Compare it with the nearest plausible substitute at the same hour. Describe the gain and the cost in ordinary language before assigning a grade.\n\n| Grade | Judgment | Example from Shanghai |\n| --- | --- | --- |\n| **3 · Exceptional** | I would take a friend out of their way for this stretch. Its defining experience lasts long enough to justify the diversion. | Wukang Road from Wukang Mansion toward West Fuxing Road, with garden houses, balconies and Ferguson Lane |\n| **2 · Worthwhile** | I would choose this street over a similar approach or make a modest diversion. | Yongfu Road between Wuyuan and West Fuxing, where cafés and dining rooms occupy older houses |\n| **1 · Connection** | I need this particular public link to make another part of the walk work. It earns no scenic credit. | Haimen Road closes a short circuit around the refugee quarter in Tilanqiao. |\n| **Ungraded** | The street remains available for ordinary routing. There is too little reason or evidence to promote it. | Most of the mapped network |\n| **Withheld** | A restriction or unresolved access problem makes the connection unsuitable. Remove or avoid the affected link in routing. | An inferred connection between different street levels at the Bund |\n\nKeep **confidence** separate from **desirability** in the research notes. A potentially exceptional passage with doubtful access belongs in the investigation list. Lowering its grade cannot make it publicly walkable. For a grade 3, seek independent corroboration or a direct observation, and test the best nearby rival. Explain any exception. Counting links alone cannot settle the choice.\n\n### One actual decision\n\nFollow the example of Wukang Road, from Wukang Mansion to West Fuxing Road, in the [walk book](walks/shanghai.py). The [local walking guide](https://www.smartshanghai.com/articles/travel-and-sightseeing/shanghai-on-foot-6-good-places-to-start-wandering), [neighborhood reporting](https://www.citynewsservice.cn/articles/cns/lifestyle/my-hood/a-neighborhood-of-heritage-villas-cafés-and-hidden-jazz-clubs-5nq5v58n) and [street guide](https://www.travelchinaguide.com/attraction/shanghai/wukang-road.htm) are leads for the district and the street. Check the exact line separately.\n\n| Decision | Record |\n| --- | --- |\n| Extent | Start at OSM node `105253431`. Follow the street via `6340981045` to `603891416`, approximately 822 m. |\n| Evidence | The walk cites `G607`, `C298`, `G515` and `G180` in the [source index](walks/sources.json). The district pieces give context. A street guide can narrow the investigation to an address. None of these citations guarantees access. |\n| What carries the walk | A sustained sequence of garden houses. Mark the scene `villas` and use grade 3. |\n| What the walker can recognize | Old balconies and the courtyard at Ferguson Lane, No. 376. Keep observation on the public street. |\n| What it replaces | The broad Middle Huaihai approach. For the same finish, the garden-house variation adds three walking minutes. |\n| Where the judgment ends | Reassess the next block. A later turn toward the Anfu shops has its own grade. |\n\nIf several sources describe the same stretch, keep all useful evidence and give the physical street one contribution. Resolve contradictory grades before compiling. The current engine takes the strongest grade on a shared edge, so one inflated grade can influence many trips.\n\n### Try the decision in another city\n\nImagine a canal market. Local writers recommend walking through its covered hall. On the map, a towpath on the opposite bank looks unremarkable. A traveler has 25 minutes to get from the station to the museum.\n\n- **Trace the obvious choice.** The 18-minute route uses a gate marked for traders only. Exclude the shortcut. Keep the market as an optional visit through its public entrance.\n- **Establish the real comparison.** The shortest public route takes 21 minutes. Most of it follows a busy road. The towpath takes 24 minutes, including both bridge crossings.\n- **Investigate the quieter candidate.** On a site visit you find a continuous view of the market façades across the canal. The towpath loses its appeal after the second bridge. Grade just that stretch 2, record where to leave it and use the ordinary bridge as a grade 1 connection.\n- **Test the decision.** At 25 minutes offer the towpath. At 22 take the busy road. At 20 report the shortfall. If the second bridge closes, remove the connection and test again. If the view actually lasts only a few steps, reconsider the detour.\n\nThese are illustrative timings. The judgment turns on what someone can enjoy from the public path and what they give up to get there.\n\n## Trace the public way\n\n1. **Freeze the map input.** Obtain a dated pedestrian street extract, such as a regional OpenStreetMap PBF from [Geofabrik](https://download.geofabrik.de/). Record its origin, revision time, checksum, license, bounds and filtering decisions. Verify a few known intersections against the place coordinates. Resolve coordinate systems and latitude/longitude order before matching pins.\n2. **Decide which paths are usable.** Review local pedestrian rules, barriers, hours, stairs, crossings, construction, private lanes, tunnels, elevated paths and road types. Keep an explicit list of uncertain connections. A street centerline is weak evidence for the location of a sidewalk or a safe crossing.\n3. **Inspect the separate networks.** Confirm which islands, banks and outlying areas actually connect on foot. Investigate a missing public bridge and an implausible connection with equal care. A ferry or metro ride can be a sensible break between walks. Never draw a walking line to fill the gap.\n4. **Anchor the route.** Choose public junctions for the start, each leg end and the finish. Add intermediate nodes wherever the shortest path between anchors would choose the wrong bank, branch, parallel road or side of a block. Inspect every resulting turn at street scale and check the reverse direction.\n5. **Match each place to a usable approach.** Inspect high-demand pins and every suspicious match. A museum entrance can be across the block from its centroid. Prefer the public gate. Expose the gap to the pin. Where two usable approaches give different journeys, offer the traveler a choice and keep the two points distinct.\n6. **Test a failure deliberately.** Route between a riverside terrace and a lower street, opposite sides of a rail line, two entrances to a closed compound or an island and the mainland. Confirm a legal detour, an honest warning or no route. Check that a path through the back of a building cannot quietly win.\n\n**How to choose an anchor.** Inspect the nodes of the pedestrian way in the same map extract you plan to compile. At a turn, verify that the incoming and outgoing paths share a node or a real crossing between nodes. Record the OSM node ID, a recognizable name and the order of travel. Save any intermediate nodes with the leg they guide. The compiler finds the shortest connection between each pair. If it leaves the intended street, add a node on the missing stretch and trace it again. The signed edge numbers in a compiled path belong to that build. Use the original node IDs for edits.\n\n**Two Shanghai corrections.** In Pudong the pedestrian path passes closer to the water than the nearby avenue. Extra anchors keep the walk on that path. At the Bund, the East Nanjing crossing reaches the river side of the road, but the last steps onto the raised promenade are missing from the graph. The planner offers that crossing separately and tells the traveler where its directions end.\n\nThe pilot accepts walking in both directions on each retained edge. It excludes several kinds of path, including indoor ways, tunnels and explicitly time-restricted links. A city with public underpasses, hillside escalators or essential covered passages may need a different model. Add support for direction and time restrictions before relying on such links. Otherwise keep them out of automatic routes and document the lost coverage.\n\n## Compose complete walks\n\n### Give each walk a reason to exist\n\nStart with one sentence that answers “Why this way?” Choose an easy meeting point, a first stretch that rewards setting out, a natural progression and a finish where the traveler can stop or continue. A short walk that ends well is a complete walk.\n\n- **Share the best street freely.** Two walks can follow the same first ten minutes if the most rewarding continuations differ. Merge variants when they make the same promise and differ only at a minor turn.\n- **Read the transitions.** Describe what changes between one block and the next. Garden walls giving way to a theatre and shop windows can be satisfying. A quiet stretch along one river can be equally good. Variety earns its place when it occurs naturally.\n- **Check the ordinary minutes.** For every dull transfer, try the next parallel street, the opposite bank, a cross street, the reverse direction and an earlier finish. If only the endpoints are good, separate the walks.\n- **Make a circuit earn the return.** Find a different way back with a worthwhile second half. A short ordinary link can complete an excellent loop. Do not send a traveler around extra blocks just to get a circular shape.\n- **Use short sections independently.** A block can improve many journeys without deserving a named walk. Put it in the connecting street collection. Record what a new link unlocks and which alternatives it displaces.\n\n### Attach places after choosing the line\n\nTreat a traveler’s requested stops as commitments. Leave other visits optional. For each of the five atlas categories, ask what is gained by stopping and how much of the walk depends on entering.\n\n| Category | Decision on foot |\n| --- | --- |\n| Areas | Identify the walkable part of the market, neighborhood or promenade, including a useful entrance and exit. |\n| Sights | Separate a public view of the building from a timed or ticketed visit. |\n| Food & Drink | Suggest a branch along the way, with a realistic approach and room for the meal or queue. |\n| Shops | Judge the run of shopfronts and the effect of shutters. A single destination store can be an optional stop. |\n| Experiences | Respect fixed start times and the correct entrance. A show, workshop or boat trip can mark the end of the walk. |\n\nCheck the distance along connected streets from the route to the public approach. Count the walk back if a side visit requires it. A restaurant across a canal may look close while adding twenty minutes. If the traveler explicitly chooses it, recompute the walk and keep the stop.\n\n### Write for someone standing at the corner\n\nGive the walk a title, area, reason, best conditions, access caveats, named ends and source references. For each leg, write a **directional instruction** for the authored walk and a **reversible observation** for a planner that might use only that section from the other end.\n\n- **Instruction** — “Follow Anfu Road east to Middle Wulumuqi. Pass the courtyard at No. 322 and the theatre.”\n- **Observation** — “The courtyard at No. 322 and the theatre break up a street of small shops.”\n\nCheck that the line actually passes the detail. Split a section if the only interesting feature sits at its far edge. Record the common street name and local spelling for research and search. Mention stairs, hours, crowds, weather, missing approaches and private entrances when they affect the choice. Avoid promises about what will be open.\n\n## Choose a route\n\n### When the traveler has a destination\n\n1. Fix the chosen start, finish and ordered stops. Compute the shortest mapped public route for each leg. Keep it available. It is the comparison for every diversion.\n2. Search again from each end, giving lower travel costs to worthwhile and exceptional sections. At real junctions, try combinations of interesting sections and shortest approaches. Try whole sections and whole walks in either direction. A connection halfway along an authored leg is valid.\n3. Read the resulting line from beginning to end. Favor its longest continuous interesting stretch, the quality of its streets and its strongest changes of scene. Charge for long gaps, distance, needless turns, repeated ground and ordinary busy roads. A small detour has more to offer when it replaces a long ordinary block.\n4. Compare each contender with a shorter rival. Ask how much of the extra walking actually earns its keep. Look for a large swing away from the finish, even when the route repeats no edges. Compare with the movement the direct path already requires around water or a barrier.\n5. Keep a candidate whenever it beats all faster candidates. This preserves options that can win at a tighter deadline. Only then apply the available time, including visits. Remove near-duplicates from the displayed options. Show which street distinguishes each remaining route, its time and the direct alternative.\n6. If the shortest plan is too long, show the shortfall. Let the traveler choose whether to allow more time or change the finish. A requested stop may require a return along the same street. Keep it and make the retracing visible.\n\nThe search considers several paths and a bounded set of combinations through stops. It cannot guarantee the best of all possible routes. In the Shanghai pilot, keeping only the five highest-scoring alternatives too early hid a good 38-minute walk from Fotografiska along Suzhou Creek. Every higher-ranked choice needed more time. Keeping the best candidate at shorter deadlines recovered it.\n\n### When the traveler has one point and an hour\n\nFind a short walking approach to the nearest reachable part of each promising route. Explore the union of the traced streets in both directions. Change walks freely at mapped junctions. End at a recognizable place, or look for a different way home. If it takes twenty ordinary minutes to reach a fleeting river view, try another direction.\n\nRank the strongest idea first. For the other slots, look for genuinely different streets, a shorter option and a return circuit. Shared beginnings are fine. Put an editable point near the far side of a loop so adding a visit need not collapse it into a zero-length trip. Test the opposite request, ending at the chosen point. Offer no idea when the only options waste the visitor’s time.\n\n**A circuit from breakfast.** Start at Da Hu Chun on Middle Sichuan Road. Go through Rockbund along Yuanmingyuan Road, turn at Zhapu Road Bridge, follow the creek and come home along the building side of the Bund. It takes about 38 minutes on foot plus six for crossings. This 2.62 km circuit combines parts of three walks and repeats no street segment. The restaurant works as a meeting point even if the traveler skips breakfast.\n\n### Compare four walks\n\nUse Wukang Mansion and the corner of West Fuxing and Middle Wulumuqi roads as fixed endpoints. Change only the time available. In the app, choose **Walks → Plan a walk → Try the Wukang walk**.\n\n| Budget | Recommended line | Walking | Crossings | Spare |\n| --- | --- | ---: | ---: | ---: |\n| 20 min | Middle Huaihai, the direct route | 17 min | 3 min | 0 min |\n| 25 min | Wukang and West Fuxing, past the garden houses | 20 min | 3 min | 2 min |\n| 30 min | Wukang, Wuyuan and the short stretch of Yongfu | 24 min | 4 min | 2 min |\n| 45 min | Wukang, the Anfu shops and the grocers on Middle Wulumuqi | 30 min | 5 min | 10 min |\n\nFor these two endpoints with no visits, the first feasible walk needs 20 minutes. The next three choices become available at 23, 28 and 35 minutes. Test just below and just above each change.\n\nThe direct route covers about 99 m of highlighted streets. Three extra walking minutes replace much of the avenue with approximately 1.37 km of garden houses and residential streets. The longest variation earns its time through a different sequence. The planner leaves ten minutes free. Reserve ten minutes for a visit in the 30-minute plan and only the direct walk still fits.\n\n### Shanghai settings to test locally\n\nThese are the current pilot’s operating choices. Use the [routing code](app/routing.js) for the precise scoring and [Shanghai notes](walks/README.md) for the audit. In another city, check the assumptions against observed walks and local constraints before changing a number.\n\n| Decision | Shanghai starting point |\n| --- | --- |\n| Time | Round walking minutes up at 70 m/min. Add the greater of three minutes or 15% of walking minutes rounded up, then add visit time. Allow separately for any gap between pin and public approach. |\n| Place access | Look for a street approach within 160 m. For optional visits, show up to six with a walk of at most 230 m off the route and a pin gap of at most 110 m. |\n| Searching for alternatives | Count each metre at 1 on ordinary streets and grade 1 links, 0.64 on grade 2 and 0.40 on grade 3. Add 8 to the search cost for each edge with stairs. These weights help find candidates. Always use the real distance for time. |\n| Meaningful exposure | A graded overlap needs at least the smaller of 72 m or 64% of that section. Show the specific observation only after covering at least 80% of the section. |\n| Continuity | An ordinary gap of up to 85 m can keep two highlighted stretches together. Count only the highlighted metres. A repeated edge earns no second credit. |\n| Variety | Each side of a change needs at least 145 m of the scene, with at most 115 m between. Full strength starts at 210 m on each side. Reward the best two changes. Cumulative exposure to one theme has diminishing returns beyond 840 m. |\n| Detour | For a single leg the maximum extra distance is the smaller of 1,500 m or 83% of its shortest distance plus 140 m. Cap the entire plan’s extra distance at 1,500 m. These are search limits. A diversion still has to justify itself. |\n| Which alternatives to show | Keep the direct walk available. Show up to three feasible alternatives, skipping any that share over 82% of the longer path with an alternative already shown. Recommend a diversion only if its final score beats the direct option by more than 45 points on this planner’s scale. |\n| One-point ideas | Offer up to three, with at most 90 minutes on foot. Require at least 245 m highlighted, at least 51% of the walk highlighted and a continuous stretch of at least 225 highlighted metres. Other checks can reject a walk that passes those minima. |\n| Return circuits | A different short way home may close the loop if the approaches together use at most 450 m and at most a quarter of the full circuit. A shared access spur is limited to 125 m and 13% of the loop itself. |\n\nA hill, an infrequent crossing or a complex station may invalidate the time estimate. Check a few timed walks in contrasting settings. If local conditions demand different assumptions, record the before-and-after effect on the same trips. A change to the shared engine also needs regression checks in existing cities.\n\n## Challenge the result\n\n### Check in both directions\n\nFreeze the first collection and a set of test journeys. Review a mix of central and less-covered districts, short and long trips, approaches to high-demand places and walks with few pins. Include map taps away from destinations. For a fair taste test, compare routes with the same endpoints and budget. Hide the ratings and which version proposed each one. Read the streets and observations in order, choose a favorite and name the turn that decided it. Reveal the scores and investigate disagreements.\n\n| Suspected mistake | Test | Useful response |\n| --- | --- | --- |\n| **False positive** · Attractive title, ordinary middle | Hide the title and pins. Read the longest dull stretch aloud. | Shorten the walk, split its grade or take a better parallel road. |\n| **False positive** · Scenery inflation | Trace every return, hairpin and change of street name. Would you make those turns without a score? | Count a shared edge once. Remove artificial changes of scene. Reduce needless retreat. |\n| **False positive** · Implausible shortcut | Check both ends of every door, bridge, stair, underpass or park crossing against actual access. | Correct the graph, move the approach or withhold the link. |\n| **False negative** · A great street has no pins | Open the reserved local sources. Compare their strongest stretches with the graded network. | Trace the missing section even if it never becomes a named walk. |\n| **False negative** · Good streets almost meet | Inspect the shortest public cross streets, both sides of a square and the return approach from nearby starts. | Add a useful connection at grade 1. Retest several journeys through it. |\n| **False negative** · A better walk fits but never appears | Try a minute either side of a deadline, add a visit, reverse the trip and inspect alternatives discarded earlier. | Fix candidate generation or pruning before altering a street’s grade. |\n\nWhen a result disappoints, locate the cause in order. **Is the street known? Is it connected? Was the route considered? Did it fit? Did it lose the comparison? Was it shown clearly?** Each answer points to different work. A missing bridge needs a map check. Changing the scenic score will never create it.\n\n### Test the expensive mistakes first\n\n- **Protect the walk people will actually take.** Check the strongest outings, routes between Essentials, the first and last minutes, every uncertain barrier and all substantial diversions. A wrong gate can ruin a walk that scores beautifully.\n- **Inspect the losses.** Sort changed trips by the largest decline in interesting distance at the same or greater time, by extra minutes and by longest dull interval. Losing 1 km of interesting street while saving 17 minutes may be a good trade. Losing it at the same time deserves an explanation.\n- **Test the apparent wins.** Look for a route that won by collecting brief fragments, an attractive but closed lane, or a renamed road counted twice. Evaluate both directions. A day walk may be a poor evening recommendation.\n- **Walk a sample when possible.** Record actual elapsed time, waiting at crossings, the first awkward turn, stairs, noise, shade, public access and where attention dropped. Ask a local reviewer which turn they would change. If no field review took place, say so.\n\n### Make comparisons fair\n\nSave the baseline paths, map revision, endpoints, stop times and budgets before revising. Compare the same eligible journeys. Report how many could not be served and why. If the street grades changed, score **both sets of paths on the same final descriptions**. If the underlying graph changed, match the old geometry carefully or report those journeys separately. Edge numbers can change between extracts.\n\nCount highlighted metres once per physical edge. Divide by walking distance for each trip, then average the trip shares. Also record the longest continuous highlighted stretch, longest ordinary gap, detour minutes relative to the shortest feasible path, repeated metres, number of usable starts and availability of genuine loops. Keep district results alongside the overall figures so dense downtown pairs do not mask a neglected neighborhood.\n\n**What Shanghai taught us.** Its 44 walks contain 170 legs. Another 33 short paths help join them, 18 of them ordinary connections. Counting shared stretches once, about 70.7 km earned grade 2 or 3. The source index has 111 entries, some drawing on the same reporting.\n\nWe tested 8,028 unordered pairs of mapped approaches within 5 km at 20, 30, 45, 60 and 90 minutes. With default approaches, 1,219 pairs were on separate networks, 11 shared a node and 2 required an excessive diversion. Of 6,796 connected pairs, 2,669 fit 45 minutes. The new planner kept the direct route for 783 and recommended a detour for 1,886. The comparison below uses those same 2,669 trips and the same final street descriptions for both versions.\n\n| Measure at 45 minutes | First pilot | Revised |\n| --- | ---: | ---: |\n| Mean share of a walk on selected streets | 48.8% | 54.5% |\n| Mean longest continuous highlighted stretch | 750 m | 863 m |\n| Trips without a selected stretch | 253 | 185 |\n| Trips adding at least ten walking minutes | 116 | 87 |\n| Mean extra walking versus direct | 2.20 min | 2.65 min |\n\nUsing the old descriptions, the original paths scored only 41.3%. Finding more streets explained a substantial part of the apparent gain. Rerouting improved the rest, at an average cost of about 27 seconds. The route tests are internal diagnostics. The same editorial judgments help both choose and evaluate the paths. A walk can gain highlighted metres and still feel worse.\n\nTest one-point ideas separately. In Shanghai, 157 of 183 atlas places had a mapped approach. At 45 minutes, 141 of those 157 had an idea, and 45 offered a return circuit, up from four. The remaining 16 mapped starts can still support destination-based planning. Keep the 26 places without approaches visible in the coverage report.\n\n### Know when to stop\n\nContinue while a new source family reveals a missed signature street, a feasible connection rescues important trips or inspection keeps finding consequential mistakes. After each pass, record which recommendations actually changed and why. When fresh checks mostly confirm the strongest streets or produce near-duplicates, shift effort to the weakest remaining district or the most costly unresolved decision.\n\nFinish when the important omissions have a recorded outcome, the remaining blind spots are explicit, and a fresh comparison no longer changes which walk you would recommend to your friend. Leave unresolved access out of automatic routing. No count of references, kilometres or walks proves completeness.\n\n## Build and hand off\n\n### Translate the research into data\n\nKeep one editable source for the decisions and a reproducible process for building the street network. Store the working notes with the research, including exclusions and uncertainty. Keep the compact published network separate from the place database. Street records use stable place IDs when they refer to the atlas. A street need not become another ranked place.\n\n| Input | What to prepare | Shanghai reference |\n| --- | --- | --- |\n| Walk book | Stable ID, title, area, reason to go, access note, references, named start and ordered legs | [`walk` and `leg`](walks/shanghai.py) |\n| Each leg | Grade, title, reversible observation, directional instruction, end label and ordered OSM nodes. The final node is the leg end. | `WUKANG` is reused in `garden` and `anfu`. |\n| Experience and names | One scene per leg in order. Give connectors the scene `link`. Supply a public street name when map labels are poor. | `SCENES` and `PATH_NAMES` |\n| Additional stretches | Sourced, graded streets and plain connections between walks. Give each its own ID. | [`street` and `link`](walks/passages.py) |\n| Places and entrances | Relevant place IDs for each walk, corrected approaches, optional alternative nodes and traveler-facing notes | `ALONG`, `APPROACHES` and `OTHER_APPROACHES` |\n| Evidence | Stable reference ID mapped to publisher, title and URL. Preserve claim-level notes and dates separately. | [Source index](walks/sources.json) |\n| Graph | Filtered public ways, junctions, names, distances, stairs, crossing and bridge flags, bounds and map revision | [Street filters](walks/streets.py) and [compiler](walks/compile.py) |\n\n**Start with a small working edition.** Include a continuous great street, a pair of walks sharing a stretch, a circuit that needs a connecting block and a tempting invalid crossing. Make these work from the map through export before tracing the entire city. Early tests expose local mapping conventions and bad assumptions while they are cheap to fix.\n\n**Grow from that first edition.** Test short trips from both ends and the middle of each new walk. Then run the whole set of test journeys. Map the places with no suggestions, long ordinary transfers and walks that almost join. Look for missing approaches, overlong detours and good streets the first searches overlooked. Feed those findings back into discovery. Preserve an unchanged set of journeys for comparison when adding new ones.\n\n### Adapt the Shanghai implementation\n\nThe current compiler, app and tests have explicit Shanghai assumptions. There is no general `--city` switch. A second city needs the following engineering work.\n\n1. **Isolate city inputs.** Use a city-specific book, source index, passages, approaches, bounds, coordinate origin and extraction policy. Parameterize the imports, atlas key, ID prefix, filenames and city metadata in the compiler. Review the Shanghai bridge exceptions and the number of connected components retained. Check each component on a map.\n2. **Compile separately.** Keep the Shanghai file intact. Produce a separate compressed network for the new city. Preserve the [network format and attribution](walks/README.md#limits-and-attribution), validate all IDs and references, trace each leg between its anchors and inspect the compiled geometry. Rebuild without stale caches. Record the SHA-256 of the uncompressed JSON.\n3. **Make city selection explicit.** Configure the file, digest, local names, map projection, library order, example, coverage text and storage key by city. Review the Shanghai spelling aliases in [routing](app/routing.js), city checks in [place cards](app/places.js), and labels, links, saved walks and GPX names in the [walk controls](app/walks.js). A late download must not put the wrong city on screen.\n4. **Support both builds.** Update the [offline builder](app/build.py), [app shell](app/index.html) and [web entry](index.html) so the correct network is available. The [web loader](app/pages.js) should fetch it only when needed and verify its digest. Check that unsupported cities still work without a walk download. Preserve existing Shanghai bookmarks and links.\n5. **Move assertions to city-specific cases.** Reuse the structural checks in [the walking tests](walks/check.js). Replace Shanghai-specific examples and counts for the new city. Add desktop and phone scenarios to [the browser tests](app/check.py). Run the existing city checks as well.\n\n### Reproduce the reference checks\n\nRun from the repository root with Node.js 18+, Python 3.10+ and the [browser test prerequisites](docs/APP.md#test-the-app). The bundled network is sufficient for these commands. They exercise the current edition. They cannot validate a new city until its data and tests have been connected.\n\n```sh\nnode walks/check.js\nnode walks/check.js --audit\npython3 app/build.py data/atlas.bin\npython3 app/check.py outputs/City-Atlas.html\n```\n\nFor a fresh street extract, follow the [Shanghai network rebuild](walks/README.md#rebuild-the-walking-network). A new map revision can change node IDs and shortest paths. Recheck directions, observations, restrictions and saved tracks even if the compiler succeeds.\n\n## Release checklist\n\n- [ ] Every important walking area has a decision, including places where evidence is thin or transit is needed.\n- [ ] Each published walk has a distinctive reason to go, a useful finish, traceable support and a line someone has reviewed turn by turn.\n- [ ] Shared streets receive credit once. Connection-only streets receive none. A connection with unresolved access is excluded from automatic routes.\n- [ ] The strongest omitted streets, weakest inclusions, best nearby rivals and worst before-and-after losses have been examined.\n- [ ] The published walks and test routes are continuous. Pins, public approaches, separate levels, barriers, stairs and the reverse direction have been checked.\n- [ ] Direct, short detour, long detour, already-beautiful direct walk, infeasible budget, ordered stops and one-point circuits behave as intended.\n- [ ] Time and warnings include crossings, visit time, any required retracing and the limits of street-to-pin measurement.\n- [ ] On desktop and phone, compare routes, select a stretch, add a stop, reverse, save, reopen and export. Verify that the GPX follows the chosen line.\n- [ ] Test a direct link, city switching during a download, unavailable location, damaged network data, offline use and an older saved walk.\n- [ ] Archive the evidence, map revision, checksums, decisions, test results, coverage gaps and field-review status. Publish only what the evidence supports.\n\n## Working sheets\n\nCopy the brief once per city. Use a row for each serious street decision and a note for each walk or disputed comparison. Use the same street ID across sheets. Keep one row per source and claim, even when several claims share a URL. In CSV files, quote fields that contain commas. These are working templates, separate from the compiler input.\n\n### City brief\n\n```text\nCity and atlas code\nStudy date, boundary, separate networks and transit breaks\nTraveler, seasons, walking conditions and access limits\nLocal names, languages and useful search terms\nDefining experiences on foot\nMost important traveler journeys\nStreet sources and map sources to search separately\nReserved sources or independent reviewer\nDistricts with weak evidence and next question\nFrozen test trips and baseline version\nHighest-impact unresolved decision\n```\n\n### Coverage and street decisions\n\n```csv\narea,walk_type,traveler_start,local_search,source_families,strongest_stretch,closest_rival,status,blind_spot,next_check\n```\n\n```csv\nstreet_id,area,local_name,public_name,from_node,to_node,via_nodes,side_or_level,scene,observation,access,grade,confidence,source_ids,closest_rival,decision,reason,recheck_trigger\n```\n\n```csv\nsource_id,source_family,publisher,author,title,url,language,published,checked,street_or_walk_id,claim_supported,limits\n```\n\n### Walk review\n\n```text\nWalk ID, title and area\nWhy take this walk instead of its closest substitute?\nBest time, conditions, steps, private boundaries and exit options\nStart, finish and any intended return\nOrdered legs with anchors, grades and scenes\nWhat to do at each turn and what to notice in either direction\nShared stretches and why they belong in each walk\nLongest ordinary transfer and the alternative tested\nOptional atlas stops, real approach distances and visit times\nDirection or hour in which the recommendation fails\nSources, open questions and decision\n```\n\n### Route comparison\n\n```csv\ncase_id,city,map_revision,planner_version,street_grades_version,start,ordered_stops,finish,budget_min,visit_min,path_id,direct_min,walking_min,crossing_min,highlighted_m,total_m,longest_run_m,longest_gap_m,repeated_m,access_issue,preferred_path,reason,next_action\n```\n\n### Handoff note\n\n```text\nCoverage and omissions, including disconnected areas\nStrongest walks and which traveler decision each serves\nApproaches found / places tested\nStarts with an idea and starts with a loop / eligible starts, by time\nTest pairs, exclusions and feasible pairs, by time\nSame-map comparison, biggest gains and unresolved losses\nKnown issues with access, weather, stairs, timing or source coverage\nWhat was walked in person, by whom and when\nInput revisions, outputs, tests passed and checks still outstanding\nOne next investigation most likely to change a recommendation\n```\n\nThe final question for each walk is simple. **If your friend gave you these minutes, would you spend them together on these exact streets?**\n"</script>
+<script type="application/octet-stream" id="kit-data">UEsDBBQAAAAIAAAAIV6Z/0INFwEAAMoBAAAOAAAAY2l0eS1icmllZi50eHQ9UEtSAkEM3c8pcgA8hZTlQjfqBUL3AyI96THJMIyntxuETaqSvLxPniVWYs3EUdgp1YzhM+a8UubAhnZ11sy2bsgxsbUZKWKpdvLrWRirS9DOwCcfvozPKLAOZ6/qG1q4nEQPjVqzhLTZTS8luFORUcKHt5q4kPKIdlFYDzMfcAPOjv1cOp+lIwVs9GGLvWgnxWWCCbRxUVXa1xrDe/UgGadqwRrd4dUSfdfZFKu3fAYEeevTv8jI06OPehe7Ry7r8AGHnZEfqGokmjGhlaZiOAsW2LAVD5MUTovEkZb2Fmq73D1epRSXoJ8Z3n8xvFj9hbZY3p3KdLOzY0cRBZ1h3mGvcjg2yFOLxSloVoPX0v1kJLlC/gBQSwMEFAAAAAgAAAAhXpIyYt1dAAAAeAAAAAwAAABjb3ZlcmFnZS5jc3YVykEOgzAMRNF9z+I7WYM7QISbINvQ9vZNl1//IQh5ww+t70mpwE1naBaixIfBNYmwXXJcYdQVr+aNKVkx+sasiYM1hfnIf0e74fOjrpTFW39qnqOk81NqO+14/ABQSwMEFAAAAAgAAAAhXnS2L712AAAAswAAAAsAAABzdHJlZXRzLmNzdiWOQRLDMAgD730Lf2IIVlKmxHTA8fvrJiftQTtSjQQGWyNJCHmoOHc5Qd9rc9OH94yTezTQiCenyQ1FZQ0cyY4Jp1J0UGyFnDIsOokqquhIWZpG31e/K6jiSsVaLlKPQg1Om+LUoFZ/cx2qO/QN/fBIOw7k6wdQSwMEFAAAAAgAAAAhXtDk7ypYAAAAdwAAAAsAAABzb3VyY2VzLmNzdj2MSQqAMAwA774lfyqxjTY0tSUL4u9VBE8zh2FshGZKXMA+27CzXDBjFbZKChheh4KzC0GogOCxB+70NwVypdwemiuRp6HpRGnvNQtyTxZzDvWnEO7sttxQSwMEFAAAAAgAAAAhXpmGsoZCAQAAIAIAAA8AAAB3YWxrLXJldmlldy50eHQ1UUtuAjEM3c8pfIC5Q6WKTaVKLFiwNokhFiGZ2h4ot+/LQFeTcd7PL0euV/razRQaVYhbJjbh6VieFHwViqJOj4HS5iGcqZ9JwynV7uJBvp4c5DXkY/ocg9CbzJR6yxram88E3oLPYnrnEDr1tWU2Fd/85FeD+rJhp0OwxUxnberlFac9YR3SsmQyidXatLcsht8qF4TTGMhUusHkYpzfwp6kiWMVRqhOuRMOwqnQENkgj/dd66FJ4EMCNTHKapJGpOlQeFh5wDuVt/Rj1FPkSSepvV024hAeRU3fmIwiumVtbEAaNz9DdVBBI64h1jj0joIBlTzttwK4ImNlh10fleEpMFkW60M9qwcWfWe4q+urbZ92/3FhSqWvNhI9io5d4YfLfruhQt4wZ9aKqgGD1ozupdHPihzjCTbtLAnq2P4PUEsDBBQAAAAIAAAAIV4tLCGonQAAAAgBAAAVAAAAcm91dGUtY29tcGFyaXNvbnMuY3N2TU9BDsMwCLvvLfwpYomXoqUkAtptv1/aatIOCIyMbTI7khTKEh9aeSTDLi5daTRWhaUddmIPAyJV4wL/27IFdSswlOTRh9NDVHyh+1bqPFhF6ZC8psGxHH5FDPlavbg9Res5Z+vuP7BIXdqsmMorRQ9us7euFR7JNv1DdUZfyTDAF51zhnsS9w00DA/YkfDwnzT2mV3xjsQ55h+3L1BLAwQUAAAACAAAACFedU/0WUkBAAAzAgAACwAAAGhhbmRvZmYudHh0TVKxbt0wDNz9FfyAV/Qbik5Bhw4p0JmRGJuITAqibCd/35PiAB1F8o53R/30UxqvQmyZfNcIdYsHqaVyZLWVskZyM0ldMnETjuW5N7dVotPF5S0m9to0bdQbn1KkUZakg4qEUQ5pp8Tyo9bmeEvQqx8AfadaOOHZQSYZxNx60KV9AylpFp7k8X+dinsFVIqu+lLk7j7o5YO67rL8Gcoqa0NN3uFjeppEr5A/MXf7C/LMu3zbuVLyvXLTcENT12lyZb3hhzUJLyeSKB4BS7/MLwiNOORLX4IhUF/CfZP2GPLmLiwaeXqj8KMlwa7P7Je/G48oY8YJbjWq0j41fCBZ3++IxZYnq0enJqfel/KjozL4oTVgDLrynEfQCdeJrqWMMQixcdLltwmZvHcswlm6rtzHqXaH2aJvUpCKA842PgaWIZVdLM+x5R9QSwMEFAAAAAgAAAAhXlXCPOz1AgAAmwUAABUAAAByZWxlYXNlLWNoZWNrbGlzdC50eHRlVM3O1DAMvPMUfoDuvsMnQBxBAgES4uAm7jbaNC752bJPxp0nY5x2vw/EabdOYo9nxn4d6p2eauRCv3/RF47XQlluQbZXr77Rd3p7k3ynsKyaK6dKG26EdCHOwjTjFZMXF0rQNFBILjZvx2tkJ4W2WbIQ0nlJTigUqnNIpJlq5lRCtVAS8eLPRz12M61tjKHM4nu5R5lQKgrUcBMg5KKJqtJFB5y1IlOLNIWEZ4Mld8JjFCptNeTEyeNaDAkhXUTxa1n3TlGntpxovPffA8nHGT16KjWLVLvqxEo7BIFb0c+ZXmtKAkiaTpri/b/LCYXO9ETu+R5toc7UUpai8Yb87EBUMR7kp7GH0JR1IW5VF67BUdZWpRyoPs1iVTRdpADFEmp9ATnQJny1g66EiYLYaIEknNFfDjeOpdOxaUZ8lEmznBA48VQlU9RSoNzMgD+KJMDiBbz5vwD8q8+erlqVHaqZw1qGXE1bOdOHYDj6K0e8rlmhsiBUZOXMVSjKTaJh5ZyDZDuqHPKRejbFYcQicEE+iHxBiFzu+gzwTb+BBLMJ76VqywPagisfHxxhIH8/jQKWgzlnT9vbMRtP8Fcw/4zNXwTJNHvZ3aDrDgrKnlYNGAkXsmsBqo/SMcFXCEt6MfWnsMjOOeeE8SjHpJibQLdFBroFm4eKqwCYIJX8aMFqZjE/96E7yIhhsXo6HcKfqp5WzNUC2C3LIqkeld8nNF2uQN0frzNgD9BmWU2jXS6TIVr33NNVhwli7/unrsODelxDd/apK0i3dPLThutMnyWHCcMzc+343n34SpPGqFvp327Wgic2fg9GzC38oB0HoN3ZKiqYDzdbs77l3jN53VJU9gPGhm8cYp/sqI5r3zqeF76ApyQVnr7iuzIUm6Y+7lgN+/Rj7USI2LvYjXtgecooCN0M6WNVDbTw2tfDvtm6xUpbQNZj3eHv7nkpLdrsOQVPQEIXPjwyBYn+tC8ZM3Ttw7APD/WFsT0oe96Rx8bCvP8BUEsBAhQDFAAAAAgAAAAhXpn/Qg0XAQAAygEAAA4AAAAAAAAAAAAAAIABAAAAAGNpdHktYnJpZWYudHh0UEsBAhQDFAAAAAgAAAAhXpIyYt1dAAAAeAAAAAwAAAAAAAAAAAAAAIABQwEAAGNvdmVyYWdlLmNzdlBLAQIUAxQAAAAIAAAAIV50ti+9dgAAALMAAAALAAAAAAAAAAAAAACAAcoBAABzdHJlZXRzLmNzdlBLAQIUAxQAAAAIAAAAIV7Q5O8qWAAAAHcAAAALAAAAAAAAAAAAAACAAWkCAABzb3VyY2VzLmNzdlBLAQIUAxQAAAAIAAAAIV6ZhrKGQgEAACACAAAPAAAAAAAAAAAAAACAAeoCAAB3YWxrLXJldmlldy50eHRQSwECFAMUAAAACAAAACFeLSwhqJ0AAAAIAQAAFQAAAAAAAAAAAAAAgAFZBAAAcm91dGUtY29tcGFyaXNvbnMuY3N2UEsBAhQDFAAAAAgAAAAhXnVP9FlJAQAAMwIAAAsAAAAAAAAAAAAAAIABKQUAAGhhbmRvZmYudHh0UEsBAhQDFAAAAAgAAAAhXlXCPOz1AgAAmwUAABUAAAAAAAAAAAAAAIABmwYAAHJlbGVhc2UtY2hlY2tsaXN0LnR4dFBLBQYAAAAACAAIAOQBAADDCQAAAAA=</script>
+<script>'use strict';
+const $=id=>document.getElementById(id);
+const els=(q,root=document)=>Array.from(root.querySelectorAll(q));
+const esc=s=>String(s).replace(/[<>&"']/g,ch=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[ch]));
+function saveText(name,text){
+ const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));
+ const a=document.createElement('a');a.download=name;a.href=url;
+ document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+let msgtimer;
+function message(s){
+ $('message').textContent=s;
+ clearTimeout(msgtimer);
+ msgtimer=setTimeout(()=>$('message').textContent='',3200);
+}
+$('download').onclick=()=>saveText('ADDING-WALKS.md',JSON.parse($('original').textContent));
+for(const button of els('[data-file]')){
+ button.onclick=()=>saveText(button.dataset.file,$(button.dataset.block).textContent+'\n')
+}
+for(const button of els('[data-copy]')){
+ button.onclick=async()=>{
+  const el=$(button.dataset.copy);
+  let success=false;
+  try{ await navigator.clipboard.writeText(el.textContent);success=true }catch{}
+  if(!success){
+   const selection=window.getSelection(),range=document.createRange();
+   range.selectNodeContents(el);selection.removeAllRanges();selection.addRange(range);
+   try{ success=document.execCommand('copy') }catch{}
+   if(success)selection.removeAllRanges();
+  }
+  message(success?'Copied to clipboard.':'Text selected. Use Copy to finish.')
+ }
+}
+const tasks=els('.task-list input');
+function showTasks(){
+ const n=tasks.filter(e=>e.checked).length;
+ $('checkcount').textContent=n+' of '+tasks.length+' checks complete'
+}
+for(const node of tasks)node.onchange=showTasks;
+showTasks();
+$('savechecks').onclick=()=>saveText('walks-release-checks.txt','City Atlas · '+$('checkcount').textContent+'\n\n'+tasks.map(el=>(el.checked?'[x] ':'[ ] ')+el.parentElement.textContent.trim()).join('\n\n')+'\n');
+const links=els('nav a:not(.totop)'),ids=links.map(a=>a.getAttribute('href').slice(1)),sections=ids.map($);
+let previous=-2,scheduled=false;
+function highlight(){
+ const y=innerWidth<=900?110:85;
+ let i=-1;
+ for(let j=0;j<sections.length;j++)if(sections[j].getBoundingClientRect().top<=y)i=j;
+ if(Math.abs(document.documentElement.scrollHeight-innerHeight-scrollY)<=3)i=sections.length-1;
+ if(i!==previous){
+  links.forEach((item,j)=>{if(i===j)item.setAttribute('aria-current','location');else item.removeAttribute('aria-current')});
+  if(i>=0&&innerWidth>900){
+   const el=links[i],container=el.parentElement;
+   const q=el.getBoundingClientRect(),np=container.getBoundingClientRect();
+   if(q.bottom>np.bottom-8)container.scrollTop+=q.bottom-np.bottom+50;
+   if(q.top<np.top+4)container.scrollTop-=np.top-q.top+32;
+  }
+  $('jump').value=i<0?'start':ids[i];
+  previous=i;
+ }
+ scheduled=false
+}
+function schedule(){if(!scheduled){scheduled=true;requestAnimationFrame(highlight)}}
+window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule);
+$('jump').onchange=()=>{const key=$('jump').value;location.hash=key;$(key).scrollIntoView({block:'start'})};
+
+const EX={"routes":[{"d":"M86 315L100 305L106 301L106 300L136 278L169 254L175 249L202 228L210 223L213 220L224 213L233 206L235 204L245 197L257 188L279 172L281 170L285 166L297 158L290 139","starts":20,"walking":17,"cross":3,"dist":1.17,"highlighted":99,"streets":["Middle Huaihai Road","Middle Wulumuqi Road"]},{"d":"M86 315L88 309L92 302L98 288L117 256L120 250L126 241L133 228L137 217L143 198L144 196L151 162L156 143L159 132L170 132L175 133L229 137L257 138L277 138L290 139","starts":23,"walking":20,"cross":3,"dist":1.37,"highlighted":1367,"streets":["Wukang Road","West Fuxing Road"]},{"d":"M86 315L88 309L92 302L98 288L117 256L120 250L126 241L133 228L137 217L143 198L144 196L151 162L156 143L159 132L159 127L159 116L158 109L182 104L210 97L224 94L224 98L226 117L227 120L229 137L257 138L277 138L290 139","starts":28,"walking":24,"cross":4,"dist":1.63,"highlighted":1627,"streets":["Wukang Road","Wuyuan Road","Yongfu Road","West Fuxing Road"]},{"d":"M86 315L88 309L92 302L98 288L117 256L120 250L126 241L133 228L137 217L143 198L144 196L151 162L156 143L159 132L159 127L159 116L158 109L157 108L155 102L150 93L148 89L139 73L136 70L140 67L145 65L151 63L173 57L225 44L227 44L229 43L233 42L236 42L245 39L256 37L262 52L273 83L279 100L281 105L286 123L290 139","starts":35,"walking":30,"cross":5,"dist":2.07,"highlighted":2065,"streets":["Wukang Road","Anfu Road","Middle Wulumuqi Road"]}],"choices":{"10":-1,"11":-1,"12":-1,"13":-1,"14":-1,"15":-1,"16":-1,"17":-1,"18":-1,"19":-1,"20":0,"21":0,"22":0,"23":1,"24":1,"25":1,"26":1,"27":1,"28":2,"29":2,"30":2,"31":2,"32":2,"33":2,"34":2,"35":3,"36":3,"37":3,"38":3,"39":3,"40":3,"41":3,"42":3,"43":3,"44":3,"45":3,"46":3,"47":3,"48":3,"49":3,"50":3,"51":3,"52":3,"53":3,"54":3,"55":3,"56":3,"57":3,"58":3,"59":3,"60":3},"names":["Behind the Bund","Bridges of Suzhou Creek","The Bund at street level"]};
+const options=['The direct walk','The garden houses','Via Wuyuan and Yongfu','The long way via Anfu'];
+const reason=[
+ 'Take Middle Huaihai and turn onto Middle Wulumuqi. The first detour needs three more minutes on foot.',
+ 'Follow Wukang Road to West Fuxing. Take the quieter streets past balconies and garden walls.',
+ 'Continue to Wuyuan, then turn onto Yongfu. A short block of cafés breaks up the stretch of villas.',
+ 'Walk up Wukang to the theatre and shop windows on Anfu. Turn south past the everyday food shops.'
+];
+function minutes(value){return value+' min'}
+function renderWalk(){
+ const t=Number($('budget').value),visit=$('reserve').checked?10:0;
+ const index=EX.choices[t-visit], bad=index<0, route=EX.routes[bad?0:index];
+ const left=t-route.walking-route.cross-visit;
+ $('amount').textContent=minutes(t);
+ $('budget').setAttribute('aria-valuetext',t+' minutes');
+ for(const el of els('[data-min]'))el.setAttribute('aria-pressed',String(+el.dataset.min===t));
+ $('w-shortest').style.opacity=index>0?'1':'0';
+ $('w-base').setAttribute('d',route.d);$('w-chosen').setAttribute('d',route.d);
+ $('w-chosen').classList.toggle('shortfall',bad);
+ $('legend-direct').hidden=index<=0;
+ $('legend-label').textContent=bad?'Shortest line, over time':index===0?'Direct walk':'Recommended';
+ $('legend-current').classList.toggle('failed',bad);
+ $('desc-first').textContent='Wukang Mansion to West Fuxing and Middle Wulumuqi. '+route.streets.join(', ')+'. '+(bad?'This line needs '+(-left)+' more minutes.':'');
+ $('verdict').textContent=bad?'More time needed':'Recommended';
+ $('r-title').textContent=bad?'The shortest walk is too long':options[index];
+ $('r-metrics').textContent=minutes(route.walking)+' on foot · '+route.dist.toFixed(2)+' km';
+ $('r-description').textContent=bad?'Allow at least '+minutes(route.walking+route.cross+visit)+' with the visit. The direct walk itself needs 20 minutes including crossings.':reason[index];
+ $('r-budget').textContent=minutes(route.walking)+' walking + '+minutes(route.cross)+' for crossings'+(visit?' + 10 min for a visit':'');
+ $('r-spare').textContent=bad?minutes(-left)+' over budget':left?minutes(left)+' spare':'Fits exactly';
+ $('explanation').classList.toggle('too-long',bad);
+}
+$('budget').oninput=renderWalk;
+$('reserve').onchange=renderWalk;
+for(const btn of els('[data-min]'))btn.onclick=()=>{ $('budget').value=btn.dataset.min; renderWalk() };
+renderWalk();
+for(const part of els('[data-part]'))part.onclick=()=>{
+ const key=part.getAttribute('aria-pressed')==='true'?'all':part.dataset.part;
+ for(const item of els('[data-part]'))item.setAttribute('aria-pressed',String(item.dataset.part===key));
+ for(let i=0;i<3;i++)$('part'+i).style.opacity=String(i===Number(key)?1:0);
+ $('ring').classList.toggle('subdued',key!=='all');
+ $('desc-second').textContent='Loop from Da Hu Chun through Rockbund to Suzhou Creek and back along the Bund. '+(key==='all'?'All sections shown.':'Selected sections from '+EX.names[Number(key)]+'.');
+};
+$('sheetpack').onclick=()=>{
+ const content=Uint8Array.from(atob($('kit-data').textContent),c=>c.charCodeAt(0));
+ const url=URL.createObjectURL(new Blob([content],{type:'application/zip'}));
+ const a=document.createElement('a');a.href=url;a.download='Walk-research-templates.zip';
+ document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),30000);
+};
+function openReference(){
+ if(location.hash==='#technical-reference') $('technical-reference').open=true;
+}
+window.addEventListener('hashchange',openReference);
+for (const link of els('a[href="#technical-reference"]'))link.addEventListener('click',()=>{ $('technical-reference').open=true });
+window.addEventListener('pageshow',()=>{openReference();renderWalk();showTasks();schedule()});
+openReference();
+schedule();
+</script></body></html>
