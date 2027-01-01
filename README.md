@@ -73,15 +73,11 @@ We then weigh each place against other ways to spend the same walk, meal or even
 
 ## Offline map and data
 
-Download **City-Atlas.html** from the [latest release](https://github.com/achrysaetos/city-attractions-v3/releases/latest) for all 19 city maps. The Walks edition also offers a GPX archive of 860 tracks and an interactive comparison of routes across the 12 Asian cities. You can [build the offline map](#rebuild-the-map-app) directly from this repository.
+**[Download City-Atlas.html](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/City-Atlas.html)** and open it in a browser for all 19 city maps. The app runs offline without a database. In the Walks edition, you can plan a route and export a GPX track directly from the map. Check the [release notes](https://github.com/achrysaetos/city-attractions-v3/releases/latest) for the version and checksum.
 
-| Download | What you get |
-| --- | --- |
-| [Offline map](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/City-Atlas.html) | Open the file in a browser. The map works without an internet connection or a separate database. |
-| [Ranked places](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/City-Atlas.csv) | One spreadsheet row per visit, with ranks, trip lists and coordinates. |
-| [Research explorer](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/City-Atlas-research.html) | Search the 3,836 selection decisions for the seven European cities. |
-| [SQLite database](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/City-Atlas.sqlite) | Place research for all 19 cities. Start with `atlas_list` for the published selections. The [walks](walks/README.md) are stored separately. |
-| [Checksums](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/SHA256SUMS.txt) | Verify the downloaded files against their SHA-256 hashes. |
+The [place research archive](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.30) covers the 2,982 selections in this edition. Download the [SQLite database](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.30/City-Atlas.sqlite) to examine candidates, reviews, citations and decisions. Start with `atlas_list`. The same archive includes a [ranked CSV](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.30/City-Atlas.csv) and a [searchable report on the seven European cities](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.30/City-Atlas-research.html).
+
+The repository includes the [editable walk descriptions and sources](walks/README.md) and the [compiled networks](data/) for all 12 Asian cities. The source code ZIP is enough to rebuild the app. Recompiling the networks from scratch requires the [matching OpenStreetMap extracts](walks/README.md#rebuild-the-walking-network).
 
 Ratings and practical advice reflect the research date. Check opening times and reservations before you travel. Directions and external websites need an internet connection.
 
