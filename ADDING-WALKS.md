@@ -4,7 +4,7 @@
 
 Start with the walk you would happily take together. Trace where it gets good, where it changes and where you would turn off. Then make those decisions useful to a stranger who has a different starting point, a different appointment or just half an hour to spare.
 
-[How to add a city](ADDING-A-CITY.md) covers the places worth visiting. This guide covers the streets between them. Shanghai is the only city currently supported by Walks. Its examples come from the planner and desk research. We have yet to walk them end to end. The guide also describes how to check them on the ground.
+[How to add a city](ADDING-A-CITY.md) covers the places worth visiting. This guide covers the streets between them. The planner covers all 12 Asian cities. We use Shanghai for the worked examples and the [other 11 city books](walks/ASIA.md) to show where the method needed adjusting. The examples come from the planner and desk research. We have yet to verify the walks end to end on foot. The guide also describes how to check them on the ground.
 
 ## The method at a glance
 
@@ -222,7 +222,7 @@ The direct route covers about 99 m of highlighted streets. Three extra walking m
 
 ### Shanghai settings to test locally
 
-These are the current pilot’s operating choices. Use the [routing code](app/routing.js) for the precise scoring and [Shanghai notes](walks/README.md) for the audit. In another city, check the assumptions against observed walks and local constraints before changing a number.
+These are the Shanghai settings. Use the [routing code](app/routing.js) for the precise scoring and [Shanghai notes](walks/README.md) for the audit. In another city, check the assumptions against observed walks and local constraints before changing a number.
 
 | Decision | Shanghai starting point |
 | --- | --- |
@@ -269,7 +269,7 @@ Save the baseline paths, map revision, endpoints, stop times and budgets before 
 
 Count highlighted metres once per physical edge. Divide by walking distance for each trip, then average the trip shares. Also record the longest continuous highlighted stretch, longest ordinary gap, detour minutes relative to the shortest feasible path, repeated metres, number of usable starts and availability of genuine loops. Keep district results alongside the overall figures so dense downtown pairs do not mask a neglected neighborhood.
 
-**What Shanghai taught us.** Its 44 walks contain 170 legs. Another 33 short paths help join them, 18 of them ordinary connections. Counting shared stretches once, about 70.7 km earned grade 2 or 3. The source index has 111 entries, some drawing on the same reporting.
+**What the Shanghai pilot taught us.** This experiment compared the first 36 walks with the 44-walk edition. The latter contained 170 legs and 33 short paths, 18 of them ordinary connections. Counting shared stretches once, about 70.7 km earned grade 2 or 3. The source index had 111 entries, some drawing on the same reporting.
 
 We tested 8,028 unordered pairs of mapped approaches within 5 km at 20, 30, 45, 60 and 90 minutes. With default approaches, 1,219 pairs were on separate networks, 11 shared a node and 2 required an excessive diversion. Of 6,796 connected pairs, 2,669 fit 45 minutes. The new planner kept the direct route for 783 and recommended a detour for 1,886. The comparison below uses those same 2,669 trips and the same final street descriptions for both versions.
 
@@ -283,7 +283,9 @@ We tested 8,028 unordered pairs of mapped approaches within 5 km at 20, 30, 45, 
 
 Using the old descriptions, the original paths scored only 41.3%. Finding more streets explained a substantial part of the apparent gain. Rerouting improved the rest, at an average cost of about 27 seconds. The route tests are internal diagnostics. The same editorial judgments help both choose and evaluate the paths. A walk can gain highlighted metres and still feel worse.
 
-Test one-point ideas separately. In Shanghai, 157 of 183 atlas places had a mapped approach. At 45 minutes, 141 of those 157 had an idea, and 45 offered a return circuit, up from four. The remaining 16 mapped starts can still support destination-based planning. Keep the 26 places without approaches visible in the coverage report.
+Test one-point ideas separately. The 44-walk edition offered a 45-minute idea at 141 of 183 Shanghai places, with a circuit at 46. The [current 69 walks](walks/README.md#what-the-shanghai-audit-found) offer an idea at 158 and a circuit at 51. Seven more places support point-to-point planning. Keep the 18 without a mapped approach visible in the coverage report.
+
+**Separate the entrance from the destination.** A garden may have an excellent circuit inside the gate and a useful street approach outside. Offer the interior walk with its own start. Keep the trip from the street, entry time and ticket separate. When paths outside the reviewed trail are uncertain, limit that part of the network to the specific walks and links you checked. Test both directions and make sure the planner cannot turn a paid visit into a shortcut.
 
 ### Know when to stop
 
@@ -311,28 +313,31 @@ Keep one editable source for the decisions and a reproducible process for buildi
 
 **Grow from that first edition.** Test short trips from both ends and the middle of each new walk. Then run the whole set of test journeys. Map the places with no suggestions, long ordinary transfers and walks that almost join. Look for missing approaches, overlong detours and good streets the first searches overlooked. Feed those findings back into discovery. Preserve an unchanged set of journeys for comparison when adding new ones.
 
-### Adapt the Shanghai implementation
+**Look for missing entrances.** Sort nearby pairs by how far they have to go around, then inspect small disconnected groups of paths. Compare the map with the operator’s plan and admission rules. At Kyoto Gyoen, the filter dropped six short paths under gate roofs at the edge of a public garden. Restoring the confirmed entrances cut a 3.2 km diversion to 875 m. The gates to the palace itself stayed closed to through routes. Keep a test for both decisions.
 
-The current compiler, app and tests have explicit Shanghai assumptions. There is no general `--city` switch. A second city needs the following engineering work.
+### Connect a new book
 
-1. **Isolate city inputs.** Use a city-specific book, source index, passages, approaches, bounds, coordinate origin and extraction policy. Parameterize the imports, atlas key, ID prefix, filenames and city metadata in the compiler. Review the Shanghai bridge exceptions and the number of connected components retained. Check each component on a map.
-2. **Compile separately.** Keep the Shanghai file intact. Produce a separate compressed network for the new city. Preserve the [network format and attribution](walks/README.md#limits-and-attribution), validate all IDs and references, trace each leg between its anchors and inspect the compiled geometry. Rebuild without stale caches. Record the SHA-256 of the uncompressed JSON.
-3. **Make city selection explicit.** Configure the file, digest, local names, map projection, library order, example, coverage text and storage key by city. Review the Shanghai spelling aliases in [routing](app/routing.js), city checks in [place cards](app/places.js), and labels, links, saved walks and GPX names in the [walk controls](app/walks.js). A late download must not put the wrong city on screen.
-4. **Support both builds.** Update the [offline builder](app/build.py), [app shell](app/index.html) and [web entry](index.html) so the correct network is available. The [web loader](app/pages.js) should fetch it only when needed and verify its digest. Check that unsupported cities still work without a walk download. Preserve existing Shanghai bookmarks and links.
-5. **Move assertions to city-specific cases.** Reuse the structural checks in [the walking tests](walks/check.js). Replace Shanghai-specific examples and counts for the new city. Add desktop and phone scenarios to [the browser tests](app/check.py). Run the existing city checks as well.
+The app loads one city at a time. Shanghai retains its original compiler. The [other books](walks/books/ky.json) share a format and build process. Keep the atlas’s city code consistent across all files.
+
+1. **Check the map first.** In [extract.py](walks/extract.py), set the Geofabrik region and bounds, including any separate destinations. Trace and review the actual entrances, barriers and crossings. Keep the map timestamp and checksum. In [regions.py](walks/regions.py), write down the reason for each local exception. Never infer a crossing from two lines meeting on screen.
+2. **Trace and freeze.** Use [Kyoto](walks/books/ky.json) as an example of a book with a market, gated gardens and hills. Record every consecutive OSM node along each leg. Keep the reversible observation separate from the instructions. Give each walk its sources and link nearby places by stable ID. The [compiler](walks/build_city.py) checks the line and the actual distance to each approach. It will reject a missing edge.
+3. **Test both sides of every gate.** Check that an outside approach in `alternate` has a public way onwards. Anchor each `access.separate` notice to a node inside the intended component. At Kiyosumi Garden in Tokyo, putting the warning on the street side of the gate incorrectly attached garden rules to most of the city. A timed crossing on a shared street needs an edge notice in both directions.
+4. **Check the clock.** Try the walk with a tight budget. For a sustained climb, compare the estimate with local trail guidance. Record a conservative pace in metres per minute by walk or by leg. Test an edited walk, a partial overlap and the reverse. Keep the distance physical. A 1.7 km hike on Inwangsan in Seoul deserves far more time than 1.7 km beside the stream. Explain how to get down.
+5. **Publish the city settings with the book.** Set coverage, map camera, library order and a reproducible example. After compiling, run [catalog.py](walks/catalog.py). The [app](app/walks.js) uses this list for links, saved walks, loading and city switching. The [offline builder](app/build.py) checks and embeds the networks. The [web loader](app/pages.js) requests the chosen one on demand.
+6. **Add regression tests.** Preserve the existing checks. Add local examples to [check.js](walks/check.js) where getting a decision wrong would change the trip. Exercise the [app tests](app/check.py) on desktop and phone. Test a slow first download followed by a switch to another city, and confirm a saved walk still opens in the right city.
 
 ### Reproduce the reference checks
 
-Run from the repository root with Node.js 18+, Python 3.10+ and the [browser test prerequisites](docs/APP.md#test-the-app). The bundled network is sufficient for these commands. They exercise the current edition. They cannot validate a new city until its data and tests have been connected.
+Run from the repository root with Node.js 18+, Python 3.10+ and the [browser test prerequisites](docs/APP.md#test-the-app). The published networks are sufficient. Replace `ky` with another city code to audit that city.
 
 ```sh
-node walks/check.js
-node walks/check.js --audit
+node walks/check.js sh
+node walks/check.js ky --audit
 python3 app/build.py data/atlas.bin
 python3 app/check.py outputs/City-Atlas.html
 ```
 
-For a fresh street extract, follow the [Shanghai network rebuild](walks/README.md#rebuild-the-walking-network). A new map revision can change node IDs and shortest paths. Recheck directions, observations, restrictions and saved tracks even if the compiler succeeds.
+For a fresh extract, follow the [network rebuild](walks/README.md#rebuild-the-walking-network). A new map revision can change node IDs and shortest paths. Recheck directions, observations, restrictions and saved tracks even if the compiler succeeds.
 
 ## Release checklist
 

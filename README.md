@@ -2,7 +2,7 @@
 
 An interactive guide to **2,982 places in 19 cities** across Asia and Europe. Find a place worth planning a day around, see what’s nearby and save your picks on the map.
 
-**[Open City Atlas](https://achrysaetos.github.io/city-attractions-v3/)** · [Shanghai walks](#walk-shanghai) · [Choose a city](#choose-a-city) · [Offline map and data](#offline-map-and-data) · [How places are chosen](#how-places-are-chosen)
+**[Open City Atlas](https://achrysaetos.github.io/city-attractions-v3/)** · [Walks](#walks) · [Choose a city](#choose-a-city) · [Offline map and data](#offline-map-and-data) · [How places are chosen](#how-places-are-chosen)
 
 [![Shanghai on desktop, with a ranked list of 183 places beside a map of both banks of the Huangpu](docs/screenshots/shanghai.png)](https://achrysaetos.github.io/city-attractions-v3/#sh)
 
@@ -21,9 +21,11 @@ Start at [The Bund](https://achrysaetos.github.io/city-attractions-v3/#sh-c75611
   <img src="docs/screenshots/tower-of-london.png" width="31%" alt="Tower of London visitor tips, booking advice, nearest station and nearby sights">
 </p>
 
-## Walk Shanghai
+## Walks
 
-Open **Walks** in Shanghai for 44 walks, from the river at dusk to the bookshops near Fudan. Select a line or a title to see the streets, what to look for and where you could stop.
+Open **Walks** in any of the [12 Asian cities](walks/ASIA.md) to explore **860 walks**. Pick a line or a title to see which way to go, what to look for and where you could stop. Each walk has a map, a time estimate, sources and a GPX download.
+
+Try the [Sumida River crossing in Tokyo](https://achrysaetos.github.io/city-attractions-v3/#ty/walks/railbridge), the [workshops and beer alleys of Seoul](https://achrysaetos.github.io/city-attractions-v3/#se/walks/nogari) or [Bangkok’s parks via the Green Mile](https://achrysaetos.github.io/city-attractions-v3/#bk/walks/mile). The planner also works from a single place. These examples start in Shanghai.
 
 **Have 45 minutes after breakfast?** Choose **Plan a walk** and start at **Da Hu Chun, Middle Sichuan Road**. Leave the finish open. **Loop back here** takes you through Rockbund on Yuanmingyuan Road, turns by Suzhou Creek and brings you back along the building side of the Bund. Allow 38 minutes on foot plus six for crossings.
 
@@ -31,7 +33,7 @@ Open **Walks** in Shanghai for 44 walks, from the river at dusk to the bookshops
 
 ![Comparing a 30-minute walk via Anfu Road with the 17-minute direct route, both starting at Wukang Mansion](docs/screenshots/shanghai-walks.jpg)
 
-The planner can follow several walks in a row, turn onto a connecting street or take the direct route. Add visits and set aside time at each stop. It works offline in the [current build](#rebuild-the-map-app). Use it to plan and check access on site. [Walking coverage and controls](docs/APP.md#walk-shanghai) · [How we choose streets](walks/README.md)
+The planner can follow several walks in a row, turn onto a connecting street or take the direct route. Add visits and set aside time at each stop. The [offline build](#rebuild-the-map-app) includes all 12 walking networks. Use it to plan and check access on site. [Try one trip in each city](walks/ASIA.md#try-one-trip-in-each-city) · [Walking coverage and controls](docs/APP.md#walks) · [How we choose streets](walks/README.md)
 
 **Adding walks to another city?** [Try the interactive guide](https://achrysaetos.github.io/city-attractions-v3/adding-walks.html) to compare routes, see how walks share streets and download the research templates. You can also [read the guide on GitHub](ADDING-WALKS.md).
 
@@ -71,15 +73,15 @@ We then weigh each place against other ways to spend the same walk, meal or even
 
 ## Offline map and data
 
-The [30 December 2026 release](https://github.com/achrysaetos/city-attractions-v3/releases/tag/v2026.12.30) covers all 19 cities. Its offline map predates Shanghai walks and uses the previous interface. The [local build](#rebuild-the-map-app) includes the latest features.
+Download **City-Atlas.html** from the [latest release](https://github.com/achrysaetos/city-attractions-v3/releases/latest) for all 19 city maps. The Walks edition also offers a GPX archive of 860 tracks and an interactive comparison of routes across the 12 Asian cities. You can [build the offline map](#rebuild-the-map-app) directly from this repository.
 
 | Download | What you get |
 | --- | --- |
-| [Offline map](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.30/City-Atlas.html) | Open this single HTML file in a browser. Maps, search and place cards work offline. |
-| [Ranked places](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.30/City-Atlas.csv) | One spreadsheet row per visit, with ranks, trip lists and coordinates. |
-| [Research explorer](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.30/City-Atlas-research.html) | Search the 3,836 selection decisions for the seven European cities. |
-| [SQLite database](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.30/City-Atlas.sqlite) | The full research archive for all 19 cities. Start with `atlas_list` for the published selections. |
-| [Checksums](https://github.com/achrysaetos/city-attractions-v3/releases/download/v2026.12.30/SHA256SUMS.txt) | Verify the downloaded files against their SHA-256 hashes. |
+| [Offline map](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/City-Atlas.html) | Open the file in a browser. The map works without an internet connection or a separate database. |
+| [Ranked places](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/City-Atlas.csv) | One spreadsheet row per visit, with ranks, trip lists and coordinates. |
+| [Research explorer](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/City-Atlas-research.html) | Search the 3,836 selection decisions for the seven European cities. |
+| [SQLite database](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/City-Atlas.sqlite) | Place research for all 19 cities. Start with `atlas_list` for the published selections. The [walks](walks/README.md) are stored separately. |
+| [Checksums](https://github.com/achrysaetos/city-attractions-v3/releases/latest/download/SHA256SUMS.txt) | Verify the downloaded files against their SHA-256 hashes. |
 
 Ratings and practical advice reflect the research date. Check opening times and reservations before you travel. Directions and external websites need an internet connection.
 

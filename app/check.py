@@ -2,15 +2,18 @@
 
 from pathlib import Path
 import argparse
+import base64
+import gzip
 import csv
 import io
 import json
 import math
+import re
 import shutil
 import xml.etree.ElementTree as ET
 
 from playwright.sync_api import sync_playwright
-from build import INDEX, read_tag, validate
+from build import APP, INDEX, read_tag, validate
 
 
 def load(browser, html, phone, errors):
@@ -40,6 +43,7 @@ def check_catalog(page, data):
         page.locator("#cityButton").click()
         page.locator(f'button[data-city="{key}"]').click()
         assert page.locator("#cityName").inner_text() == city["city"]
+        assert page.locator("#walkButton").is_visible() == page.evaluate("k=>!!$('walkData-'+k)", key)
         assert page.evaluate("filters.stay==='all' && results.length===city.rows.length")
         assert page.locator("#tripLabel").is_hidden()
         assert page.locator("#reset").is_hidden()
@@ -533,6 +537,10 @@ def check_globe_motion(page, press):
     try:
         for dx in range(5, 21):
             page.mouse.move(x + dx, y)
+            if dx == 20:
+                # Hold the last pixel through the settle timer. A label
+                # must not jump to the other side before we let go.
+                page.wait_for_timeout(175)
             current = positions()
             assert len(current) >= len(first) - 3
             for key in previous.keys() & current.keys():
@@ -778,7 +786,170 @@ def check_files(page, data):
     print("Checked complete CSV and saved-place export and import.")
 
 
-def check_walks(page, phone, book):
+def check_other_walks(page, editions, press, track):
+    """Switch editions without reloading. Exercise an actual line in each."""
+    for key, (count, uid, title) in editions.items():
+        if key == "sh":
+            continue
+        page.evaluate("key=>chooseCity(key)", key)
+        press("#walkButton")
+        page.wait_for_selector("#walkList .walk-card", timeout=25000)
+        assert page.locator("#walkList .walk-card").count() == count, key
+        page.fill("#walkQuery", title)
+        press("show:" + uid)
+        assert page.locator(".walk-intro h3").inner_text() == title
+        assert page.url.endswith(f"#{key}/walks/{uid}")
+        assert page.locator(".walk-sequence .walk-leg").count() >= 2
+        assert page.locator('[data-walk="save"]').get_attribute("aria-pressed") == "false"
+        press("save")
+        assert page.evaluate("k=>JSON.parse(localStorage['atlas.walks.'+k+'.1']).walks", key) == [uid]
+        original = track()
+        press("custom")
+        page.wait_for_selector(".plan-summary")
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        assert page.locator("#walkScroll").evaluate("e=>e.scrollWidth<=e.clientWidth+1"), key
+        labels = page.locator(".plan-compare small").all_inner_texts()
+        assert len(set(labels)) == len(labels), (key, labels)
+        assert track() == original, key
+        press("reverse")
+        assert track() == original[::-1], key
+    # Three distinct options used to have the same Nathan Road label.
+    page.evaluate("chooseCity('hk')")
+    press("#walkButton")
+    press("start")
+    for i, name in enumerate(("Star Ferry", "Kai Kai Dessert, Jordan")):
+        press(f"pick:{i}")
+        page.fill("#walkFind", name)
+        press("choose:0")
+    tags = page.locator(".plan-compare small")
+    labels = tags.all_inner_texts()
+    assert len(set(labels)) == len(labels) == 4 and labels[-1] == "Direct", labels
+    for i, label in enumerate(labels):
+        press(f"option:{i}")
+        assert tags.all_inner_texts() == labels
+        assert page.locator(f'[data-walk="option:{i}"]').get_attribute("aria-label").startswith(label + ",")
+    # Simulate an incoming link. The wrong city may have a walk with the
+    # same id, so both the title and the city-specific save must match.
+    key = "bj"
+    _, uid, title = editions[key]
+    page.evaluate("h=>{location.hash=h}", f"{key}/walks/{uid}")
+    page.wait_for_selector(".walk-intro", timeout=25000)
+    assert page.locator(".walk-intro h3").inner_text() == title
+    assert page.locator('[data-walk="save"]').get_attribute("aria-pressed") == "true"
+    page.evaluate("()=>{location.hash='pa'}")
+    page.wait_for_selector("#walkPanel", state="hidden")
+    assert page.locator("#walkButton").is_hidden()
+    print("Checked city switches, saves, deep links and exact exported lines for every walk book.")
+    # An unavailable approach should never be offered on a card or
+    # under Directions. The moat has its own start outside the palace.
+    page.evaluate("openPlace('bj-c10558681')")  # Simatai has no mapped approach.
+    assert not page.locator("#placeBody .walk-link").count()
+    press("#placeBody [data-act=directions]")
+    assert not page.locator("#sheet .walk-link").count()
+    page.evaluate("openPlace('bj-c75595')")
+    assert page.locator("#placeBody .walk-link").inner_text() == "Walk the palace moat"
+    press("#placeBody [data-act=directions]")
+    press('#sheet [data-walk="show:moat"]')
+    page.wait_for_selector(".walk-intro", timeout=25000)
+    assert page.url.endswith("#bj/walks/moat")
+    assert page.locator(".walk-head [data-walk=back]").get_attribute("aria-label") == "Back to place"
+    press("back")
+    page.wait_for_selector("#walkPanel", state="hidden")
+    assert page.url.endswith("#bj-c75595") and page.evaluate("selected.i") == "bj-c75595"
+    page.evaluate("openPlace('bj-c10524276')")
+    assert page.locator("#placeBody .walk-link").inner_text() == "Plan a walk here"
+    press("#placeBody [data-act=directions]")
+    press('#sheet [data-walk="destination:bj-c10524276"]')
+    page.wait_for_selector('[data-walk="pick:1"]')
+    assert "Panjiayuan" in page.locator(".plan-inputs").inner_text()
+    # A nearby walk may start on the far side of a gate or use a
+    # different entrance. Don't hide it behind the timed suggestions.
+    for place_id, walk_id in (("bj-c75596", "badaling-north"), ("tw-w950", "wildlife"),
+                              ("sh-c18087223", "daning"), ("sh-c91536", "guyi")):
+        page.evaluate("key=>chooseCity(key)", place_id[:2])
+        page.evaluate("id=>openPlace(id,{sheet:'full'})", place_id)
+        press(f'#placeBody [data-walk="destination:{place_id}"]')
+        button = f'#planAnswer [data-walk="show:{walk_id}"]'
+        page.wait_for_selector(button, timeout=25000)
+        assert "Nearby · starts at" in page.locator("#planAnswer").inner_text()
+        assert not page.locator(f'.walk-ideas [data-walk="show:{walk_id}"]').count()
+        if walk_id == "badaling-north":
+            assert page.locator('.walk-ideas [data-walk^="idea:"]').count()
+        press(button)
+        page.wait_for_selector(".walk-intro")
+        assert page.url.endswith(f"#{place_id[:2]}/walks/{walk_id}")
+    print("Checked alternate entrances, walks beyond gates, unavailable stops and planning to a place.")
+
+
+def check_published_walks(browser, errors, editions):
+    """Exercise the Pages loader with local responses under a project path."""
+    template = (APP.parent / "index.html").read_text()
+    sections = {key: re.sub(r"{% include_relative (app/[^ ]+) %}",
+                            lambda hit: (APP.parent / hit[1]).read_text(), content.strip())
+                for key, content in re.findall(r"{%- capture (\w+) -%}(.*?){%- endcapture -%}", template, re.S)}
+    html = sections["shell"].replace("<!--CSS-->", sections["styles"]).replace("<!--CLIENT-->", sections["client"])
+    html = html.replace("<!--DATA-->", "").replace("<!--WALKS-->", "")
+    root = "https://atlas.invalid/atlas-project/"
+    context = browser.new_context(offline=True, reduced_motion="reduce")
+    page = context.new_page()
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.set_default_timeout(25000)
+    files, late = [], []
+
+    def serve(route):
+        url = route.request.url
+        if url == root:
+            route.fulfill(body=html, content_type="text/html")
+            return
+        if url == root + "data/inter.woff2":
+            route.fulfill(path=APP.parent / "data/inter.woff2", content_type="font/woff2")
+            return
+        match = re.fullmatch(re.escape(root) + r"data/(atlas|walks-[a-z]{2})\.bin\?v=[a-f0-9]{16}", url)
+        if not match:
+            errors.append(url)
+            route.abort()
+            return
+        name = match[1]
+        files.append(name)
+        if name == "walks-hk" and files.count(name) == 1:
+            # Valid JSON and wrong digest must never render as the current city.
+            raw = gzip.decompress((APP.parent / "data/walks-hk.bin").read_bytes())
+            route.fulfill(body=gzip.compress(raw + b" ", compresslevel=1))
+        elif name == "walks-bk":
+            late.append(route)
+        else:
+            route.fulfill(path=APP.parent / "data" / (name + ".bin"))
+
+    page.route("**/*", serve)
+    page.goto(root + "#pa")
+    page.wait_for_selector("#results .open-place")
+    assert files == ["atlas"]
+    assert page.locator("#walkButton").is_hidden()
+    with page.expect_request(lambda r: "walks-bk.bin" in r.url):
+        page.evaluate("()=>{location.hash='bk/walks'}")
+    page.wait_for_selector('#walkPanel [role=status]')
+    page.evaluate("()=>{location.hash='hk/walks'}")
+    page.wait_for_selector('#walkPanel [role=alert]')
+    assert not page.locator("#walkList").count()
+    page.locator('[data-walk="retry"]').click()
+    page.wait_for_selector("#walkList .walk-card")
+    assert len(late) == 1
+    with page.expect_event("requestfinished", predicate=lambda r: "walks-bk.bin" in r.url):
+        late.pop().fulfill(path=APP.parent / "data/walks-bk.bin")
+    _, uid, title = editions["hk"]
+    page.locator(f'[data-walk="show:{uid}"]').click()
+    assert page.locator(".walk-intro h3").inner_text() == title
+    assert page.url.endswith("#hk/walks/" + uid)
+    page.evaluate("()=>{location.hash='pa'}")
+    page.wait_for_selector("#walkPanel", state="hidden")
+    page.evaluate("()=>{location.hash='hk/walks'}")
+    page.wait_for_selector("#walkList .walk-card")
+    assert files == ["atlas", "walks-bk", "walks-hk", "walks-hk"], files
+    context.close()
+    print("Checked the Pages loader, lazy downloads, a late response, the checksum, retry and cache reuse.")
+
+
+def check_walks(page, phone, editions):
     """Drive the same planner on phones and desktop with the network disabled."""
     def press(key):
         target = page.locator(key if key.startswith(("#", "[")) else f'[data-walk="{key}"]')
@@ -797,12 +968,12 @@ def check_walks(page, phone, book):
         assert all(s in points for s in stops)
         return points
 
-    page.evaluate("chooseCity('ty')")
+    page.evaluate("chooseCity('pa')")
     assert page.locator('#walkButton').is_hidden()
     page.evaluate("chooseCity('sh')")
     press("#walkButton")
     page.wait_for_selector('#walkList .walk-card')
-    assert page.locator('#walkList .walk-card').count() == len(book["walks"])
+    assert page.locator('#walkList .walk-card').count() == editions["sh"][0]
     press("filter:loop")
     assert page.locator(".walk-card").count() >= 1
     press("filter:")
@@ -826,10 +997,18 @@ def check_walks(page, phone, book):
     assert track() == added[::-1]
     press("clear")
     press("example")
-    for minutes, name in [(20, "17 min"), (30, "Wuyuan"), (45, "The long way via Anfu")]:
+    for minutes, walking in [(20, 17), (30, 24), (45, 30)]:
         press("time")
         press(f"minutes:{minutes}")
-        assert name in page.locator("#planAnswer").inner_text()
+        summary = page.locator("#planAnswer .plan-summary")
+        assert summary.locator(".walk-metrics").inner_text().startswith(f"{walking} min")
+        if minutes == 30:
+            # The short comparison label depends on which alternatives fit.
+            # Verify the actual route through Wuyuan and Yongfu in order.
+            details = page.locator("#planDetails").inner_text()
+            assert details.index("Wukang Road") < details.index("Wuyuan Road") < details.index("Yongfu Road")
+        elif minutes == 45:
+            assert summary.locator("h3").inner_text() == "The long way via Anfu"
     press("stretch:0")
     assert page.locator('[data-walk="stretch:0"]').get_attribute("aria-pressed") == "true"
     press('[data-act=fit]')
@@ -891,6 +1070,7 @@ def check_walks(page, phone, book):
     assert "last steps" in page.locator("#planAnswer").inner_text()
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     print("Checked walks, time budgets, exact GPX reversals, saved routes and river crossings.")
+    check_other_walks(page, editions, press, track)
 
 
 def main():
@@ -900,7 +1080,15 @@ def main():
     args = parser.parse_args()
     html = args.html.read_text(encoding="utf-8")
     data = read_tag(html, INDEX)
-    book = read_tag(html, '<script id="walkData" type="application/json">')
+    editions = {}
+    for key, encoded in re.findall(r'<script id="walkData-(\w+)" type="application/octet-stream">([^<]+)</script>', html):
+        book = json.loads(gzip.decompress(base64.b64decode(encoded)))
+        assert book["city"] == key
+        uid = book.get("example", ["garden"])[0]
+        title = next(w["title"] for w in book["walks"] if w["id"] == uid)
+        editions[key] = len(book["walks"]), uid, title
+        del book
+    assert set(editions) == {p.stem[-2:] for p in (APP.parent / "data").glob("walks-??.bin")}
     validate(data)
     errors = []
     with sync_playwright() as playwright:
@@ -917,8 +1105,9 @@ def main():
             if not phone:
                 check_files(page, data)
                 check_position(page)
-            check_walks(page, phone, book)
+            check_walks(page, phone, editions)
             page.context.close()
+        check_published_walks(browser, errors, editions)
         browser.close()
     assert not errors, errors
     print("No browser errors or external requests.")

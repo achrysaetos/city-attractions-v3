@@ -38,11 +38,14 @@ def blocked(tags):
     } or tags.get('highway') in ('construction', 'motorway_junction')
 
 
-def eligible(tags):
+def eligible(tags, *, reviewed=False, clipped=False):
     h = tags.get('highway')
-    if h not in PATHS | STREETS or restricted(tags):
+    shared = reviewed and h == 'cycleway' and tags.get('foot') in PUBLIC
+    if not (h in PATHS | STREETS or shared or (clipped and h == 'service')) or restricted(tags):
         return False
-    if tags.get('tunnel', 'no') != 'no' or tags.get('area') == 'yes':
+    if tags.get('tunnel', 'no') != 'no':
+        return False
+    if tags.get('area') == 'yes' and not (clipped and h == 'pedestrian'):
         return False
     if tags.get('sidewalk') in ('no', 'none') or tags.get('motorroad') == 'yes':
         return False
@@ -53,7 +56,8 @@ def eligible(tags):
     if h in STREETS:
         # Unnamed access roads often lead into apartment compounds.
         if not tags.get('name') and tags.get('foot') not in PUBLIC:
-            return False
+            if not (reviewed and h == 'living_street'):
+                return False
         if tags.get('bridge', 'no') != 'no' and h == 'primary':
             return (tags.get('foot') in PUBLIC or tags.get('sidewalk') in ('both', 'left', 'right', 'yes')
                     or tags.get('name') in ('外白渡桥', '乍浦路桥', '四川路桥', '河南路桥', '福建路桥',
@@ -63,12 +67,12 @@ def eligible(tags):
 
 def flags(tags):
     h = tags['highway']
-    return (FOOT * (h in PATHS) | STAIRS * (h == 'steps')
+    return (FOOT * (h in PATHS or h == 'cycleway') | STAIRS * (h == 'steps')
             | ARTERIAL * (h in ('primary', 'secondary')) | BRIDGE * (tags.get('bridge', 'no') != 'no')
             | CROSSING * (tags.get('footway') == 'crossing'))
 
 
-def read_pbf(file, bounds=BOX):
+def read_pbf(file, bounds=BOX, *, paths=None, segments=None, foot_gates=()):
     import osmium
 
     left, bottom, right, top = bounds
@@ -79,11 +83,23 @@ def read_pbf(file, bounds=BOX):
         if feature.is_node():
             if (feature.location.valid() and left <= feature.location.lon <= right
                     and bottom <= feature.location.lat <= top and blocked(feature.tags)):
-                bans.add(feature.id)
-        if not feature.is_way() or not feature.tags.get('highway') or not eligible(feature.tags):
+                t = feature.tags
+                allow = (feature.id in foot_gates and t.get('barrier') == 'gate'
+                         and t.get('foot') in PUBLIC and not restricted(t)
+                         and t.get('highway') not in ('construction', 'motorway_junction'))
+                if not allow:
+                    bans.add(feature.id)
+        if not feature.is_way() or not feature.tags.get('highway'):
+            continue
+        if paths is not None and feature.id not in paths:
+            continue
+        clip = (segments or {}).get(feature.id)
+        if not eligible(feature.tags, reviewed=paths is not None, clipped=bool(clip)):
             continue
         ids = []
         for point in feature.nodes:
+            if clip and not ids and point.ref != clip[0]:
+                continue
             if (point.ref in bans or not point.location.valid()
                     or not (left <= point.lon <= right and bottom <= point.lat <= top)):
                 if len(ids) > 1:
@@ -93,17 +109,21 @@ def read_pbf(file, bounds=BOX):
             coords[point.ref] = (point.lon, point.lat)
             if not ids or ids[-1] != point.ref:
                 ids.append(point.ref)
+            if clip and point.ref == clip[1]:
+                break
+        if clip:
+            assert ids and (ids[0], ids[-1]) == clip, feature.id
         if len(ids) > 1:
             ways.append((feature.id, ids, dict(feature.tags)))
     return coords, ways
 
 
-def load(file, bounds=BOX, cache=None):
+def load(file, bounds=BOX, cache=None, *, paths=None, segments=None, foot_gates=()):
     if cache and Path(cache).exists():
         with gzip.open(cache, 'rt') as fh:
             points, ways = json.load(fh)
             return {int(n): tuple(pt) for n, pt in points.items()}, ways
-    points, ways = read_pbf(file, bounds)
+    points, ways = read_pbf(file, bounds, paths=paths, segments=segments, foot_gates=foot_gates)
     if cache:
         with gzip.open(cache, 'wt', encoding='utf-8', compresslevel=4) as fh:
             json.dump([points, ways], fh, ensure_ascii=False, separators=(',', ':'))

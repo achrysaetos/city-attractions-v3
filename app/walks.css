@@ -341,10 +341,10 @@
 .plan-free.over { color: var(--warn); }
 .plan-summary > p { font-size: 13.5px; color: var(--muted); }
 .plan-summary .walk-character { margin-top: 4px; color: var(--sub); font-size: 14px; line-height: 1.35; }
-.plan-compare { display: flex; gap: 7px; margin: 14px 0 6px; }
+.plan-compare { display: flex; flex-wrap: wrap; gap: 7px; margin: 14px 0 6px; }
 .plan-compare button {
   flex: 1;
-  min-width: 0;
+  min-width: min-content;
   flex-direction: column;
   padding: 9px 2px;
   border-radius: 13px;

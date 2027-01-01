@@ -14,7 +14,7 @@ from collections import Counter
 APP = Path(__file__).resolve().parent
 INDEX = '<script id="data" type="application/json">'
 CLIENT = ("icons.js", "skylines.js", "map.js", "guide.js", "places.js",
-          "world-data.js", "globe.js", "routing.js", "walk-map.js", "walks.js", "app.js")
+          "world-data.js", "globe.js", "walk-cities.js", "routing.js", "walk-map.js", "walks.js", "app.js")
 
 
 def read_tag(text, start=INDEX):
@@ -85,9 +85,17 @@ def render(data):
     inter = base64.b64encode((assets / "inter.woff2").read_bytes()).decode("ascii")
     css = css.replace("./data/inter.woff2", "data:font/woff2;base64," + inter)
     css += "\n/* " + (assets / "Inter-OFL.txt").read_text(encoding="utf-8") + " */"
-    walks = gzip.decompress((assets / "walks-sh.bin").read_bytes()).decode("utf-8")
+    catalog = (APP / "walk-cities.js").read_text(encoding="utf8")
+    editions = json.loads(catalog.split(" = ", 1)[1].strip().rstrip(";"))
+    books = []
+    for key, edition in editions.items():
+        compressed = (assets / f"walks-{key}.bin").read_bytes()
+        if hashlib.sha256(gzip.decompress(compressed)).hexdigest() != edition['digest']:
+            raise ValueError(f"Walks changed for {key}. Run python3 walks/catalog.py")
+        blob = base64.b64encode(compressed).decode("ascii")
+        books.append(f'<script id="walkData-{key}" type="application/octet-stream">{blob}</script>')
     for key, value in [
-        ("WALKS", walks.replace("<", r"\u003c")),
+        ("WALKS", "\n    ".join(books)),
         ("CSS", css),
         ("CLIENT", code),
         ("DATA", raw.replace("<", r"\u003c")),

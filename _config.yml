@@ -1,4 +1,4 @@
-# GitHub Pages compiles the homepage from the app sources. Serve data/atlas.bin and the optional data/walks-sh.bin alongside it.
+# GitHub Pages builds the homepage from the app sources. Serve data/atlas.bin and data/walks-*.bin beside it.
 exclude:
   - app
   - walks

@@ -448,7 +448,7 @@ const cityPicker = (() => {
     if (!active() || frame) return;
     frame = requestAnimationFrame(() => {
       frame = null;
-      draw(!!settle);
+      draw(!!settle || (dragged && contacts.size>0));
     });
   }
   function move(target) {
@@ -484,7 +484,9 @@ const cityPicker = (() => {
     clearTimeout(settle);
     settle = setTimeout(() => {
       settle = null;
-      redraw();
+      // A slow frame or a pause with a finger still down is part of
+      // the same drag. Wait for release before settling the labels.
+      if (!dragged || !contacts.size) redraw();
     }, 120);
     const k = rad * box.r * camera.zoom;
     camera = {
@@ -544,7 +546,9 @@ const cityPicker = (() => {
   planet.onpointerup =
     planet.onpointercancel =
     planet.onlostpointercapture =
-      (e) => contacts.delete(e.pointerId);
+      (e) => {
+        if (contacts.delete(e.pointerId) && dragged && !contacts.size && !settle) redraw();
+      };
   planet.addEventListener(
     'click',
     (e) => {

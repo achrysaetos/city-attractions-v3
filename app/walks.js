@@ -2,13 +2,10 @@
 // so returning to the guide restores the camera, scroll position and filters.
 const walkUI = (() => {
   const panel = $('walkPanel'), layer = walkMap();
-  const checksum = '588f73d7397603a1fcdcb2b1c423150f19355ed684a3848e210ff23a4fa22d68';
-  const base = 'sh/walks', store = 'atlas.walks.sh.1';
   const active = () => !!origin;
-  const local = loadLocal(store, {});
-  const hearts = new Set(Array.isArray(local?.walks) ? local.walks : []);
-  const bookmarks = Array.isArray(local?.plans) ? local.plans.filter(p => p && typeof p.id==='string') : [];
-  const source = $('walkData');
+  const supports = key => Object.hasOwn(walkEditions,key);
+  let edition = '', base, store, checksum, hearts, bookmarks, example;
+  let generation = 0;
   let origin, network, loading, walks, stops, entries, places, approaches, retry;
   let page = '', feature = null, pick = null, pending = 0, view = { paths:[], marks:[] };
   let query = '', filter = '', visible = [], hover = '', section = -1, libraryTop = 0, libraryView;
@@ -26,24 +23,69 @@ const walkUI = (() => {
   const hint = (text, warn = false) =>
     `<p class="walk-note${warn ? ' warning' : ''}">${ico('info',16)}<span>${esc(text)}</span></p>`;
   const summary = r => `<div class="walk-metrics">${ico('walk',18)}${meta(clock(r.minutes), km(r.metres), r.loop && 'Loop')}</div>`;
-  const placeLink = p => press('destination:' + p.i, ico('walk',19) + 'Plan a walk here' + ico('chev',13),'walk-link');
+  function placeLink(p) {
+    // Keep an inaccessible place out of the planner. A separate public
+    // walk, if the book has one, opens by name with its own endpoints.
+    const alternative = walkEditions[cityOf(p)].outside[p.i];
+    if (alternative===null) return '';
+    const action = alternative ? 'show:'+alternative[0] : 'destination:'+p.i;
+    const label = alternative ? alternative[1] : 'Plan a walk here';
+    return press(action,ico('walk',19)+esc(label)+ico('chev',13),'walk-link');
+  }
   function blankDraft() { return { stops:[null,null], source:'', id:'', selected:null }; }
+
+  // Keep one routing graph in memory. A late response must never change the
+  // network, search index or saved walks of the next city.
+  function selectCity(key) {
+    if (edition === key) return;
+    ++generation;
+    ++pending;
+    edition = key;
+    base = key+'/walks';
+    store = 'atlas.walks.'+key+'.1';
+    checksum = walkEditions[key]?.digest;
+    const local = supports(key) ? loadLocal(store,{}) : {};
+    hearts = new Set(Array.isArray(local?.walks) ? local.walks : []);
+    bookmarks = Array.isArray(local?.plans) ? local.plans.filter(p => p && typeof p.id==='string') : [];
+    network = loading = walks = stops = entries = places = approaches = retry = example = null;
+    feature = prepared = estimate = chosen = alternate = matches = chooser = libraryView = null;
+    page = hover = query = filter = '';
+    libraryTop = 0;
+    visible = []; sides = []; stretches = []; ideas = [];
+    draft = blankDraft();
+    budget = 45;
+  }
+
+  async function readNetwork(key) {
+    const source = $('walkData-'+key);
+    if (!source) return publishedData('walks-'+key,walkEditions[key].digest);
+    // The portable file contains each compressed book exactly once.
+    const bytes = Uint8Array.fromBase64 ? Uint8Array.fromBase64(source.textContent) :
+      Uint8Array.from(atob(source.textContent),c=>c.charCodeAt(0));
+    const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    return new Response(stream).text();
+  }
 
   function load() {
     if (network) return Promise.resolve();
     if (loading) return loading;
+    const key = edition, request = generation;
     loading = (async () => {
-      const raw = source.textContent || await publishedData('walks-sh',checksum);
+      const raw = await readNetwork(key);
+      if (request !== generation) return;
       const data = JSON.parse(raw);
-      if (data.city !== 'sh') throw Error('Wrong city in walking file');
-      // Project against Shanghai even if the reader switched cities mid-download.
-      const [lat,lon] = cities.sh.center, factor = Math.cos(lat*Math.PI/180)*111.195;
+      if (data.city !== key) throw Error('Wrong city in walking file');
+      const [lat,lon] = cities[key].center, factor = Math.cos(lat*Math.PI/180)*111.195;
       const xy = (y,x) => ({ x:(x-lon)*factor, y:(lat-y)*111.195 });
       const net = walkingNetwork(data,xy);
-      const first = ['garden','bund','creek','sinan','ring','nanjing','wuyuan','west','bazaar','duolun','anfu'];
+      const first = data.first || ['garden','bund','creek','sinan','ring','nanjing','wuyuan','west','bazaar','duolun','anfu'];
       const order = id => first.includes(id) ? first.indexOf(id) : first.length;
       walks = [...net.featured.values()].sort((a,b) => order(a.id)-order(b.id));
-      places = new Map(cities.sh.rows.map(p => {
+      const [id,title,subtitle] = data.example ||
+        ['garden','Try the Wukang walk','Compare the avenue with the garden streets.'];
+      example = { walk:net.featured.get(id), title, subtitle };
+      if (!example.walk) throw Error('Missing example walk');
+      places = new Map(cities[key].rows.map(p => {
         const match = net.nearest(xy(p.y,p.x),160,p.i);
         return [p.i,{ ...match, id:p.i, name:shortTitle(p), wait:0,
           search:norm([p.n,p.l,p.z,p.d,...p.aliases].join(' ')) }];
@@ -65,14 +107,14 @@ const walkUI = (() => {
       }));
       stops = [...places.values(),...approaches.values(),...entries];
       for (const w of walks) {
-        w.search = norm([w.title,w.area,w.start,w.why,...w.legs.flatMap(s => [s.title,s.end]),
-          ...w.places.flatMap(i => [byId.get(i)?.n,byId.get(i)?.l])].join(' '));
+        w.search = norm([w.title,w.area,w.start,w.why,...w.legs.flatMap(s => [s.title,s.end,s.street,s.detail]),
+          ...new Set(w.path.map(net.road)),
+          ...w.places.concat(w.startsNear || []).flatMap(i => [byId.get(i)?.n,byId.get(i)?.l])].join(' '));
         w.mini = thumbnail(w.points);
         w.info = net.describe(w.path);
       }
       network = net;
-      source.remove();
-    })().finally(() => { loading = null; });
+    })().finally(() => { if (request === generation) loading = null; });
     return loading;
   }
 
@@ -80,7 +122,7 @@ const walkUI = (() => {
     if (active()) return;
     origin = {
       camera:viewState(), sheet:root.dataset.sheet, focus:document.activeElement,
-      title:document.title, parent:selected?.i || 'sh', side:root.classList.contains('pin-right'),
+      title:document.title, parent:selected?.i || edition, side:root.classList.contains('pin-right'),
       hidden:root.classList.contains('collapsed'), top:$('results').scrollTop,
       scroll:$('placeBody')?.scrollTop || 0, area:$('areaButton').hidden,
     };
@@ -91,7 +133,7 @@ const walkUI = (() => {
     root.classList.remove('pin-right');
     root.classList.add('walking');
     panel.hidden = false;
-    $('panel').setAttribute('aria-label','Shanghai walks');
+    for (const el of [$('panel'),panel]) el.setAttribute('aria-label',city.city+' walks');
     const fitButton=document.querySelector('[data-act=fit]');
     fitButton.title = 'Show entire walk';
     fitButton.setAttribute('aria-label','Show entire walk');
@@ -130,8 +172,9 @@ const walkUI = (() => {
     scheduleMap();
   }
   function follow(hash) {
-    if (hash === base || hash.startsWith(base + '/')) {
-      if (code !== 'sh') chooseCity('sh',{},false);
+    const key = hash.split('/',1)[0], rootPath = key+'/walks';
+    if (supports(key) && (hash === rootPath || hash.startsWith(rootPath + '/'))) {
+      if (code !== key) chooseCity(key,{},false);
       open(hash.slice(base.length+1),false);
       return true;
     }
@@ -169,7 +212,7 @@ const walkUI = (() => {
   }
   function head(title, actions = '', backText = 'Back to walks') {
     const parent = history.state?.parent;
-    if (page === 'plan' && !pick && parent === origin?.parent && parent !== 'sh') backText = 'Back to place';
+    if ((feature || page === 'plan') && !pick && parent === origin?.parent && parent !== edition) backText = 'Back to place';
     if (page === 'plan' && !pick && parent?.startsWith(base + '/')) backText = 'Back to walk';
     if (page === 'plan' && !pick && draft.browse) backText = 'Back to walk ideas';
     return `<header class="walk-head">${circle('back','back',backText)}<h2>${esc(title)}</h2>
@@ -183,7 +226,7 @@ const walkUI = (() => {
     scheduleMap();
   }
   async function open(to = '', record = true, setup = null) {
-    if (code !== 'sh') return;
+    if (!supports(code)) return;
     const token = ++pending;
     retry = null;
     dismiss();
@@ -198,13 +241,13 @@ const walkUI = (() => {
     section = -1;
     hover = '';
     if (!network) {
-      layout(head('Walks','','Back to Shanghai') + '<div class="blank" role="status">Opening walks…</div>');
+      layout(head('Walks','','Back to '+city.city) + '<div class="blank" role="status">Opening walks…</div>');
       try { await load(); }
       catch (e) {
         if (token !== pending) return;
         page = '';
         retry = () => open(to,record,setup);
-        layout(head('Walks','','Back to Shanghai') + '<div class="blank" role="alert"><h3>Walks couldn’t load</h3>' +
+        layout(head('Walks','','Back to '+city.city) + '<div class="blank" role="alert"><h3>Walks couldn’t load</h3>' +
           '<p>Check your connection or use the offline edition.</p>' + press('retry','Try again','primary') + '</div>');
         return;
       }
@@ -214,7 +257,7 @@ const walkUI = (() => {
     if (!feature && to !== 'plan') page = '';
     if (setup && setup() === false) return;
     changeURL(page, record);
-    document.title = (feature?.title || (page ? 'Plan a walk' : 'Walks')) + ' · Shanghai · City Atlas';
+    document.title = (feature?.title || (page ? 'Plan a walk' : 'Walks')) + ' · '+city.city+' · City Atlas';
     setCollapsed(false);
     setSheet('half');
     if (feature) detail();
@@ -251,7 +294,7 @@ const walkUI = (() => {
   }
   function library() {
     const filters = [['','All'],['short','≤ 20 min'],['loop','Loops'],['saved','Saved']];
-    layout(head('Walks',press('start',ico('plus',16) + 'Plan a walk','walk-start'),'Back to Shanghai') +
+    layout(head('Walks',press('start',ico('plus',16) + 'Plan a walk','walk-start'),'Back to '+city.city) +
       `<div class="walk-tools">
         <label class="search">${ico('search',18)}<input id="walkQuery" type="search" value="${esc(query)}"
           aria-label="Search walks" placeholder="Search walks, streets or places" autocomplete="off" enterkeyhint="search" /></label>
@@ -260,7 +303,7 @@ const walkUI = (() => {
         </div>
       </div><div id="walkScroll" class="scroll" role="region" aria-label="Walks" tabindex="-1">
         <div id="walkList"></div>
-        <div class="walk-tail">${minor('about','info','About Shanghai walks')}</div>
+        <div class="walk-tail">${minor('about','info','About '+city.city+' walks')}</div>
       </div>`,0,true);
     $('walkQuery').oninput = e => { query = e.target.value; filterList(true); };
     $('walkQuery').onkeydown = e => {
@@ -333,7 +376,7 @@ const walkUI = (() => {
       yongjia:'Yongjia Road',yuyuan:'Yuyuan Road',daxue:'Daxue Road',moganshan:'Moganshan Road',pudong:'Pudong riverside' };
     for (const w of visible.slice().reverse()) {
       if (hover === w.id) continue;
-      paths.push({ kind:'overview', points:w.points, action:w.action || 'show:'+w.id, label:shortNames[w.id] || w.title,
+      paths.push({ kind:'overview', points:w.points, action:w.action || 'show:'+w.id, label:(edition==='sh' && shortNames[w.id]) || w.title,
         priority:!hover && visible.length>10 && visible.indexOf(w)<3 });
     }
     const w = hover && visible.find(s => s.id===hover);
@@ -396,13 +439,13 @@ const walkUI = (() => {
       press('leg:'+i,`<span class="leg-line"><strong>${esc(s.title)}</strong>
         <small>${km(network.distance(s.path))}</small></span><span class="leg-text">${esc(s.detail)}</span>`,
         'walk-leg','', 'aria-pressed="false"')).join('');
-    layout(head('Shanghai walks', star(hearts.has(w.id)) + circle('share','share','Share or export')) +
+    layout(head(city.city+' walks', star(hearts.has(w.id)) + circle('share','share','Share or export')) +
       `<div class="scroll walk-body" tabindex="-1" id="walkScroll">
         <div class="walk-intro"><h3>${esc(w.title)}</h3>${summary(w)}
           <p>${esc(w.why)}</p></div>
         <div class="walk-actions">${press('custom',ico('path',18)+'Customize','primary')}
           ${press('fit',ico('fit',18)+'Show route','secondary')}</div>
-        <div class="walk-advice">${esc(w.note)}</div>
+        <div class="walk-advice">${esc([w.note,network.schedule(w.path)].filter(Boolean).join(' '))}</div>
         <section class="walk-block"><h3>Along the way</h3>
           <div class="walk-sequence">${press('at:0',esc(w.start),'walk-terminal')}
             ${sequence}${press('at:'+w.legs.length,esc(w.loop ? 'Return to '+w.finish : w.finish),'walk-terminal finish')}
@@ -453,7 +496,7 @@ const walkUI = (() => {
   function customize(w) {
     const all = endpoints(w);
     draft = { ...blankDraft(), source:w.id, reference:w.path,
-      stops:[all[0],...(w.loop ? [all[Math.floor(all.length/2)]] : []),all.at(-1)] };
+      stops:[all[0],...(w.midpoint ? [all[w.midpoint]] : []),all.at(-1)] };
     budget = Math.max(30,Math.ceil((w.minutes+w.buffer)/15)*15);
   }
   const totalWait = () => draft.stops.reduce((sum,s) => sum + (s?.wait || 0),0);
@@ -483,6 +526,7 @@ const walkUI = (() => {
       if (choices.length===4) choices.splice(routeKey(choices[2])===draft.selected ? 1 : 2,1);
       choices.splice(1,0,ref);
     }
+    estimate.labels = compareLabels();
     // A manually selected route is allowed to be different from the default.
     // An explicit change of time asks for a fresh recommendation.
     const key = draft.selected ?? (ref && routeKey(ref));
@@ -532,74 +576,127 @@ const walkUI = (() => {
   }
   // Identify the street that makes this option different. The longest
   // street on a walk is often an approach shared by every alternative.
-  function distinctStreet(p) {
-    const other = new Set(estimate.choices.filter(q => q!==p).flatMap(q => q.path.map(Math.abs)));
-    const scores = new Map();
-    let j = 0;
-    p.path.forEach((id,i) => {
-      while (p.highlights[j]?.end<=i) j++;
-      const part = p.highlights[j]?.index<=i && p.highlights[j];
-      const road = part?.street || network.road(id);
-      if (!road) return;
-      const weight = (part ? 1 : .45)*(other.has(Math.abs(id)) ? .08 : 1);
-      scores.set(road,(scores.get(road)||0)+network.length(id)*weight);
+  // Two different pavements can both be Nathan Road. Label the choices
+  // together so the distinctive part of each one gets the emphasis.
+  function compareLabels() {
+    const themes = {
+      river:'Waterfront', coast:'Coast', park:'Park paths', gardens:'Gardens', skyline:'Skyline',
+      shops:'Shopping', market:'Markets', food:'Food stops', lanes:'Side streets', arts:'Arts',
+      temples:'Temples', books:'Bookshops', nature:'Nature', history:'History', villas:'Villas',
+    };
+    const profiles = estimate.choices.map(p => {
+      const terms = new Map();
+      function add(key,label,title,metres) {
+        if (!terms.has(key)) {
+          label = label.replace(/^./,c=>c.toUpperCase());
+          terms.set(key,{ key, label, title, metres:0 });
+        }
+        terms.get(key).metres+=metres;
+      }
+      let j = 0;
+      p.path.forEach((id,i) => {
+        while (p.highlights[j]?.end<=i) j++;
+        const h = p.highlights[j]?.index<=i && p.highlights[j];
+        const street = h?.street || network.road(id);
+        if (!street) return;
+        const short = street.replace(/ (Road|Street|Avenue|Bridge|Lane|Boulevard|dori|dōri)$/i,'')
+          .replace(/^(East|West|South|North|Middle) (?!Bridge$|Park$|Gate$)/,'');
+        add(street,short,'Via '+street.replace(/^The /,'the '),network.length(id)*(h ? 1 : .45));
+      });
+      for (const h of p.highlights) {
+        // Unnamed riverside and park paths can be the point of a detour.
+        if (themes[h.scene])
+          add('@'+h.scene,themes[h.scene],'',h.metres*.38);
+        if (h.look && h.name && h.name.length<=22)
+          add('#'+h.name,h.name.replace(/^(Into |The |Past )/,''),h.name,h.metres*.46);
+      }
+      return { p, terms };
     });
-    return [...scores.keys()].sort((a,b) => scores.get(b)-scores.get(a))[0] || '';
+    const labels = new Map(), titles = new Set(), taken = new Set(['direct','quicker','original']);
+    for (const {p,terms} of profiles) {
+      const others = profiles.filter(q=>q.p!==p);
+      for (const t of terms.values()) {
+        const shared = others.map(q=>q.terms.get(t.key)?.metres || 0);
+        // Favor stretches unique to this walk. Give less weight to
+        // those shared with one alternative, and least to common ones.
+        const unique = Math.max(0,t.metres-Math.max(0,...shared));
+        const different = Math.max(0,t.metres-Math.min(...shared));
+        t.score = .75*unique + .2*different + .05*t.metres;
+      }
+      const ranked = [...terms.values()].filter(t=>t.score>=36 && !titles.has(t.title))
+        .sort((a,b)=>b.score-a.score);
+      const top = ranked.find(t=>t.label && t.label.replace(/[\u3000-\u9fff\uac00-\ud7af]/g,'xx').length<=12 &&
+        !taken.has(t.label.toLowerCase()));
+      // Preserve a useful full name when the button has room only for a
+      // theme or distance. The direct option already has a fixed label.
+      const title = (p!==estimate.direct && top?.title) || ranked.find(t=>t.title)?.title ||
+        [...terms.values()].filter(t=>t.title && !titles.has(t.title) && t.metres>=60)
+          .sort((a,b)=>b.metres-a.metres)[0]?.title;
+      let label;
+      if (p===estimate.direct) label='Direct';
+      else if (p===prepared.quick) label='Quicker';
+      else if (prepared.reference && routeKey(p)===routeKey(prepared.reference)) label='Original';
+      else {
+        label = top?.label || km(p.metres);
+        if (taken.has(label.toLowerCase())) label='Option '+(labels.size+1);
+      }
+      taken.add(label.toLowerCase());
+      if (title) titles.add(title);
+      labels.set(p,{ label, title });
+    }
+    return labels;
   }
   function character(p) {
     const names = {
       river:'waterfront views', architecture:'architecture', villas:'garden houses',
       shops:'shopfronts', food:'food stops', park:'park paths', books:'bookshops',
       lanes:'side streets', arts:'arts venues', market:'markets', history:'historic sites',
-      industry:'industrial buildings', skyline:'skyline views',
+      industry:'industrial buildings', skyline:'skyline views', nature:'woodland paths',
+      temples:'temple precincts', coast:'coastal views', gardens:'gardens',
     };
     const change = p.changes[0];
     if (!change || !names[change.from] || !names[change.to]) return '';
     return 'From '+names[change.from]+' to '+names[change.to];
   }
-  function optionLabel(p) {
-    if (p === estimate.direct) return 'Direct';
-    const street = distinctStreet(p).replace(/^(East|West|South|North|Middle) /,'')
-      .replace(/ (Road|Street|Avenue|Bridge|Lane|Boulevard)$/,'');
-    if (street && street.length<=12) return street;
-    if (prepared.reference && routeKey(p)===routeKey(prepared.reference)) return 'Original';
-    return p === estimate.best ? 'Best fit' : 'Scenic';
-  }
+  const optionLabel = p => estimate.labels.get(p).label;
   function routeName(p) {
     if (draft.idea && prepared.reference && routeKey(p)===routeKey(prepared.reference)) return draft.idea;
     const exact = walks.find(w => w.path.length === p.path.length &&
       w.path.every((id,i) => id===p.path[i]));
     if (exact) return exact.title;
-    if (p !== estimate.direct && distinctStreet(p)) return 'Via '+distinctStreet(p).replace(/^The /,'the ');
-    const streets = new Map();
-    const shortest = new Set(estimate.direct.path.map(Math.abs));
-    for (const id of p.path) {
-      const name = network.road(id);
-      if (name && (p === estimate.direct || !shortest.has(Math.abs(id))))
-        streets.set(name,(streets.get(name)||0)+network.length(id));
-    }
-    const street = [...streets.keys()].sort((a,b) => streets.get(b)-streets.get(a))[0];
-    if (street) return 'Via ' + street;
-    return p.highlights[0]?.name || (p === estimate.direct ? 'Direct walk' : 'Alternate walk');
+    return estimate.labels.get(p)?.title || (p === estimate.direct ? 'Direct walk' : km(p.metres)+' walk');
   }
   function accessNote() {
+    const timing = network.schedule(chosen?.path);
+    return (timing ? hint(timing,true) : '') + approachNote();
+  }
+  function approachNote() {
     const active = draft.stops.find(s => s && approaches.get(s.id)?.node===s.node);
     if (active) return hint(approaches.get(active.id).note);
-    if (!alternate) return '';
+    if (!alternate) {
+      if (prepared?.error) return '';
+      const warning = network.caution(draft.stops.find(Boolean)?.node);
+      return warning ? hint(warning,true) : '';
+    }
     const { index,other,saving } = alternate;
     const name = other.name.split(' · ').at(-1);
     const label = (index ? 'Finish at ' : 'Start at ') + name;
-    const note = (saving ? 'About '+clock(saving)+' less walking. ' : '') + other.note;
+    const note = (network.caution(draft.stops[index]?.node) || '') + ' ' + (saving ? 'About '+clock(saving)+' less walking. ' : '') + other.note;
     return `<div class="plan-short">${hint(note)}${press('approach',esc(label),'txt')}</div>`;
   }
   function answer() {
     if (!prepared) {
       const first = draft.stops[0], last = draft.stops.at(-1);
-      const example = press('example',network.featured.get('garden').mini +
-        '<span><strong>Try the Wukang walk</strong><small>Compare the avenue with the garden streets.</small></span>' +
+      const preview = press('example',example.walk.mini +
+        '<span><strong>'+esc(example.title)+'</strong><small>'+esc(example.subtitle)+'</small></span>' +
         ico('chev',14),'walk-card walk-example');
-      const savedLinks = citySaves('sh').filter(p => places.get(p.i)?.node != null &&
+      const savedLinks = citySaves(edition).filter(p => places.get(p.i)?.node != null &&
         !draft.stops.some(s => s?.id === p.i)).slice(0,5);
+      const stop = first || last, place = stop?.id;
+      // A named walk beyond a gate can be useful even when there are
+      // timed suggestions on this side. Keep its separate start clear.
+      const nearby = place ? walks.filter(w => w.startsNear === place && w.a !== stop.node)
+        .map(w => tag('Nearby · starts at '+w.start,card(w))).join('') : '';
       if (ideas.length) {
         const list = ideas.map((idea,i) => {
           const end = idea.via ? 'Loop back here' : (first ? 'To ' : 'From ')+short(idea.other.name);
@@ -610,13 +707,14 @@ const walkUI = (() => {
         }).join('');
         return `<div class="walk-block walk-ideas"><h3>${first ? 'Walks from here' : 'Walks ending here'}</h3>
           <p class="walk-fine">All fit your time with room for crossings.</p>
-          ${list}</div>`;
+          ${list}</div>${nearby}`;
       }
-      const suggestions = first || last ? walks.filter(w => w.places.includes((first || last).id)).slice(0,4) : [];
+      const suggestions = place ? walks.filter(w => w.places.includes(place)).slice(0,4) : [];
       return `<p class="plan-help">${first || last ? 'No suggested walk fits here yet. Try more time or choose the other end.' :
         'Pick a starting point or tap the map for walk ideas. Add a finish to compare routes.'}</p>
-        ${!first && !last ? example : ''}
+        ${!first && !last ? preview : ''}
         ${suggestions.length ? tag('Walks around here',suggestions.map(card).join('')) : ''}
+        ${nearby}
         ${savedLinks.length ? tag('Saved places',savedLinks.map(p => press('use:'+p.i,
           symbol(p)+'<strong>'+esc(shortTitle(p))+'</strong>'+ico('plus',17),'plan-saved')).join('')) : ''}`;
     }
@@ -625,14 +723,15 @@ const walkUI = (() => {
       const before = draft.stops[prepared.leg-1], after = draft.stops[prepared.leg];
       const message = {
         same:'Both places use the same street approach. Choose another point or add a stop between them.',
-        separate:'These points are on separate walking networks. Try the same bank or town, or split the trip around a transit ride.',
+        separate:'These points are on separate walking networks. Check for a gate, water crossing or change of level. Try another approach or split the trip.',
         gap:'The mapped walk would require a large diversion. Try a closer street, or split the walk.',
       }[prepared.error] || 'There’s no mapped walk here. Try another street.';
       return `<div class="plan-message"><strong>${esc(before?.name)} → ${esc(after?.name)}</strong>${hint(message,true)}</div>`;
     }
     const d = estimate.direct, p = chosen;
     const remaining = budget - usedTime(p), extra = p.minutes - d.minutes;
-    const why = extra>0 ? '+'+extra+' min vs direct' : p !== d ? 'Same walking time' :
+    const why = extra>0 ? '+'+extra+' min vs direct' :
+      extra<0 ? -extra+' min faster than direct' : p !== d ? 'Same walking time' :
       (estimate.choices.length>1 ? 'Direct' : 'Most direct');
     const current = prepared.reference && routeKey(p) === routeKey(prepared.reference);
     const caption = p === d ? 'Direct' : p === estimate.best ? 'Recommended' : current ? 'Your walk' : 'Alternative';
@@ -641,7 +740,7 @@ const walkUI = (() => {
     let time = '';
     if (estimate.shortfall) {
       const allow = Math.ceil(usedTime(d)/5)*5;
-      time = `<div class="plan-short">${hint('The shortest mapped walk needs '+clock(usedTime(d))+
+      time = `<div class="plan-short">${hint('Allow at least '+clock(usedTime(d))+
         ' including the allowance. Your stops are unchanged.',true)}
         <div>${press('extend:'+allow,'Allow '+clock(allow),'secondary')}
           ${draft.stops.length>2 ? press('earlier','Finish at a stop','txt') : ''}</div></div>`;
@@ -654,7 +753,7 @@ const walkUI = (() => {
     const compare = estimate.choices.length > 1 ? `<div class="plan-compare" role="group" aria-label="Compare walks">
       ${estimate.choices.map((alt,i) => press('option:'+i,
         `<strong>${clock(alt.minutes)}</strong><small>${esc(optionLabel(alt))}</small>`,
-        '',routeName(alt)+', '+clock(alt.minutes),'aria-pressed="'+(alt===p)+'"')).join('')}</div>` : '';
+        '',optionLabel(alt)+', '+clock(alt.minutes)+', '+routeName(alt),'aria-pressed="'+(alt===p)+'"')).join('')}</div>` : '';
     const tip = estimate.choices.length===1 && !time ?
       prepared.options.map(usedTime).filter(m => m>budget).sort((a,b) => a-b)[0] : 0;
     return `<div class="plan-summary">
@@ -937,11 +1036,11 @@ const walkUI = (() => {
         Number(saved.has(b.id))-Number(saved.has(a.id)));
       body = section('Matches',ranked);
     } else {
-      const favorites = citySaves('sh').map(p => places.get(p.i));
+      const favorites = citySaves(edition).map(p => places.get(p.i));
       const nearby = sides.map(s => places.get(s.id)).filter(s => !saved.has(s.id));
       const other = [...places.values()].filter(s => !saved.has(s.id) && !nearby.includes(s));
       body = section('Saved places',favorites) + section('Along the way',nearby) +
-        section('Shanghai',other.slice(0,10)) + section('Streets and junctions',entries) +
+        section(city.city,other.slice(0,10)) + section('Streets and junctions',entries) +
         section('More places',other.slice(10));
     }
     $('walkMatches').innerHTML = body || '<div class="blank"><h3>No matching place</h3><p>Try a shorter name or choose a point on the map.</p></div>';
@@ -1129,7 +1228,8 @@ const walkUI = (() => {
         if (!now) return null;
         const pin = byId.get(s.id)?.xy;
         const gap = pin ? Math.round(network.gap(pin,point(now.node))) : (s.gap||0)+now.gap;
-        if (gap>160) return null;
+        const gate = network.data.approaches[s.id] === now.node;
+        if (gap > (gate ? network.data.entranceLimits?.[s.id] ?? 160 : 160)) return null;
         return { ...s,node:now.node,gap };
       });
     const canOpen = recovered && recovered.every(Boolean) && Number.isInteger(b.time) && b.time>=1 && b.time<=1440;
@@ -1155,9 +1255,10 @@ const walkUI = (() => {
     if (!p) return;
     const title = feature ? feature.title : routeName(p);
     const route = feature ? endpoints(feature) : draft.stops;
-    const text = ['Shanghai · '+title,km(p.metres)+' · '+clock(p.minutes)+' walking',
+    const details = [feature?.note || network.caution(route[0]?.node), network.schedule(p.path)].filter(Boolean).join(' ');
+    const text = [city.city+' · '+title,km(p.metres)+' · '+clock(p.minutes)+' walking',
       route.map(s => s.name+(s.wait ? ' ('+clock(s.wait)+')' : '')).join(' → '),
-      feature?.why,feature?.note,
+      feature?.why,details,
       feature && location.protocol.startsWith('http') ? location.href.split('#')[0]+'#'+base+'/'+feature.id : ''
     ].filter(Boolean).join('\n');
     showModal('walkShare','Share walk',
@@ -1176,9 +1277,10 @@ const walkUI = (() => {
       download('<?xml version="1.0" encoding="UTF-8"?>\n' +
         '<gpx version="1.1" creator="City Atlas" xmlns="http://www.topografix.com/GPX/1/1">' +
         '<metadata><name>'+esc(title)+'</name><desc>'+esc(data.attribution+' · '+data.license)+'</desc></metadata>' +
-        names.join('')+'<trk><name>'+esc(title)+'</name><trkseg>'+
+        names.join('')+'<trk><name>'+esc(title)+'</name>' +
+        (details ? '<desc>'+esc(details)+'</desc>' : '') + '<trkseg>' +
         track.map(u => '<trkpt '+position(u)+'/>').join('')+'</trkseg></trk></gpx>',
-        'Shanghai-'+(feature?.id || 'walk')+'.gpx','application/gpx+xml');
+        city.city+'-'+(feature?.id || 'walk')+'.gpx','application/gpx+xml');
       dismiss();
     };
   }
@@ -1189,13 +1291,14 @@ const walkUI = (() => {
       const [publisher,title,url] = network.data.references[ref];
       return ext(publisher+' · '+title,url,'menu-link');
     }).join('');
-    showModal('walkAbout',feature ? 'Sources and route notes' : 'About Shanghai walks',
+    showModal('walkAbout',feature ? 'Sources and route notes' : 'About '+city.city+' walks',
       `<div class="reading">
-       <h3>${esc(feature?.title || 'Walking in Shanghai')}</h3>
+       <h3>${esc(feature?.title || 'Walking in '+city.city)}</h3>
        <p>These walks follow streets selected for what you can see along the way. Guides inform the selection. The atlas connects the sections on an OpenStreetMap street network.</p>
        <p>Choose a start or a finish for ideas. A walk can follow several routes and the smaller streets between them. With both ends set, the planner compares the shortest path with alternatives, looking for long stretches worth walking and natural changes of scene. Your stops stay in order.</p>
-       <p>Times assume 70 metres per minute. The planner allows another 15% for crossings, with a minimum of three minutes. Add visit time separately. Ideas with one end open include up to 90 minutes of walking. Set both ends to plan a longer walk.</p>
-       <p>Coverage includes central Shanghai on each bank, plus Qibao, Zhujiajiao and Nanxiang. We keep the banks and outlying towns separate. A pin may be up to 160 metres from a mapped approach. Check the actual entrance.</p>
+       <p>Times assume 70 metres per minute.${network.data.stairPace ?
+         ' We allow longer for mapped stairs and selected hills and trails, in both directions. Check the notes for return trips.' : ''} The planner allows another 15% for crossings, with a minimum of three minutes. Add visit time separately. Ideas with one end open include up to 90 minutes of walking. Set both ends to plan a longer walk.</p>
+       <p>${esc(network.data.coverage || 'Coverage includes central Shanghai on each bank, plus Qibao, Zhujiajiao and Nanxiang. We keep the banks and outlying towns separate.')} A pin may be up to ${Math.max(160,...Object.values(network.data.entranceLimits || {}))} metres from a mapped approach. Check the actual entrance.</p>
        <p>Use for planning. Street lines can represent a road rather than a particular sidewalk. Routes have not been checked on foot. Check access, hours, stairs, crossings and closures locally. Follow public paths and respect private entrances.</p>
        ${links ? '<h3>Further reading</h3>'+links : ''}
        <p class="fine">${ext('© OpenStreetMap contributors','https://www.openstreetmap.org/copyright')}
@@ -1206,13 +1309,13 @@ const walkUI = (() => {
     resizeMap();
     let points = [];
     if (!page) {
-      // Outlying towns are shown in the list. Including them in the initial
-      // camera would reduce every central Shanghai walk to a few pixels.
+      // Frame the busy core first. Keep detached trips available in the list.
       if (!visible.length) return cityCenter(animate);
-      if (visible.length>10) {
+      if (visible.length>10 && !query && !filter) {
         const {w,h} = viewBox();
-        const zoom = Math.min(w/(mobile.matches ? 7.8 : 9.1),h/6.6,155);
-        return animateTo(centeredView(project(31.226,121.470),zoom),animate);
+        const [lat,lon,width,height] = network.data.camera || [31.226,121.470,9.1,6.6];
+        const zoom = Math.min(w/(mobile.matches ? width*.86 : width),h/height,155);
+        return animateTo(centeredView(project(lat,lon),zoom),animate);
       }
       points = visible.flatMap(w => w.points);
     } else if (feature) {
@@ -1267,7 +1370,7 @@ const walkUI = (() => {
         return redrawPlan({ rebuild:true, refit:true });
       }
       case 'example':
-        customize(network.featured.get('garden'));
+        customize(example.walk);
         return modified();
       case 'custom': {
         const book = feature;
@@ -1353,6 +1456,6 @@ const walkUI = (() => {
     overview();
   }
   for (const event of ['pointerover','pointerleave','focusin','focusout']) panel.addEventListener(event,previewWalk);
-  return { active,open,follow,close,keydown,placeLink,fit,showAll,tap,cursor,position,
+  return { active,supports,selectCity,open,follow,close,keydown,placeLink,fit,showAll,tap,cursor,position,
     draw:boxes => layer.draw(view,boxes) };
 })();

@@ -85,3 +85,74 @@ link('middle-fujian', 267198281, 9381975886)
 link('south-shanxi', 267198280, 850261339)
 link('middle-sichuan', 103781336, 654414266)
 link('haimen', 78592104, 475858443)
+street('croaker', 2, 'food', 'Liyuan Road near Jumen Road',
+       'Look for the noodle counters near No. 501. Yu Du Lao Wei specialises in yellow croaker. Look for the fish on display before choosing a bowl.',
+       'FK112_25 G346', 622622441, 601712455)
+street('booksellers', 2, 'history', 'Wenmiao Road',
+       'Look for the arch and the temple walls on the street once famous for its secondhand book market. Check the signs for works. Do not count on entry or on finding the stalls.',
+       'G616 G140', 639305926, 1316236342)
+street('small-gate', 2, 'history', 'The southwest corner of Zhonghua Road',
+       'Look for the name Xiaoximen. Here the curve of the road makes the outline of the old city particularly easy to follow.',
+       'G616 G205', 476556645, 476559990)
+link('wall-road', 476559990, 9113968385)
+street('fire-watch', 2, 'history', 'Between the south gates',
+       'The names Dananmen and Xiaonanmen recall the Great and Little South Gates. Look for the old fire watchtower above the hoardings near Qiaojia Road. Stay on the main pavement.',
+       'G616 G205', 9113968385, 476559359)
+link('gongping', 8927288192, 475867021)
+street('guangqi', 2, 'history', 'Nandan Road by Guangqi Park',
+       'Look for the entrance to the garden around the tomb of Xu Guangqi. The scientist’s family gave Xujiahui its name.',
+       'G297 G193', 107674056, 4881009496)
+street('pudong-dining', 2, 'food', 'South Pudong Road at the Mandarin Oriental',
+       'At No. 139 the hotel’s lower level is home to Yong Yi Ting, a destination for seasonal cooking from the Hangzhou region.',
+       'Yong', 8927287836, 8927287894)
+link('hotel-link', 8927287894, 84487132)
+link('guyi-road', 7180845354, 1944332672)
+street('heping', 2, 'history', 'Heping Street to the old town',
+       'At the little bridge the canal and the mouth of Gonghe Street mark the change from the town roads to the old shopping lanes.',
+       'G288 G800', 1944332672, 1946155957)
+link('shimen', 64849276, 5312024930)
+street('scale', 2, 'history', 'The city model at People’s Square',
+       'At the Shanghai Urban Planning Exhibition Hall the scale model shows the sweep of the Huangpu past the old city in a single view.',
+       'C1838 HO6', 5021317168, 1582517413)
+street('playground', 2, 'park', 'The east side of People’s Park',
+       'The path threads past the small rides at the edge of the park. Look for the glass walls of the contemporary art museum beyond the trees.',
+       'C1838 G052', 1582517413, 11936982401)
+link('fuzhou-crossing', 5021317168, 5436983568, 9381975894)
+street('east-park', 2, 'park', 'The edge of People’s Park',
+       'The line of trees marks one edge of the old racecourse, with the towers and shop signs of Middle Xizang Road just beyond.',
+       'C1838 G052', 1928818273, 1582517413)
+link('jiujiang-link', 1928818273, 5436983566)
+link('jiujiang-east', 5436983555, 1720857537, 1728704352)
+link('putuo-noodles', 8108691892, 640199276, 1545411617)
+link('putuo-turn', 640199610, 156255147)
+street('renhe', 2, 'food', 'Zhaojiabang Road near South Xiangyang Road',
+       'Look for Ren He Guan at No. 407, known for its rich, glossy red-braised pork.',
+       'RA469 G291', 1577599374, 107743908)
+link('zhaojiabang', 107743908, 601675049)
+street('museum-steps', 2, 'architecture', 'West Bund Museum steps',
+       'Look between the pale museum volumes for glimpses of the river at the ends of the passages.',
+       'WPmuseum C3745', 7424471985, 6843854861)
+street('museum-front', 2, 'architecture', 'West Bund Museum gardens',
+       'On the Longteng Avenue side the gardens soften the edges of the museum’s rectangular galleries.',
+       'WPmuseum TANKARCH', 6843854861, 7424471996)
+street('tanks', 2, 'industry', 'Longteng Avenue at TANK Shanghai',
+       'Look toward the river for the white cylinders. The five former aviation fuel tanks now form part of a gallery complex.',
+       'TANKARCH TANKDB', 7424471996, 2413787616)
+link('west-bank', 6843854859, 5330450392)
+street('yan-green', 2, 'park', 'The little bridge in Yanzhong Park',
+       'Look down from the little bridge at the narrow strip of water framed by planting below the elevated roads.',
+       'C1566 G301', 1469016764, 1572286538)
+link('huangpi', 1572286538, 479305781)
+street('k11-turn', 2, 'shops', 'South Huangpi Road by K11',
+       'Look for the art installations at the edge of K11, on the approach to the broad shopping street.',
+       'C1569', 87752549, 85010431)
+street('weihai', 2, 'shops', 'The Weihai Road side of HKRI Taikoo Hui',
+       'Look up at the towers of Taikoo Hui. On this side of the complex the hotels face the narrower Weihai Road.',
+       'LAS2_108 G039', 1490095298, 64846820)
+street('jiaxiu', 2, 'history', 'Maoming Road by Lane 120',
+       'At Lane 120, look for the signs for the former home of Mao Zedong. The house gives a sense of how a family lived behind a stone gate in the 1920s.',
+       'G640 VG710_33', 477582652, 477584345)
+link('weihai-west', 477582652, 1490095298)
+link('maoming-cross', 477584345, 479307282)
+link('da-gu', 1572281623, 477576916)
+link('qinghai', 4475361259, 64846820)

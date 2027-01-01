@@ -8,7 +8,10 @@ import json
 from pathlib import Path
 
 from passages import PASSAGES
-from shanghai import ALONG, APPROACHES, OTHER_APPROACHES, PATH_NAMES, SCENES, TOWNS, WALKS
+from shanghai import (ALONG, APPROACHES, BINJIANG_GATE, COMPONENT_NOTES, EXPO_EDGES, EXPO_PATHS,
+                      GARDEN_ENTRANCE, GARDEN_PATHS, OTHER_APPROACHES, PARK_PATHS,
+                      PATH_NAMES, RIVER_PATHS, SCENES, SHIPYARD_LINKS, STARTS_NEAR, TOWNS, UNAVAILABLE,
+                      WALKS, WHARF_LINKS)
 from streets import BOX, components, distance, flags, load
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,12 +38,14 @@ def shortest(graph, start, end):
     raise ValueError(f'No public connection between OSM nodes {start} and {end}')
 
 
-def compile_network(points, ways):
+def compile_network(points, ways, original=()):
     # All links have two valid pedestrian directions. IDs are one-based
     # for arcs, so a negative sign represents reversing a particular arc.
     node_ids, nodes, edges, graph = {}, [], [], defaultdict(list)
     names, name_ids = [], {}
-    for node in sorted(points):
+    # Saved plans address both nodes and signed arcs. New components must
+    # append to the published order even if they contain smaller OSM IDs.
+    for node in [*sorted(original), *sorted(points.keys() - set(original))]:
         node_ids[node] = len(nodes) // 2
         x, y = points[node]
         nodes.extend([round((x - BASE[0]) * 100000), round((y - BASE[1]) * 100000)])
@@ -73,6 +78,9 @@ def compile_book(network, index, graph):
     known = {p['i'] for p in atlas['rows']}
     assert all('sh-' + key in known for ids in ALONG.values() for key in ids.split())
     assert all('sh-' + key in known for key in APPROACHES.keys() | OTHER_APPROACHES.keys())
+    assert all('sh-' + uid in known for uid in UNAVAILABLE)
+    assert STARTS_NEAR.keys() <= ALONG.keys()
+    assert all('sh-' + uid in known for uid in STARTS_NEAR.values())
     output = []
     edges = network['edges']
 
@@ -106,6 +114,8 @@ def compile_book(network, index, graph):
             steps.append(record | dict(path=path, scene=scenes[i]))
         output.append(item | dict(start=start, legs=steps,
                                   places=['sh-' + key for key in ALONG[item['id']].split()]))
+        if item['id'] in STARTS_NEAR:
+            output[-1]['startsNear'] = 'sh-' + STARTS_NEAR[item['id']]
     passages = []
     for item in PASSAGES:
         anchors = item['nodes']
@@ -118,6 +128,12 @@ def compile_book(network, index, graph):
         passages.append({k: v for k, v in item.items() if k != 'nodes'} | dict(path=path))
     network.update(
         city='sh', version=1, walks=output, passages=passages, references=refs,
+        coverage=('Explore each bank of the Huangpu separately. Outlying walks include Qibao, '
+                  'Nanxiang, Zhujiajiao, Jiading, Hongquan Road, Xinchang, Fengjing, Panlong, '
+                  'Thames Town, Guangfulin and Dishui Lake. Walks inside Daning Park and Guyi '
+                  'Garden start inside the gates.'),
+        unavailable=['sh-' + uid for uid in sorted(UNAVAILABLE)],
+        componentNotes={index[node]: note for node, note in COMPONENT_NOTES.items()},
         approaches={'sh-' + uid: index[node] for uid, node in APPROACHES.items()},
         alternate={'sh-' + uid: dict(node=index[node], name=name, note=note)
                    for uid, (node, name, note) in OTHER_APPROACHES.items()},
@@ -141,7 +157,50 @@ def main():
         assert not coords.keys() & pts.keys()
         coords.update(pts)
         ways.extend(parts)
-    network, index, graph = compile_network(coords, ways)
+        if i == 3:  # Both central banks and the first three water towns
+            original = set(coords)
+    # The street approaches outside the parks do not reach the internal paths.
+    for name, bounds, paths, clips in (
+        ('park', BOX, PARK_PATHS, {}),
+        ('garden', (121.309, 31.292, 121.3156, 31.296), GARDEN_PATHS, GARDEN_ENTRANCE),
+    ):
+        cached = args.cache / (name + '.gz') if args.cache else None
+        pts, parts = load(args.pbf, bounds, cached, paths=paths, segments=clips)
+        assert {wid for wid, _, _ in parts} == paths
+        assert components(pts, parts)[0].keys() == pts.keys()
+        assert not coords.keys() & pts.keys()
+        coords.update(pts)
+        ways.extend(parts)
+    cached = args.cache / 'waterfront.gz' if args.cache else None
+    segments = WHARF_LINKS | EXPO_EDGES | SHIPYARD_LINKS
+    selected = RIVER_PATHS | EXPO_PATHS | segments.keys()
+    pts, parts = load(args.pbf, BOX, cached, paths=selected, segments=segments,
+                      foot_gates={BINJIANG_GATE})
+    assert BINJIANG_GATE in pts
+    assert all(t.get('foot') in ('yes', 'designated') for wid, _, t in parts if wid in SHIPYARD_LINKS)
+    assert {wid for wid, _, _ in parts} == selected
+    assert all((ns[0], ns[-1]) == segments[wid] for wid, ns, _ in parts if wid in segments)
+    coords.update(pts)
+    ways.extend(parts)
+    network, index, graph = compile_network(coords, ways, original)
+    # Show the access notes in both directions, even on a custom route.
+    notices = [
+        (SHIPYARD_LINKS, 'Use the walking entrance on Binjiang Avenue. Watch for vehicles and check local signs by the gate.'),
+        (EXPO_PATHS, 'Check event barriers on the east side of Expo Plaza. Use the walking side of the greenway.'),
+        (WHARF_LINKS, 'Use the public edge of the forecourt at Qinhuangdao Wharf. Watch for vehicles and stay outside the gates.'),
+        (RIVER_PATHS, 'On the North Bund and Yangpu promenades use the walking side of shared paths. Check flood gates and diversions.'),
+    ]
+    first = len(network['edges']) // 4 - sum(len(ns) - 1 for _, ns, _ in parts) + 1
+    network['timed'] = []
+    for ids, note in notices:
+        edges = []
+        start = first
+        for wid, ns, _ in parts:
+            stop = start + len(ns) - 1
+            if wid in ids:
+                edges.extend(range(start, stop))
+            start = stop
+        network['timed'].append([edges, note])
     compile_book(network, index, graph)
     raw = json.dumps(network, ensure_ascii=False, separators=(',', ':'), allow_nan=False).encode()
     encoded = gzip.compress(raw, compresslevel=9, mtime=0)

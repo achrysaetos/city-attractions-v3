@@ -510,7 +510,8 @@ function chooseCity(id, options = {}, record = true) {
   city = cities[id];
   filters = { ...defaultFilters(), ...options };
   root.dataset.city = code;
-  $('walkButton').hidden = code !== 'sh';
+  walkUI.selectCity(code);
+  $('walkButton').hidden = !walkUI.supports(code);
   $('cityName').textContent = city.city;
   $('cityButton').setAttribute('aria-label', 'Switch city, ' + city.city);
   $('cityButton').classList.toggle('long', city.city.length > 9);
@@ -814,7 +815,7 @@ function detailHTML(p) {
     ico('chevDown', 14) +
     '</button>' +
     '<div class="full-content">' +
-    (cityOf(p) === 'sh' ? walkUI.placeLink(p) : '') +
+    (walkUI.supports(cityOf(p)) ? walkUI.placeLink(p) : '') +
     '<section class="why"><h3>Why go</h3><p>' +
     esc(p.w) +
     '</p></section>' +
@@ -1008,7 +1009,7 @@ function directions() {
     '</p><p class="caption">' +
     esc(p.pn && p.pn !== p.d ? p.pn : '') +
     '</p>' +
-    (cityOf(p) === 'sh' ? walkUI.placeLink(p) : '') +
+    (walkUI.supports(cityOf(p)) ? walkUI.placeLink(p) : '') +
     '<div class="link-stack">' +
     local +
     ext('Directions in Apple Maps', apple, 'menu-link') +
