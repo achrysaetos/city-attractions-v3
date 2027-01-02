@@ -2,7 +2,7 @@
 
 An interactive guide to **2,982 places in 19 cities** across Asia and Europe. Find a place worth planning a day around, see what’s nearby and save your picks on the map.
 
-**[Open City Atlas](https://achrysaetos.github.io/city-attractions-v3/)** · [Walks](#walks) · [Choose a city](#choose-a-city) · [Offline map and data](#offline-map-and-data) · [How places are chosen](#how-places-are-chosen)
+**[Open City Atlas](https://achrysaetos.github.io/city-attractions-v3/)** · [Walks](#walks) · [Choose a city](#choose-a-city) · [How places are chosen](#how-places-are-chosen) · [Research](#how-thorough-is-the-research) · [Offline map and data](#offline-map-and-data)
 
 [![Shanghai on desktop, with a ranked list of 183 places beside a map of both banks of the Huangpu](docs/screenshots/shanghai.png)](https://achrysaetos.github.io/city-attractions-v3/#sh)
 
@@ -65,7 +65,7 @@ Japan · [Kyoto][ky] · [Osaka][os] · [Tokyo][ty]<br>
 
 **With two to four weeks in a city, what would you regret missing?**
 
-We compare ratings and review counts among similar places in each city. Separately, we look for at least two independent guides recommending the same visit. A place can qualify either way.
+We search public listings and editorial guides separately. For each of the five categories, we compare ratings and review counts with similar places in the same city. A place can also qualify through two independent recommendations for the same visit, including at least one strong endorsement. Translations and reprints count once.
 
 | Evidence that qualified | Places | Shanghai example |
 | --- | ---: | --- |
@@ -73,7 +73,28 @@ We compare ratings and review counts among similar places in each city. Separate
 | Reviews alone | 705 | [Shanghai Museum East](https://achrysaetos.github.io/city-attractions-v3/#sh-c130847455) |
 | Guides alone | 879 | [Dongjin ferry](https://achrysaetos.github.io/city-attractions-v3/#sh-bundferry) |
 
-We then weigh each place against other ways to spend the same walk, meal or evening. A stop that fits naturally into a larger visit can appear inside that entry. Open **Why we picked it** on a place card to see the reasoning and sources.
+**53% of the places on the map passed just one of the two tests.** Requiring both would have ruled out Shanghai Museum East and the Dongjin ferry.
+
+We weigh each qualifying place against other ways to spend the same walk, meal or evening. A stop that fits naturally into a larger visit can appear inside that entry. Open **Why we picked it** on a place card to see the reasoning and sources.
+
+## How thorough is the research?
+
+Across 19 cities, we recorded **9,275 selection decisions**. We chose **2,982 ranked visits** and kept **1,005 other candidates** on a watchlist for reconsideration.
+
+| Evidence in the [research database](#offline-map-and-data) | Count |
+| --- | ---: |
+| Public listing observations | 130,770 |
+| Citations for recommendations, access and conflicting evidence | 14,497 |
+| Distinct URLs behind those citations | 7,591 |
+| Independent recommendation pairs that met the editorial standard | 4,870 |
+
+One place can have listings on several platforms, and a single guide can cover many places. These counts measure the scale of the search. We don’t know what share of all worthwhile places we found.
+
+**Why drop a place?** Strong recommendations can still conflict with public reviews. For Rome’s Freni e Frizioni, Wanderlog showed a rounded Tripadvisor score of 4.0. When we checked the exact address on Tripadvisor, we found 3.8 from 1,260 reviews. We moved the bar from the ranking to the watchlist.
+
+**How did we catch omissions?** We checked 111 districts across [seven European cities](docs/RESEARCH.md#seven-european-cities) for gaps. Then we compared the shortlists with 274 pages from publishers we’d held back from the first search. That added **34 visits**. Of those, 28 were new to our records and six came from reconsidering earlier decisions, including [London’s Hunterian Museum](https://achrysaetos.github.io/city-attractions-v3/#lo-hunt).
+
+**How did we choose the walks?** We looked for streets worth walking before connecting places on the map. In the [11 cities where we added walks after Shanghai](walks/ASIA.md#where-the-streets-came-from), we found **31,572 street leads** on maps and **4,853 leads** in guides, itineraries and local accounts. We examined a subset closely and kept **1,925 source records**. We checked paths, crossings and detours on maps. We haven’t tested the walks in person.
 
 [Read the selection method](ADDING-A-CITY.md) · [Explore the research and its limits](docs/RESEARCH.md) · [Try the SQL queries](queries.sql)
 
