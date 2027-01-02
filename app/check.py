@@ -793,6 +793,7 @@ def check_other_walks(page, editions, press, track):
             continue
         page.evaluate("key=>chooseCity(key)", key)
         press("#walkButton")
+        press("#walkKey [data-walk=browse]")
         page.wait_for_selector("#walkList .walk-card", timeout=25000)
         assert page.locator("#walkList .walk-card").count() == count, key
         page.fill("#walkQuery", title)
@@ -816,6 +817,7 @@ def check_other_walks(page, editions, press, track):
     # Three distinct options used to have the same Nathan Road label.
     page.evaluate("chooseCity('hk')")
     press("#walkButton")
+    press("#walkKey [data-walk=browse]")
     press("start")
     for i, name in enumerate(("Star Ferry", "Kai Kai Dessert, Jordan")):
         press(f"pick:{i}")
@@ -915,7 +917,7 @@ def check_published_walks(browser, errors, editions):
             # Valid JSON and wrong digest must never render as the current city.
             raw = gzip.decompress((APP.parent / "data/walks-hk.bin").read_bytes())
             route.fulfill(body=gzip.compress(raw + b" ", compresslevel=1))
-        elif name == "walks-bk":
+        elif name in ("walks-bk", "walks-gz"):
             late.append(route)
         else:
             route.fulfill(path=APP.parent / "data" / (name + ".bin"))
@@ -945,8 +947,135 @@ def check_published_walks(browser, errors, editions):
     page.evaluate("()=>{location.hash='hk/walks'}")
     page.wait_for_selector("#walkList .walk-card")
     assert files == ["atlas", "walks-bk", "walks-hk", "walks-hk"], files
+    # Switching off while the street layer is downloading is final, even
+    # though the response can be reused on the next deliberate toggle.
+    page.evaluate("()=>{location.hash='gz'}")
+    page.wait_for_selector("#atlas[data-city=gz] #walkButton")
+    with page.expect_request(lambda r: "walks-gz.bin" in r.url):
+        page.locator("#walkButton").click()
+    page.wait_for_selector('#walkButton[aria-busy=true]')
+    page.locator("#walkButton").click()
+    with page.expect_event("requestfinished", predicate=lambda r: "walks-gz.bin" in r.url):
+        late.pop().fulfill(path=APP.parent / "data/walks-gz.bin")
+    assert page.locator("#walkStreets").is_hidden() and page.locator("#walkKey").is_hidden()
+    page.locator("#walkButton").click()
+    page.wait_for_selector("#walkStreets")
+    assert files.count("walks-gz") == 1
+    assert page.locator("#walkPanel").is_hidden() and page.locator("#results").is_visible()
     context.close()
     print("Checked the Pages loader, lazy downloads, a late response, the checksum, retry and cache reuse.")
+
+
+def check_walk_overlay(page, phone, press, track):
+    def frame():
+        page.evaluate("new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done(1))))")
+
+    def snapshot():
+        frame()
+        return page.evaluate("""[viewState(),filters,$('results').scrollTop,root.dataset.sheet,
+            groups.map(m=>[m.rows.map(p=>p.i),m.x,m.y,m.behind,m.dot,m.label])]""")
+
+    def street(lat, lon, grade):
+        # Pan to a known stretch without opening the walk UI or choosing a
+        # route programmatically. Use the real touch and pointer handlers.
+        page.evaluate("p=>animateTo(centeredView(project(...p),560),false)", [lat, lon])
+        frame()
+        x, y = page.evaluate("[viewBox().cx,viewBox().cy]")
+        assert page.evaluate("([x,y])=>walkUI.cursor(x,y)", [x,y]) == "pointer"
+        # Confirm that the visual stroke agrees with both the key and
+        # the hit target, including the padded bitmap's translation.
+        assert page.evaluate("""([x,y,grade])=>{
+            const layer=$('walkStreets'), rect=layer.getBoundingClientRect();
+            const pixel=layer.getContext('2d').getImageData(
+              (x-rect.left)*layer.width/rect.width,(y-rect.top)*layer.height/rect.height,1,1).data;
+            const hex=getComputedStyle(root).getPropertyValue('--'+grade).trim();
+            return pixel[3]===255 && pixel.slice(0,3).every((v,i)=>
+              Math.abs(v-parseInt(hex.slice(1+2*i,3+2*i),16))<3);
+        }""", [x,y,grade])
+        camera = page.evaluate("viewState()")
+        if phone:
+            page.touchscreen.tap(x, y)
+        else:
+            page.mouse.click(x, y)
+        page.wait_for_selector(".street-intro")
+        assert camera == page.evaluate("viewState()")
+
+    def pin():
+        x,y,uid = page.evaluate("""() => {
+            const p=groups.find(m=>!m.behind && m.rows.length===1 &&
+              document.elementFromPoint(m.x,m.y)?.closest('.marker') === m.el);
+            return [p.x,p.y,p.rows[0].i];
+        }""")
+        if phone:
+            page.touchscreen.tap(x,y)
+        else:
+            page.mouse.click(x,y)
+        return uid
+
+    page.evaluate("$('results').scrollTop=92")
+    before = snapshot()
+    press("#walkButton")
+    page.wait_for_selector('#walkButton[aria-pressed=true][aria-busy=false]', timeout=25000)
+    assert page.locator("#walkPanel").is_hidden() and page.locator("#walkKey").is_visible()
+    assert before == snapshot(), "The walking layer moved or obscured the user's places"
+    press("#walkButton")
+    assert before == snapshot() and not page.evaluate("walkUI.enabled()")
+    press("#walkButton")
+    uid = pin()
+    assert page.evaluate("selected.i") == uid and page.evaluate("walkUI.enabled()")
+    assert page.locator("#walkButton").is_visible()
+    assert page.evaluate("viewState()") == before[0]
+    press("#detail [data-act=back]")
+    page.wait_for_selector("#walkKey")
+    press('[data-category=F]')
+    assert page.evaluate("results.length && results.every(p=>p.c==='F')")
+    assert page.evaluate("viewState()") == before[0]
+    # The shared block is walked in both directions by three routes.
+    street(31.20742, 121.434215, "exceptional")
+    assert page.locator(".street-intro h3").inner_text() == "Wukang Road"
+    assert page.locator(".walk-grade").inner_text() == "Exceptional"
+    actions = page.locator("#walkList .street-walk").evaluate_all("rows=>rows.map(e=>e.dataset.walk)")
+    assert set(actions) == {"show:garden","show:anfu","show:hunan"} and len(actions)==3
+    assert page.locator("#walkList .street-why").count() == 3
+    position = page.evaluate("viewState()")
+    press("show:garden")
+    assert page.url.endswith("#sh/walks/garden") and page.locator(".walk-intro").is_visible()
+    frame()
+    assert page.locator("#walkStreets").evaluate("e=>Number(e.style.opacity)<0.5")
+    assert page.evaluate("filters.category==='F'")
+    press('[data-category=F]')
+    frame()
+    assert page.evaluate("!filters.category && walkUI.active() && groups.length>0")
+    assert page.locator(".walk-intro").is_visible()
+    pin()
+    assert page.evaluate("activeModal==='walkPlace'")
+    press("#modal [data-act=dismiss]")
+    # An area filter must follow the camera even when the place list is
+    # tucked behind a walk. Pan from the garden streets to the Bund.
+    page.evaluate("filters.area=true; updateResults(false)")
+    assert not page.evaluate("results.includes(byId.get('sh-c75611'))")
+    page.evaluate("animateTo(centeredView(byId.get('sh-c75611').xy,340),false)")
+    page.wait_for_function("results.includes(byId.get('sh-c75611')) && results.every(inArea)")
+    page.evaluate("filters.area=false; updateResults(false)")
+    press("back")
+    page.wait_for_selector(".street-intro")
+    assert page.evaluate("viewState()") == position
+    press("#walkButton")
+    page.wait_for_selector("#walkPanel", state="hidden")
+    assert page.locator("#walkKey").is_hidden() and page.locator("#walkPanel").is_hidden()
+    assert page.url.endswith("#sh") and page.evaluate("viewState()")==position
+    press("#walkButton")
+    # Huashan Road beside Jing'an Temple is a standalone passage. Don't
+    # attach nearby walks that never set foot on this section.
+    street(31.225185, 121.440135, "worthwhile")
+    assert page.locator(".walk-grade").inner_text() == "Worthwhile"
+    assert not page.locator("#walkList .street-walk").count()
+    press("passage")
+    assert len(track()) == 4
+    press("#walkButton")
+    page.wait_for_selector("#walkPanel", state="hidden")
+    assert page.url.endswith("#sh") and not page.evaluate("walkUI.enabled()")
+    print("Checked streets, shared and standalone stretches, place labels, filters, pins and camera.")
 
 
 def check_walks(page, phone, editions):
@@ -971,7 +1100,9 @@ def check_walks(page, phone, editions):
     page.evaluate("chooseCity('pa')")
     assert page.locator('#walkButton').is_hidden()
     page.evaluate("chooseCity('sh')")
+    check_walk_overlay(page, phone, press, track)
     press("#walkButton")
+    press("#walkKey [data-walk=browse]")
     page.wait_for_selector('#walkList .walk-card')
     assert page.locator('#walkList .walk-card').count() == editions["sh"][0]
     press("filter:loop")

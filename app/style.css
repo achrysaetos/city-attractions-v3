@@ -340,7 +340,8 @@ kbd {
   overflow: hidden;
   --btn: 44px;
 }
-#terrain {
+#terrain,
+#walkStreets {
   position: absolute;
   top: 0;
   left: 0;

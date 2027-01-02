@@ -457,12 +457,13 @@ function updateResults(top = true) {
   scheduleMap();
 }
 function setFilters(change, refocus = false) {
+  walkUI.leave();
   closeDetail(true);
   if (root.classList.contains('collapsed')) setCollapsed(false);
   Object.assign(filters, change);
   if ('area' in change) $('areaButton').hidden = !filters.area;
   updateResults();
-  if (!filters.area && refocus && results.length) {
+  if (!filters.area && refocus && results.length && !(walkUI.enabled() && 'category' in change)) {
     if (results.length <= 5 || !results.some(inArea)) fitPlaces();
     else if (!filters.q && !filters.category && !filtered(filters)) cityCenter();
   }
@@ -533,10 +534,14 @@ function setPriority(priority) {
   setFilters({ priority }, true);
 }
 function setCategory(k) {
-  closeDetail(true);
   const next = k === filters.category ? '' : k;
+  if (walkUI.active()) {
+    filters.category = next;
+    updateResults();
+    return;
+  }
   setFilters({ category: next }, true);
-  if (mobile.matches && root.dataset.sheet === 'peek') setSheet('half');
+  if (mobile.matches && root.dataset.sheet === 'peek' && !walkUI.enabled()) setSheet('half');
 }
 function rateLine(p) {
   const rows = p.r
@@ -888,6 +893,7 @@ function positionGuide(pin, sheet, fromHeight) {
 function openPlace(id, opts = {}) {
   const p = byId.get(id);
   if (!p) return;
+  walkUI.leave();
   if (cityOf(p) !== code) chooseCity(cityOf(p));
   dismiss();
   cityPicker.close();

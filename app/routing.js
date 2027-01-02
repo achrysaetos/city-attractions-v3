@@ -189,7 +189,8 @@ function walkingNetwork(data, project) {
   const detourLimit = d => d + Math.min(1500, d*.83+140);
   const weights = [1, 1, .64, .4];
   const values = [0, 0, .64, 1];
-  const quality = id => sections[segment[Math.abs(id)]]?.quality || 0;
+  const sectionAt = id => sections[segment[Math.abs(id)]];
+  const quality = id => sectionAt(id)?.quality || 0;
   // The direct route uses distance alone. A separate search makes continuous
   // editorial stretches cheaper, keeping all edge costs strictly positive.
   // Search results never leave the synchronous query. A comparison needs at
@@ -858,6 +859,6 @@ function walkingNetwork(data, project) {
     return { best, direct, choices, needed:needed(best), stops,
       shortfall:Math.max(0,needed(direct)-total), free:total-needed(best) };
   }
-  return { data, points, ends, featured, sources, nearest, nearby, line, distance:metres, gap, from, to, road, flags,
+  return { data, points, ends, featured, sources, sectionAt, nearest, nearby, line, distance:metres, gap, from, to, road, flags,
     length, minutes, buffer, work, describe, viaName, prepare, suggest, select, split, reverse, alternative, component, caution, schedule };
 }

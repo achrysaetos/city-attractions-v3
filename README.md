@@ -23,7 +23,13 @@ Start at [The Bund](https://achrysaetos.github.io/city-attractions-v3/#sh-c75611
 
 ## Walks
 
-Open **Walks** in any of the [12 Asian cities](walks/ASIA.md) to explore **860 walks**. Pick a line or a title to see which way to go, what to look for and where you could stop. Each walk has a map, a time estimate, sources and a GPX download.
+Turn on **Walks** in any of the [12 Asian cities](walks/ASIA.md). Deep green marks exceptional stretches and light green marks worthwhile ones. Your pins, filters and zoom stay in place.
+
+Tap a green street to see what to look for and which walks follow that stretch. On Shanghai’s Wukang Road, for example, the same block leads to three different walks. Choose one to trace its full route in blue.
+
+![Three walks sharing a stretch of Shanghai’s Wukang Road, with their times, distances and descriptions](docs/screenshots/wukang-road.jpg)
+
+Select **Browse walks** at the bottom of the place list to search the city’s routes or **Plan a walk**. All **860 featured walks** include directions, an estimated walking time, sources and a GPX download.
 
 Try the [Sumida River crossing in Tokyo](https://achrysaetos.github.io/city-attractions-v3/#ty/walks/railbridge), the [workshops and beer alleys of Seoul](https://achrysaetos.github.io/city-attractions-v3/#se/walks/nogari) or [Bangkok’s parks via the Green Mile](https://achrysaetos.github.io/city-attractions-v3/#bk/walks/mile). The planner also works from a single place. These examples start in Shanghai.
 

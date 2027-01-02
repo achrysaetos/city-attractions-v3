@@ -24,6 +24,7 @@
       <section id="map" aria-label="Explore the map">
         <div id="viewport" aria-hidden="true"></div>
         <canvas id="terrain" aria-hidden="true"></canvas>
+        <canvas id="walkStreets" hidden aria-hidden="true"></canvas>
         <canvas
           id="canvas"
           tabindex="0"
@@ -118,7 +119,8 @@
           </div>
           <div id="categories" role="group" aria-label="Categories"></div>
           <div id="brandLine" class="inline">
-            <button type="button" id="walkButton" data-act="walks" hidden aria-label="Walks" title="Walks">
+            <button type="button" id="walkButton" data-act="walks" hidden aria-label="Walks" title="Show walks"
+                    aria-pressed="false" aria-controls="canvas walkKey">
               <i data-icon="walk"></i><span>Walks</span>
             </button>
             <button type="button" class="saved-button" data-act="saved" aria-label="Saved places" title="Saved places">
@@ -148,6 +150,10 @@
                   <i data-icon="chevDown"></i>
                 </button>
               </div>
+            </div>
+            <div id="walkKey" hidden>
+              <span class="walk-swatches"><span>Exceptional</span><span>Worthwhile</span></span>
+              <button type="button" class="txt" data-walk="browse" aria-controls="walkPanel">Browse walks<i data-icon="chev"></i></button>
             </div>
             <div id="results" role="region" class="scroll" tabindex="-1" aria-label="Places"></div>
           </div>

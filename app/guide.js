@@ -598,6 +598,7 @@ function about() {
         '</details>'
       : '') +
     '<h3>Using the map</h3><p>Icons show place names wherever they fit. Tap an icon, dot or name to open a place at the current zoom. If several places share a dot, tap it to choose one from a list. Use the back arrow to return to your spot in the list.</p>' +
+    (walkUI.supports(code) ? '<p>Turn on Walks to see the streets worth walking. Tap a green stretch to see what makes it interesting and which walks use it. Choose Browse walks in the place list to find a walk or plan your own.</p>' : '') +
     '<p>Pan or zoom, then choose Search this area to limit results to the visible map. Distances use straight lines between pins and can differ from a walking route.</p>' +
     '<p>Search includes local names and stops within a larger visit. Use / to search and Escape to go back. With the map focused, use the arrow keys to move and + or − to zoom.</p>' +
     (coverage ? '<h3>Where the guide ends</h3><p>' + coverage + '</p>' : '') +

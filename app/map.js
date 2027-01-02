@@ -190,7 +190,7 @@ function resizeMap() {
   // Allow every outlying pin to fit with the same padding as the Fit button.
   V.min = Math.min(2.8, V.z, fitScale(dx, dy));
   scheduleMap();
-  if (!walkUI.active() && changed && (filters.area || filters.sort === 'near') && !beforeDetail) refreshBounds();
+  if (changed) refreshBounds();
 }
 function inArea(p) {
   const q = screenXY(p.xy),
@@ -204,7 +204,7 @@ function animateTo(target, animate = true) {
   cancelAnimationFrame(glide);
   clearMapHover();
   zoomTarget = null;
-  if (!walkUI.active() && !beforeDetail && (filters.area || filters.sort === 'near')) refreshBounds(animate);
+  refreshBounds(animate);
   const from = viewState(),
     z = clamp(target.z, V.min, V.max);
   const t0 = performance.now();
@@ -266,20 +266,24 @@ function zoomBy(f, x = viewBox().cx, y = viewBox().cy, smooth = true) {
   animateTo({ x: V.x + (x - V.ox) * (1 / V.z - 1 / z), y: V.y + (y - V.oy) * (1 / V.z - 1 / z), z }, smooth);
   cameraChanged(smooth);
 }
+function followsMap() {
+  // Area-filtered pins remain visible while exploring a route. Sorting
+  // the list by its center only matters when the list is on screen.
+  return walkUI.active() ? filters.area : !beforeDetail && (filters.area || filters.sort === 'near');
+}
 function refreshBounds(smooth = false) {
+  if (!followsMap()) return;
   clearTimeout(boundsTimer);
   boundsTimer = setTimeout(
     () => {
-      if (!walkUI.active() && !beforeDetail && (filters.area || filters.sort === 'near')) updateResults(false);
+      if (followsMap()) updateResults(false);
     },
     smooth && !motion.matches ? 380 : 115
   );
 }
 function cameraChanged(smooth = false) {
-  if (!walkUI.active() && !beforeDetail) {
-    $('areaButton').hidden = false;
-    if (filters.area || filters.sort === 'near') refreshBounds(smooth);
-  }
+  if (!walkUI.active() && !beforeDetail) $('areaButton').hidden = false;
+  refreshBounds(smooth);
 }
 const palettes = {
   day: {
@@ -426,7 +430,7 @@ function blocked(point, boxes, radius) {
 function makeGroups(obstacles) {
   const b = viewBox(),
     bins = [],
-    active = selected,
+    active = selected && walkUI.active() && !results.includes(selected) ? null : selected,
     phone = mobile.matches,
     span = phone ? 24 : 22;
   // Anchor each dot at a real place. Combine only points too close to
@@ -747,7 +751,11 @@ function mapLabels(boxes) {
     const size = m.dot ? 10 : m.selected ? 44 : mobile.matches ? 26 : 30;
     occupy(m.x, m.y, size, size, m);
   }
-  if (userPoint) {
+  function routeAndLocation() {
+    // Resolve the usual place labels first. Streets go underneath, and
+    // route annotations must fit around the names and icons already there.
+    walkUI.draw(boxes);
+    if (!userPoint) return;
     const { x, y } = screenXY(userPoint);
     const circle = (radius, color) => {
       ctx.beginPath();
@@ -758,9 +766,12 @@ function mapLabels(boxes) {
     circle(clamp(userPoint.accuracy * V.z || 16, 16, 115), '#047aff29');
     circle(9, '#fff');
     circle(6.5, '#0077fa');
+  }
+  if (userPoint) {
+    const { x, y } = screenXY(userPoint);
     occupy(x, y, 20, 20);
   }
-  if (settings.labels === 'none') return;
+  if (settings.labels === 'none') return routeAndLocation();
   const used = new Set(),
     anchors = geography[code] || [];
   // Try every visible icon, even on a busy map. Reserve space for the
@@ -798,16 +809,20 @@ function mapLabels(boxes) {
     }
     if (pin.label) placed.push({ pin, options, name });
   }
+  for (const { pin } of placed) {
+    const { x, y, w, h } = pin.label;
+    occupy(x, y, w + 14, h + 12);
+  }
+  routeAndLocation();
   for (const { pin, name } of placed) {
     const p = pin.rows[0];
-    const { x, y, w, h, lines } = pin.label;
+    const { x, y, lines } = pin.label;
     const tint = isDark() ? categoryLight[p.c] : categoryInk[p.c];
     ctx.font = (pin.selected ? activeType : type) + font;
     if (p.i !== hoverKey)
       lines.forEach((s, i) =>
         label(s, x, y - (lines.length - 1) * 7.5 + i * 15, pin.selected ? tint : ink.pin)
       );
-    occupy(x, y, w + 14, h + 12);
     used.add(name);
   }
   function baseLabel(pos, name, style = 'area', angle = 0) {
@@ -886,8 +901,7 @@ function drawMap() {
   ctx.setTransform(V.ratio, 0, 0, V.ratio, 0, 0);
   paintTerrain();
   ctx.clearRect(0, 0, V.w, V.h);
-  groups = walkUI.active() ? [] : makeGroups(obstacles);
-  if (walkUI.active()) walkUI.draw(obstacles);
+  groups = makeGroups(obstacles);
   mapLabels(obstacles);
   const next = new Map(groups.map(markerPart));
   for (const [k, el] of drawn) if (!next.has(k)) el.remove();
@@ -935,6 +949,7 @@ function hoverMarker(m, fromList = false) {
 function openMarker(m) {
   if (!m) return;
   clearMapHover();
+  if (walkUI.openPin(m.rows)) return;
   if (m.rows.length > 1) showGroup(m.rows);
   else openPlace(m.rows[0].i, { sibling: true, fromMap: true });
 }
@@ -968,18 +983,18 @@ function nearestMarker(e) {
       hit = m;
     }
   }
+  // Keep the full hit area except where its invisible padding would
+  // intercept a street. A tap on the visible pin always wins.
+  const radius = hit.dot ? 7 : hit.selected ? 19 : mobile.matches ? 15 : 16;
+  if (best > radius && walkUI.cursor(point.x,point.y,5) === 'pointer') return;
   return hit;
 }
 function setupMapEvents() {
   const surface = $('map');
   surface.addEventListener('pointermove', (e) => {
     if (drag || e.pointerType === 'touch') return;
-    if (walkUI.active()) {
-      canvas.style.cursor = walkUI.cursor(e.clientX, e.clientY);
-      return;
-    }
     const label = namedPlace(e.clientX, e.clientY);
-    canvas.style.cursor = label ? 'pointer' : '';
+    canvas.style.cursor = label ? 'pointer' : walkUI.cursor(e.clientX, e.clientY);
     const hit = !label && nearestMarker(e);
     if (hit && hit.rows[0].i !== hoverKey) hoverMarker(hit);
     else if (!hit && hoverKey) clearMapHover();
@@ -1029,9 +1044,9 @@ function setupMapEvents() {
     const { marker, label, moved } = drag;
     drag = null;
     if (moved || e.type !== 'pointerup') return;
-    if (walkUI.active()) return walkUI.tap(e.clientX, e.clientY);
-    if (label) openPlace(label.rows[0].i, { sibling: true, fromMap: true });
+    if (label) openMarker({ rows: [label.rows[0]] });
     else if (marker) openMarker(marker);
+    else if (walkUI.tap(e.clientX, e.clientY)) return;
     else if (beforeDetail) closeDetail(true);
     else if (mobile.matches && root.dataset.sheet === 'half') setSheet('peek');
   }
@@ -1061,7 +1076,7 @@ function setupMapEvents() {
     { passive: false }
   );
   canvas.addEventListener('dblclick', (e) => {
-    if (!walkUI.active() || !walkUI.cursor(e.clientX, e.clientY)) zoomBy(1.8, e.clientX, e.clientY);
+    if (!walkUI.cursor(e.clientX, e.clientY)) zoomBy(1.8, e.clientX, e.clientY);
   });
   canvas.addEventListener('keydown', (e) => {
     const k = e.key;

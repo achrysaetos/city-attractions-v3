@@ -1,4 +1,16 @@
-/* Walks borrows the map and replaces the guide in the same floating rail. */
+/* The street key sits in the guide so toggling it never covers a map pin. */
+#atlas {
+  --exceptional: #09935a;
+  --worthwhile: #75cea1;
+  --walk-ink: #067345;
+  --walk-tint: #e6f6ed;
+}
+:root[data-theme=dark] #atlas {
+  --exceptional: #56e0a4;
+  --worthwhile: #579c88;
+  --walk-ink: #72e5ad;
+  --walk-tint: #183c33;
+}
 #walkButton {
   font-size: 14.5px;
   font-weight: 570;
@@ -6,9 +18,61 @@
   padding: 0 5px;
   min-height: 42px;
   gap: 5px;
+  border-radius: 12px;
 }
 #walkButton:hover, .walk-link, .walk-start { color: var(--link); }
+#walkButton[aria-pressed=true] {
+  color: var(--walk-ink);
+  background: var(--walk-tint);
+  font-weight: 625;
+}
+#walkButton[aria-busy=true] .ico { opacity: .5; }
 #walkButton .ico { width: 22px; height: 22px; }
+#walkKey {
+  display: flex;
+  order: 1;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--hair);
+  margin: 0 var(--pad);
+  padding: 4px 0;
+  gap: 6px;
+  flex-shrink: 0;
+  container-type: inline-size;
+}
+#walkKey .txt {
+  gap: 2px;
+  min-height: 42px;
+  white-space: nowrap;
+  font-size: 13.5px;
+  letter-spacing: -.28px;
+}
+#walkKey .ico { width: 13px; height: 13px; }
+.walk-swatches, .walk-swatches span, .walk-grade {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--sub);
+  font-size: 12.5px;
+  letter-spacing: -.14px;
+  font-weight: 520;
+}
+.walk-swatches { gap: 13px; }
+.walk-swatches span::before, .walk-grade::before {
+  content: '';
+  display: block;
+  width: 19px;
+  height: 5px;
+  background: var(--exceptional);
+  border-radius: 5px;
+}
+.walk-swatches span:last-child::before, .walk-grade.grade-2::before {
+  height: 4px;
+  background: var(--worthwhile);
+}
+@container (max-width: 312px) {
+  .walk-swatches { flex-direction: column; gap: 2px; align-items: start; }
+}
 .walk-link {
   min-height: 44px;
   width: 100%;
@@ -20,8 +84,7 @@
 }
 .walk-link .ico:last-child { margin-left: auto; }
 #placeBody .walk-link { padding: 0 var(--inset); min-height: 50px; }
-#atlas.walking { --bar: var(--st); }
-#atlas.walking :is(#toolbar,#guide,#categories,#areaButton),
+#atlas.walking :is(#guide,#areaButton),
 #atlas.collapsed #walkPanel { display:none; }
 #walkPanel {
   font-size: 15px;
@@ -38,12 +101,13 @@
 @media (min-width:761px) {
   #walkPanel {
     position: absolute;
-    inset: var(--top) auto max(var(--edge), env(safe-area-inset-bottom)) var(--left-inset);
+    inset: calc(var(--bar) + var(--edge)) auto max(var(--edge), env(safe-area-inset-bottom)) var(--left-inset);
     width: var(--rail);
     background: var(--panel);
     border-radius: 21px;
     box-shadow: var(--deep);
   }
+  .pin-right #walkPanel { left: auto; right: var(--right-inset); }
   .walk-picking #walkPanel { bottom: auto; }
 }
 .walk-head {
@@ -129,6 +193,21 @@
   display: flex;
 }
 .walk-mini { padding: 3px; }
+#walkList .walk-mini { background: var(--walk-tint); color: var(--walk-ink); }
+.walk-grade { color: var(--walk-ink); font-weight: 615; font-size: 13px; }
+.street-intro { padding-top: 5px; padding-bottom: 17px; border-bottom: 1px solid var(--hair); }
+.street-intro p { margin-top: 9px; }
+.street-intro .walk-metrics { margin-top: 16px; }
+.street-intro .primary { width: 100%; }
+.street-why {
+  display: block;
+  margin-top: 7px;
+  font-size: 14px;
+  line-height: 1.42;
+  color: var(--sub);
+}
+.street-walk { padding: 17px 0; align-items: flex-start; }
+.street-walk > .ico { align-self: center; }
 .walk-custom .ico { width: 25px; height: 25px; }
 .walk-pin { height: 32px; width: 32px; border-radius: 50%; }
 .walk-card > .ico:last-child, .plan-saved > .ico:last-child {
@@ -467,17 +546,25 @@
   #atlas[data-city=sh] #toolbar { gap: 7px; }
 }
 @media (max-width:760px) {
-  #atlas.walking { --mobile-top: var(--st); }
+  #atlas.walk-layer.has-place, #atlas.walking {
+    --bar: calc(var(--sp) + 62px);
+    --mobile-top: calc(var(--sp) + 72px);
+  }
+  #atlas.walk-layer.has-place #toolbar { display: grid; }
+  #atlas.walk-layer.has-place #categories { display: flex; }
+  #atlas.walk-layer .place-city { display: none; }
+  #atlas.walk-layer .place-district { display: inline; }
+  #atlas:is(.walking,.walk-layer.has-place) #toolbar .search-row { display: none; }
   #walkPanel { flex: 1; }
   #walkButton { min-height:40px; }
   #walkButton span { font-size:14px; }
   #atlas.walking[data-sheet=half] #panel {
-    height: calc(55% - var(--sheet-bottom));
-    max-height: calc(100% - var(--st) - 65px - var(--sheet-bottom));
+    height: calc(57% - var(--sheet-bottom));
+    max-height: calc(100% - var(--mobile-top) - var(--sheet-bottom));
   }
-  #atlas.walking[data-sheet=peek] #panel { height: 74px; }
+  #atlas:is(.walking,.walk-layer.has-place)[data-sheet=peek] #panel { height: 115px; }
   #atlas.walking[data-sheet=peek] :is(#walkScroll,.walk-tools) { display:none; }
-  #atlas.walking.walk-picking #panel { height: 112px; }
+  #atlas.walking.walk-picking #panel { height: 153px; }
   #atlas.walking .walk-head { min-height: 51px; padding-block: 0 7px; gap: 10px; }
   .walk-head h2 { font-size: 20px; }
   .walk-tools { padding-bottom: 4px; }
@@ -507,6 +594,8 @@
   .walk-times { grid-template-columns: repeat(3,1fr); }
 }
 @media (max-width:760px) and (max-height:500px) {
+  #atlas:is(.walking,.walk-layer.has-place)[data-sheet=full] #categories { display:none; }
+  #atlas:is(.walking,.walk-layer.has-place)[data-sheet=full] #panel { max-height: 100%; }
   #walkButton span { display:none; }
   .walk-tools { display: grid; grid-template-columns: 1fr 1fr; align-items:center; gap: 14px; }
   .walk-options { margin-top:0; }

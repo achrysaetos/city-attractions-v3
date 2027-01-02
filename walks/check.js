@@ -136,6 +136,34 @@ function validateBook() {
   for (const key of data.first || []) assert(net.featured.has(key));
   const distinct = new Set([...data.walks.flatMap(w => w.legs),...data.passages]
     .filter(l => l.quality>1).flatMap(l => l.path.map(Math.abs)));
+  const index = vm.runInThisContext(read('app/walk-map.js')+'\nwalkStreetIndex',{filename:'walk-map.js'});
+  const streets = index(net,[...net.featured.values()]);
+  assert.deepEqual(new Set(streets.keys()),distinct,'The overlay must show just the graded streets');
+  assert.equal(new Set([...streets.values()].map(s=>s.url)).size,distinct.size);
+  const grades = new Map(), members = new Map();
+  for (const item of [...data.walks,...data.passages]) {
+    for (const leg of item.legs || [item]) for (const arc of leg.path) {
+      const id = Math.abs(arc);
+      grades.set(id,Math.max(leg.quality,grades.get(id)||0));
+      if (!item.legs) continue;
+      if (!members.has(id)) members.set(id,new Set());
+      members.get(id).add(item.id);
+    }
+  }
+  for (const [id,s] of streets) {
+    assert.equal(s.section.quality,grades.get(id));
+    assert.equal(s.a,net.points[net.from(id)]);
+    assert.equal(s.b,net.points[net.to(id)]);
+    assert(s.name && s.section.look);
+    assert.deepEqual(s.walks.map(w=>w.id),[...(members.get(id)||[])]);
+  }
+  for (const s of data.passages) {
+    if (!s.path.some(arc => streets.get(Math.abs(arc))?.walks.length===0)) continue;
+    const ends = [net.from(s.path[0]),net.to(s.path.at(-1))];
+    assert(!net.prepare(ends).error && net.split(s.path,ends),'Cannot walk standalone stretch '+s.id);
+  }
+  const shared = [...streets.values()].filter(s => s.walks.length>1);
+  console.log(code,streets.size+' highlighted edges, '+shared.length+' shared between walks');
   const distance = net.distance([...distinct]);
   const filtered = city.rows.filter(p => !places.get(p.i));
   Object.assign(report, { walks:net.featured.size, loops:[...net.featured.values()].filter(w=>w.loop).length,

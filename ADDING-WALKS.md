@@ -207,7 +207,7 @@ Rank the strongest idea first. For the other slots, look for genuinely different
 
 ### Compare four walks
 
-Use Wukang Mansion and the corner of West Fuxing and Middle Wulumuqi roads as fixed endpoints. Change only the time available. In the app, choose **Walks → Plan a walk → Try the Wukang walk**.
+Use Wukang Mansion and the corner of West Fuxing and Middle Wulumuqi roads as fixed endpoints. Change only the time available. In the app, choose **Walks → Browse walks → Plan a walk → Try the Wukang walk**.
 
 | Budget | Recommended line | Walking | Crossings | Spare |
 | --- | --- | ---: | ---: | ---: |

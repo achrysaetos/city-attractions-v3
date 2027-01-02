@@ -19,7 +19,7 @@ Follow the code in the table to find the ordered street nodes, leg descriptions,
 
 ## Try one trip in each city
 
-Open **Walks → Plan a walk** and choose the two places in order. Leave the budget at 45 minutes with no stops. Compare the **shortest** mapped route with the **suggested** route. Both times below are minutes on foot. The planner also sets aside time for crossings. Add time for the last few metres to a door, queues and visits.
+Open **Walks → Browse walks → Plan a walk** and choose the two places in order. Leave the budget at 45 minutes with no stops. Compare the **shortest** mapped route with the **suggested** route. Both times below are minutes on foot. The planner also sets aside time for crossings. Add time for the last few metres to a door, queues and visits.
 
 | City | Start → finish | Shortest | Suggested | What to look for |
 | --- | --- | ---: | ---: | --- |

@@ -1,3 +1,123 @@
+// Index the same physical edges the planner grades. A walk can run the
+// other way, double back or use a great stretch as a connector. In all
+// three cases it belongs in the list once, under the best recorded grade.
+function walkStreetIndex(net, walks) {
+  const edges = new Map();
+  function include(item, featured) {
+    for (const [i, signed] of item.path.entries()) {
+      const id = Math.abs(signed), section = net.sectionAt(id);
+      if (section.quality < 2) continue;
+      if (!edges.has(id)) {
+        edges.set(id, {
+          id, section, a:net.points[net.from(id)], b:net.points[net.to(id)],
+          name:section.street || net.road(id) || section.title,
+          url:'at/'+item.id+'/'+i, walks:[],
+        });
+      }
+      const list = edges.get(id).walks;
+      if (featured && list.at(-1) !== item) list.push(item);
+    }
+  }
+  for (const w of walks) include(w,true);
+  for (const p of net.data.passages || []) include(p,false);
+  return edges;
+}
+
+function alongLine(x,y,a,b) {
+  const dx = b.x-a.x, dy = b.y-a.y;
+  return clamp(((x-a.x)*dx+(y-a.y)*dy)/(dx*dx+dy*dy || 1),0,1);
+}
+function lineDistance(x,y,a,b) {
+  const f = alongLine(x,y,a,b);
+  return Math.hypot(x-a.x-f*(b.x-a.x), y-a.y-f*(b.y-a.y));
+}
+function streetPoint({ a,b,fraction=.5 }) {
+  return screenXY({ x:a.x+(b.x-a.x)*fraction, y:a.y+(b.y-a.y)*fraction });
+}
+
+// Geometry lives in city-local kilometres. Reuse both strokes across pans
+// and zooms. A hit is measured against the line, never just its endpoints.
+function walkStreets(net, walks) {
+  const edges = walkStreetIndex(net,walks), pages = new Map();
+  for (const edge of edges.values()) pages.set(edge.url,edge);
+  function paths(list) {
+    const routes = list && new Set(list);
+    const lines = [new Path2D(),new Path2D()], shown = [];
+    for (const edge of edges.values()) {
+      if (routes && !edge.walks.some(w => routes.has(w))) continue;
+      const { a,b,section } = edge, path = lines[section.quality-2];
+      path.moveTo(a.x,a.y);
+      path.lineTo(b.x,b.y);
+      shown.push(edge);
+    }
+    return { lines,shown };
+  }
+  const all = paths(), surface = $('walkStreets'), paint = surface.getContext('2d');
+  let current = all, bitmap, rendered;
+  function hit(x,y,pad) {
+    x = V.x + (x-V.ox)/V.z;
+    y = V.y + (y-V.oy)/V.z;
+    let best = pad/V.z, match;
+    for (const edge of current.shown) {
+      const { a,b } = edge;
+      if (x < Math.min(a.x,b.x)-best || x > Math.max(a.x,b.x)+best ||
+          y < Math.min(a.y,b.y)-best || y > Math.max(a.y,b.y)+best) continue;
+      const d = lineDistance(x,y,a,b);
+      if (d < best) { best = d; match = edge; }
+    }
+    return match && { ...match, fraction:alongLine(x,y,match.a,match.b) };
+  }
+  // Use the same padded extent and transform as the street map. Only
+  // redraw thousands of segments when the basemap or walk filter changes.
+  function render() {
+    const { w,h,x,y,z,ox,oy,theme:dark } = texture;
+    const width = clamp(2.1+z*.014,2.35,5.4);
+    const style = getComputedStyle(root);
+    const shades = ['--worthwhile','--exceptional'].map(name => style.getPropertyValue(name).trim());
+    surface.width = terrain.width;
+    surface.height = terrain.height;
+    surface.style.width = w+'px';
+    surface.style.height = h+'px';
+    paint.setTransform(surface.width/w,0,0,surface.height/h,0,0);
+    paint.translate(ox-x*z,oy-y*z);
+    paint.scale(z,z);
+    paint.lineCap = 'round';
+    paint.lineJoin = 'round';
+    // Paint casings together so they never cut gaps through a junction.
+    for (const outline of [true,false]) {
+      current.lines.forEach((path,i) => {
+        paint.strokeStyle = outline ? (dark ? '#182830' : '#ffffff') : shades[i];
+        paint.lineWidth = (width*(i ? 1.15 : .89)+(outline ? 2 : 0))/z;
+        paint.stroke(path);
+      });
+    }
+    bitmap = texture;
+    rendered = current;
+    return shades;
+  }
+  let colors;
+  function draw(faded, focus) {
+    if (bitmap !== texture || rendered !== current || !surface.width) colors = render();
+    surface.style.transform = terrain.style.transform;
+    surface.style.opacity = faded ? '.29' : '1';
+    if (!focus) return;
+    const p = streetPoint(focus);
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,6,0,Math.PI*2);
+    ctx.fillStyle = '#fff';
+    ctx.fill();
+    ctx.lineWidth = 7;
+    ctx.strokeStyle = '#fff';
+    ctx.stroke();
+    ctx.lineWidth = 3.5;
+    ctx.strokeStyle = colors[focus.section.quality-2];
+    ctx.stroke();
+    ctx.restore();
+  }
+  return { draw,hit, find:url => pages.get(url), filter:list => { current = list ? paths(list) : all; } };
+}
+
 // The map and list use the same projected route lines. Labels can move to
 // make room, but junctions and endpoints stay at their actual coordinates.
 function walkMap() {
@@ -77,8 +197,8 @@ function walkMap() {
       stroke(pts, shadow, width + (overview ? 2.5 : 4));
       stroke(pts, color, width);
       if (p.label) {
-        const xy = p.tag ? screenXY(p.tag) : offset(pts, .49);
-        anchors.unshift({ xy, action, label:p.label, line:overview ? pts : null, priority:p.priority, type:overview ? 'overview' : alt ? 'alt' : 'walk' });
+        anchors.unshift({ action, label:p.label, line:p.labelLine?.map(screenXY) || pts, radius:4,
+          type:overview ? 'overview' : alt ? 'alt' : 'walk' });
       }
       // Simple chevrons convey direction without numbering every bend.
       if (kind !== 'path' && kind !== 'leg') continue;
@@ -100,16 +220,18 @@ function walkMap() {
       }
     }
     const labels = [];
-    for (const item of [...scene.marks.filter(s => s.type!=='place'), ...anchors, ...scene.marks.filter(s => s.type==='place')]) {
+    for (const item of scene.marks) {
       const { label, action, type:kind } = item;
-      if (kind === 'overview' && item.line && !scene.marks.length) {
-        labels.push({ ...item, radius:4 });
+      const p = screenXY(item.point);
+      const { x,y } = p, terminal = kind === 'start' || kind === 'finish' || kind === 'loop';
+      const radius = terminal ? 10 : kind === 'stop' ? 8 : 4.3;
+      if (!inside(x,y,1,1)) continue;
+      if (blocked(p,boxes,radius+2)) {
+        // A place pin often sits right on an endpoint. Preserve its name
+        // and hit target, then label the start or finish alongside it.
+        if (terminal || kind === 'stop') labels.push({ ...item, x,y, radius:16, label:item.short });
         continue;
       }
-      const p = item.xy || screenXY(item.point);
-      const { x,y } = p, terminal = kind === 'start' || kind === 'finish' || kind === 'loop';
-      const radius = terminal ? 10 : kind === 'stop' ? 8 : kind === 'place' ? 5.4 : kind === 'via' ? 4.3 : 4;
-      if (!inside(x,y,1,1) || blocked(p,boxes,terminal ? 2 : radius+3)) continue;
       if (busy.some(q => distance(q,p) < q.radius + radius + (terminal ? 0 : 4))) continue;
       if (terminal) {
         ctx.save();
@@ -119,25 +241,24 @@ function walkMap() {
         dot(p,radius-1,kind === 'finish' ? (dark ? '#ff837c' : '#ec4f42') : blue,paper,2.6);
         if (kind !== 'finish') dot(p,3.5,paper);
         else { ctx.fillStyle = paper; ctx.fillRect(x-3,y-3,6,6); }
-      } else if (kind === 'place') {
-        dot(p,radius, item.color || blue,paper,2.25);
       } else if (kind === 'stop') {
         dot(p,radius,paper,blue,3.6);
-      } else if (kind !== 'alt') {
-        dot(p,radius,paper,kind === 'overview' ? faded : blue,2.4);
+      } else {
+        dot(p,radius,paper,blue,2.4);
       }
       busy.push({ ...p,radius });
       occupy(x,y,radius+2,radius+2,action);
       if (label) labels.push({ ...item, x,y,radius });
     }
-    for (const item of labels) {
+    for (const item of labels.concat(anchors)) {
       const { label, short, action, type:kind, radius } = item;
       let { x,y } = item;
-      const primary = item.priority || ['start','finish','loop','stop','walk'].includes(kind);
-      const accent = kind !== 'place' && kind !== 'alt', plate = primary || kind === 'alt';
-      ctx.font = (primary ? '665 13px ' : '605 12px ') + type;
+      const primary = ['start','finish','loop','stop','walk'].includes(kind);
+      const plate = primary || kind === 'alt';
+      const small = mobile.matches && plate;
+      ctx.font = (primary && !small ? '665 13px ' : '605 12px ') + type;
       const put = (text, compact = false) => {
-        const rx = ctx.measureText(text).width / 2 + (plate ? 9 : 2), ry = plate ? 13 : 8;
+        const rx = ctx.measureText(text).width / 2 + (small ? 6 : plate ? 9 : 2), ry = small ? 11 : plate ? 13 : 8;
         const sx = rx + radius + 5, sy = ry + radius + 5;
         const align = clamp(x,b.l+rx+7,b.r-rx-7) - x;
         const offsets = [[sx,0],[-sx,0],[align,-sy],[align,sy],[sx,-sy],[sx,sy],[-sx,-sy],[-sx,sy]];
@@ -169,32 +290,34 @@ function walkMap() {
           ctx.strokeStyle = shadow; ctx.lineWidth = 3.7;
           ctx.strokeText(text,tx,ty+.5);
         }
-        ctx.fillStyle = kind === 'walk' ? '#fff' : accent ? ink : dark ? '#e8eff7' : '#3c506d';
+        ctx.fillStyle = kind === 'walk' ? '#fff' : kind === 'alt' ? (dark ? '#e8eff7' : '#3c506d') :
+          kind === 'finish' && text === short ? (dark ? '#ff9892' : '#b2332b') : ink;
         ctx.fillText(text,tx,ty+.5);
         ctx.restore();
         occupy(tx,ty,rx+1,ry+2,action);
         return true;
       };
-      if (!Number.isFinite(x)) {
-        // A walk can be labelled anywhere along its line. Assign its
-        // name and dot together, in the same priority order as the list.
+      if (item.line) {
+        // A pin can cover the midpoint. Try several sites on the same
+        // stretch, staying on the correct side of a route comparison.
         let fallback, shown = false;
-        for (const fraction of [.49,.27,.71,.11,.89]) {
-          const p = fraction === .49 ? item.xy : offset(item.line,fraction);
+        const sites = plate ? [.5,.35,.65,.2,.8,.08,.92] : [.49,.27,.71,.11,.89];
+        for (const fraction of sites) {
+          const p = offset(item.line,fraction);
           if (!canFit(p.x,p.y,radius+1,radius+1)) continue;
           fallback ||= p;
           ({ x,y } = p);
           if (put(label)) { fallback = p; shown = true; break; }
         }
         if (fallback) {
-          if (!shown && item.priority) {
+          if (!shown && plate) {
             ({ x,y } = fallback);
             put(label,true);
           }
-          dot(fallback,radius,paper,faded,2.4);
+          if (kind !== 'alt') dot(fallback,radius,paper,kind === 'overview' ? faded : blue,2.4);
           occupy(fallback.x,fallback.y,radius+2,radius+2,action);
         }
-      } else if (!put(label) && short && short !== label) put(short);
+      } else if (!put(label) && short) put(short,true);
     }
     // Base-map text must leave room for routes as well as the markers.
     for (const {x,y} of track) boxes.push([x-5,y-5,x+5,y+5]);
@@ -204,9 +327,7 @@ function walkMap() {
     for (const {rect,action} of targets) if (overlaps(rect,x,y,7,8)) return action;
     let nearest = mobile.matches ? 17 : 10, match = '';
     for (const { a,b,action } of lines) {
-      const dx = b.x-a.x, dy = b.y-a.y;
-      const factor = clamp(((x-a.x)*dx+(y-a.y)*dy)/(dx*dx+dy*dy || 1),0,1);
-      const d = Math.hypot(x-a.x-factor*dx, y-a.y-factor*dy);
+      const d = lineDistance(x,y,a,b);
       if (d <= nearest) { nearest = d; match = action; }
     }
     return match;

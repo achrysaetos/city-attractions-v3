@@ -153,12 +153,13 @@ function applyFilter() {
   // Clearing the query should keep any filters explicitly applied during search.
   if (next.q) searchBefore = null;
   dismiss();
+  walkUI.leave();
   closeDetail(false);
   setFilters(next, true);
 }
 const action = {
   menu,
-  walks: () => walkUI.open(),
+  walks: walkUI.toggle,
   city: cityPicker.open,
   sort: sortDialog,
   filters: () => filterDialog(),
@@ -368,6 +369,7 @@ new ResizeObserver(([entry]) => {
   $('query').placeholder = entry.contentRect.width < 105 ? 'Search' : 'Search places';
 }).observe($('query'));
 $('query').onfocus = () => {
+  walkUI.leave();
   closeDetail(true);
   if (mobile.matches) setSheet('full');
   else if (root.classList.contains('collapsed')) setCollapsed(false);
@@ -414,6 +416,7 @@ document.addEventListener('keydown', (e) => {
     } else if (input) document.activeElement.blur();
     else if (root.classList.contains('collapsed')) setCollapsed(false);
     else if (mobile.matches && root.dataset.sheet === 'full') setSheet('half');
+    else if (walkUI.enabled()) walkUI.toggle();
     else if (filtered(filters)) reset();
     e.preventDefault();
   } else if (!input && (e.key === '/' || ((e.metaKey || e.ctrlKey) && e.key === 'k'))) {
