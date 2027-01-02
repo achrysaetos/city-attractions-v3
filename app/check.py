@@ -88,13 +88,12 @@ def check_catalog(page, data):
             "els=>els.map(el=>el.dataset.open)") == essential
         page.locator('[data-act="fit"]').click()
         page.wait_for_function("!mapFrame")
-        assert sorted(page.evaluate("groups.flatMap(m=>m.rows.map(p=>p.i))")) == sorted(essential)
+        assert sorted(page.evaluate("markers.map(m=>m.place.i)")) == sorted(essential)
         priority.uncheck()
         page.locator('[data-act="fit"]').click()
         page.wait_for_function("!mapFrame")
-        markers = page.evaluate("groups.flatMap(m=>m.rows.map(p=>p.i))")
+        markers = page.evaluate("markers.map(m=>m.place.i)")
         assert sorted(markers) == sorted(ids), (key, "map")
-        assert page.evaluate("groups.every(m => !m.behind)"), (key, "fitted pins")
         check_markers(page)
         assert page.evaluate("results.every(inArea)"), (key, "map bounds")
         # Validate the rendered card against each record, including the places
@@ -123,13 +122,24 @@ def check_catalog(page, data):
 
 
 def check_markers(page):
-    page.wait_for_function("!mapFrame && groups.length")
-    # Counts and category ranks belong in the list. The map uses the same
-    # small dot for crowded places with or without an active category.
-    assert page.evaluate("""() => groups.every(m => {
-        const el = m.el;
+    page.wait_for_function("!mapFrame && markers.length")
+    # Check the actual buttons, not just the place IDs in the data. Each
+    # visible result must have its own symbol at its projected position.
+    assert page.evaluate("""() => {
+        const b = viewBox(), shown = new Set(markers.map(m => m.place));
+        return shown.size === markers.length && $('pins').children.length === markers.length &&
+            results.every(p => {
+                const {x,y} = screenXY(p.xy);
+                return x < b.l || x > b.r || y < b.t || y > b.b || shown.has(p);
+            });
+    }"""), "Missing or duplicated place marker"
+    assert page.evaluate("""() => markers.every(m => {
+        const el = m.el, r = el.querySelector('.drop').getBoundingClientRect();
+        const center = {x:r.x + r.width/2, y:r.y + r.height/2};
+        if (!r.width || getComputedStyle(el).visibility !== 'visible' ||
+            distance(center,screenXY(m.place.xy)) > 0.1 || el.getAttribute('aria-label') !== m.place.n)
+            return false;
         if (el.textContent.trim() || el.querySelector('.badge')) return false;
-        if (m.rows.length > 1 && !m.dot) return false;
         if (!m.dot) return !!el.querySelector('.drop svg');
         return el.classList.contains('dot') && !el.querySelector('svg')
             && el.querySelector('.drop').offsetWidth <= 10 && el.offsetWidth >= 40;
@@ -138,7 +148,7 @@ def check_markers(page):
     # other name, map control and the visible edge of the guide.
     assert page.evaluate("""() => {
         const b = viewBox(), obstacles = mapObstacles();
-        const named = groups.filter(m => m.label);
+        const named = markers.filter(m => m.label);
         return named.every(m => {
             const {x,y,w,h} = m.label;
             const under = document.elementFromPoint(x,y);
@@ -147,9 +157,9 @@ def check_markers(page):
             if (obstacles.some(box => overlaps(box,x,y,w/2,h/2))) return false;
             if (named.some(q => q !== m && Math.abs(q.label.x-x) < (w+q.label.w)/2 &&
                 Math.abs(q.label.y-y) < (h+q.label.h)/2)) return false;
-            return groups.every(q => {
+            return markers.every(q => {
                 const radius = q.selected ? 18 : q.dot ? 4.5 : mobile.matches ? 13 : 15;
-                return q.behind || Math.abs(x-q.x) >= w/2+radius || Math.abs(y-q.y) >= h/2+radius;
+                return Math.abs(x-q.x) >= w/2+radius || Math.abs(y-q.y) >= h/2+radius;
             });
         });
     }"""), "Unreachable or overlapping map label"
@@ -654,12 +664,12 @@ def check_map(page, phone):
         assert camera() == start
         page.locator('#showPanel').click()
     assert camera() == start
-    page.wait_for_function("!mapFrame && groups.some(m => m.label)")
+    page.wait_for_function("!mapFrame && markers.some(m => m.label)")
     assert page.evaluate("""() => {
-        const icons = groups.filter(m => !m.dot);
+        const icons = markers.filter(m => !m.dot);
         return icons.length > 1 && icons.filter(m => m.label).length >= icons.length / 3;
     }"""), "Isolated icons should have names"
-    point = page.evaluate("groups.find(m => m.label && m.rows[0].rank === 1)?.label")
+    point = page.evaluate("markers.find(m => m.label && m.place.rank === 1)?.label")
     assert point, "Missing top place label"
     tap = page.touchscreen.tap if phone else page.mouse.click
     tap(point["x"], point["y"])
@@ -672,10 +682,18 @@ def check_map(page, phone):
     page.wait_for_function("!selected && code==='sh'")
     assert page.locator('#browse').is_visible()
     assert camera() == start
+    # Two dots with distinct, overlapping centers should offer both places,
+    # starting with the one tapped, regardless of which button is on top.
     group = page.evaluate("""() => {
-        const m = groups.find(m => m.dot && m.rows.length > 1 &&
-            document.elementFromPoint(m.x,m.y)?.closest('.marker') === m.el);
-        return {x:m.x, y:m.y, ids:m.rows.map(p=>p.i)};
+        const dots = markers.filter(m => m.dot);
+        const m = dots.find(p => {
+            const near = dots.filter(q => q !== p && distance(p,q) < 8);
+            return near.length && near.every(q => distance(p,q) > 3) &&
+                document.elementFromPoint(p.x,p.y)?.closest('.marker');
+        });
+        const diameter = m.el.querySelector('.drop').getBoundingClientRect().width;
+        const choices = dots.filter(q => distance(m,q) < diameter).sort((a,b) => distance(m,a)-distance(m,b));
+        return {x:m.x,y:m.y,ids:choices.map(q=>q.place.i)};
     }""")
     tap(group["x"], group["y"])
     page.wait_for_selector("#placeChoices")
@@ -683,6 +701,11 @@ def check_map(page, phone):
     assert camera() == start
     choices = page.locator("#placeChoices [data-open]")
     assert choices.evaluate_all("els => els.map(el => el.dataset.open)") == group["ids"]
+    if not phone:
+        choices.nth(1).hover()
+        page.wait_for_function("""id => !mapFrame && markers.some(m =>
+            m.place.i === id && m.el.classList.contains('over'))""", arg=group["ids"][1])
+        assert camera() == start
     choices.first.tap() if phone else choices.first.click()
     page.wait_for_function("id => selected?.i === id", arg=group["ids"][0])
     assert page.locator('#detail [data-act=back]').get_attribute('aria-label') == 'Back to places here'
@@ -702,14 +725,20 @@ def check_map(page, phone):
     tap_empty_map(page, phone)
     page.wait_for_selector("#browse")
     assert page.locator("#placeChoices").count() == 0 and camera() == start
+    # Fit the entire city, including on phones where central neighborhoods
+    # can have dozens of places within the width of a single icon.
+    page.locator('[data-act="fit"]').click()
+    check_markers(page)
+    assert page.evaluate("markers.length === city.rows.length")
     page.evaluate("chooseCity('sh'); setCategory('S')")
     check_markers(page)
     start = camera()
     for dot in (True, False):
         pin = page.evaluate("""dot => {
-            const m = groups.find(m => m.dot === dot && m.rows.length === 1 &&
+            const m = markers.find(m => !!m.dot === dot &&
+                markers.every(q => q === m || distance(m,q) > 13) &&
                 document.elementFromPoint(m.x,m.y)?.closest('.marker') === m.el);
-            return {x:m.x, y:m.y, id:m.rows[0].i};
+            return {x:m.x, y:m.y, id:m.place.i};
         }""", dot)
         tap(pin["x"], pin["y"])
         page.wait_for_function("id => selected?.i === id && !mapFrame", arg=pin["id"])
@@ -746,9 +775,10 @@ def check_map(page, phone):
     }""")
     start = camera()
     edge = page.evaluate("""() => {
-        const m = groups.filter(m => !m.behind && m.rows.length === 1)
+        const m = markers.filter(m => markers.every(q => q === m || distance(m,q) > 13) &&
+            document.elementFromPoint(m.x,m.y)?.closest('.marker') === m.el)
             .sort((a,b) => mobile.matches ? b.y-a.y : b.x-a.x)[0];
-        return {x:m.x, y:m.y, id:m.rows[0].i};
+        return {x:m.x, y:m.y, id:m.place.i};
     }""")
     tap(edge["x"], edge["y"])
     page.wait_for_function("id=>selected?.i===id", arg=edge["id"])
@@ -761,7 +791,7 @@ def check_map(page, phone):
     page.go_back()
     page.wait_for_function("!selected")
     assert camera() == moved
-    print("Checked stationary map, panel controls, labels, icons, single and shared dots and Back.")
+    print("Checked stationary map, panel controls, labels, icons, single and overlapping dots and Back.")
 
 
 def check_position(page):
@@ -1002,7 +1032,7 @@ def check_walk_overlay(page, phone, press, track):
     def snapshot():
         frame()
         return page.evaluate("""[viewState(),filters,$('results').scrollTop,root.dataset.sheet,
-            groups.map(m=>[m.rows.map(p=>p.i),m.x,m.y,m.behind,m.dot,m.label])]""")
+            markers.map(m=>[m.place.i,m.x,m.y,m.dot,m.label])]""")
 
     def street(lat, lon, grade, direct=None):
         # Pan to a known stretch without opening the walk UI or choosing a
@@ -1041,9 +1071,9 @@ def check_walk_overlay(page, phone, press, track):
 
     def pin():
         x,y,uid = page.evaluate("""() => {
-            const p=groups.find(m=>!m.behind && m.rows.length===1 &&
+            const p=markers.find(m=>markers.every(q => q === m || distance(m,q) > 13) &&
               document.elementFromPoint(m.x,m.y)?.closest('.marker') === m.el);
-            return [p.x,p.y,p.rows[0].i];
+            return [p.x,p.y,p.place.i];
         }""")
         if phone:
             page.touchscreen.tap(x,y)
@@ -1096,7 +1126,7 @@ def check_walk_overlay(page, phone, press, track):
     assert page.evaluate("filters.category==='F'")
     press('[data-category=F]')
     frame()
-    assert page.evaluate("!filters.category && walkUI.active() && groups.length>0")
+    assert page.evaluate("!filters.category && walkUI.active() && markers.length>0")
     assert page.locator(".walk-intro").is_visible()
     press("fit")
     frame()

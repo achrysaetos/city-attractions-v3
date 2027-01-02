@@ -542,13 +542,15 @@ kbd {
     0 0 0 0.6px #18345822;
 }
 .marker.dot .drop {
-  width: 9px;
-  height: 9px;
+  width: var(--dot-size);
+  height: var(--dot-size);
   background: var(--pin);
   border: 1px solid var(--panel);
+  opacity: 0.82;
   box-shadow: none;
 }
-.marker.over {
+.marker.over,
+.marker.chosen-dot {
   z-index: 12 !important;
 }
 .marker.active {
@@ -565,6 +567,7 @@ kbd {
 }
 .marker.dot.over .drop,
 .marker.dot.chosen-dot .drop {
+  opacity: 1;
   transform: scale(1.35);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--pin) 20%, transparent);
 }

@@ -16,7 +16,7 @@ With the globe focused, use the arrow keys to rotate, **+** and **−** to zoom,
 
 Each city starts on **All**. Use the filter button in search to choose a trip length of All, 2 weeks or 4 weeks. Check **Best** beside the sort control to see only Essentials. Uncheck it to return to the same trip length and category. Reset inside Filters clears just that menu. Reset next to the place count restores the whole city.
 
-Select a category above the map to see its ranked list. Select it again to return to all five. Ranks stay in the list. The map pairs category icons with place names wherever they fit. In tight spaces the name drops away first, then the icon becomes a small colored dot. Tap a pin or name to open a place at the current zoom. Tap a shared dot to choose from the places there.
+Select a category above the map to see its ranked list. Select it again to return to all five. Ranks stay in the list. Every matching place keeps its position on the map, even when dots overlap. Zoom in to see the dots separate and turn into category icons with names wherever there’s room. Tap a name, icon or isolated dot to open a place at the current zoom. Tap overlapping dots to choose from **Places here**.
 
 ## Read a place card
 

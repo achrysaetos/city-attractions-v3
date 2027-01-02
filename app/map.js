@@ -26,7 +26,7 @@ let chart = {},
   districts = [],
   stations = [],
   streets = [],
-  groups = [],
+  markers = [],
   drawn = new Map(),
   mapFrame = 0,
   glide = 0,
@@ -58,7 +58,7 @@ function loadGeography() {
   clearTimeout(refineTimer);
   $('pins').replaceChildren();
   drawn.clear();
-  groups = [];
+  markers = [];
   [V.lat, V.lon] = city.center;
   V.factor = Math.cos((V.lat * Math.PI) / 180) * 111.195;
   for (const p of city.rows) p.xy = project(p.y, p.x);
@@ -427,41 +427,32 @@ function overlaps([l, t, r, b], x, y, rx, ry = rx) {
 function blocked(point, boxes, radius) {
   return boxes.some((box) => overlaps(box, point.x, point.y, radius));
 }
-function makeGroups(obstacles) {
+// Taper the dots at citywide scales without shrinking their touch targets.
+const dotDiameter = () => clamp(6.5 + V.z / 20, 7, 9);
+function makeMarkers(obstacles) {
   const b = viewBox(),
-    bins = [],
+    pins = [],
     active = selected && walkUI.active() && !results.includes(selected) ? null : selected,
-    phone = mobile.matches,
-    span = phone ? 24 : 22;
-  // Anchor each dot at a real place. Combine only points too close to
-  // choose individually at the current zoom.
-  for (const p of results) {
-    if (p === active) continue;
-    const { x, y } = screenXY(p.xy);
+    phone = mobile.matches;
+  // Keep one marker per place, even when several project to the same pixel.
+  // Spacing only decides how much detail fits around each point.
+  for (const place of results) {
+    if (place === active) continue;
+    const { x, y } = screenXY(place.xy);
     if (x < b.l || x > b.r || y < b.t || y > b.b) continue;
-    const earlier = bins.find(
-      (m) => Math.abs(m.x - x) < span && Math.abs(m.y - y) < span && Math.hypot(m.x - x, m.y - y) < span
-    );
-    if (earlier) earlier.rows.push(p);
-    else bins.push({ x, y, rows: [p] });
+    pins.push({ x, y, place });
   }
   const chosen = active && screenXY(active.xy);
   const icons = chosen ? [chosen] : [];
-  for (const m of bins) {
+  for (const m of pins) {
     const edge = Math.min(m.x - b.l, b.r - m.x, m.y - b.t, b.b - m.y);
-    m.behind = (chosen && distance(chosen, m) < 31) || edge < 5 || blocked(m, obstacles, 4);
-    if (m.behind) {
-      m.dot = true;
-      continue;
-    }
     // A symbol needs far less room than a name. Let isolated pins use
     // their icons even when there is no more room for text.
     m.dot =
-      m.rows.length > 1 ||
       edge < (phone ? 15 : 17) ||
       blocked(m, obstacles, 19) ||
       icons.some((q) => distance(m, q) < (phone ? 45 : 54)) ||
-      bins.some((q) => q !== m && distance(m, q) < (phone ? 24 : 27));
+      pins.some((q) => q !== m && distance(m, q) < (phone ? 24 : 27));
     if (!m.dot) icons.push(m);
   }
   if (
@@ -471,14 +462,13 @@ function makeGroups(obstacles) {
     chosen.y >= b.t - 15 &&
     chosen.y <= b.b + 15
   ) {
-    bins.push({ ...chosen, rows: [active], selected: true });
+    pins.push({ ...chosen, place: active, selected: true });
   }
-  return bins;
+  return pins;
 }
 function markerPart(m) {
-  const p = m.rows[0],
-    shared = m.rows.length > 1;
-  const key = [p.i, shared, !!m.selected, !!m.dot, saved.has(p.i)].join('.');
+  const p = m.place;
+  const key = [p.i, !!m.selected, !!m.dot, saved.has(p.i)].join('.');
   let el = drawn.get(key);
   if (!el) {
     el = document.createElement('button');
@@ -489,20 +479,19 @@ function markerPart(m) {
       (m.selected ? ' active' : '') +
       (m.dot ? ' dot' : '') +
       (saved.has(p.i) && !m.dot ? ' is-saved' : '');
-    el.setAttribute('aria-label', shared ? 'Explore places near ' + p.n : p.n);
+    el.setAttribute('aria-label', p.n);
     el.style.cssText = categoryStyle(p.c);
     el.innerHTML = '<span class="drop">' + (m.dot ? '' : ico(p.c, m.selected ? 20 : 17)) + '</span>';
     el.onclick = (event) => {
-      if (!event.detail) openMarker(el.group);
+      if (!event.detail) openMarker(el.marker);
     };
     $('pins').append(el);
   }
-  el.group = m;
+  el.marker = m;
   el.style.transform = 'translate3d(' + m.x.toFixed(2) + 'px,' + m.y.toFixed(2) + 'px,0)';
-  el.style.zIndex = m.behind ? 0 : m.selected ? 10 : m.dot ? 1 : Math.min(8, Math.max(2, 9 - p.rank));
-  el.style.visibility = m.behind ? 'hidden' : '';
-  el.classList.toggle('over', !!hoverKey && m.rows.some((p) => p.i === hoverKey));
-  el.classList.toggle('chosen-dot', m.dot && beforeDetail?.group?.[0] === p);
+  el.style.zIndex = m.selected ? 10 : m.dot ? 1 : Math.min(8, Math.max(2, 9 - p.rank));
+  el.classList.toggle('over', hoverKey === p.i);
+  el.classList.toggle('chosen-dot', m.dot && !hoverKey && beforeDetail?.group?.[0] === p);
   m.el = el;
   return [key, el];
 }
@@ -675,7 +664,12 @@ function labelOptions(name, pin, bounds) {
       add(-side, shift * (h / 2 + 3));
     }
     for (const x of [center, left, right]) stack(x, 6);
-    if (pin.selected || pin.rows[0].rank === 1) {
+    if (pin.selected || pin.place.rank === 1) {
+      // In a tight row the name can still fit diagonally beside its dot.
+      if (pin.dot) {
+        for (const dx of [-1, 1])
+          for (const dy of [-1, 1]) add(dx * (w / 2 + 5), dy * (h / 2 + 9));
+      }
       for (const x of [0, -w / 3, w / 3]) {
         stack(x);
         stack(x, 8);
@@ -724,9 +718,11 @@ function mapLabels(boxes) {
       const pin = box[4];
       // A name should sit closer to its own icon than to another one.
       if (owner && pin && pin !== owner) {
-        if (pin.dot || (compact && !pin.selected))
-          return Math.abs(x - pin.x) < w / 2 + 7.5 && Math.abs(y - pin.y) < h / 2 + 7.5;
-        const gap = owner.selected || owner.rows[0].rank === 1 ? 4 : 7;
+        if (pin.dot || (compact && !pin.selected)) {
+          const margin = compact ? 6.5 : 7.5;
+          return Math.abs(x - pin.x) < w / 2 + margin && Math.abs(y - pin.y) < h / 2 + margin;
+        }
+        const gap = owner.selected || owner.place.rank === 1 ? 4 : 7;
         return overlaps(box, x, y, w / 2 + gap, h / 2 + gap);
       }
       return overlaps(box, x, y, w / 2 + pad, h / 2 + pad);
@@ -746,8 +742,7 @@ function mapLabels(boxes) {
   ctx.lineJoin = 'round';
   ctx.textBaseline = 'middle';
   ctx.textAlign = 'center';
-  for (const m of groups) {
-    if (m.behind) continue;
+  for (const m of markers) {
     const size = m.dot ? 10 : m.selected ? 44 : mobile.matches ? 26 : 30;
     occupy(m.x, m.y, size, size, m);
   }
@@ -775,17 +770,17 @@ function mapLabels(boxes) {
   const used = new Set(),
     anchors = geography[code] || [];
   // Try every visible icon, even on a busy map. Reserve space for the
-  // selected place first. The leading city landmark may also be a shared dot.
-  const priority = (m) => (m.selected ? 0 : m.rows[0].rank);
-  const pins = groups
-    .filter((m) => !m.behind && (m.selected || (settings.labels === 'all' && (!m.dot || priority(m) === 1))))
+  // selected place first, then the leading landmark even if it's a dot.
+  const priority = (m) => (m.selected ? 0 : m.place.rank);
+  const pins = markers
+    .filter((m) => m.selected || (settings.labels === 'all' && (!m.dot || priority(m) === 1)))
     .sort((a, b) => priority(a) - priority(b));
   const placed = [];
   const clear = ({ x, y, w, h }, pin) => fits(x, y, w, h, 4, pin);
   const type = mobile.matches ? '600 12px ' : '600 12.5px ';
   const activeType = mobile.matches ? '680 14px ' : '680 15px ';
   for (const pin of pins) {
-    const p = pin.rows[0];
+    const p = pin.place;
     if (pin.dot && p.rank !== 1) continue;
     const name = mapName(p);
     ctx.font = (pin.selected ? activeType : type) + font;
@@ -815,7 +810,7 @@ function mapLabels(boxes) {
   }
   routeAndLocation();
   for (const { pin, name } of placed) {
-    const p = pin.rows[0];
+    const p = pin.place;
     const { x, y, lines } = pin.label;
     const tint = isDark() ? categoryLight[p.c] : categoryInk[p.c];
     ctx.font = (pin.selected ? activeType : type) + font;
@@ -901,21 +896,22 @@ function drawMap() {
   ctx.setTransform(V.ratio, 0, 0, V.ratio, 0, 0);
   paintTerrain();
   ctx.clearRect(0, 0, V.w, V.h);
-  groups = makeGroups(obstacles);
+  markers = makeMarkers(obstacles);
   mapLabels(obstacles);
-  const next = new Map(groups.map(markerPart));
+  $('pins').style.setProperty('--dot-size', dotDiameter() + 'px');
+  const next = new Map(markers.map(markerPart));
   for (const [k, el] of drawn) if (!next.has(k)) el.remove();
   drawn = next;
   const km =
     [0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter((n) => n * V.z < 87).pop() || 0.02;
   const b = viewBox();
-  $('scale').hidden = mobile.matches && groups.some((m) => m.x < km * V.z + 32 && m.y > b.b - 50);
+  $('scale').hidden = mobile.matches && markers.some((m) => m.x < km * V.z + 32 && m.y > b.b - 50);
   $('scale').style.width = km * V.z + 'px';
   $('scale').innerHTML = '<span>' + niceDistance(km) + '</span>';
 }
 function clearMapHover() {
   if (hoverKey) {
-    const row = $('results').querySelector('.highlight');
+    const row = $('guide').querySelector('.row.highlight');
     if (row) row.classList.remove('highlight');
     hoverKey = '';
     scheduleMap();
@@ -925,19 +921,14 @@ function clearMapHover() {
 function hoverMarker(m, fromList = false) {
   if (!m || mobile.matches || pointers.size || (selected && fromList) || !matchMedia('(hover:hover)').matches)
     return;
-  const p = m.rows.find((x) => x.i === fromList) || m.rows[0],
+  const p = m.place,
     tip = $('tip');
   clearMapHover();
   hoverKey = p.i;
-  const row = document.querySelector('#results [data-open="' + p.i + '"]');
+  const row = ($('placeChoices') || $('results')).querySelector('[data-open="' + p.i + '"]');
   if (!fromList && row) row.closest('.row')?.classList.add('highlight');
   scheduleMap();
-  if (m.behind || m.x < viewBox().l || m.x > viewBox().r || m.y < viewBox().t || m.y > viewBox().b) return;
-  tip.innerHTML =
-    esc(p.n) +
-    '<small>' +
-    esc(m.rows.length > 1 && !fromList ? 'Explore places here' : cats[p.c] + ' · ' + p.z) +
-    '</small>';
+  tip.innerHTML = esc(p.n) + '<small>' + esc(cats[p.c] + ' · ' + p.z) + '</small>';
   tip.hidden = false;
   const x = clamp(m.x - tip.offsetWidth / 2, viewBox().l + 3, viewBox().r - tip.offsetWidth - 7);
   const below = m.y - tip.offsetHeight < viewBox().t + 60;
@@ -946,12 +937,22 @@ function hoverMarker(m, fromList = false) {
   tip.style.left = x + 'px';
   tip.style.top = (below ? m.y + 28 : m.y - tip.offsetHeight - 28) + 'px';
 }
-function openMarker(m) {
+// Only a pointer tap on a crowded dot needs a chooser. Start with the
+// nearest place and include direct neighbors, never a chain of overlaps.
+function placesAtDot(m) {
+  const diameter = dotDiameter();
+  const nearby = markers
+    .filter((q) => q.dot && q.place !== m.place && distance(m, q) < diameter)
+    .sort((a, b) => distance(m, a) - distance(m, b));
+  return [m.place, ...nearby.map((q) => q.place)];
+}
+function openMarker(m, fromPointer = false) {
   if (!m) return;
   clearMapHover();
-  if (walkUI.openPin(m.rows)) return;
-  if (m.rows.length > 1) showGroup(m.rows);
-  else openPlace(m.rows[0].i, { sibling: true, fromMap: true });
+  const rows = m.dot && fromPointer ? placesAtDot(m) : [m.place];
+  if (walkUI.openPin(rows)) return;
+  if (rows.length > 1) showGroup(rows);
+  else openPlace(m.place.i, { sibling: true, fromMap: true });
 }
 const pointers = new Map();
 let drag = null;
@@ -963,7 +964,7 @@ function anchorGesture() {
   drag.span = b ? Math.max(1, distance(a, b)) : 0;
 }
 function namedPlace(x, y) {
-  return groups.find(
+  return markers.find(
     (m) =>
       m.label && Math.abs(m.label.x - x) < m.label.w / 2 + 3 && Math.abs(m.label.y - y) < m.label.h / 2 + 3
   );
@@ -971,12 +972,13 @@ function namedPlace(x, y) {
 // Touch targets can overlap even when the dots are distinct. Pick the
 // closest visible center so that paint order never decides a close tap.
 function nearestMarker(e) {
-  let hit = e.target.closest('.marker')?.group;
+  let hit = e.target.closest('.marker')?.marker;
   if (!hit) return;
   const point = { x: e.clientX, y: e.clientY };
   let best = distance(hit, point);
-  for (const m of groups) {
-    if (m.behind || Math.abs(m.x - point.x) >= best || Math.abs(m.y - point.y) >= best) continue;
+  if (hit.selected && best <= 18) return hit;
+  for (const m of markers) {
+    if (Math.abs(m.x - point.x) >= best || Math.abs(m.y - point.y) >= best) continue;
     const d = distance(m, point);
     if (d < best) {
       best = d;
@@ -996,7 +998,7 @@ function setupMapEvents() {
     const label = namedPlace(e.clientX, e.clientY);
     canvas.style.cursor = label ? 'pointer' : walkUI.cursor(e.clientX, e.clientY);
     const hit = !label && nearestMarker(e);
-    if (hit && hit.rows[0].i !== hoverKey) hoverMarker(hit);
+    if (hit && hit.place.i !== hoverKey) hoverMarker(hit);
     else if (!hit && hoverKey) clearMapHover();
   });
   surface.addEventListener('pointerleave', clearMapHover);
@@ -1044,8 +1046,8 @@ function setupMapEvents() {
     const { marker, label, moved } = drag;
     drag = null;
     if (moved || e.type !== 'pointerup') return;
-    if (label) openMarker({ rows: [label.rows[0]] });
-    else if (marker) openMarker(marker);
+    if (label) openMarker(label);
+    else if (marker) openMarker(marker, true);
     else if (walkUI.tap(e.clientX, e.clientY)) return;
     else if (beforeDetail) dismissPlace();
     else if (mobile.matches && root.dataset.sheet === 'half') setSheet('peek');

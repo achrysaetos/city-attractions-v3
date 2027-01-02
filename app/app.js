@@ -389,21 +389,18 @@ $('query').onkeydown = (e) => {
 };
 $('importSaved').onchange = (e) => importSaved(e.target.files[0]);
 function syncHover(e) {
-  const row = e.target.closest('.row');
+  const row = e.target.closest('#results .row, #placeChoices .row');
   if (!row || row.contains(e.relatedTarget) || mobile.matches) return;
   if (e.type === 'mouseout') {
     clearMapHover();
     return;
   }
   const id = row.querySelector('[data-open]').dataset.open;
-  hoverMarker(
-    groups.find((m) => m.rows.some((p) => p.i === id)),
-    id
-  );
+  hoverMarker(markers.find((m) => m.place.i === id), true);
 }
-$('results').addEventListener('mouseover', syncHover);
-$('results').addEventListener('mouseout', syncHover);
-$('results').addEventListener('scroll', clearMapHover, { passive: true });
+$('guide').addEventListener('mouseover', syncHover);
+$('guide').addEventListener('mouseout', syncHover);
+$('guide').addEventListener('scroll', clearMapHover, { capture: true, passive: true });
 document.addEventListener('keydown', (e) => {
   if (dialog.open || e.isComposing) return;
   if (cityPicker.active()) return cityPicker.keydown(e);
