@@ -28,9 +28,11 @@ Press **Escape** to go back. The **More options** menu includes map appearance, 
 
 ## Walks
 
-The 12 Asian cities have [860 featured walks](../walks/ASIA.md). Turn on **Walks** in the toolbar to highlight exceptional stretches in deep green and worthwhile ones in lighter green. The map stays at your current zoom. Category buttons still filter the place pins independently. The seven European cities have the place guide only.
+The 12 Asian cities have [860 featured walks](../walks/ASIA.md). **Walks** starts on when you enter one of these cities. Deep green marks exceptional stretches and lighter green marks worthwhile ones. Tap **Walks** to hide or show the streets at your current zoom. Category buttons still filter the place pins independently. The seven European cities have the place guide only.
 
-Tap a green street to highlight the path in yellow. The map stays put. If one walk uses the street, its details open immediately. If several share it, **Walks here** highlights the first matching walk. Choose another to switch routes. **Back** remembers your choice. A standalone stretch highlights just that section, with **Walk this stretch** available to open the planner.
+Tap a green street to highlight the path in yellow. The map stays put. If one walk uses the street, its details open immediately. If several share it, **Walks here** highlights the first matching walk. Choose another to switch routes. A standalone stretch highlights just that section, with **Walk this stretch** available to open the planner.
+
+Each street you tap replaces the previous selection. **×** clears the highlight and leaves the green streets visible. Browser Back skips earlier map selections. When you open a walk from a list, the panel’s back arrow returns to that list, including your choice on a shared street.
 
 Choosing a walk from the list keeps your zoom and pans only if the route is off screen. Use **Show route** or the map’s fit button to see the entire walk, including connecting streets. A link opened directly starts with the whole route in view.
 
@@ -72,7 +74,7 @@ Open `outputs/City-Atlas.html` directly in a browser. The CSV contains one row p
 
 ## Publish on GitHub Pages
 
-GitHub Pages uses **Deploy from a branch → main → / (root)**. Jekyll assembles [index.html](../index.html) from the same app sources. The [web loader](../app/pages.js) downloads [data/atlas.bin](../data/atlas.bin) from the same site, checks the SHA-256 digest of its uncompressed JSON and caches the verified copy when permitted. For a new edition, put the digest printed by the builder in `app/pages.js` and commit both files together. The web app downloads the current city’s walking network only when someone opens Walks, including through a direct link. Run `python3 walks/catalog.py` after changing place pins, place links or [walking data](../walks/README.md#rebuild-the-walking-network). Include the changed `data/walks-*.bin` files, the [index of checksums and place links](../app/walk-cities.js) and the matching [source books](../walks/books) in the same change. Keep the generated HTML, CSV and large database outside Git.
+GitHub Pages uses **Deploy from a branch → main → / (root)**. Jekyll assembles [index.html](../index.html) from the same app sources. The [web loader](../app/pages.js) downloads [data/atlas.bin](../data/atlas.bin) from the same site, checks the SHA-256 digest of its uncompressed JSON and caches the verified copy when permitted. For a new edition, put the digest printed by the builder in `app/pages.js` and commit both files together. When a city opens, the web app automatically loads just that city’s walking network if one is available. Run `python3 walks/catalog.py` after changing place pins, place links or [walking data](../walks/README.md#rebuild-the-walking-network). Include the changed `data/walks-*.bin` files, the [index of checksums and place links](../app/walk-cities.js) and the matching [source books](../walks/books) in the same change. Keep the generated HTML, CSV and large database outside Git.
 
 ## Test the app
 

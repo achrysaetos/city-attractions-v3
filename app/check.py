@@ -43,7 +43,9 @@ def check_catalog(page, data):
         page.locator("#cityButton").click()
         page.locator(f'button[data-city="{key}"]').click()
         assert page.locator("#cityName").inner_text() == city["city"]
-        assert page.locator("#walkButton").is_visible() == page.evaluate("k=>!!$('walkData-'+k)", key)
+        has_walks = page.evaluate("k=>!!$('walkData-'+k)", key)
+        assert page.locator("#walkButton").is_visible() == has_walks
+        assert page.evaluate("walkUI.enabled()") == has_walks
         assert page.evaluate("filters.stay==='all' && results.length===city.rows.length")
         assert page.locator("#tripLabel").is_hidden()
         assert page.locator("#reset").is_hidden()
@@ -792,7 +794,7 @@ def check_other_walks(page, editions, press, track):
         if key == "sh":
             continue
         page.evaluate("key=>chooseCity(key)", key)
-        press("#walkButton")
+        assert page.locator("#walkButton").get_attribute("aria-pressed") == "true", key
         press("#walkKey [data-walk=browse]")
         page.wait_for_selector("#walkList .walk-card", timeout=25000)
         assert page.locator("#walkList .walk-card").count() == count, key
@@ -816,7 +818,6 @@ def check_other_walks(page, editions, press, track):
         assert track() == original[::-1], key
     # Three distinct options used to have the same Nathan Road label.
     page.evaluate("chooseCity('hk')")
-    press("#walkButton")
     press("#walkKey [data-walk=browse]")
     press("start")
     for i, name in enumerate(("Star Ferry", "Kai Kai Dessert, Jordan")):
@@ -949,11 +950,9 @@ def check_published_walks(browser, errors, editions):
     assert files == ["atlas", "walks-bk", "walks-hk", "walks-hk"], files
     # Switching off while the street layer is downloading is final, even
     # though the response can be reused on the next deliberate toggle.
-    page.evaluate("()=>{location.hash='gz'}")
-    page.wait_for_selector("#atlas[data-city=gz] #walkButton")
     with page.expect_request(lambda r: "walks-gz.bin" in r.url):
-        page.locator("#walkButton").click()
-    page.wait_for_selector('#walkButton[aria-busy=true]')
+        page.evaluate("()=>{location.hash='gz'}")
+    page.wait_for_selector('#atlas[data-city=gz] #walkButton[aria-pressed=true][aria-busy=true]')
     page.locator("#walkButton").click()
     with page.expect_event("requestfinished", predicate=lambda r: "walks-gz.bin" in r.url):
         late.pop().fulfill(path=APP.parent / "data/walks-gz.bin")
@@ -963,7 +962,7 @@ def check_published_walks(browser, errors, editions):
     assert files.count("walks-gz") == 1
     assert page.locator("#walkPanel").is_hidden() and page.locator("#results").is_visible()
     context.close()
-    print("Checked the Pages loader, lazy downloads, a late response, the checksum, retry and cache reuse.")
+    print("Checked automatic city downloads, a late response, the checksum, retry and cache reuse.")
 
 
 def check_walk_overlay(page, phone, press, track):
@@ -1022,15 +1021,14 @@ def check_walk_overlay(page, phone, press, track):
             page.mouse.click(x,y)
         return uid
 
+    page.wait_for_selector('#walkButton[aria-pressed=true][aria-busy=false]', timeout=25000)
+    assert page.locator("#walkPanel").is_hidden() and page.locator("#walkKey").is_visible()
     page.evaluate("$('results').scrollTop=92")
     before = snapshot()
     press("#walkButton")
-    page.wait_for_selector('#walkButton[aria-pressed=true][aria-busy=false]', timeout=25000)
-    assert page.locator("#walkPanel").is_hidden() and page.locator("#walkKey").is_visible()
-    assert before == snapshot(), "The walking layer moved or obscured the user's places"
-    press("#walkButton")
     assert before == snapshot() and not page.evaluate("walkUI.enabled()")
     press("#walkButton")
+    assert before == snapshot(), "The walking layer moved or obscured the user's places"
     uid = pin()
     assert page.evaluate("selected.i") == uid and page.evaluate("walkUI.enabled()")
     assert page.locator("#walkButton").is_visible()
@@ -1048,9 +1046,16 @@ def check_walk_overlay(page, phone, press, track):
     assert set(actions) == {"show:garden","show:anfu","show:hunan"} and len(actions)==3
     current = page.locator('.street-walk[aria-current=true]')
     assert current.get_attribute("data-walk") == "show:garden"
-    assert current.locator(".walk-mini").evaluate("""el=>{
-        const [r,g,b]=getComputedStyle(el).backgroundColor.match(/[0-9]+/g).map(Number);
-        return r>240 && g>185 && g<r && b<90;
+    assert page.locator("#walkList .walk-mini").evaluate_all("""icons=>{
+        const rgb=key=>{
+            const hex=getComputedStyle(root).getPropertyValue('--'+key).trim();
+            return 'rgb('+[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)).join(', ')+')';
+        };
+        return icons.length===3 && icons.every(el=>{
+            const chosen=el.closest('[aria-current=true]');
+            return getComputedStyle(el).backgroundColor===rgb(chosen?'route-tint':'walk-tint') &&
+                getComputedStyle(el.querySelector('path')).stroke===rgb(chosen?'route-edge':'walk-ink');
+        });
     }""")
     assert page.locator("#walkList .street-why").count() == 3
     position = page.evaluate("viewState()")
@@ -1089,8 +1094,37 @@ def check_walk_overlay(page, phone, press, track):
     street(31.21253, 121.43831, "exceptional", "garden")
     assert "West Fuxing" in page.locator(".walk-here").inner_text()
     assert not page.locator(".street-walk").count()
-    press("back")
+    press("close")
     page.wait_for_selector("#walkPanel", state="hidden")
+    # A new map tap supersedes the whole selection, including a detail
+    # opened from shared choices. Neither Close nor browser Back replays it.
+    for browser_back in (False, True):
+        street(31.20742, 121.434215, "exceptional")
+        press("show:anfu")
+        assert page.locator(".walk-head [data-walk=back]").get_attribute("aria-label") == "Back to street"
+        street(31.225185, 121.440135, "worthwhile")
+        street(31.21253, 121.43831, "exceptional", "garden")
+        position = page.evaluate("viewState()")
+        assert page.locator(".walk-head [data-walk=close]").is_visible()
+        assert page.evaluate("history.state.parent==='sh' && history.state.depth===1")
+        if browser_back:
+            page.go_back()
+        else:
+            press("close")
+        page.wait_for_selector("#walkPanel", state="hidden")
+        assert page.url.endswith("#sh") and page.evaluate("walkUI.enabled()")
+        assert page.evaluate("viewState()") == position
+        assert page.locator("#areaButton").is_visible()
+    # Deliberate navigation from the collection still has a useful parent.
+    press("#walkKey [data-walk=browse]")
+    press("show:garden")
+    street(31.225185, 121.440135, "worthwhile")
+    assert page.locator(".walk-head [data-walk=back]").get_attribute("aria-label") == "Back to walks"
+    press("back")
+    page.wait_for_selector("#walkQuery")
+    press("close")
+    page.wait_for_selector("#walkPanel", state="hidden")
+    assert page.url.endswith("#sh")
     # Huashan Road beside Jing'an Temple is a standalone passage. Don't
     # attach nearby walks that never set foot on this section.
     street(31.225185, 121.440135, "worthwhile")
@@ -1103,7 +1137,7 @@ def check_walk_overlay(page, phone, press, track):
     press("#walkButton")
     page.wait_for_selector("#walkPanel", state="hidden")
     assert page.url.endswith("#sh") and not page.evaluate("walkUI.enabled()")
-    print("Checked one-tap, shared and standalone paths, place labels, filters, pins and camera.")
+    print("Checked default layer, route colors, sequential taps, Close, browser Back, pins and camera.")
 
 
 def check_walks(page, phone, editions):

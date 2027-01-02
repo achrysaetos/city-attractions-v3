@@ -218,8 +218,8 @@
 .street-walk { padding: 17px 0; align-items: flex-start; }
 .street-walk > .ico { align-self: center; }
 #walkList .street-walk[aria-current=true] .walk-mini {
-  color: var(--route-on-yellow);
-  background: var(--route-line);
+  color: var(--route-edge);
+  background: var(--route-tint);
 }
 .street-walk[aria-current=true] strong { color: var(--route-ink); }
 .walk-here { margin-top: 18px; border-top: 1px solid var(--hair); padding-top: 15px; }

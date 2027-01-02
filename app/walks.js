@@ -8,7 +8,7 @@ const walkUI = (() => {
   let edition = '', base, store, checksum, hearts, bookmarks, example;
   let generation = 0;
   let origin, network, loading, walks, stops, entries, places, approaches, retry;
-  let streets, street;
+  let streets, street, choicesPage;
   let page = '', feature = null, pick = null, pending = 0, view = { paths:[], marks:[] };
   const panelViews = new Map();
   let query = '', filter = '', visible = [], hover = '', section = -1;
@@ -35,7 +35,7 @@ const walkUI = (() => {
     const label = alternative ? alternative[1] : 'Plan a walk here';
     return press(action,ico('walk',19)+esc(label)+ico('chev',13),'walk-link');
   }
-  function blankDraft() { return { stops:[null,null], source:'', id:'', selected:null }; }
+  function blankDraft() { return { stops:[null,null], id:'', selected:null }; }
 
   function setLayer(on) {
     root.classList.toggle('walk-layer',on);
@@ -49,23 +49,19 @@ const walkUI = (() => {
     if (beforeDetail && mobile.matches) measureSheet();
     scheduleMap();
   }
-  async function toggle() {
+  function toggle() {
     if (!supports(code)) return;
-    if (enabled()) {
-      ++pending;
-      setLayer(false);
-      if (!active()) return;
-      origin.layer = false;
-      // Return through the same history entries as the panel's Back
-      // buttons. Leaving a nested walk must not strand another one in Back.
-      const state = history.state;
-      if (state?.walk === location.hash.slice(1) && state.depth) {
-        history.go(-state.depth);
-        return;
-      }
-      leave(true);
-      return;
-    }
+    if (!enabled()) return showLayer();
+    ++pending;
+    setLayer(false);
+    if (!active()) return;
+    origin.layer = false;
+    // Leave the whole walk panel, including a nested planner.
+    const state = walkState();
+    if (state?.depth) history.go(-state.depth);
+    else leave(true);
+  }
+  async function showLayer() {
     const token = ++pending;
     setLayer(true);
     try {
@@ -81,9 +77,9 @@ const walkUI = (() => {
   // Keep one routing graph in memory. A late response must never change the
   // network, search index or saved walks of the next city.
   function selectCity(key) {
+    if (edition === key) return;
     setLayer(false);
     ++pending;
-    if (edition === key) return;
     ++generation;
     edition = key;
     base = key+'/walks';
@@ -93,12 +89,13 @@ const walkUI = (() => {
     hearts = new Set(Array.isArray(local?.walks) ? local.walks : []);
     bookmarks = Array.isArray(local?.plans) ? local.plans.filter(p => p && typeof p.id==='string') : [];
     network = loading = walks = stops = entries = places = approaches = retry = example = null;
-    streets = street = null;
+    streets = street = choicesPage = null;
     feature = prepared = estimate = chosen = alternate = matches = chooser = null;
     page = hover = query = filter = '';
     visible = []; sides = []; stretches = []; ideas = [];
     draft = blankDraft();
     budget = 45;
+    if (supports(key)) showLayer();
   }
 
   async function readNetwork(key) {
@@ -191,11 +188,15 @@ const walkUI = (() => {
   function close(restore = true) {
     if (!active()) return;
     const prev = origin;
+    // Closing a map selection clears its highlight wherever the user
+    // has panned. A list, planner or place still has its own saved view.
+    const keepMap = prev.parent === edition && (feature || street);
     ++pending;
     dismiss();
-    pick = origin = street = feature = null;
+    pick = origin = street = choicesPage = feature = null;
     streets?.filter();
-    setLayer(prev.layer && !!network);
+    if (prev.layer && !network && loading) showLayer();
+    else setLayer(prev.layer && !!network);
     page = hover = '';
     panel.replaceChildren();
     panel.hidden = true;
@@ -211,7 +212,8 @@ const walkUI = (() => {
     setCollapsed(prev.hidden);
     setSheet(prev.sheet);
     if (restore) {
-      animateTo(prev.camera,false);
+      if (!keepMap) animateTo(prev.camera,false);
+      else if (prev.camera.x !== V.x || prev.camera.y !== V.y || prev.camera.z !== V.z) cameraChanged();
       if (filters.area && beforeDetail) updateResults(false);
       $('results').scrollTop = prev.top;
       if ($('placeBody')) $('placeBody').scrollTop = prev.scroll;
@@ -238,12 +240,20 @@ const walkUI = (() => {
     close(here);
     return here;
   }
-  function changeURL(to, record) {
+  function walkState() {
+    return history.state?.walk === location.hash.slice(1) ? history.state : null;
+  }
+  function changeURL(to, record, replace) {
     if (location.protocol === 'about:') return;
     try {
       const hash = base + (to ? '/' + to : '');
       if (location.hash === '#' + hash) return;
-      if (record) {
+      if (replace) {
+        // Street and route selections share one entry. Preserve the parent
+        // so browser Back skips every other line the traveler just tried.
+        const state = walkState();
+        history.replaceState(state && { ...state, walk:hash },'','#'+hash);
+      } else if (record) {
         const parent = location.hash.slice(1), last = history.state;
         // A link opened directly has no previous atlas view to return to.
         const depth = parent === origin.parent ? 1 : last?.walk === parent && last.depth ? last.depth+1 : 0;
@@ -260,26 +270,32 @@ const walkUI = (() => {
       if (mobile.matches) setSheet('half');
       return redrawPlan({ rebuild:true,refit:true,focus:'idea:'+index });
     }
-    if (history.state?.walk === location.hash.slice(1)) {
-      history.back();
-      return;
-    }
-    if (page && (!street || feature)) return open(page === 'plan' ? draft.source : '',false);
-    leave(true);
+    if (choicesPage) return open(choicesPage,false);
+    if (walkState()) history.back();
+    else leave(true);
   }
-  function head(title, actions = '', backText = 'Back to walks') {
-    const parent = history.state?.parent;
-    if (!pick && parent === origin?.parent) backText = parent !== edition ? 'Back to place' : 'Back to map';
-    if (!pick && parent?.startsWith(base + '/at/')) backText = 'Back to street';
-    else if (page === 'plan' && !pick && parent?.startsWith(base + '/')) backText = 'Back to walk';
-    if (page === 'plan' && !pick && draft.browse) backText = 'Back to walk ideas';
-    return `<header class="walk-head">${circle('back','back',backText)}<h2>${esc(title)}</h2>
+  function head(title, actions = '') {
+    const parent = walkState()?.parent;
+    let backText;
+    if (pick) backText = 'Back to planner';
+    else if (page === 'plan' && draft.browse) backText = 'Back to walk ideas';
+    else if (choicesPage || parent?.startsWith(base + '/at/')) backText = 'Back to street';
+    else if (parent === base) backText = 'Back to walks';
+    else if (parent === base + '/plan') backText = 'Back to planner';
+    else if (parent?.startsWith(base + '/')) backText = 'Back to walk';
+    else if (parent && parent !== edition) backText = 'Back to place';
+    const closeText = page === 'plan' ? 'Close planner' : feature ? 'Close walk' : 'Close walks';
+    const nav = backText ? circle('back','back',backText) : circle('close','x',closeText);
+    return `<header class="walk-head">${nav}<h2>${esc(title)}</h2>
       <div class="inline">${actions}</div></header>`;
   }
   function layout(markup,top = 0,focus = false) {
+    // A first touch on a street fires before the browser assigns focus.
+    // Leave it alone instead of giving Close a keyboard focus ring.
+    const focusNav = focus && (!street || document.activeElement !== document.body);
     panel.innerHTML = markup;
     if ($('walkScroll')) $('walkScroll').scrollTop = top;
-    if (focus) panel.querySelector('.walk-head button')?.focus({ preventScroll:true });
+    if (focusNav) panel.querySelector('.walk-head button')?.focus({ preventScroll:true });
     measureSheet();
     scheduleMap();
   }
@@ -288,9 +304,13 @@ const walkUI = (() => {
     const token = ++pending;
     retry = null;
     dismiss();
-    if (active() && page !== 'plan' && $('walkScroll')) {
-      const choice = street?.walks.find(w => w.id === to);
-      panelViews.set(page,{ camera:viewState(), top:$('walkScroll').scrollTop,
+    const replace = !!(feature || street) && to !== 'plan';
+    // Keep the shared list when opening one of its walks. Discard
+    // previews superseded by another street tap.
+    const choice = record && !setup && !feature && street?.walks.find(w => w.id === to);
+    const fromStreet = choice ? page : null;
+    if (active() && page !== 'plan' && (!replace || !record || choice) && $('walkScroll')) {
+      panelViews.set(page,{ camera:viewState(), top:$('walkScroll').scrollTop, choicesPage,
         right:root.classList.contains('pin-right'), street:choice ? { ...street, choice } : street });
     }
     enter();
@@ -300,14 +320,14 @@ const walkUI = (() => {
     section = -1;
     hover = '';
     if (!network) {
-      layout(head('Walks','','Back to '+city.city) + '<div class="blank" role="status">Opening walks…</div>');
+      layout(head('Walks') + '<div class="blank" role="status">Opening walks…</div>');
       try { await load(); }
       catch (e) {
         if (token !== pending) return;
         page = '';
         $('walkButton').setAttribute('aria-busy','false');
         retry = () => open(to,record,setup);
-        layout(head('Walks','','Back to '+city.city) + '<div class="blank" role="alert"><h3>Walks couldn’t load</h3>' +
+        layout(head('Walks') + '<div class="blank" role="alert"><h3>Walks couldn’t load</h3>' +
           '<p>Check your connection or use the offline edition.</p>' + press('retry','Try again','primary') + '</div>');
         return;
       }
@@ -320,8 +340,9 @@ const walkUI = (() => {
     if (!feature && !street && to !== 'plan') page = '';
     const previous = !record && panelViews.get(page);
     if (previous) street = previous.street;
+    choicesPage = previous?.choicesPage || fromStreet;
     if (setup && setup() === false) return;
-    changeURL(page, record);
+    changeURL(page, record, replace);
     document.title = (feature?.title || street?.name || (page ? 'Plan a walk' : 'Walks')) + ' · '+city.city+' · City Atlas';
     setCollapsed(false);
     const reading = !page || (page === 'plan' && !draft.stops.some(Boolean));
@@ -379,7 +400,7 @@ const walkUI = (() => {
   }
   function library() {
     const filters = [['','All'],['short','≤ 20 min'],['loop','Loops'],['saved','Saved']];
-    layout(head('Walks',press('start',ico('plus',16) + 'Plan a walk','walk-start'),'Back to '+city.city) +
+    layout(head('Walks',press('start',ico('plus',16) + 'Plan a walk','walk-start')) +
       `<div class="walk-tools">
         <label class="search">${ico('search',18)}<input id="walkQuery" type="search" value="${esc(query)}"
           aria-label="Search walks" placeholder="Walks, streets or places" autocomplete="off" enterkeyhint="search" /></label>
@@ -428,7 +449,7 @@ const walkUI = (() => {
     ).join('');
     const stretch = !visible.length ? summary(network.describe(s.path)) +
       press('passage',ico('path',17)+'Walk this stretch','primary') : '';
-    layout(head(visible.length ? 'Walks here' : 'On foot',press('start',ico('plus',16)+'Plan a walk','walk-start'),'Back to map')+
+    layout(head(visible.length ? 'Walks here' : 'On foot',press('start',ico('plus',16)+'Plan a walk','walk-start'))+
       '<div id="walkScroll" class="scroll walk-body" tabindex="-1">'+
         '<div class="walk-intro street-intro">'+streetGrade()+
           '<h3>'+esc(name)+'</h3><p>'+esc(s.look)+'</p>'+stretch+'</div>'+
@@ -613,7 +634,7 @@ const walkUI = (() => {
   // belongs to the stop, so it follows the stop when the route is reversed.
   function customize(w) {
     const all = endpoints(w);
-    draft = { ...blankDraft(), source:w.id, reference:w.path,
+    draft = { ...blankDraft(), reference:w.path,
       stops:[all[0],...(w.midpoint ? [all[w.midpoint]] : []),all.at(-1)] };
     budget = Math.max(30,Math.ceil((w.minutes+w.buffer)/15)*15);
   }
@@ -1201,7 +1222,7 @@ const walkUI = (() => {
     pick = chooser;
     root.classList.add('walk-picking');
     setCollapsed(false);
-    layout(head(pickTitle(pick),minor('cancel','x','Cancel'),'Back to planner')+
+    layout(head(pickTitle(pick),minor('cancel','x','Cancel'))+
       '<p class="walk-prompt">Tap a pin or street on the map.</p>');
     setSheet('half');
     planMap();
@@ -1493,9 +1514,11 @@ const walkUI = (() => {
   function run(command,fromMap = false) {
     const [name,key] = command.split(':'), i = Number(key);
     switch (name) {
+      case 'close':
       case 'back': return back();
       case 'browse':
         if (street) query = filter = '';
+        if (walkState()?.parent === base) return history.back();
         return open();
       case 'passage': return planPassage();
       case 'retry': return retry?.();
