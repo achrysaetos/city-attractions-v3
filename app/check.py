@@ -1002,11 +1002,11 @@ def check_walk_overlay(page, phone, press, track):
         assert camera == page.evaluate("viewState()")
         if direct:
             assert page.url.endswith("#sh/walks/" + direct)
-        # The tap itself should be covered by the blue path, with no
+        # The tap itself should be covered by the yellow path, with no
         # hollow green marker obscuring the selected line.
         assert page.evaluate("""([x,y])=>{
             const [r,g,b,a]=ctx.getImageData(x*V.ratio,y*V.ratio,1,1).data;
-            return a===255 && b>g && g>r;
+            return a===255 && r>240 && g>185 && g<r && b<90;
         }""", [x,y]), (lat,lon)
         assert page.locator("#walkStreets").evaluate("e=>Number(e.style.opacity)<0.5")
 
@@ -1048,6 +1048,10 @@ def check_walk_overlay(page, phone, press, track):
     assert set(actions) == {"show:garden","show:anfu","show:hunan"} and len(actions)==3
     current = page.locator('.street-walk[aria-current=true]')
     assert current.get_attribute("data-walk") == "show:garden"
+    assert current.locator(".walk-mini").evaluate("""el=>{
+        const [r,g,b]=getComputedStyle(el).backgroundColor.match(/[0-9]+/g).map(Number);
+        return r>240 && g>185 && g<r && b<90;
+    }""")
     assert page.locator("#walkList .street-why").count() == 3
     position = page.evaluate("viewState()")
     press("show:anfu")

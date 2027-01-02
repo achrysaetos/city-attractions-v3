@@ -107,7 +107,7 @@ function walkStreets(net, walks) {
 // The map and list use the same projected route lines. Labels can move to
 // make room, but junctions and endpoints stay at their actual coordinates.
 function walkMap() {
-  let targets = [], lines = [];
+  let targets = [], lines = [], palette;
   const type = '-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif';
   function offset(points, fraction) {
     let m = 0;
@@ -122,9 +122,15 @@ function walkMap() {
   }
   function draw(scene, boxes) {
     const dark = isDark(), b = viewBox();
-    const blue = dark ? '#57afff' : '#076aea', ink = dark ? '#c6e3ff' : '#074da9';
+    if (palette?.dark !== dark) {
+      const style = getComputedStyle(root);
+      const color = key => style.getPropertyValue('--route-'+key).trim();
+      palette = { dark, yellow:color('line'), edge:color('edge'), ink:color('ink'), onYellow:color('on-yellow') };
+    }
+    const { yellow, edge, ink, onYellow } = palette;
     const paper = dark ? '#1d242f' : '#fff', shadow = dark ? '#101825e6' : '#fff';
     const faded = dark ? '#538ecc' : '#699ee6';
+    const muted = dark ? '#a38d44' : '#efd57c';
     const paths = scene.paths.map(p => ({ ...p, pts:p.points.map(screenXY) }));
     const anchors = [], busy = [], track = [];
     lines = [];
@@ -164,7 +170,7 @@ function walkMap() {
       if (pts.length < 2) continue;
       const overview = kind === 'overview', alt = kind === 'alt', dim = kind === 'dim';
       const width = overview ? clamp(V.z * .035, 3.4, 5) : alt || dim ? 4.6 : 6;
-      const color = alt ? (dark ? '#899bb0' : '#8c9bae') : overview ? faded : dim ? faded : blue;
+      const color = alt ? (dark ? '#899bb0' : '#8c9bae') : overview ? faded : dim ? muted : yellow;
       const visible = [];
       for (let i = 1; i < pts.length; i++) {
         const u = pts[i-1], v = pts[i];
@@ -181,6 +187,8 @@ function walkMap() {
       }
       if (!visible.length) continue;
       stroke(pts, shadow, width + (overview ? 2.5 : 4));
+      // Yellow needs a fine edge against white streets and light park paths.
+      if (!dark && !alt && !overview) stroke(pts, dim ? '#c4a44c' : edge, width + 1.8);
       stroke(pts, color, width);
       if (p.label) {
         anchors.unshift({ action, label:p.label, line:p.labelLine?.map(screenXY) || pts, radius:4,
@@ -197,7 +205,7 @@ function walkMap() {
             ctx.save();
             ctx.translate(a.x+f*(z.x-a.x),a.y+f*(z.y-a.y));
             ctx.rotate(Math.atan2(z.y-a.y,z.x-a.x));
-            stroke([{ x:-2.2,y:-3.5 },{ x:1.8,y:0 },{ x:-2.2,y:3.5 }],paper,1.8);
+            stroke([{ x:-2.2,y:-3.5 },{ x:1.8,y:0 },{ x:-2.2,y:3.5 }],onYellow,1.8);
             ctx.restore();
           }
           next += 157;
@@ -224,13 +232,13 @@ function walkMap() {
         ctx.shadowColor = '#152b563f'; ctx.shadowBlur = 6; ctx.shadowOffsetY = 1;
         dot(p,radius,paper);
         ctx.restore();
-        dot(p,radius-1,kind === 'finish' ? (dark ? '#ff837c' : '#ec4f42') : blue,paper,2.6);
-        if (kind !== 'finish') dot(p,3.5,paper);
+        dot(p,radius-1,kind === 'finish' ? (dark ? '#ff837c' : '#ec4f42') : yellow,paper,2.6);
+        if (kind !== 'finish') dot(p,3.5,onYellow);
         else { ctx.fillStyle = paper; ctx.fillRect(x-3,y-3,6,6); }
       } else if (kind === 'stop') {
-        dot(p,radius,paper,blue,3.6);
+        dot(p,radius,paper,edge,3.6);
       } else {
-        dot(p,radius,paper,blue,2.4);
+        dot(p,radius,paper,edge,2.4);
       }
       busy.push({ ...p,radius });
       occupy(x,y,radius+2,radius+2,action);
@@ -265,7 +273,7 @@ function walkMap() {
         const tx = x+best[0], ty = y+best[1];
         ctx.save();
         if (plate) {
-          ctx.fillStyle = kind === 'walk' ? (dark ? '#0e5fb7' : '#086ce3') : paper;
+          ctx.fillStyle = kind === 'walk' ? yellow : paper;
           ctx.shadowColor = dark ? '#0008' : '#152f5336';
           ctx.shadowBlur = 6; ctx.shadowOffsetY = 1.6;
           ctx.beginPath();
@@ -276,7 +284,7 @@ function walkMap() {
           ctx.strokeStyle = shadow; ctx.lineWidth = 3.7;
           ctx.strokeText(text,tx,ty+.5);
         }
-        ctx.fillStyle = kind === 'walk' ? '#fff' : kind === 'alt' ? (dark ? '#e8eff7' : '#3c506d') :
+        ctx.fillStyle = kind === 'walk' ? onYellow : kind === 'alt' ? (dark ? '#e8eff7' : '#3c506d') :
           kind === 'finish' && text === short ? (dark ? '#ff9892' : '#b2332b') : ink;
         ctx.fillText(text,tx,ty+.5);
         ctx.restore();
@@ -300,7 +308,7 @@ function walkMap() {
             ({ x,y } = fallback);
             put(label,true);
           }
-          if (kind !== 'alt') dot(fallback,radius,paper,kind === 'overview' ? faded : blue,2.4);
+          if (kind !== 'alt') dot(fallback,radius,paper,kind === 'overview' ? faded : edge,2.4);
           occupy(fallback.x,fallback.y,radius+2,radius+2,action);
         }
       } else if (!put(label) && short) put(short,true);
