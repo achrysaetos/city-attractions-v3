@@ -10,7 +10,7 @@ const walkUI = (() => {
   let origin, network, loading, walks, stops, entries, places, approaches, retry;
   let streets, street;
   let page = '', feature = null, pick = null, pending = 0, view = { paths:[], marks:[] };
-  const listViews = new Map();
+  const panelViews = new Map();
   let query = '', filter = '', visible = [], hover = '', section = -1;
   let draft = blankDraft(), prepared, estimate, chosen, alternate, sides = [], stretches = [], ideas = [], budget = 45;
   const point = node => network.points[node];
@@ -186,7 +186,7 @@ const walkUI = (() => {
     $('areaButton').hidden = true;
     setCollapsed(false);
     setSheet('half');
-    listViews.clear();
+    panelViews.clear();
   }
   function close(restore = true) {
     if (!active()) return;
@@ -264,7 +264,7 @@ const walkUI = (() => {
       history.back();
       return;
     }
-    if (page && !street) return open(page === 'plan' ? draft.source : '',false);
+    if (page && (!street || feature)) return open(page === 'plan' ? draft.source : '',false);
     leave(true);
   }
   function head(title, actions = '', backText = 'Back to walks') {
@@ -288,9 +288,10 @@ const walkUI = (() => {
     const token = ++pending;
     retry = null;
     dismiss();
-    if (active() && (!page || street) && $('walkList')) {
-      listViews.set(page,{ camera:viewState(), top:$('walkScroll').scrollTop,
-        right:root.classList.contains('pin-right'), fraction:street?.fraction });
+    if (active() && page !== 'plan' && $('walkScroll')) {
+      const choice = street?.walks.find(w => w.id === to);
+      panelViews.set(page,{ camera:viewState(), top:$('walkScroll').scrollTop,
+        right:root.classList.contains('pin-right'), street:choice ? { ...street, choice } : street });
     }
     enter();
     pick = null;
@@ -317,13 +318,13 @@ const walkUI = (() => {
     street = streets.find(to);
     feature = network.featured.get(to) || null;
     if (!feature && !street && to !== 'plan') page = '';
-    const previous = !record && listViews.get(page);
-    if (previous && street) street = { ...street, fraction:previous.fraction };
+    const previous = !record && panelViews.get(page);
+    if (previous) street = previous.street;
     if (setup && setup() === false) return;
     changeURL(page, record);
     document.title = (feature?.title || street?.name || (page ? 'Plan a walk' : 'Walks')) + ' · '+city.city+' · City Atlas';
     setCollapsed(false);
-    const reading = !page || street || (page === 'plan' && !draft.stops.some(Boolean));
+    const reading = !page || (page === 'plan' && !draft.stops.some(Boolean));
     setSheet(shortScreen.matches && reading ? 'full' : 'half');
     if (previous) root.classList.toggle('pin-right',previous.right);
     else if (street && record && !mobile.matches) {
@@ -340,7 +341,16 @@ const walkUI = (() => {
     if (previous) {
       $('walkScroll').scrollTop = previous.top;
       animateTo(previous.camera);
-    } else if (feature || (page === 'plan' && draft.stops.some(Boolean)) || (!record && street)) fit();
+    } else if (!record && (feature || street)) {
+      // A shared link needs an initial view. A tap already has one.
+      fit();
+    } else if (street) {
+      if (mobile.matches && streetPoint(street).y > viewBox().b) setSheet('peek');
+    } else if (feature) revealRoute(feature.points);
+    else if (page === 'plan' && draft.stops.some(Boolean)) {
+      if (chosen && draft.reference) revealRoute(network.line(chosen.path));
+      else fit();
+    }
   }
   function keydown(e) {
     if (e.key === 'Escape') {
@@ -401,11 +411,15 @@ const walkUI = (() => {
        <small>${meta(esc(w.area),km(w.metres),w.loop && 'Loop')}</small></span>
        <span class="walk-time">${clock(w.minutes)}</span>${ico('chev',13)}`,'walk-card');
   }
+  function streetGrade(name = '') {
+    const grade = street.section.quality === 3 ? 'Exceptional' : 'Worthwhile';
+    return '<span class="walk-grade grade-'+street.section.quality+'">'+grade+
+      (name ? ' · '+esc(name) : '')+'</span>';
+  }
   // Show only walks using this exact part of the street. A short passage
   // can be worth exploring even when no complete walk passes through it.
   function streetPanel() {
     const { name,section:s } = street;
-    const grade = s.quality === 3 ? 'Exceptional' : 'Worthwhile';
     visible = street.walks;
     const options = visible.map(w => press('show:'+w.id,
       w.mini + '<span class="walk-name"><strong>'+esc(w.title)+'</strong><small>'+
@@ -416,7 +430,7 @@ const walkUI = (() => {
       press('passage',ico('path',17)+'Walk this stretch','primary') : '';
     layout(head(visible.length ? 'Walks here' : 'On foot',press('start',ico('plus',16)+'Plan a walk','walk-start'),'Back to map')+
       '<div id="walkScroll" class="scroll walk-body" tabindex="-1">'+
-        '<div class="walk-intro street-intro"><span class="walk-grade grade-'+s.quality+'">'+grade+'</span>'+
+        '<div class="walk-intro street-intro">'+streetGrade()+
           '<h3>'+esc(name)+'</h3><p>'+esc(s.look)+'</p>'+stretch+'</div>'+
         '<div id="walkList">'+options+'</div>'+
         '<div class="walk-tail">'+minor('browse','list','All walks in '+city.city)+'</div></div>',0,true);
@@ -473,6 +487,18 @@ const walkUI = (() => {
     filterList(true);
   }
   function overview() {
+    if (street) {
+      // Keep the full line selected after a pointer or keyboard preview ends.
+      const walk = visible.find(w => w.id === hover) || street.choice || visible[0];
+      const action = walk ? 'show:'+walk.id : 'passage';
+      for (const row of $$('.street-walk',panel)) {
+        row.setAttribute('aria-current',row.dataset.walk === action);
+      }
+      const points = walk ? walk.points : network.line(street.section.path);
+      view = { paths:[{ kind:'path', points, action }], marks:[] };
+      scheduleMap();
+      return;
+    }
     const paths = visible.filter(w => w.action && hover !== w.id)
       .map(w => ({ kind:'overview', points:w.points, action:w.action, label:w.title }));
     const w = hover && visible.find(s => s.id===hover);
@@ -535,6 +561,8 @@ const walkUI = (() => {
           <p>${esc(w.why)}</p></div>
         <div class="walk-actions">${press('custom',ico('path',18)+'Customize','primary')}
           ${press('fit',ico('fit',18)+'Show route','secondary')}</div>
+        ${street ? '<div class="walk-here">'+streetGrade(street.name)+'<p>'+esc(street.section.look)+
+          '</p>'+minor('start','plus','Plan a walk from here')+'</div>' : ''}
         <div class="walk-advice">${esc([w.note,network.schedule(w.path)].filter(Boolean).join(' '))}</div>
         <section class="walk-block"><h3>Along the way</h3>
           <div class="walk-sequence">${press('at:0',esc(w.start),'walk-terminal')}
@@ -1213,8 +1241,10 @@ const walkUI = (() => {
     } else if (action) run(action,true);
     else {
       const hit = page !== 'plan' && streets.hit(x,y,mobile.matches ? 14 : 8);
-      if (hit) open(hit.url,true,() => { street = hit; });
-      else if (!active()) return false;
+      if (hit) {
+        const target = hit.walks.length === 1 ? hit.walks[0].id : hit.url;
+        open(target,true,() => { street = hit; });
+      } else if (!active()) return false;
       else if (mobile.matches && root.dataset.sheet === 'half') setSheet('peek');
     }
     return true;
@@ -1227,7 +1257,7 @@ const walkUI = (() => {
   }
   function draw(boxes) {
     if (!enabled() || !network) return;
-    streets.draw(!!view.paths.length,street);
+    streets.draw(!!view.paths.length);
     if (active()) layer.draw(view,boxes);
   }
 
@@ -1414,6 +1444,16 @@ const walkUI = (() => {
        <p class="fine">${ext('© OpenStreetMap contributors','https://www.openstreetmap.org/copyright')}
         · ${ext('ODbL 1.0','https://opendatacommons.org/licenses/odbl/1-0/')}</p></div>`);
   }
+  // As with a place pin, choosing a walk never changes scale. Only pan
+  // when a list choice is outside the part of the map the user can see.
+  function revealRoute(points) {
+    const { l,r,t,b } = viewBox();
+    if (points.some(p => {
+      const { x,y } = screenXY(p);
+      return x >= l && x <= r && y >= t && y <= b;
+    })) return;
+    animateTo(centeredView(points[Math.floor(points.length/2)]));
+  }
   function fit(animate = true) {
     if (!network) return;
     resizeMap();
@@ -1428,10 +1468,10 @@ const walkUI = (() => {
         return animateTo(centeredView(project(lat,lon),zoom),animate);
       }
       points = visible.flatMap(w => w.points);
-    } else if (street) {
-      points = network.line(street.section.path);
     } else if (feature) {
       points = section>=0 ? network.line(feature.legs[section].path) : feature.points;
+    } else if (street) {
+      points = view.paths[0].points;
     } else {
       const part = stretches[section];
       points = part ? network.line(chosen.path.slice(part.index,part.end)) :
@@ -1492,7 +1532,8 @@ const walkUI = (() => {
         draft.id='';
         setCollapsed(false);
         if (mobile.matches) setSheet('half');
-        return redrawPlan({ rebuild:true, refit:true });
+        redrawPlan({ rebuild:true });
+        return revealRoute(network.line(item.path));
       }
       case 'example':
         customize(example.walk);
@@ -1572,7 +1613,7 @@ const walkUI = (() => {
     if (btn && !btn.disabled) run(btn.dataset.walk);
   });
   function previewWalk(e) {
-    if (!active() || (page && !street) || !network || mobile.matches) return;
+    if (!active() || feature || (page && !street) || !network || mobile.matches) return;
     const card = e.target.closest('.walk-card');
     const id = card && !['focusout','pointerleave'].includes(e.type)
       ? card.dataset.walk.replace(/^show:/,'') : '';

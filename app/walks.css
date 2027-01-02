@@ -208,6 +208,11 @@
 }
 .street-walk { padding: 17px 0; align-items: flex-start; }
 .street-walk > .ico { align-self: center; }
+#walkList .street-walk[aria-current=true] .walk-mini { color: #fff; background: var(--blue); }
+.street-walk[aria-current=true] strong { color: var(--link); }
+.walk-here { margin-top: 18px; border-top: 1px solid var(--hair); padding-top: 15px; }
+.walk-here p { font-size: 14px; line-height: 1.45; margin-top: 6px; color: var(--body); }
+.walk-here .txt { min-height: 42px; font-size: 14px; }
 .walk-custom .ico { width: 25px; height: 25px; }
 .walk-pin { height: 32px; width: 32px; border-radius: 50%; }
 .walk-card > .ico:last-child, .plan-saved > .ico:last-child {

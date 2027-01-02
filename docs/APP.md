@@ -30,7 +30,9 @@ Press **Escape** to go back. The **More options** menu includes map appearance, 
 
 The 12 Asian cities have [860 featured walks](../walks/ASIA.md). Turn on **Walks** in the toolbar to highlight exceptional stretches in deep green and worthwhile ones in lighter green. The map stays at your current zoom. Category buttons still filter the place pins independently. The seven European cities have the place guide only.
 
-Tap a green line to read about that stretch. A shared block appears once, with every walk that uses it in either direction. Pick a walk to see its full route in blue, including ordinary connecting streets. For a short stretch outside any featured walk, choose **Walk this stretch**. Use Back to compare options, or turn off **Walks** to return to the guide.
+Tap a green street to highlight the path in blue. The map stays put. If one walk uses the street, its details open immediately. If several share it, **Walks here** highlights the first matching walk. Choose another to switch routes. **Back** remembers your choice. A standalone stretch highlights just that section, with **Walk this stretch** available to open the planner.
+
+Choosing a walk from the list keeps your zoom and pans only if the route is off screen. Use **Show route** or the map’s fit button to see the entire walk, including connecting streets. A link opened directly starts with the whole route in view.
 
 Use **Browse walks** at the bottom of the place list to open the collection. **Plan a walk** starts with a blank route there, or with the selected street when you open it from a green line. A place with a mapped approach also has **Plan a walk here** in its details and under **Directions**. Some sites with controlled access link to a separate walk. For example, **Walk the palace moat** on Beijing’s Forbidden City card opens a public route outside the walls.
 

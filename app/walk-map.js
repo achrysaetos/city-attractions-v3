@@ -44,11 +44,13 @@ function walkStreets(net, walks) {
     const routes = list && new Set(list);
     const lines = [new Path2D(),new Path2D()], shown = [];
     for (const edge of edges.values()) {
-      if (routes && !edge.walks.some(w => routes.has(w))) continue;
+      // A shared street in a filtered list should only select a matching walk.
+      const matches = routes ? edge.walks.filter(w => routes.has(w)) : edge.walks;
+      if (routes && !matches.length) continue;
       const { a,b,section } = edge, path = lines[section.quality-2];
       path.moveTo(a.x,a.y);
       path.lineTo(b.x,b.y);
-      shown.push(edge);
+      shown.push(routes ? { ...edge, walks:matches } : edge);
     }
     return { lines,shown };
   }
@@ -93,27 +95,11 @@ function walkStreets(net, walks) {
     }
     bitmap = texture;
     rendered = current;
-    return shades;
   }
-  let colors;
-  function draw(faded, focus) {
-    if (bitmap !== texture || rendered !== current || !surface.width) colors = render();
+  function draw(faded) {
+    if (bitmap !== texture || rendered !== current || !surface.width) render();
     surface.style.transform = terrain.style.transform;
     surface.style.opacity = faded ? '.29' : '1';
-    if (!focus) return;
-    const p = streetPoint(focus);
-    ctx.save();
-    ctx.beginPath();
-    ctx.arc(p.x,p.y,6,0,Math.PI*2);
-    ctx.fillStyle = '#fff';
-    ctx.fill();
-    ctx.lineWidth = 7;
-    ctx.strokeStyle = '#fff';
-    ctx.stroke();
-    ctx.lineWidth = 3.5;
-    ctx.strokeStyle = colors[focus.section.quality-2];
-    ctx.stroke();
-    ctx.restore();
   }
   return { draw,hit, find:url => pages.get(url), filter:list => { current = list ? paths(list) : all; } };
 }

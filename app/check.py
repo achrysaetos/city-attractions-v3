@@ -975,7 +975,7 @@ def check_walk_overlay(page, phone, press, track):
         return page.evaluate("""[viewState(),filters,$('results').scrollTop,root.dataset.sheet,
             groups.map(m=>[m.rows.map(p=>p.i),m.x,m.y,m.behind,m.dot,m.label])]""")
 
-    def street(lat, lon, grade):
+    def street(lat, lon, grade, direct=None):
         # Pan to a known stretch without opening the walk UI or choosing a
         # route programmatically. Use the real touch and pointer handlers.
         page.evaluate("p=>animateTo(centeredView(project(...p),560),false)", [lat, lon])
@@ -997,8 +997,18 @@ def check_walk_overlay(page, phone, press, track):
             page.touchscreen.tap(x, y)
         else:
             page.mouse.click(x, y)
-        page.wait_for_selector(".street-intro")
+        page.wait_for_selector(".walk-actions" if direct else ".street-intro")
+        frame()
         assert camera == page.evaluate("viewState()")
+        if direct:
+            assert page.url.endswith("#sh/walks/" + direct)
+        # The tap itself should be covered by the blue path, with no
+        # hollow green marker obscuring the selected line.
+        assert page.evaluate("""([x,y])=>{
+            const [r,g,b,a]=ctx.getImageData(x*V.ratio,y*V.ratio,1,1).data;
+            return a===255 && b>g && g>r;
+        }""", [x,y]), (lat,lon)
+        assert page.locator("#walkStreets").evaluate("e=>Number(e.style.opacity)<0.5")
 
     def pin():
         x,y,uid = page.evaluate("""() => {
@@ -1036,17 +1046,22 @@ def check_walk_overlay(page, phone, press, track):
     assert page.locator(".walk-grade").inner_text() == "Exceptional"
     actions = page.locator("#walkList .street-walk").evaluate_all("rows=>rows.map(e=>e.dataset.walk)")
     assert set(actions) == {"show:garden","show:anfu","show:hunan"} and len(actions)==3
+    current = page.locator('.street-walk[aria-current=true]')
+    assert current.get_attribute("data-walk") == "show:garden"
     assert page.locator("#walkList .street-why").count() == 3
     position = page.evaluate("viewState()")
-    press("show:garden")
-    assert page.url.endswith("#sh/walks/garden") and page.locator(".walk-intro").is_visible()
+    press("show:anfu")
+    assert page.url.endswith("#sh/walks/anfu") and page.locator(".walk-intro").is_visible()
     frame()
-    assert page.locator("#walkStreets").evaluate("e=>Number(e.style.opacity)<0.5")
+    assert page.evaluate("viewState()") == position
     assert page.evaluate("filters.category==='F'")
     press('[data-category=F]')
     frame()
     assert page.evaluate("!filters.category && walkUI.active() && groups.length>0")
     assert page.locator(".walk-intro").is_visible()
+    press("fit")
+    frame()
+    assert page.evaluate("viewState()") != position, "Show route should still fit the walk"
     pin()
     assert page.evaluate("activeModal==='walkPlace'")
     press("#modal [data-act=dismiss]")
@@ -1060,22 +1075,31 @@ def check_walk_overlay(page, phone, press, track):
     press("back")
     page.wait_for_selector(".street-intro")
     assert page.evaluate("viewState()") == position
+    assert current.get_attribute("data-walk") == "show:anfu"
     press("#walkButton")
     page.wait_for_selector("#walkPanel", state="hidden")
     assert page.locator("#walkKey").is_hidden() and page.locator("#walkPanel").is_hidden()
     assert page.url.endswith("#sh") and page.evaluate("viewState()")==position
     press("#walkButton")
+    # West Fuxing belongs to one walk. Open its actual detail in one tap.
+    street(31.21253, 121.43831, "exceptional", "garden")
+    assert "West Fuxing" in page.locator(".walk-here").inner_text()
+    assert not page.locator(".street-walk").count()
+    press("back")
+    page.wait_for_selector("#walkPanel", state="hidden")
     # Huashan Road beside Jing'an Temple is a standalone passage. Don't
     # attach nearby walks that never set foot on this section.
     street(31.225185, 121.440135, "worthwhile")
     assert page.locator(".walk-grade").inner_text() == "Worthwhile"
     assert not page.locator("#walkList .street-walk").count()
+    position = page.evaluate("viewState()")
     press("passage")
+    assert page.evaluate("viewState()") == position
     assert len(track()) == 4
     press("#walkButton")
     page.wait_for_selector("#walkPanel", state="hidden")
     assert page.url.endswith("#sh") and not page.evaluate("walkUI.enabled()")
-    print("Checked streets, shared and standalone stretches, place labels, filters, pins and camera.")
+    print("Checked one-tap, shared and standalone paths, place labels, filters, pins and camera.")
 
 
 def check_walks(page, phone, editions):
@@ -1108,8 +1132,10 @@ def check_walks(page, phone, editions):
     press("filter:loop")
     assert page.locator(".walk-card").count() >= 1
     press("filter:")
+    scale = page.evaluate("V.z")
     press("show:garden")
     assert page.url.endswith("#sh/walks/garden")
+    assert page.evaluate("V.z") == scale
     press("leg:0")
     assert page.locator('[data-walk="leg:0"]').get_attribute("aria-pressed") == "true"
     original = track()
