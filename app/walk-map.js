@@ -35,25 +35,49 @@ function streetPoint({ a,b,fraction=.5 }) {
   return screenXY({ x:a.x+(b.x-a.x)*fraction, y:a.y+(b.y-a.y)*fraction });
 }
 
-// Geometry lives in city-local kilometres. Reuse both strokes across pans
+// Geometry lives in city-local kilometres. Reuse strokes across pans
 // and zooms. A hit is measured against the line, never just its endpoints.
 function walkStreets(net, walks) {
   const edges = walkStreetIndex(net,walks), pages = new Map();
   for (const edge of edges.values()) pages.set(edge.url,edge);
+  const strokes = () => [new Path2D(),new Path2D(),new Path2D()];
+  function add(lines,grade,a,b) {
+    const line = lines[grade-1];
+    line.moveTo(a.x,a.y);
+    line.lineTo(b.x,b.y);
+  }
   function paths(list) {
     const routes = list && new Set(list);
-    const lines = [new Path2D(),new Path2D()], shown = [];
+    const lines = strokes(), shown = [];
     for (const edge of edges.values()) {
       if (routes && !edge.walks.some(w => routes.has(w))) continue;
-      const { a,b,section } = edge, path = lines[section.quality-2];
-      path.moveTo(a.x,a.y);
-      path.lineTo(b.x,b.y);
+      add(lines,edge.section.quality,edge.a,edge.b);
       shown.push(edge);
     }
     return { lines,shown };
   }
   const all = paths(), surface = $('walkStreets'), paint = surface.getContext('2d');
-  let current = all, bitmap, rendered;
+  let current = all, bitmap, rendered, colors;
+  let scene, background, highlight;
+  // Compose every unselected street in a single layer before fading it.
+  // Repeated edges and shared approaches then have the same opacity as
+  // the rest. Only a route can supply the ordinary links between grades.
+  function prepare(view) {
+    scene = view;
+    background = current.lines;
+    highlight = null;
+    for (const route of view.paths) {
+      const selected = route.kind === 'path' || route.kind === 'leg';
+      for (const id of route.path) {
+        const edge = edges.get(Math.abs(id));
+        if (!selected && edge && current === all) continue;
+        if (selected) highlight ||= strokes();
+        else if (background === current.lines) background = current.lines.map(p => new Path2D(p));
+        add(selected ? highlight : background,edge?.section.quality || 1,
+          net.points[net.from(id)],net.points[net.to(id)]);
+      }
+    }
+  }
   function hit(x,y,pad) {
     x = V.x + (x-V.ox)/V.z;
     y = V.y + (y-V.oy)/V.z;
@@ -67,59 +91,55 @@ function walkStreets(net, walks) {
     }
     return match && { ...match, fraction:alongLine(x,y,match.a,match.b) };
   }
-  // Use the same padded extent and transform as the street map. Only
-  // redraw thousands of segments when the basemap or walk filter changes.
-  function render() {
-    const { w,h,x,y,z,ox,oy,theme:dark } = texture;
+  // Use exactly the same colours and weights for selected and unselected
+  // streets. The two layers differ only in opacity.
+  function trace(c,lines,{x,y,z,ox,oy}) {
     const width = clamp(2.1+z*.014,2.35,5.4);
+    c.save();
+    c.translate(ox-x*z,oy-y*z);
+    c.scale(z,z);
+    c.lineCap = 'round';
+    c.lineJoin = 'round';
+    // Paint casings together so they never cut gaps through a junction.
+    for (const outline of [true,false]) {
+      lines.forEach((path,i) => {
+        c.strokeStyle = outline ? (texture.theme ? '#182830' : '#ffffff') : colors[i];
+        c.lineWidth = (width*(i===2 ? 1.15 : .89)+(outline ? 2 : 0))/z;
+        c.stroke(path);
+      });
+    }
+    c.restore();
+  }
+  // Use the same padded extent and transform as the street map.
+  function render() {
+    const { w,h } = texture;
     const style = getComputedStyle(root);
-    const shades = ['--worthwhile','--exceptional'].map(name => style.getPropertyValue(name).trim());
+    colors = ['--walk-connector','--worthwhile','--exceptional'].map(name => style.getPropertyValue(name).trim());
     surface.width = terrain.width;
     surface.height = terrain.height;
     surface.style.width = w+'px';
     surface.style.height = h+'px';
     paint.setTransform(surface.width/w,0,0,surface.height/h,0,0);
-    paint.translate(ox-x*z,oy-y*z);
-    paint.scale(z,z);
-    paint.lineCap = 'round';
-    paint.lineJoin = 'round';
-    // Paint casings together so they never cut gaps through a junction.
-    for (const outline of [true,false]) {
-      current.lines.forEach((path,i) => {
-        paint.strokeStyle = outline ? (dark ? '#182830' : '#ffffff') : shades[i];
-        paint.lineWidth = (width*(i ? 1.15 : .89)+(outline ? 2 : 0))/z;
-        paint.stroke(path);
-      });
-    }
+    trace(paint,background,texture);
     bitmap = texture;
-    rendered = current;
-    return shades;
+    rendered = background;
   }
-  let colors;
-  function draw(faded, focus) {
-    if (bitmap !== texture || rendered !== current || !surface.width) colors = render();
+  function draw(view) {
+    if (scene !== view) prepare(view);
+    if (bitmap !== texture || rendered !== background || !surface.width) render();
     surface.style.transform = terrain.style.transform;
-    surface.style.opacity = faded ? '.29' : '1';
-    if (!focus) return;
-    const p = streetPoint(focus);
-    ctx.save();
-    ctx.beginPath();
-    ctx.arc(p.x,p.y,6,0,Math.PI*2);
-    ctx.fillStyle = '#fff';
-    ctx.fill();
-    ctx.lineWidth = 7;
-    ctx.strokeStyle = '#fff';
-    ctx.stroke();
-    ctx.lineWidth = 3.5;
-    ctx.strokeStyle = colors[focus.section.quality-2];
-    ctx.stroke();
-    ctx.restore();
+    surface.style.opacity = highlight ? '.2' : '1';
+    if (highlight) trace(ctx,highlight,V);
   }
-  return { draw,hit, find:url => pages.get(url), filter:list => { current = list ? paths(list) : all; } };
+  function filter(list) {
+    current = list ? paths(list) : all;
+    scene = null;
+  }
+  return { draw,hit, find:url => pages.get(url),filter };
 }
 
-// The map and list use the same projected route lines. Labels can move to
-// make room, but junctions and endpoints stay at their actual coordinates.
+// Labels and taps use the same projected geometry as the street layer.
+// Keep the entire line interactive, including a faded section.
 function walkMap() {
   let targets = [], lines = [];
   const type = '-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif';
@@ -134,52 +154,19 @@ function walkMap() {
     }
     return points.at(-1);
   }
-  function draw(scene, boxes) {
-    const dark = isDark(), b = viewBox();
-    const blue = dark ? '#57afff' : '#076aea', ink = dark ? '#c6e3ff' : '#074da9';
-    const paper = dark ? '#1d242f' : '#fff', shadow = dark ? '#101825e6' : '#fff';
-    const faded = dark ? '#538ecc' : '#699ee6';
+  function layout(scene) {
+    const b = viewBox();
     const paths = scene.paths.map(p => ({ ...p, pts:p.points.map(screenXY) }));
-    const anchors = [], busy = [], track = [];
+    const anchors = [], track = [];
+    const marks = scene.marks.map(m => ({ ...m,...screenXY(m.point) }));
+    const loop = marks.some(m => m.type === 'loop');
     lines = [];
     targets = [];
-    ctx.save();
-    ctx.lineJoin = 'round';
-    ctx.lineCap = 'round';
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    function stroke(points, color, width) {
-      ctx.beginPath();
-      for (const point of points) ctx.lineTo(point.x, point.y);
-      ctx.lineWidth = width;
-      ctx.strokeStyle = color;
-      ctx.stroke();
-    }
-    function dot(p, radius, color, edge, size = 2) {
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, radius, 0, Math.PI * 2);
-      ctx.fillStyle = color;
-      ctx.fill();
-      if (edge) {
-        ctx.strokeStyle = edge;
-        ctx.lineWidth = size;
-        ctx.stroke();
-      }
-    }
-    const inside = (x,y,dx,dy) => x-dx>b.l+4 && x+dx<b.r-4 && y-dy>b.t+4 && y+dy<b.b-4;
-    const canFit = (x,y,w,h) => inside(x,y,w,h) && !boxes.some(box => overlaps(box,x,y,w+4,h+3));
-    function occupy(x,y,rx,ry,action) {
-      const rect = [x-rx, y-ry, x+rx, y+ry];
-      boxes.push(rect);
-      if (action) targets.push({ rect, action });
-    }
     for (const p of paths) {
       const { kind, pts, action } = p;
       if (pts.length < 2) continue;
-      const overview = kind === 'overview', alt = kind === 'alt', dim = kind === 'dim';
-      const width = overview ? clamp(V.z * .035, 3.4, 5) : alt || dim ? 4.6 : 6;
-      const color = alt ? (dark ? '#899bb0' : '#8c9bae') : overview ? faded : dim ? faded : blue;
-      const visible = [];
+      const overview = kind === 'overview', alt = kind === 'alt';
+      let visible = false;
       for (let i = 1; i < pts.length; i++) {
         const u = pts[i-1], v = pts[i];
         if (Math.max(u.x,v.x) < b.l-10 || Math.min(u.x,v.x) > b.r+10 ||
@@ -187,21 +174,19 @@ function walkMap() {
         // A shared stretch belongs to the selected line. Only the part
         // where two alternatives diverge should switch the selection.
         if (action || kind === 'path') lines.push({ a:u, b:v, action:action || '' });
-        visible.push(pts[i]);
+        visible = true;
         if (!alt) {
           const count = Math.max(1,Math.ceil(distance(u,v) / 17));
           for (let j = 0; j < count; j++) track.push({ x:u.x + j*(v.x-u.x)/count, y:u.y + j*(v.y-u.y)/count });
         }
       }
-      if (!visible.length) continue;
-      stroke(pts, shadow, width + (overview ? 2.5 : 4));
-      stroke(pts, color, width);
+      if (!visible) continue;
       if (p.label) {
         anchors.unshift({ action, label:p.label, line:p.labelLine?.map(screenXY) || pts, radius:4,
           type:overview ? 'overview' : alt ? 'alt' : 'walk' });
       }
-      // Simple chevrons convey direction without numbering every bend.
-      if (kind !== 'path' && kind !== 'leg') continue;
+      // A loop has just one endpoint. Show its direction along the line.
+      if (kind !== 'path' || !loop) continue;
       let next = 96;
       for (let i = 1; i < pts.length; i++) {
         const a = pts[i-1], z = pts[i], length = distance(a,z);
@@ -211,7 +196,13 @@ function walkMap() {
             ctx.save();
             ctx.translate(a.x+f*(z.x-a.x),a.y+f*(z.y-a.y));
             ctx.rotate(Math.atan2(z.y-a.y,z.x-a.x));
-            stroke([{ x:-2.2,y:-3.5 },{ x:1.8,y:0 },{ x:-2.2,y:3.5 }],paper,1.8);
+            ctx.beginPath();
+            ctx.moveTo(-2,-2.5);
+            ctx.lineTo(1.5,0);
+            ctx.lineTo(-2,2.5);
+            ctx.strokeStyle = isDark() ? '#1d242f' : '#fff';
+            ctx.lineWidth = 1.6;
+            ctx.stroke();
             ctx.restore();
           }
           next += 157;
@@ -219,34 +210,61 @@ function walkMap() {
         next -= length;
       }
     }
+    // Protect the full route even as the user selects individual legs.
+    // Hover previews have no stops and should never shift a place label.
+    function clear({x,y,w,h}) {
+      return !marks.some(m => Math.abs(m.x-x)<w/2+17 && Math.abs(m.y-y)<h/2+16) &&
+        !track.some(p => Math.abs(p.x-x)<w/2+6 && Math.abs(p.y-y)<h/2+6);
+    }
+    return { clear:marks.length ? clear : null, annotate:boxes => annotate(boxes,marks,track,anchors) };
+  }
+  function annotate(boxes,marks,track,anchors) {
+    const dark = isDark(), b = viewBox();
+    const green = dark ? '#56e0a4' : '#09935a', ink = dark ? '#b9eed7' : '#07603e';
+    const paper = dark ? '#1d242f' : '#fff', shadow = dark ? '#101825e6' : '#fff';
+    const inside = (x,y,dx,dy) => x-dx>b.l+4 && x+dx<b.r-4 && y-dy>b.t+4 && y+dy<b.b-4;
+    const canFit = (x,y,w,h) => inside(x,y,w,h) && !boxes.some(box => overlaps(box,x,y,w+4,h+3));
+    function occupy(x,y,rx,ry,action) {
+      const rect = [x-rx, y-ry, x+rx, y+ry];
+      boxes.push(rect);
+      if (action) targets.push({ rect, action });
+    }
+    ctx.save();
+    ctx.lineJoin = 'round';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
     const labels = [];
-    for (const item of scene.marks) {
-      const { label, action, type:kind } = item;
-      const p = screenXY(item.point);
-      const { x,y } = p, terminal = kind === 'start' || kind === 'finish' || kind === 'loop';
-      const radius = terminal ? 10 : kind === 'stop' ? 8 : 4.3;
+    for (const item of marks) {
+      const { label, action, type:kind, x,y } = item;
+      const terminal = kind === 'start' || kind === 'finish' || kind === 'loop';
+      const radius = terminal ? 7 : 4;
       if (!inside(x,y,1,1)) continue;
-      if (blocked(p,boxes,radius+2)) {
-        // A place pin often sits right on an endpoint. Preserve its name
-        // and hit target, then label the start or finish alongside it.
-        if (terminal || kind === 'stop') labels.push({ ...item, x,y, radius:16, label:item.short });
+      // User-added stops and suggested destinations still have names.
+      // Do not add circles at intermediate points or beneath time labels.
+      if (!terminal) {
+        if (label) labels.push({ ...item,x,y,radius });
         continue;
       }
-      if (busy.some(q => distance(q,p) < q.radius + radius + (terminal ? 0 : 4))) continue;
-      if (terminal) {
-        ctx.save();
-        ctx.shadowColor = '#152b563f'; ctx.shadowBlur = 6; ctx.shadowOffsetY = 1;
-        dot(p,radius,paper);
-        ctx.restore();
-        dot(p,radius-1,kind === 'finish' ? (dark ? '#ff837c' : '#ec4f42') : blue,paper,2.6);
-        if (kind !== 'finish') dot(p,3.5,paper);
-        else { ctx.fillStyle = paper; ctx.fillRect(x-3,y-3,6,6); }
-      } else if (kind === 'stop') {
-        dot(p,radius,paper,blue,3.6);
-      } else {
-        dot(p,radius,paper,blue,2.4);
+      if (blocked(item,boxes,radius+2)) {
+        // A place pin often sits right on an endpoint. Preserve its name
+        // and hit target, then label the start or finish alongside it.
+        labels.push({ ...item, x,y, radius:16, label:item.short });
+        continue;
       }
-      busy.push({ ...p,radius });
+      ctx.beginPath();
+      if (kind === 'finish') ctx.roundRect(x-6,y-6,12,12,3);
+      else ctx.arc(x,y,radius,0,Math.PI*2);
+      ctx.fillStyle = kind === 'finish' ? (dark ? '#ff837c' : '#e95446') : green;
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = paper;
+      ctx.stroke();
+      if (kind !== 'finish') {
+        ctx.beginPath();
+        ctx.arc(x,y,3,0,Math.PI*2);
+        ctx.fillStyle = paper;
+        ctx.fill();
+      }
       occupy(x,y,radius+2,radius+2,action);
       if (label) labels.push({ ...item, x,y,radius });
     }
@@ -279,7 +297,7 @@ function walkMap() {
         const tx = x+best[0], ty = y+best[1];
         ctx.save();
         if (plate) {
-          ctx.fillStyle = kind === 'walk' ? (dark ? '#0e5fb7' : '#086ce3') : paper;
+          ctx.fillStyle = kind === 'walk' ? '#067345' : paper;
           ctx.shadowColor = dark ? '#0008' : '#152f5336';
           ctx.shadowBlur = 6; ctx.shadowOffsetY = 1.6;
           ctx.beginPath();
@@ -309,13 +327,9 @@ function walkMap() {
           ({ x,y } = p);
           if (put(label)) { fallback = p; shown = true; break; }
         }
-        if (fallback) {
-          if (!shown && plate) {
-            ({ x,y } = fallback);
-            put(label,true);
-          }
-          if (kind !== 'alt') dot(fallback,radius,paper,kind === 'overview' ? faded : blue,2.4);
-          occupy(fallback.x,fallback.y,radius+2,radius+2,action);
+        if (fallback && !shown && plate) {
+          ({ x,y } = fallback);
+          put(label,true);
         }
       } else if (!put(label) && short) put(short,true);
     }
@@ -332,5 +346,5 @@ function walkMap() {
     }
     return match;
   }
-  return { draw, hit };
+  return { layout, hit };
 }

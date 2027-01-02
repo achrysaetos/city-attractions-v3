@@ -2,12 +2,14 @@
 #atlas {
   --exceptional: #09935a;
   --worthwhile: #75cea1;
+  --walk-connector: #609383;
   --walk-ink: #067345;
   --walk-tint: #e6f6ed;
 }
 :root[data-theme=dark] #atlas {
   --exceptional: #56e0a4;
   --worthwhile: #579c88;
+  --walk-connector: #94b9ac;
   --walk-ink: #72e5ad;
   --walk-tint: #183c33;
 }
@@ -331,25 +333,24 @@
 }
 .walk-terminal::before { top: 50%; }
 .walk-terminal.finish::before { top: 0; bottom:50%; }
-.walk-terminal::after, .walk-leg::after, .route-dot {
+.walk-terminal::after, .route-dot {
   content: '';
   position: absolute;
   width: 12px;
   height: 12px;
-  border: 3px solid var(--blue);
+  border: 3px solid var(--exceptional);
   box-sizing: border-box;
   border-radius: 50%;
   background: var(--panel);
   left: 8px;
   top: calc(50% - 6px);
 }
-.walk-terminal.finish::after, .plan-row:last-child .route-dot { border-color: #e95446; background:#e95446; }
-.walk-leg::after { top: 15px; width:10px; height:10px; left:9px; border:2px solid var(--soft); }
+.walk-terminal.finish::after, .plan-row:last-child .route-dot { border-color: #e95446; background:#e95446; border-radius:3px; }
 .leg-line strong { font-size: 15px; line-height: 1.3; letter-spacing: -.28px; font-weight: 630; }
 .leg-line small { font-size: 12.5px; white-space: nowrap; color: var(--muted); }
 .leg-text { display: block; color: var(--sub); margin-top: 4px; font-size: 14px; line-height: 1.44; }
-.walk-leg[aria-pressed=true] { background: var(--pale); }
-.walk-leg[aria-pressed=true]::after { border-color: var(--blue); background: var(--blue); }
+.walk-leg[aria-pressed=true] { background: var(--walk-tint); }
+.walk-leg[aria-pressed=true]::before { width: 4px; left: 12px; border-radius: 2px; background: var(--exceptional); }
 .walk-place { display: flex; gap: 6px; align-items: center; }
 .walk-place + .walk-place { border-top: 1px solid var(--hair); }
 .walk-place button:first-child {
@@ -434,12 +435,17 @@
 }
 .plan-compare strong { font-size: 14px; font-weight: 650; letter-spacing: -.24px; }
 .plan-compare small { color: var(--muted); font-size: 12px; max-width: 100%; }
-.plan-compare button[aria-pressed=true], .walk-times button[aria-pressed=true] {
+.walk-times button[aria-pressed=true] {
   color: var(--link);
   background: var(--pale);
   box-shadow: inset 0 0 0 1.5px var(--blue);
 }
-.plan-compare [aria-pressed=true] small { color: var(--link); }
+.plan-compare button[aria-pressed=true] {
+  color: var(--walk-ink);
+  background: var(--walk-tint);
+  box-shadow: inset 0 0 0 1.5px var(--exceptional);
+}
+.plan-compare [aria-pressed=true] small { color: inherit; }
 .plan-more { justify-content: flex-start; min-height: 44px; margin-top: 8px; }
 .walk-example { border-top: 1px solid var(--hair); }
 .plan-saved { padding: 9px 5px 9px 0; min-height: 56px; }
@@ -461,7 +467,7 @@
   width: calc(100% + 16px);
   border-radius: 10px;
 }
-.plan-highlights button[aria-pressed=true] { background: var(--pale); color: var(--link); }
+.plan-highlights button[aria-pressed=true] { background: var(--walk-tint); color: var(--walk-ink); }
 .plan-highlights button small { display: flex; gap: 4px; align-items: center; }
 .street-list li {
   display: flex;

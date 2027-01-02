@@ -975,6 +975,25 @@ def check_walk_overlay(page, phone, press, track):
         return page.evaluate("""[viewState(),filters,$('results').scrollTop,root.dataset.sheet,
             groups.map(m=>[m.rows.map(p=>p.i),m.x,m.y,m.behind,m.dot,m.label])]""")
 
+    def tap(x, y):
+        if phone:
+            page.touchscreen.tap(x, y)
+        else:
+            page.mouse.click(x, y)
+        frame()
+
+    def stroke(x, y, grade, layer="canvas"):
+        # Check the actual stroke against the palette on either the padded
+        # street bitmap or the full-opacity selection above it.
+        return page.evaluate("""([x,y,grade,id])=>{
+            const layer=$(id), rect=layer.getBoundingClientRect();
+            const pixel=layer.getContext('2d').getImageData(
+              (x-rect.left)*layer.width/rect.width,(y-rect.top)*layer.height/rect.height,1,1).data;
+            const hex=getComputedStyle(root).getPropertyValue('--'+grade).trim();
+            return pixel[3]===255 && pixel.slice(0,3).every((v,i)=>
+              Math.abs(v-parseInt(hex.slice(1+2*i,3+2*i),16))<3);
+        }""", [x,y,grade,layer])
+
     def street(lat, lon, grade):
         # Pan to a known stretch without opening the walk UI or choosing a
         # route programmatically. Use the real touch and pointer handlers.
@@ -982,23 +1001,12 @@ def check_walk_overlay(page, phone, press, track):
         frame()
         x, y = page.evaluate("[viewBox().cx,viewBox().cy]")
         assert page.evaluate("([x,y])=>walkUI.cursor(x,y)", [x,y]) == "pointer"
-        # Confirm that the visual stroke agrees with both the key and
-        # the hit target, including the padded bitmap's translation.
-        assert page.evaluate("""([x,y,grade])=>{
-            const layer=$('walkStreets'), rect=layer.getBoundingClientRect();
-            const pixel=layer.getContext('2d').getImageData(
-              (x-rect.left)*layer.width/rect.width,(y-rect.top)*layer.height/rect.height,1,1).data;
-            const hex=getComputedStyle(root).getPropertyValue('--'+grade).trim();
-            return pixel[3]===255 && pixel.slice(0,3).every((v,i)=>
-              Math.abs(v-parseInt(hex.slice(1+2*i,3+2*i),16))<3);
-        }""", [x,y,grade])
+        assert stroke(x, y, grade, "walkStreets")
         camera = page.evaluate("viewState()")
-        if phone:
-            page.touchscreen.tap(x, y)
-        else:
-            page.mouse.click(x, y)
+        tap(x, y)
         page.wait_for_selector(".street-intro")
         assert camera == page.evaluate("viewState()")
+        assert stroke(x, y, grade), "A selection marker covered the selected street"
 
     def pin():
         x,y,uid = page.evaluate("""() => {
@@ -1041,7 +1049,7 @@ def check_walk_overlay(page, phone, press, track):
     press("show:garden")
     assert page.url.endswith("#sh/walks/garden") and page.locator(".walk-intro").is_visible()
     frame()
-    assert page.locator("#walkStreets").evaluate("e=>Number(e.style.opacity)<0.5")
+    assert page.locator("#walkStreets").evaluate("e=>Number(e.style.opacity)===0.2")
     assert page.evaluate("filters.category==='F'")
     press('[data-category=F]')
     frame()
@@ -1075,7 +1083,37 @@ def check_walk_overlay(page, phone, press, track):
     press("#walkButton")
     page.wait_for_selector("#walkPanel", state="hidden")
     assert page.url.endswith("#sh") and not page.evaluate("walkUI.enabled()")
-    print("Checked streets, shared and standalone stretches, place labels, filters, pins and camera.")
+
+    # On Yongjia the ungraded connection along the hotel gardens joins
+    # a featured café street. Tap both, including the faded leg, in place.
+    press("#walkButton")
+    press("#walkKey [data-walk=browse]")
+    press("show:yongjia")
+    page.evaluate("animateTo(centeredView(project(31.21425,121.461105),560),false)")
+    frame()
+    camera = page.evaluate("viewState()")
+    link = page.evaluate("[viewBox().cx,viewBox().cy]")
+    cafe = page.evaluate("Object.values(screenXY(project(31.21334,121.46028)))")
+    assert stroke(*link, "walk-connector") and stroke(*cafe, "exceptional")
+    tap(*link)
+    assert page.locator('[data-walk="leg:1"]').get_attribute("aria-pressed") == "true"
+    assert stroke(*link, "walk-connector") and not stroke(*cafe, "exceptional")
+    assert stroke(*cafe, "exceptional", "walkStreets")
+    tap(*cafe)
+    assert page.locator('[data-walk="leg:2"]').get_attribute("aria-pressed") == "true"
+    assert stroke(*cafe, "exceptional") and not stroke(*link, "walk-connector")
+    assert stroke(*link, "walk-connector", "walkStreets")
+    tap(*cafe)
+    assert camera == page.evaluate("viewState()")
+    assert stroke(*link, "walk-connector") and stroke(*cafe, "exceptional")
+    press("back")
+    page.wait_for_selector("#walkList")
+    page.mouse.move(0, 0)
+    frame()
+    assert page.locator("#walkStreets").evaluate("e=>Number(e.style.opacity)===1")
+    press("#walkButton")
+    page.wait_for_selector("#walkPanel", state="hidden")
+    print("Checked shared streets, links, route and section opacity, place labels, filters, pins and camera.")
 
 
 def check_walks(page, phone, editions):
