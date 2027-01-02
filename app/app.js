@@ -232,6 +232,7 @@ const action = {
     setSheet(next, $('panel').offsetHeight);
   },
   locate: revealMap,
+  close: dismissPlace,
   back: stepBack,
   share: sharePlace,
   directions,

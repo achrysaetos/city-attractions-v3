@@ -725,6 +725,11 @@ function detailLink(key, icon, title) {
     '</button>'
   );
 }
+function placeNavigation(back, closeLabel = 'Close place') {
+  const label = esc(back || closeLabel);
+  return '<button type="button" class="circle" data-act="' + (back ? 'back' : 'close') +
+    '" aria-label="' + label + '" title="' + label + '">' + ico(back ? 'back' : 'x', 19) + '</button>';
+}
 function detailHTML(p) {
   const title = shortTitle(p);
   const loc =
@@ -777,21 +782,13 @@ function detailHTML(p) {
     guide && '<span class="guide-count">' + guide + ico('chev', 14) + '</span>'
   );
   const back = detailStack.length
-    ? 'Back to ' + esc(shortTitle(detailStack.at(-1).p))
-    : beforeDetail?.collapsed
-      ? 'Back to map'
-      : 'Back to places';
+    ? 'Back to ' + shortTitle(detailStack.at(-1).p)
+    : beforeDetail?.back;
   return (
     '<div id="placeBody" class="scroll" tabindex="-1" aria-labelledby="placeName" style="' +
     categoryStyle(p.c) +
     '">' +
-    '<div class="detail-bar"><button type="button" class="circle" data-act="back" aria-label="' +
-    back +
-    '" title="' +
-    back +
-    '">' +
-    ico('back', 19) +
-    '</button><div class="eyebrow">' +
+    '<div class="detail-bar">' + placeNavigation(back) + '<div class="eyebrow">' +
     byline +
     '</div><div class="inline">' +
     heart(p, 'circle') +
@@ -914,6 +911,11 @@ function openPlace(id, opts = {}) {
   }
   openGuide('Place details');
   selected = p;
+  // A pin or a direct link is a selection. Only an explicit list choice
+  // has a parent to go back to. Keep that distinction through Nearby.
+  if (!detailStack.length && opts.track !== false) {
+    beforeDetail.back = opts.fromList ? (beforeDetail.group ? 'Back to places here' : 'Back to places') : '';
+  }
   beforeDetail.group = null;
   $('detail').innerHTML = detailHTML(p);
   positionGuide(
@@ -926,6 +928,13 @@ function openPlace(id, opts = {}) {
   if (!opts.fromMap) focusPlace(p);
   document.title = p.n + ' · ' + city.city + ' · City Atlas';
   updateFragment(id, opts.record !== false && opts.track !== false, replace);
+}
+function dismissPlace() {
+  // A map dismissal clears the selection without reopening a shared
+  // pin or dialog. Consume a direct visit's history entry just once.
+  if (detailStack.length) return closeDetail(true);
+  if (beforeDetail) beforeDetail.reopen = null;
+  stepBack();
 }
 function stepBack() {
   if (!selected) return closeDetail();
@@ -979,9 +988,7 @@ function showGroup(rows, top = 0, sheet = 'half') {
   openGuide('Places here');
   beforeDetail.group = rows;
   $('detail').innerHTML =
-    '<div class="choice-heading"><button type="button" class="circle" data-act="back" aria-label="' +
-    (beforeDetail.collapsed ? 'Back to map' : 'Back to places') +
-    '">' + ico('back', 19) + '</button><h2>Places here</h2>' +
+    '<div class="choice-heading">' + placeNavigation('', 'Close places here') + '<h2>Places here</h2>' +
     '<button type="button" class="only-mobile" data-act="size" aria-label="Show places">' +
     ico('chevDown', 16) + '</button></div>' +
     '<div id="placeChoices" class="scroll" tabindex="-1" aria-label="Places here">' +
@@ -989,7 +996,7 @@ function showGroup(rows, top = 0, sheet = 'half') {
     '</div>';
   positionGuide(screenXY(rows[0].xy), sheet, height);
   $('placeChoices').scrollTop = top;
-  if (!mobile.matches) $('detail').querySelector('[data-act="back"]').focus({ preventScroll: true });
+  if (!mobile.matches) $('detail').querySelector('[data-act="close"]').focus({ preventScroll: true });
 }
 function rememberGroup() {
   const rows = beforeDetail.group, top = $('placeChoices').scrollTop, sheet = root.dataset.sheet;

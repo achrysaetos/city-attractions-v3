@@ -20,7 +20,7 @@ Select a category above the map to see its ranked list. Select it again to retur
 
 ## Read a place card
 
-One floating panel shows the list or the selected place. Use the back arrow to return to the same spot in the list with your filters intact. If the panel would cover the pin you tapped on a wide screen, it opens on the other side. On a phone, tap **Place details** or drag the handle up to read the full card. Search includes local names and stops within larger visits. **Nearby** draws from the full city list within 2 km of the pin. Distances to stations and other places are straight-line estimates.
+One floating panel shows the list or the selected place. Tap **×** or an empty part of the map to dismiss a pin. If you opened a place from a list or another place, the back arrow returns you there with your filters and scroll position intact. If the panel would cover the pin you tapped on a wide screen, it opens on the other side. On a phone, tap **Place details** or drag the handle up to read the full card. Search includes local names and stops within larger visits. **Nearby** draws from the full city list within 2 km of the pin. Distances to stations and other places are straight-line estimates.
 
 **Why we picked it** shows the selection rationale, ranks, dated public ratings and source links. The headline rating comes from the recorded platform with the largest sample. The guide count credits one source per independent origin represented in a qualifying pair. Other references remain available separately. The app skips missing ratings and visitor links. Rebuilding from a legacy export without qualifying-source indices keeps the references and omits the count.
 
@@ -32,7 +32,7 @@ The 12 Asian cities have [860 featured walks](../walks/ASIA.md). **Walks** start
 
 Tap a green street to highlight the path in yellow. The map stays put. If one walk uses the street, its details open immediately. If several share it, **Walks here** highlights the first matching walk. Choose another to switch routes. A standalone stretch highlights just that section, with **Walk this stretch** available to open the planner.
 
-Each street you tap replaces the previous selection. **×** clears the highlight and leaves the green streets visible. Browser Back skips earlier map selections. When you open a walk from a list, the panel’s back arrow returns to that list, including your choice on a shared street.
+Each street you tap replaces the previous selection. Tap empty map space or **×** to clear the highlight and leave the green streets visible. Browser Back skips earlier map selections. When you open a walk from a list, the panel’s back arrow returns to that list, including your choice on a shared street.
 
 Choosing a walk from the list keeps your zoom and pans only if the route is off screen. Use **Show route** or the map’s fit button to see the entire walk, including connecting streets. A link opened directly starts with the whole route in view.
 

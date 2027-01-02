@@ -1047,7 +1047,7 @@ function setupMapEvents() {
     if (label) openMarker({ rows: [label.rows[0]] });
     else if (marker) openMarker(marker);
     else if (walkUI.tap(e.clientX, e.clientY)) return;
-    else if (beforeDetail) closeDetail(true);
+    else if (beforeDetail) dismissPlace();
     else if (mobile.matches && root.dataset.sheet === 'half') setSheet('peek');
   }
   for (const event of ['pointerup', 'pointercancel', 'lostpointercapture'])

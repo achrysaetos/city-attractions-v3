@@ -619,6 +619,22 @@ def check_city_list(page, press, data, phone):
     check_visible(set(cities))
 
 
+def tap_empty_map(page, phone):
+    """Find an exposed patch clear of labels, markers and walk hit targets."""
+    point = page.evaluate("""() => {
+        const box=viewBox();
+        for(let y=box.t+36; y<box.b-28; y+=29) {
+            for(let x=box.l+36; x<box.r-28; x+=29) {
+                if (document.elementFromPoint(x,y)===canvas && !namedPlace(x,y) &&
+                    !walkUI.cursor(x,y,22)) return [x,y];
+            }
+        }
+    }""")
+    assert point, "No empty map space exposed"
+    tap = page.touchscreen.tap if phone else page.mouse.click
+    tap(*point)
+
+
 def check_map(page, phone):
     page.evaluate("chooseCity('sh')")
     check_markers(page)
@@ -648,6 +664,7 @@ def check_map(page, phone):
     tap = page.touchscreen.tap if phone else page.mouse.click
     tap(point["x"], point["y"])
     page.wait_for_selector('#placeBody h2:text-is("The Bund")')
+    assert page.locator('#detail [data-act=close]').get_attribute('aria-label') == 'Close place'
     assert page.locator('#browse').is_hidden()
     assert camera() == start
     page.wait_for_selector(".marker.active")
@@ -668,14 +685,23 @@ def check_map(page, phone):
     assert choices.evaluate_all("els => els.map(el => el.dataset.open)") == group["ids"]
     choices.first.tap() if phone else choices.first.click()
     page.wait_for_function("id => selected?.i === id", arg=group["ids"][0])
+    assert page.locator('#detail [data-act=back]').get_attribute('aria-label') == 'Back to places here'
     assert camera() == start
     page.go_back()
     page.wait_for_selector("#placeChoices")
     assert choices.evaluate_all("els => els.map(el => el.dataset.open)") == group["ids"]
-    back = page.locator('#detail [data-act="back"]')
-    back.tap() if phone else back.click()
+    close = page.locator('#detail [data-act="close"]')
+    assert close.get_attribute('aria-label') == 'Close places here'
+    close.tap() if phone else close.click()
     page.wait_for_selector("#browse")
     assert camera() == start
+    # Blank space clears the selection instead of re-opening the shared list.
+    tap(group["x"], group["y"])
+    choices.first.tap() if phone else choices.first.click()
+    page.wait_for_selector("#placeBody")
+    tap_empty_map(page, phone)
+    page.wait_for_selector("#browse")
+    assert page.locator("#placeChoices").count() == 0 and camera() == start
     page.evaluate("chooseCity('sh'); setCategory('S')")
     check_markers(page)
     start = camera()
@@ -691,7 +717,11 @@ def check_map(page, phone):
         assert camera() == start
         assert page.evaluate("""({x,y}) => document.elementFromPoint(x,y)?.closest('.marker')
             ?.classList.contains('active')""", pin)
-        page.go_back()
+        assert close.is_visible()
+        if dot:
+            close.tap() if phone else close.click()
+        else:
+            tap_empty_map(page, phone)
         page.wait_for_function("!selected && filters.category === 'S'")
         assert camera() == start
     # Two restaurants at the same pin must both be reachable at full zoom.
@@ -1033,7 +1063,7 @@ def check_walk_overlay(page, phone, press, track):
     assert page.evaluate("selected.i") == uid and page.evaluate("walkUI.enabled()")
     assert page.locator("#walkButton").is_visible()
     assert page.evaluate("viewState()") == before[0]
-    press("#detail [data-act=back]")
+    press("#detail [data-act=close]")
     page.wait_for_selector("#walkKey")
     press('[data-category=F]')
     assert page.evaluate("results.length && results.every(p=>p.c==='F')")
@@ -1096,6 +1126,22 @@ def check_walk_overlay(page, phone, press, track):
     assert not page.locator(".street-walk").count()
     press("close")
     page.wait_for_selector("#walkPanel", state="hidden")
+    # Empty space clears the yellow line in one tap, even from a walk
+    # chosen from a shared street. The green layer and camera stay put.
+    for stretch in [(31.21253, 121.43831, 'exceptional', 'garden'),
+                    (31.20742, 121.434215, 'exceptional'),
+                    (31.225185, 121.440135, 'worthwhile')]:
+        street(*stretch)
+        if page.locator('.street-walk').count():
+            press('show:anfu')
+            frame()
+        position = page.evaluate('viewState()')
+        tap_empty_map(page, phone)
+        page.wait_for_selector('#walkPanel', state='hidden')
+        frame()
+        assert page.url.endswith('#sh') and page.evaluate('walkUI.enabled() && !walkUI.active()')
+        assert page.evaluate("viewState()") == position
+        assert page.locator('#walkStreets').evaluate("e=>e.style.opacity==='1'")
     # A new map tap supersedes the whole selection, including a detail
     # opened from shared choices. Neither Close nor browser Back replays it.
     for browser_back in (False, True):
@@ -1122,6 +1168,13 @@ def check_walk_overlay(page, phone, press, track):
     assert page.locator(".walk-head [data-walk=back]").get_attribute("aria-label") == "Back to walks"
     press("back")
     page.wait_for_selector("#walkQuery")
+    press("show:garden")
+    page.evaluate("animateTo(centeredView(project(31.20742,121.434215),390),false)")
+    frame()
+    position = page.evaluate("viewState()")
+    tap_empty_map(page, phone)
+    page.wait_for_selector("#walkQuery")
+    assert page.evaluate("viewState()") == position
     press("close")
     page.wait_for_selector("#walkPanel", state="hidden")
     assert page.url.endswith("#sh")

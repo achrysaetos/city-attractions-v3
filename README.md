@@ -12,7 +12,7 @@ Start at [The Bund](https://achrysaetos.github.io/city-attractions-v3/#sh-c75611
 
 - **Set your pace.** Each city starts on **All**. Check **Best** for just the Essentials, or use **Filters → Trip length** for a two- or four-week shortlist.
 - **Explore a neighborhood.** Pan the map, select **Search this area**, then browse Areas, Sights, Food & Drink, Shops or Experiences. Search also works with local names.
-- **Tap a pin.** See why to go and what to book. The [Tower of London](https://achrysaetos.github.io/city-attractions-v3/#lo-tower) entry explains which tours come with admission and why the Ceremony of the Keys needs a separate ticket.
+- **Tap a pin.** See why to go and what to book. The [Tower of London](https://achrysaetos.github.io/city-attractions-v3/#lo-tower) entry explains which tours come with admission and why the Ceremony of the Keys needs a separate ticket. Tap **×** or empty map space to dismiss the pin.
 - **Save your picks.** Tap the heart on any place. Your list stays in your browser. Use **Manage saved places** to back it up or move it to another device.
 
 <p align="center">
@@ -25,7 +25,7 @@ Start at [The Bund](https://achrysaetos.github.io/city-attractions-v3/#sh-c75611
 
 **Walks** is on by default in all [12 Asian cities](walks/ASIA.md). Deep green marks exceptional stretches and light green marks worthwhile ones. Tap **Walks** to hide or show them.
 
-Tap a green street to highlight a walk in yellow without moving the map. Tap another street to switch walks or **×** to clear the selection. On Shanghai’s Wukang Road, three walks share the same block. The map highlights the first match, and you can choose another in **Walks here**. Use **Show route** to fit the whole walk on screen.
+Tap a green street to highlight a walk in yellow without moving the map. Tap another street to switch walks. Tap empty map space or **×** to clear the selection. On Shanghai’s Wukang Road, three walks share the same block. The map highlights the first match, and you can choose another in **Walks here**. Use **Show route** to fit the whole walk on screen.
 
 ![The garden houses walk highlighted in yellow on Wukang Road, with two other walks to choose from](docs/screenshots/wukang-road.jpg)
 

@@ -261,6 +261,10 @@ const walkUI = (() => {
       } else history.replaceState(null,'','#'+hash);
     } catch { /* Local documents can disable history. */ }
   }
+  function exitSelection() {
+    if (walkState()) history.back();
+    else leave(true);
+  }
   function back() {
     if (pick) return cancelPick();
     if (root.classList.contains('collapsed')) return setCollapsed(false);
@@ -271,8 +275,7 @@ const walkUI = (() => {
       return redrawPlan({ rebuild:true,refit:true,focus:'idea:'+index });
     }
     if (choicesPage) return open(choicesPage,false);
-    if (walkState()) history.back();
-    else leave(true);
+    exitSelection();
   }
   function head(title, actions = '') {
     const parent = walkState()?.parent;
@@ -1265,6 +1268,14 @@ const walkUI = (() => {
       if (hit) {
         const target = hit.walks.length === 1 ? hit.walks[0].id : hit.url;
         open(target,true,() => { street = hit; });
+      } else if (feature || street) {
+        // Blank map space clears the entire selection, including a walk
+        // opened from shared choices. Keep the map where it was tapped.
+        const parent = walkState()?.parent;
+        const list = parent === base && panelViews.get('');
+        if (list) list.camera = viewState();
+        else if (parent === origin.parent && parent !== edition) origin.camera = viewState();
+        exitSelection();
       } else if (!active()) return false;
       else if (mobile.matches && root.dataset.sheet === 'half') setSheet('peek');
     }
