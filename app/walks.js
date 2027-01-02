@@ -446,7 +446,7 @@ const walkUI = (() => {
       let icon = `<span class="walk-custom">${ico('path')}</span>`;
       if (intact(s)) {
         const points = network.line(s.path);
-        savedLines.push({ id:action,action,points,path:s.path,title:s.title });
+        savedLines.push({ id:action,action,points,title:s.title });
         icon = thumbnail(points);
       }
       return press(action,icon+`<span class="walk-name"><strong>${esc(s.title)}</strong>
@@ -472,17 +472,13 @@ const walkUI = (() => {
     $('walkQuery').value = '';
     filterList(true);
   }
-  function setView(paths,marks = []) {
-    view = { paths:paths.map(p => ({ ...p,points:network.line(p.path) })),marks };
-    scheduleMap();
-  }
   function overview() {
     const paths = visible.filter(w => w.action && hover !== w.id)
-      .map(w => ({ kind:'overview', path:w.path, action:w.action, label:w.title }));
+      .map(w => ({ kind:'overview', points:w.points, action:w.action, label:w.title }));
     const w = hover && visible.find(s => s.id===hover);
-    if (w) paths.push({ kind:'path', path:w.path, action:w.action || 'show:'+w.id, label:w.title });
-    else if (street) paths.push({ kind:'leg', path:street.section.path });
-    setView(paths);
+    if (w) paths.push({ kind:'path', points:w.points, action:w.action || 'show:'+w.id, label:w.title });
+    view = { paths, marks:[] };
+    scheduleMap();
   }
   function star(on) {
     return press('save',ico('heart',19),'circle walk-save',on?'Remove from saved walks':'Save walk',
@@ -513,10 +509,15 @@ const walkUI = (() => {
     const w = feature;
     const marks = [endMark(w.a,w.start,w.loop?'loop':'start','leg:0')];
     if (!w.loop) marks.push(endMark(w.b,w.finish,'finish','leg:'+(w.legs.length-1)));
+    for (const [i,s] of w.legs.entries()) {
+      if (i < w.legs.length-1) marks.push({ type:'via', point:point(network.to(s.path.at(-1))),
+        label:short(s.end), action:'leg:'+i });
+    }
     const paths = w.legs.map((s,i) => ({ kind:section<0 ? 'path' : i===section ? 'leg' : 'dim',
-      path:s.path, action:'leg:'+i }));
+      points:network.line(s.path), action:'leg:'+i }));
     if (section>=0) paths.push(paths.splice(section,1)[0]);
-    setView(paths,marks);
+    view = { paths, marks };
+    scheduleMap();
   }
   function detail() {
     const w = feature;
@@ -934,13 +935,14 @@ const walkUI = (() => {
     const part = !pick && stretches[section];
     if (part) {
       const path = chosen.path.slice(part.index,part.end);
-      paths.push({ kind:'dim', path:chosen.path });
-      paths.push({ kind:'leg', path, action:'stretch:'+section });
+      paths.push({ kind:'dim', points:network.line(chosen.path) });
+      paths.push({ kind:'leg', points:network.line(path), action:'stretch:'+section });
+      marks.push({ type:'via', point:point(network.from(path[0])), label:part.name, action:'stretch:'+section });
     } else if (chosen) {
       const other = chosen === estimate.direct ? estimate.choices.find(p => p!==chosen) || chosen : estimate.direct;
       if (other !== chosen) paths.push({ kind:'alt',action:'option:'+estimate.choices.indexOf(other),
-        path:other.path, labelLine:uniqueLine(other,chosen), label:clock(other.minutes) });
-      paths.push({ kind:'path', path:chosen.path,
+        points:network.line(other.path), labelLine:uniqueLine(other,chosen), label:clock(other.minutes) });
+      paths.push({ kind:'path', points:network.line(chosen.path),
         labelLine:other!==chosen && uniqueLine(chosen,other), label:other!==chosen && clock(chosen.minutes) });
     }
     rows.forEach((s,i) => {
@@ -951,7 +953,7 @@ const walkUI = (() => {
     if (ideas.length && !pick) {
       for (let i=ideas.length-1; i>=0; i--) {
         const item = ideas[i];
-        paths.push({ kind:i ? 'overview' : 'path', action:'idea:'+i, path:item.path,
+        paths.push({ kind:i ? 'overview' : 'path', action:'idea:'+i, points:network.line(item.path),
           label:clock(item.minutes) });
       }
       ideas.forEach((idea,i) => {
@@ -959,7 +961,8 @@ const walkUI = (() => {
         marks.push({ type:'via', point:point(end.node), label:short(end.name),action:'idea:'+i });
       });
     }
-    setView(paths,marks);
+    view = { paths, marks };
+    scheduleMap();
   }
   function stretch(i) {
     section = section===i ? -1 : i;
@@ -1222,10 +1225,10 @@ const walkUI = (() => {
     if (page !== 'plan' && streets.hit(x,y,pad)) return 'pointer';
     return pick || (page === 'plan' && !prepared) ? 'crosshair' : '';
   }
-  function draw() {
+  function draw(boxes) {
     if (!enabled() || !network) return;
-    streets.draw(view);
-    if (active()) return layer.layout(view);
+    streets.draw(!!view.paths.length,street);
+    if (active()) layer.draw(view,boxes);
   }
 
   function position(use = false) {

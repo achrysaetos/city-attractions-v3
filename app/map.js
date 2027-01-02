@@ -751,9 +751,10 @@ function mapLabels(boxes) {
     const size = m.dot ? 10 : m.selected ? 44 : mobile.matches ? 26 : 30;
     occupy(m.x, m.y, size, size, m);
   }
-  const route = walkUI.draw();
   function routeAndLocation() {
-    route?.annotate(boxes);
+    // Resolve the usual place labels first. Streets go underneath, and
+    // route annotations must fit around the names and icons already there.
+    walkUI.draw(boxes);
     if (!userPoint) return;
     const { x, y } = screenXY(userPoint);
     const circle = (radius, color) => {
@@ -781,9 +782,6 @@ function mapLabels(boxes) {
     .sort((a, b) => priority(a) - priority(b));
   const placed = [];
   const clear = ({ x, y, w, h }, pin) => fits(x, y, w, h, 4, pin);
-  // Prefer names alongside the chosen walk. If space is tight, allow
-  // the usual placement so that the name remains available.
-  const beside = route?.clear && ((spot, pin) => clear(spot, pin) && route.clear(spot));
   const type = mobile.matches ? '600 12px ' : '600 12.5px ';
   const activeType = mobile.matches ? '680 14px ' : '680 15px ';
   for (const pin of pins) {
@@ -792,7 +790,7 @@ function mapLabels(boxes) {
     const name = mapName(p);
     ctx.font = (pin.selected ? activeType : type) + font;
     const options = labelOptions(name, pin, b);
-    pin.label = (beside && chooseLabel(pin, options, placed, beside)) || chooseLabel(pin, options, placed, clear);
+    pin.label = chooseLabel(pin, options, placed, clear);
     // For the selection or main landmark, keep a dot for any neighboring
     // icon that would cover the name after all full-size layouts fail.
     if (!pin.label && (pin.selected || (!selected && p.rank === 1))) {
