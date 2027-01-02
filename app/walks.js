@@ -3,11 +3,12 @@
 const walkUI = (() => {
   const panel = $('walkPanel'), layer = walkMap();
   const active = () => !!origin;
+  const inspecting = () => !!inspection;
   const enabled = () => root.classList.contains('walk-layer');
   const supports = key => Object.hasOwn(walkEditions,key);
   let edition = '', base, store, checksum, hearts, bookmarks, example;
   let generation = 0;
-  let origin, network, loading, walks, stops, entries, places, approaches, retry;
+  let origin, inspection, network, loading, walks, stops, entries, places, approaches, retry;
   let streets, street, choicesPage;
   let page = '', feature = null, pick = null, pending = 0, view = { paths:[], marks:[] };
   const panelViews = new Map();
@@ -27,6 +28,7 @@ const walkUI = (() => {
     `<p class="walk-note${warn ? ' warning' : ''}">${ico('info',16)}<span>${esc(text)}</span></p>`;
   const summary = r => `<div class="walk-metrics">${ico('walk',18)}${meta(clock(r.minutes), km(r.metres), r.loop && 'Loop')}</div>`;
   function placeLink(p) {
+    if (inspection) return '';
     // Keep an inaccessible place out of the planner. A separate public
     // walk, if the book has one, opens by name with its own endpoints.
     const alternative = walkEditions[cityOf(p)].outside[p.i];
@@ -58,7 +60,7 @@ const walkUI = (() => {
     origin.layer = false;
     // Leave the whole walk panel, including a nested planner.
     const state = walkState();
-    if (state?.depth) history.go(-state.depth);
+    if (state?.depth) history.go(-state.depth - (state.walkPlaces ? 1 : 0));
     else leave(true);
   }
   async function showLayer() {
@@ -187,6 +189,7 @@ const walkUI = (() => {
   }
   function close(restore = true) {
     if (!active()) return;
+    if (inspection) restoreWalk();
     const prev = origin;
     // Closing a map selection clears its highlight wherever the user
     // has panned. A list, planner or place still has its own saved view.
@@ -266,6 +269,7 @@ const walkUI = (() => {
     else leave(true);
   }
   function back() {
+    if (inspection) return leavePlace();
     if (pick) return cancelPick();
     if (root.classList.contains('collapsed')) return setCollapsed(false);
     if (page==='plan' && draft.browse) {
@@ -304,6 +308,10 @@ const walkUI = (() => {
   }
   async function open(to = '', record = true, setup = null) {
     if (!supports(code)) return;
+    if (inspection) {
+      if (record) return leavePlace(() => open(to,record,setup));
+      restoreWalk();
+    }
     const token = ++pending;
     retry = null;
     dismiss();
@@ -378,7 +386,8 @@ const walkUI = (() => {
   }
   function keydown(e) {
     if (e.key === 'Escape') {
-      if (document.activeElement === $('walkQuery') && query) resetLibrary();
+      if (inspection) back();
+      else if (document.activeElement === $('walkQuery') && query) resetLibrary();
       else if (mobile.matches && root.dataset.sheet === 'full' && !pick) setSheet('half');
       else back();
       e.preventDefault();
@@ -444,6 +453,7 @@ const walkUI = (() => {
   // can be worth exploring even when no complete walk passes through it.
   function streetPanel() {
     const { name,section:s } = street;
+    sides = [];
     visible = street.walks;
     const options = visible.map(w => press('show:'+w.id,
       w.mini + '<span class="walk-name"><strong>'+esc(w.title)+'</strong><small>'+
@@ -612,10 +622,88 @@ const walkUI = (() => {
     featuredMap();
     if (!fromMap) fit();
   }
+  // Keep the route, current leg and planner mounted. Only the contents of
+  // the floating panel change while a traveler looks through nearby pins.
+  function inspect(rows, fromMap, record = true) {
+    dismiss();
+    const sheet = root.dataset.sheet;
+    const height = mobile.matches ? $('panel').offsetHeight : 0;
+    if (!inspection) {
+      inspection = {
+        sheet, title:document.title, top:$('walkScroll').scrollTop, focus:document.activeElement,
+        side:root.classList.contains('pin-right'), hidden:root.classList.contains('collapsed'),
+        restoreGuide:borrowGuide()
+      };
+      panel.hidden = true;
+      root.classList.remove('walking');
+      $('panel').setAttribute('aria-label','City guide');
+    }
+    const back = page === 'plan' ? 'Back to planner' : feature ? 'Back to walk' : 'Back to street';
+    if (rows.length > 1) {
+      showGroup(rows,0,'half',back,height);
+      document.title = 'Places here · '+city.city+' · City Atlas';
+    } else {
+      presentPlace(rows[0],{ back,fromMap,fromList:!fromMap },sheet,height);
+    }
+    // One browser Back step for all the places, with the same shareable
+    // walk URL. The place's own Share button still links to that place.
+    if (record && location.hash === '#'+base+'/'+page) {
+      const state = { ...history.state, walkPlaces:rows.map(p => p.i) };
+      try {
+        if (history.state?.walkPlaces) history.replaceState(state,'');
+        else history.pushState(state,'');
+      } catch { /* The panel also works without history in local files. */ }
+    }
+  }
   function showPlace(id) {
     const p = byId.get(id);
-    if (!p) return;
-    const used = feature ? [feature.a,feature.b] : draft.stops.map(s => s?.node);
+    if (p) inspect([p],false);
+  }
+  function restoreWalk() {
+    const prev = inspection;
+    inspection = null;
+    dismiss();
+    clearMapHover();
+    prev.restoreGuide();
+    panel.hidden = false;
+    root.classList.add('walking');
+    root.classList.toggle('pin-right',prev.side);
+    $('panel').setAttribute('aria-label',city.city+' walks');
+    document.title = prev.title;
+    setCollapsed(prev.hidden);
+    setSheet(prev.sheet);
+    $('walkScroll').scrollTop = prev.top;
+    if (prev.focus?.isConnected && panel.contains(prev.focus)) prev.focus.focus({ preventScroll:true });
+  }
+  function leavePlace(next) {
+    if (history.state?.walkPlaces) {
+      if ('after' in inspection) return;
+      inspection.after = next;
+      history.back();
+    } else {
+      restoreWalk();
+      next?.();
+    }
+  }
+  window.addEventListener('popstate',() => {
+    // Different pages are handled by follow() on hashchange.
+    if (!active() || location.hash !== '#'+base+'/'+page) return;
+    const ids = history.state?.walkPlaces;
+    if (ids && ids.every(id => byId.has(id))) inspect(ids.map(id => byId.get(id)),true,false);
+    else if (inspection) {
+      const next = inspection.after;
+      restoreWalk();
+      next?.();
+    }
+  });
+  function currentWalk() {
+    return feature || (street && (street.choice || visible[0]));
+  }
+  function stopInfo(id) {
+    if (!inspection) return null;
+    const book = currentWalk();
+    if (!book && page !== 'plan') return null;
+    const used = book ? [book.a,book.b] : draft.stops.map(s => s?.node);
     const on = used.includes(places.get(id)?.node);
     const stop = sides.find(s => s.id === id);
     const possible = Number.isInteger(places.get(id)?.node);
@@ -624,14 +712,8 @@ const walkUI = (() => {
         stop.extra < 10 ? 'The street approach is on this route.' :
         'A return to the route adds about '+km(stop.extra*2)+' of walking.') +
         (stop.gap ? ' The pin is '+km(stop.gap)+' from the approach.' : '')) : '';
-    const add = !on && possible ? press('include:'+id,ico('plus',17)+'Add to walk','primary') : '';
-    showModal('walkPlace', 'Place details',
-      `<div class="reading"><div class="walk-modal-title"><h3>${esc(p.n)}</h3>${heart(p,'circle')}</div>
-        <p class="fine">${meta(esc(p.l),esc(p.z),esc(cats[p.c]))}</p>
-        <p>${esc(p.w)}</p><p>${esc(p.p)}</p>${p.notice ? hint(p.notice,true) : ''}
-        ${where}<p class="fine">${esc(p.d)}</p>
-        ${ext('Open in maps',p.m || p.gg,'menu-link')}</div>`,
-      { footer:press('pin:'+id,ico('locate',17)+'Show pin','secondary') + add });
+    const add = !on && possible ? press('include:'+id,ico('plus',17)+'Add to walk','secondary') : '';
+    return { add,where };
   }
   // A draft has an ordered set of required street approaches. A dwell time
   // belongs to the stop, so it follows the stop when the route is reversed.
@@ -993,9 +1075,9 @@ const walkUI = (() => {
     } else if (chosen) {
       const other = chosen === estimate.direct ? estimate.choices.find(p => p!==chosen) || chosen : estimate.direct;
       if (other !== chosen) paths.push({ kind:'alt',action:'option:'+estimate.choices.indexOf(other),
-        points:network.line(other.path), labelLine:uniqueLine(other,chosen), label:clock(other.minutes) });
+        points:network.line(other.path), labelLine:uniqueLine(other,chosen), duration:clock(other.minutes) });
       paths.push({ kind:'path', points:network.line(chosen.path),
-        labelLine:other!==chosen && uniqueLine(chosen,other), label:other!==chosen && clock(chosen.minutes) });
+        labelLine:other!==chosen && uniqueLine(chosen,other), duration:other!==chosen && clock(chosen.minutes) });
     }
     rows.forEach((s,i) => {
       if (!s || (i===rows.length-1 && loop)) return;
@@ -1006,7 +1088,7 @@ const walkUI = (() => {
       for (let i=ideas.length-1; i>=0; i--) {
         const item = ideas[i];
         paths.push({ kind:i ? 'overview' : 'path', action:'idea:'+i, points:network.line(item.path),
-          label:clock(item.minutes) });
+          duration:clock(item.minutes) });
       }
       ideas.forEach((idea,i) => {
         const end = idea.via || idea.other;
@@ -1189,7 +1271,8 @@ const walkUI = (() => {
     modified();
   }
   function include(id) {
-    const s = places.get(id), book = feature, old = book || chosen;
+    if (inspection) return leavePlace(() => include(id));
+    const s = places.get(id), book = currentWalk(), old = book || chosen;
     const add = () => {
       if (book) customize(book);
       if (draft.stops.length>=8) return;
@@ -1213,7 +1296,7 @@ const walkUI = (() => {
       draft.selected = null;
       draft.id = '';
     };
-    if (feature) return open('plan',true,add);
+    if (book) return open('plan',true,add);
     if (draft.stops.length>=8) return announce('This walk has six stops already.');
     dismiss();
     add();
@@ -1239,19 +1322,19 @@ const walkUI = (() => {
   }
   function openPin(rows) {
     if (!active()) return false;
-    if (!network || (!feature && page !== 'plan')) {
+    if (!network || (!feature && !street && page !== 'plan')) {
       // Opening a place from the library uses its regular atlas card.
       leave();
       return false;
     }
     const picking = pick || (page === 'plan' && !chosen && !prepared);
-    if (rows.length > 1) {
-      const list = rows.map(p => press((picking ? 'use:' : 'place:')+p.i, symbol(p)+
+    if (!picking) inspect(rows,true);
+    else if (rows.length > 1) {
+      const list = rows.map(p => press('use:'+p.i, symbol(p)+
         '<span><strong>'+esc(shortTitle(p))+'</strong><small>'+esc(p.z)+'</small></span>'+
         ico('chev',14),'pick-option')).join('');
-      showModal('walkPins',picking ? 'Choose a stop' : 'Places here',list);
-    } else if (picking) applyStop(places.get(rows[0].i));
-    else showPlace(rows[0].i);
+      showModal('walkPins','Choose a stop',list);
+    } else applyStop(places.get(rows[0].i));
     return true;
   }
   function tap(x,y) {
@@ -1262,13 +1345,16 @@ const walkUI = (() => {
       const stop = network.nearest(xy,100);
       if (!stop) announce('No mapped approach within 100 m. Try a nearby street.');
       else applyStop({ ...stop, name:'Map point' });
-    } else if (action) run(action,true);
-    else {
+    } else if (action) {
+      if (inspection) leavePlace(() => run(action,true));
+      else run(action,true);
+    } else {
       const hit = page !== 'plan' && streets.hit(x,y,mobile.matches ? 14 : 8);
       if (hit) {
         const target = hit.walks.length === 1 ? hit.walks[0].id : hit.url;
         open(target,true,() => { street = hit; });
-      } else if (feature || street) {
+      } else if (inspection) leavePlace();
+      else if (feature || street) {
         // Blank map space clears the entire selection, including a walk
         // opened from shared choices. Keep the map where it was tapped.
         const parent = walkState()?.parent;
@@ -1515,6 +1601,7 @@ const walkUI = (() => {
     else fitPlaces(points.map(xy => ({ xy })),animate,points.length===1 ? 166 : V.max);
   }
   function showAll() {
+    if (inspection) return leavePlace(showAll);
     if (mobile.matches && root.dataset.sheet==='full') setSheet('half');
     if (section >= 0) {
       if (feature) return chooseSection(section,false);
@@ -1581,10 +1668,6 @@ const walkUI = (() => {
       case 'about': return about();
       case 'place': return showPlace(key);
       case 'include': return include(key);
-      case 'pin':
-        dismiss();
-        if (mobile.matches) setSheet('half');
-        return animateTo(centeredView(byId.get(key).xy,Math.max(V.z,330)));
       case 'leg': return chooseSection(i,fromMap);
       case 'at':
         if (mobile.matches) setSheet('half');
@@ -1657,5 +1740,6 @@ const walkUI = (() => {
   }
   for (const event of ['pointerover','pointerleave','focusin','focusout']) panel.addEventListener(event,previewWalk);
   return { active,enabled,toggle,supports,selectCity,open,follow,close,leave,keydown,placeLink,fit,showAll,
+    inspecting,showPlace,back,stopInfo,
     openPin,tap,cursor,position,draw };
 })();

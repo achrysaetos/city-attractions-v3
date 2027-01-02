@@ -32,7 +32,7 @@ function setCollapsed(hide) {
   root.classList.toggle('collapsed', yes);
   $('fullMap').hidden = yes;
   $('showPanel').hidden = !yes;
-  $('showPanel').lastChild.textContent = walkUI.active() ? ' Show walk' : selected ? ' Show details' : ' Show list';
+  $('showPanel').lastChild.textContent = !$('walkPanel').hidden ? ' Show walk' : selected ? ' Show details' : ' Show list';
   if (city && city.rows[0].xy) resizeMap();
 }
 const shortScreen = matchMedia('(max-width:760px) and (max-height:500px)');
@@ -50,18 +50,19 @@ function measureSheet() {
 function setSheet(value, fromHeight = 0) {
   sheetMotion?.cancel();
   sheetMotion = null;
-  if (shortScreen.matches && value === 'half') value = selected && !walkUI.active() ? 'full' : 'peek';
+  const walking = !$('walkPanel').hidden;
+  if (shortScreen.matches && value === 'half') value = selected && !walking ? 'full' : 'peek';
   root.dataset.sheet = value;
   const full = value === 'full';
   $('grab').setAttribute('aria-expanded', full);
   $('grab').setAttribute(
     'aria-label',
-    (full ? 'Collapse ' : 'Expand ') + (walkUI.active() ? 'walks' : selected ? 'place details' : 'list')
+    (full ? 'Collapse ' : 'Expand ') + (walking ? 'walks' : selected ? 'place details' : 'list')
   );
-  $('grab').setAttribute('aria-controls', walkUI.active() ? 'walkPanel' : beforeDetail ? 'detail' : 'browse');
+  $('grab').setAttribute('aria-controls', walking ? 'walkPanel' : beforeDetail ? 'detail' : 'browse');
   const sizeChoices = $('detail').querySelector('.choice-heading [data-act="size"]');
   if (sizeChoices) sizeChoices.setAttribute('aria-label', full ? 'Collapse places' : 'Expand places');
-  if (!walkUI.active() && mobile.matches && !full && selected) $('placeBody').scrollTop = 0;
+  if (!walking && mobile.matches && !full && selected) $('placeBody').scrollTop = 0;
   measureSheet();
   if (city?.rows[0].xy) resizeMap();
   if (!fromHeight || motion.matches || !mobile.matches) return;
@@ -138,6 +139,9 @@ function openSavedCity(k) {
   fitPlaces();
 }
 function openSelected(id, el) {
+  if (walkUI.inspecting() && ($('detail').contains(el) || activeModal === 'nearby')) {
+    return walkUI.showPlace(id);
+  }
   const fromList = $('panel').contains(el) || $('sheet').contains(el);
   const fromGroup = !!$('placeChoices')?.contains(el);
   const prior = selected,

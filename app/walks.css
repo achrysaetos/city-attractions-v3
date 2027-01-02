@@ -256,7 +256,7 @@
   white-space: nowrap;
   letter-spacing: -.21px;
 }
-.walk-tail, .plan-bar, .leg-line, .walk-modal-title, #walkLoc {
+.walk-tail, .plan-bar, .leg-line, #walkLoc {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -288,7 +288,7 @@
   margin: 9px 0 12px;
 }
 .walk-metrics > .ico { margin-right: 5px; }
-#walkPanel .sep, #walkMatches .sep, .walk-modal-title + .fine .sep { margin-inline: .35em; }
+#walkPanel .sep, #walkMatches .sep { margin-inline: .35em; }
 .walk-metrics .sep { color: currentColor; }
 #walkPanel .search input::-webkit-search-cancel-button, #walkFind::-webkit-search-cancel-button { display: block; }
 .walking #controls [data-act=position]:not(.positioned) { display: flex; }
@@ -380,8 +380,6 @@
 .walk-place .save { position: static; width: 38px; height: 40px; padding: 0; }
 .walk-place .thumb, .pick-option .thumb, .plan-saved .thumb { width: 32px; height: 32px; }
 :is(.walk-place,.pick-option,.plan-saved) .thumb .ico { width: 17px; height: 17px; }
-.walk-modal-title h3 { margin: 0; }
-.walk-modal-title { margin-top: 4px; }
 .walk-prompt {
   font-size: 14px;
   color: var(--sub);

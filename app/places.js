@@ -732,6 +732,7 @@ function placeNavigation(back, closeLabel = 'Close place') {
 }
 function detailHTML(p) {
   const title = shortTitle(p);
+  const stop = walkUI.stopInfo(p.i);
   const loc =
     p.l && norm(p.l) !== norm(title) && norm(p.l) !== norm(p.n)
       ? '<div class="local">' + esc(p.l) + '</div>'
@@ -809,7 +810,7 @@ function detailHTML(p) {
     '<div class="action-row"><button class="primary" data-act="directions">' +
     ico('nav', 17) +
     ' Directions</button>' +
-    secondary +
+    (stop?.add || secondary) +
     '</div>' +
     '<button class="place-tab" data-act="size" aria-label="Place details"><span class="tab-label">Place details</span><span class="peek-title">' +
     esc(title) +
@@ -817,6 +818,7 @@ function detailHTML(p) {
     ico('chevDown', 14) +
     '</button>' +
     '<div class="full-content">' +
+    (stop?.where || '') +
     (walkUI.supports(cityOf(p)) ? walkUI.placeLink(p) : '') +
     '<section class="why"><h3>Why go</h3><p>' +
     esc(p.w) +
@@ -841,6 +843,7 @@ function detailHTML(p) {
     '</button>' +
     station +
     '</div></section><section class="learn">' +
+    (stop?.add ? ext('Visitor info', p.v, 'detail-link') : '') +
     extra +
     detailLink('evidence', 'book', 'Why we picked it') +
     '</section>' +
@@ -865,7 +868,8 @@ function openGuide(title) {
   clearMapHover();
   cancelAnimationFrame(glide);
   zoomTarget = null;
-  root.classList.remove('pin-right');
+  // A visible walk already has a safe side for the pin just tapped.
+  if (!walkUI.inspecting() || root.classList.contains('collapsed')) root.classList.remove('pin-right');
   root.classList.add('has-place');
   setCollapsed(false);
   $('areaButton').hidden = true;
@@ -886,6 +890,39 @@ function positionGuide(pin, sheet, fromHeight) {
     (shortScreen.matches || pin.y > viewBox().b - 22 || blocked(pin, mapObstacles(), 21))
   )
     setSheet('peek', fromHeight);
+}
+// A walk can itself have been opened from a place or a list of shared
+// pins. Keep that guide intact while the walk borrows the place card.
+function borrowGuide() {
+  const previous = { selected, beforeDetail, detailStack, detail: $('detail') };
+  previous.detail.replaceWith(previous.detail.cloneNode(false));
+  selected = beforeDetail = null;
+  detailStack = [];
+  return () => {
+    ({ selected, beforeDetail, detailStack } = previous);
+    $('detail').replaceWith(previous.detail);
+    $('browse').hidden = !!beforeDetail;
+    root.classList.toggle('has-place', !!beforeDetail);
+    for (const button of $$('#detail [data-save]')) {
+      if (button.getAttribute('aria-pressed') !== String(saved.has(button.dataset.save)))
+        updateSaveUI(button.dataset.save);
+    }
+  };
+}
+function presentPlace(p, opts, oldSheet, fromHeight) {
+  selected = p;
+  openGuide('Place details');
+  beforeDetail.back = opts.back;
+  beforeDetail.group = null;
+  $('detail').innerHTML = detailHTML(p);
+  positionGuide(
+    opts.fromMap && screenXY(p.xy),
+    opts.sheet || (mobile.matches && oldSheet === 'full' && opts.fromList ? 'full' : 'half'),
+    fromHeight
+  );
+  $('placeBody').scrollTop = opts.top || 0;
+  if (!mobile.matches || oldSheet === 'full') $('placeBody').focus({ preventScroll: true });
+  document.title = p.n + ' · ' + city.city + ' · City Atlas';
 }
 function openPlace(id, opts = {}) {
   const p = byId.get(id);
@@ -909,24 +946,14 @@ function openPlace(id, opts = {}) {
     });
     if (detailStack.length > 30) detailStack.shift();
   }
-  openGuide('Place details');
-  selected = p;
   // A pin or a direct link is a selection. Only an explicit list choice
   // has a parent to go back to. Keep that distinction through Nearby.
+  let back = beforeDetail?.back;
   if (!detailStack.length && opts.track !== false) {
-    beforeDetail.back = opts.fromList ? (beforeDetail.group ? 'Back to places here' : 'Back to places') : '';
+    back = opts.fromList ? (beforeDetail?.group ? 'Back to places here' : 'Back to places') : '';
   }
-  beforeDetail.group = null;
-  $('detail').innerHTML = detailHTML(p);
-  positionGuide(
-    opts.fromMap && screenXY(p.xy),
-    opts.sheet || (mobile.matches && oldSheet === 'full' && opts.fromList ? 'full' : 'half'),
-    fromHeight
-  );
-  $('placeBody').scrollTop = opts.top || 0;
-  if (!mobile.matches || oldSheet === 'full') $('placeBody').focus({ preventScroll: true });
+  presentPlace(p, { ...opts, back }, oldSheet, fromHeight);
   if (!opts.fromMap) focusPlace(p);
-  document.title = p.n + ' · ' + city.city + ' · City Atlas';
   updateFragment(id, opts.record !== false && opts.track !== false, replace);
 }
 function dismissPlace() {
@@ -937,6 +964,7 @@ function dismissPlace() {
   stepBack();
 }
 function stepBack() {
+  if (walkUI.inspecting()) return walkUI.back();
   if (!selected) return closeDetail();
   const parent = detailStack.at(-1)?.p.i || code;
   if (history.state?.visit === selected?.i && history.state?.parent === parent) {
@@ -982,13 +1010,13 @@ function closeDetail(restore = true) {
   document.title = city.city + ' · City Atlas';
   updateFragment(code);
 }
-function showGroup(rows, top = 0, sheet = 'half') {
-  const height = mobile.matches ? $('panel').offsetHeight : 0;
-  if (selected) closeDetail();
+function showGroup(rows, top = 0, sheet = 'half', back = '', height = mobile.matches ? $('panel').offsetHeight : 0) {
+  if (selected && !back) closeDetail();
+  selected = null;
   openGuide('Places here');
   beforeDetail.group = rows;
   $('detail').innerHTML =
-    '<div class="choice-heading">' + placeNavigation('', 'Close places here') + '<h2>Places here</h2>' +
+    '<div class="choice-heading">' + placeNavigation(back, 'Close places here') + '<h2>Places here</h2>' +
     '<button type="button" class="only-mobile" data-act="size" aria-label="Show places">' +
     ico('chevDown', 16) + '</button></div>' +
     '<div id="placeChoices" class="scroll" tabindex="-1" aria-label="Places here">' +
@@ -996,7 +1024,7 @@ function showGroup(rows, top = 0, sheet = 'half') {
     '</div>';
   positionGuide(screenXY(rows[0].xy), sheet, height);
   $('placeChoices').scrollTop = top;
-  if (!mobile.matches) $('detail').querySelector('[data-act="close"]').focus({ preventScroll: true });
+  if (!mobile.matches) $('detail').querySelector('.choice-heading button').focus({ preventScroll: true });
 }
 function rememberGroup() {
   const rows = beforeDetail.group, top = $('placeChoices').scrollTop, sheet = root.dataset.sheet;

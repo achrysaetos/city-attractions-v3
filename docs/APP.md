@@ -16,7 +16,7 @@ With the globe focused, use the arrow keys to rotate, **+** and **−** to zoom,
 
 Each city starts on **All**. Use the filter button in search to choose a trip length of All, 2 weeks or 4 weeks. Check **Best** beside the sort control to see only Essentials. Uncheck it to return to the same trip length and category. Reset inside Filters clears just that menu. Reset next to the place count restores the whole city.
 
-Select a category above the map to see its ranked list. Select it again to return to all five. Ranks stay in the list. Every matching place keeps its position on the map, even when dots overlap. Zoom in to see the dots separate and turn into category icons with names wherever there’s room. Tap a name, icon or isolated dot to open a place at the current zoom. Tap overlapping dots to choose from **Places here**.
+Select a category above the map to see its ranked list. Select it again to return to all five. Ranks stay in the list. Every matching place keeps its position on the map, even when dots overlap. Zoom in to see the dots separate and turn into category icons with names wherever there’s room. Taps pass through names to the map underneath. Tap an icon or isolated dot to open a place at the current zoom. Tap overlapping dots to choose from **Places here**.
 
 ## Read a place card
 
@@ -33,6 +33,8 @@ The 12 Asian cities have [860 featured walks](../walks/ASIA.md). **Walks** start
 Tap a green street to highlight the path in yellow. The map stays put. If one walk uses the street, its details open immediately. If several share it, **Walks here** highlights the first matching walk. Choose another to switch routes. A standalone stretch highlights just that section, with **Walk this stretch** available to open the planner.
 
 Each street you tap replaces the previous selection. Tap empty map space or **×** to clear the highlight and leave the green streets visible. Browser Back skips earlier map selections. When you open a walk from a list, the panel’s back arrow returns to that list, including your choice on a shared street.
+
+With a walk selected, tap a pin or a place along the way to read its full card in the same panel. The yellow route stays in view at the same zoom. Tap other pins to compare places. The back arrow, browser Back or a tap on empty map space returns directly to your spot in the walk. **Add to walk** appears beside **Directions** when you can add the place as a stop.
 
 Choosing a walk from the list keeps your zoom and pans only if the route is off screen. Use **Show route** or the map’s fit button to see the entire walk, including connecting streets. A link opened directly starts with the whole route in view.
 

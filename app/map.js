@@ -966,14 +966,16 @@ function anchorGesture() {
 function namedPlace(x, y) {
   return markers.find(
     (m) =>
-      m.label && Math.abs(m.label.x - x) < m.label.w / 2 + 3 && Math.abs(m.label.y - y) < m.label.h / 2 + 3
+      m.label && Math.abs(m.label.x - x) < m.label.w / 2 + 1 && Math.abs(m.label.y - y) < m.label.h / 2 + 1
   );
 }
 // Touch targets can overlap even when the dots are distinct. Pick the
 // closest visible center so that paint order never decides a close tap.
 function nearestMarker(e) {
   let hit = e.target.closest('.marker')?.marker;
-  if (!hit) return;
+  // Names never cover the visible part of a pin, but can overlap its
+  // invisible padding. Let those taps reach the street or map beneath.
+  if (!hit || namedPlace(e.clientX, e.clientY)) return;
   const point = { x: e.clientX, y: e.clientY };
   let best = distance(hit, point);
   if (hit.selected && best <= 18) return hit;
@@ -995,9 +997,10 @@ function setupMapEvents() {
   const surface = $('map');
   surface.addEventListener('pointermove', (e) => {
     if (drag || e.pointerType === 'touch') return;
-    const label = namedPlace(e.clientX, e.clientY);
-    canvas.style.cursor = label ? 'pointer' : walkUI.cursor(e.clientX, e.clientY);
-    const hit = !label && nearestMarker(e);
+    const hit = nearestMarker(e);
+    const cursor = walkUI.cursor(e.clientX, e.clientY);
+    canvas.style.cursor = cursor;
+    $('pins').style.cursor = hit ? 'pointer' : cursor || 'grab';
     if (hit && hit.place.i !== hoverKey) hoverMarker(hit);
     else if (!hit && hoverKey) clearMapHover();
   });
@@ -1013,7 +1016,6 @@ function setupMapEvents() {
       drag = {
         origin: point,
         marker: nearestMarker(e),
-        label: namedPlace(point.x, point.y),
         moved: false,
       };
     else drag.moved = true;
@@ -1043,11 +1045,10 @@ function setupMapEvents() {
       anchorGesture();
       return;
     }
-    const { marker, label, moved } = drag;
+    const { marker, moved } = drag;
     drag = null;
     if (moved || e.type !== 'pointerup') return;
-    if (label) openMarker(label);
-    else if (marker) openMarker(marker, true);
+    if (marker) openMarker(marker, true);
     else if (walkUI.tap(e.clientX, e.clientY)) return;
     else if (beforeDetail) dismissPlace();
     else if (mobile.matches && root.dataset.sheet === 'half') setSheet('peek');

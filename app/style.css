@@ -519,6 +519,7 @@ kbd {
   height: 42px;
   border-radius: 50%;
   pointer-events: auto;
+  cursor: inherit;
   touch-action: none;
   line-height: 1;
   white-space: nowrap;

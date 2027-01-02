@@ -190,8 +190,9 @@ function walkMap() {
       // Yellow needs a fine edge against white streets and light park paths.
       if (!dark && !alt && !overview) stroke(pts, dim ? '#c4a44c' : edge, width + 1.8);
       stroke(pts, color, width);
-      if (p.label) {
-        anchors.unshift({ action, label:p.label, line:p.labelLine?.map(screenXY) || pts, radius:4,
+      if (p.label || p.duration) {
+        anchors.unshift({ action, label:p.label || p.duration, duration:p.duration,
+          line:p.labelLine?.map(screenXY) || pts, radius:4,
           type:overview ? 'overview' : alt ? 'alt' : 'walk' });
       }
       // Simple chevrons convey direction without numbering every bend.
@@ -288,7 +289,10 @@ function walkMap() {
           kind === 'finish' && text === short ? (dark ? '#ff9892' : '#b2332b') : ink;
         ctx.fillText(text,tx,ty+.5);
         ctx.restore();
-        occupy(tx,ty,rx+1,ry+2,action);
+        // Only explicit controls get a hit target. Tap through a street,
+        // place or walk name to the actual geometry below it.
+        const control = item.duration || text === short || kind === 'loop';
+        occupy(tx,ty,rx+1,ry+2,control ? action : '');
         return true;
       };
       if (item.line) {

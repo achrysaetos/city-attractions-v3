@@ -144,8 +144,7 @@ def check_markers(page):
         return el.classList.contains('dot') && !el.querySelector('svg')
             && el.querySelector('.drop').offsetWidth <= 10 && el.offsetWidth >= 40;
     })""")
-    # Each displayed place name must be tappable and clear of every pin,
-    # other name, map control and the visible edge of the guide.
+    # Names must stay clear of pins, other names, controls and the guide.
     assert page.evaluate("""() => {
         const b = viewBox(), obstacles = mapObstacles();
         const named = markers.filter(m => m.label);
@@ -162,7 +161,7 @@ def check_markers(page):
                 return Math.abs(x-q.x) >= w/2+radius || Math.abs(y-q.y) >= h/2+radius;
             });
         });
-    }"""), "Unreachable or overlapping map label"
+    }"""), "Obscured or overlapping map label"
 
 
 def check_place_design(page, phone):
@@ -669,11 +668,33 @@ def check_map(page, phone):
         const icons = markers.filter(m => !m.dot);
         return icons.length > 1 && icons.filter(m => m.label).length >= icons.length / 3;
     }"""), "Isolated icons should have names"
-    point = page.evaluate("markers.find(m => m.label && m.place.rank === 1)?.label")
-    assert point, "Missing top place label"
     tap = page.touchscreen.tap if phone else page.mouse.click
-    tap(point["x"], point["y"])
-    page.wait_for_selector('#placeBody h2:text-is("The Bund")')
+    # A green street crosses The Bund's name. Tap through the text to
+    # the actual line and make sure the place never opens instead.
+    page.wait_for_selector('#walkButton[aria-pressed=true][aria-busy=false]')
+    crossing = page.evaluate("""() => {
+        const {x,y,w,h} = markers.find(m => m.place.rank === 1).label;
+        for (let dy = 0; dy < h/2; dy++)
+            for (let dx = -w/2+2; dx < w/2-2; dx++)
+                for (const sign of [-1,1]) {
+                    const a = Math.round(x+dx), b = Math.round(y+sign*dy);
+                    if (walkUI.cursor(a,b,1) === 'pointer') return [a,b];
+                }
+    }""")
+    assert crossing, "No street under the top place label"
+    tap(*crossing)
+    page.wait_for_selector('#walkPanel')
+    assert page.evaluate("walkUI.active() && !selected && !dialog.open")
+    assert camera() == start
+    tap_empty_map(page, phone)
+    page.wait_for_function("!walkUI.active() && !mapFrame")
+    assert camera() == start
+    icon = page.evaluate("""() => {
+        const m = markers.find(m => !m.dot && m.label);
+        return {x:m.x, y:m.y, id:m.place.i};
+    }""")
+    tap(icon["x"], icon["y"])
+    page.wait_for_function("id => selected?.i === id", arg=icon["id"])
     assert page.locator('#detail [data-act=close]').get_attribute('aria-label') == 'Close place'
     assert page.locator('#browse').is_hidden()
     assert camera() == start
@@ -681,6 +702,27 @@ def check_map(page, phone):
     page.go_back()
     page.wait_for_function("!selected && code==='sh'")
     assert page.locator('#browse').is_visible()
+    assert camera() == start
+    # A name above blank map space should clear the selection, even
+    # where an invisible edge of a neighboring pin's button overlaps it.
+    tap(icon["x"], icon["y"])
+    page.wait_for_function("id => selected?.i === id && !mapFrame", arg=icon["id"])
+    blank = page.evaluate("""() => {
+        for (const {label} of markers) {
+            if (!label) continue;
+            const {x,y,w,h} = label;
+            for (let a = Math.ceil(x-w/2+2); a < x+w/2-2; a++)
+                for (let b = Math.ceil(y-h/2+2); b < y+h/2-2; b++)
+                    if (document.elementFromPoint(a,b)?.closest('.marker') && !walkUI.cursor(a,b,16))
+                        return [a,b];
+        }
+    }""")
+    assert blank, "No name over a pin's transparent padding"
+    if not phone:
+        page.mouse.move(*blank)
+        assert page.evaluate("([x,y])=>getComputedStyle(document.elementFromPoint(x,y)).cursor", blank) == 'grab'
+    tap(*blank)
+    page.wait_for_function("!beforeDetail && !walkUI.active() && !mapFrame")
     assert camera() == start
     # Two dots with distinct, overlapping centers should offer both places,
     # starting with the one tapped, regardless of which button is on top.
@@ -1071,7 +1113,7 @@ def check_walk_overlay(page, phone, press, track):
 
     def pin():
         x,y,uid = page.evaluate("""() => {
-            const p=markers.find(m=>markers.every(q => q === m || distance(m,q) > 13) &&
+            const p=markers.find(m=>!m.selected && markers.every(q => q === m || distance(m,q) > 13) &&
               document.elementFromPoint(m.x,m.y)?.closest('.marker') === m.el);
             return [p.x,p.y,p.place.i];
         }""")
@@ -1131,9 +1173,26 @@ def check_walk_overlay(page, phone, press, track):
     press("fit")
     frame()
     assert page.evaluate("viewState()") != position, "Show route should still fit the walk"
-    pin()
-    assert page.evaluate("activeModal==='walkPlace'")
-    press("#modal [data-act=dismiss]")
+    # Places share the walk's panel. Looking at a second pin should
+    # replace the first place, leaving one Back step to this exact walk.
+    page.evaluate("$('walkScroll').scrollTop=112")
+    walk = page.evaluate("[viewState(),root.dataset.sheet,$('walkScroll').scrollTop]")
+    assert walk[2] > 0
+    first = pin()
+    page.wait_for_selector('#detail [aria-label="Back to walk"]')
+    assert page.locator('#walkPanel').is_hidden() and page.locator('#placeBody').is_visible()
+    assert page.locator('#detail .why').count() and page.locator('#detail [data-act=share]').count()
+    assert page.evaluate("!dialog.open && walkUI.active() && selected.i") == first
+    assert page.evaluate("viewState()") == walk[0]
+    frame()
+    assert page.locator("#walkStreets").evaluate("e=>Number(e.style.opacity)<0.5")
+    second = pin()
+    assert second != first and page.evaluate("selected.i") == second
+    assert page.evaluate("viewState()") == walk[0]
+    press('#detail [data-act=back]')
+    page.wait_for_selector('#walkPanel .walk-intro')
+    assert page.url.endswith('#sh/walks/anfu') and page.evaluate("!selected && !beforeDetail")
+    assert page.evaluate("[viewState(),root.dataset.sheet,$('walkScroll').scrollTop]") == walk
     # An area filter must follow the camera even when the place list is
     # tucked behind a walk. Pan from the garden streets to the Bund.
     page.evaluate("filters.area=true; updateResults(false)")
@@ -1260,6 +1319,12 @@ def check_walks(page, phone, editions):
     press("leg:0")
     assert page.locator('[data-walk="leg:0"]').get_attribute("aria-pressed") == "true"
     original = track()
+    press("place:sh-d3276134")
+    assert page.locator('#detail [aria-label="Back to walk"]').is_visible()
+    assert 'walking' in page.locator('#detail .walk-note').text_content()
+    page.go_back()
+    page.wait_for_selector('#walkPanel .walk-intro')
+    assert page.locator('[data-walk="leg:0"]').get_attribute("aria-pressed") == "true"
     press("place:sh-d3276134")
     press("include:sh-d3276134")
     added = track()
